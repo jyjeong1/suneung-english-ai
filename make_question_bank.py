@@ -155,5 +155,17 @@ details summary::-webkit-details-marker{{display:none}}
         f.write(html)
     print(f"✅ 생성 완료: {OUT_HTML} ({total}문제, {len(html)//1024}KB)")
 
+    # iCloud Drive 자동 복사
+    import shutil
+    ICLOUD_DIR = os.path.expanduser(
+        "~/Library/Mobile Documents/com~apple~CloudDocs/ProfAI/영어"
+    )
+    if os.path.isdir(ICLOUD_DIR):
+        for fname in ("question_bank.html", "questions.js"):
+            src = os.path.join(os.path.dirname(__file__), fname)
+            if os.path.exists(src):
+                shutil.copy(src, os.path.join(ICLOUD_DIR, fname))
+        print(f"☁️  iCloud 복사 완료: {ICLOUD_DIR}")
+
 if __name__ == "__main__":
     main()

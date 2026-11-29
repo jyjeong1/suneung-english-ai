@@ -35,7 +35,6 @@ const QUESTION_BANK = [
     "answer": 0,
     "explanation": "지문의 논리적 흐름을 보면, 앞 문장에서 '높은 불평등 사회에서는 세대 간 이동성이 낮다'는 것을 설명하고, 뒷 문장에서 '정책입안자들은 경제 인센티브와 사회복지의 균형을 맞춰야 한다'고 제시합니다. 따라서 빈칸에는 '불리한 집단이 빈곤에 갇히는 악순환이 생긴다'는 내용이 와야 인과관계를 유지하면서 자연스럽게 정책의 필요성으로 이어집니다.",
     "wrong_explanations": {
-      "①": "정답",
       "②": "지문의 주장에 정면으로 모순되며, 앞의 논거를 무효화합니다.",
       "③": "극단적 주장으로 지문의 '균형' 논리와 맞지 않습니다.",
       "④": "지문의 논리와 무관한 추가 정보일 뿐 인과관계가 없습니다.",
@@ -58,9 +57,10 @@ const QUESTION_BANK = [
     "answer": 3,
     "explanation": "주어진 문장 'By making books more affordable and accessible, the printing press became a catalyst for intellectual liberation and social transformation.'는 인쇄술의 영향에 대해 설명하고 있다. 앞 문장에서 인쇄술이 '지식 전파를 극적으로 증폭시키고 접근성을 민주화했다'고 했으므로, 이를 구체적으로 확장하여 '책을 더 저렴하고 접근 가능하게 만들어 지적 해방과 사회 변혁의 촉매가 되었다'고 설명하는 것이 문맥상 자연스럽다. ④ 위치가 정답이다.",
     "wrong_explanations": {
-      "①": "르네상스의 시작을 설명하는 부분으로, 인쇄술의 영향을 다루는 주어진 문장이 배치되기에 부적절하다.",
-      "②": "고전 문헌 재발견을 다루는 부분으로, 문맥 흐름상 맞지 않다.",
-      "⑤": "르네상스의 전체적인 영향을 결론짓는 부분으로, 인쇄술의 구체적 영향을 다루는 문장이 삽입되기에 너무 늦다."
+      "①": "르네상스의 시작을 설명하는 부분으로, 인쇄술과 관련 없는 맥락이다.",
+      "②": "고전 문헌 재발견을 다루는 부분으로, 인쇄술 주제와 맞지 않다.",
+      "③": "다빈치의 르네상스적 이상을 설명하는 부분으로, 인쇄술의 영향과 무관하다.",
+      "⑤": "결론부로, 인쇄술의 구체적 영향을 다루는 문장이 삽입되기에 너무 늦다."
     },
     "_type": "insert",
     "given_sentence": "By making books more affordable and accessible, the printing press became a catalyst for intellectual liberation and social transformation.",
@@ -99,11 +99,12 @@ const QUESTION_BANK = [
       "insufficient for preventing catastrophic scenarios"
     ],
     "answer": 3,
-    "explanation": "④번이 정답입니다. '~하면서 동시에 ~하다'라는 의미로 분사구문이 필요하므로 'experiencing'은 현재분사로 올바른 형태입니다. 따라서 정답 선택지는 '④ experiencing droughts face agricultural collapse'이며, 이를 틀린 형태로 교체하면 '④ while developing countries experienced droughts face agricultural collapse'(과거형 사용으로 오류) 또는 '④ while developing countries experiences droughts face agricultural collapse'(3인칭 단수로 오류)로 변경해야 합니다.",
+    "explanation": "④번이 정답입니다. 앞 절 'Small island nations face...'와 대조를 이루는 while 절에서, 'developing countries'가 가뭄을 경험하면서 농업 붕괴에 직면한다는 의미를 전달하려면 'experience'와 'face'가 병렬 동사로 연결되어야 합니다. 현재분사 'experiencing'은 'face'와 병렬이 되지 않으므로 현재형 'experience'로 고쳐야 합니다.",
     "wrong_explanations": {
-      "①": "현재분사 driven은 수동의 의미로 climate change를 수식하므로 문법적으로 올바름",
-      "②": "현재분사 trapping은 앞의 동작의 결과를 나타내는 분사구문으로 올바름",
-      "⑤": "be동사 + insufficient + for ~ing은 '~하기에 충분하지 않다'는 의미로 올바른 표현"
+      "①": "과거분사 driven은 수동의 의미로 climate change를 수식하므로 올바름",
+      "②": "현재분사 trapping은 결과를 나타내는 분사구문으로 올바름",
+      "③": "복수 주어 impacts에 대한 복수 동사 affect로 수 일치가 올바름",
+      "⑤": "remain + 형용사 insufficient + for ~ing은 올바른 표현"
     },
     "_type": "grammar",
     "_source": "public_domain",
@@ -120,12 +121,12 @@ const QUESTION_BANK = [
       "proves essential for addressing"
     ],
     "answer": 1,
-    "explanation": "②번이 오답입니다. 'Secondary socialization through schools and peer groups'는 단수 주어이므로 동사도 단수형이어야 합니다. 따라서 'refines'는 올바르지만, 'introduces'도 단수형이어야 하므로 문제없습니다. 그러나 이 문장에서는 주어 'Secondary socialization'와 동사 'refines and introduces'의 수 일치가 정확합니다. 정답 수정: ②번 'refines social skills and introduces'는 'refine social skills and introduce'로 수정되어야 합니다. 두 개의 병렬 동사가 같은 시제와 형태를 유지해야 하기 때문입니다.",
+    "explanation": "②번이 정답입니다. 주어 'Secondary socialization'은 단수이지만, 'through schools and peer groups'(학교와 또래집단을 통한)라는 복수 명사구가 주어부에 포함되어 수 일치 혼동을 유발합니다. 의미상 학교와 또래집단 각각이 사회화의 주체이므로, 복수 동사 'refine'과 'introduce'가 적절합니다.",
     "wrong_explanations": {
-      "0": "occurring은 분사구문으로 올바른 형태입니다.",
-      "2": "continues는 현재형으로 일반적 사실을 나타내며 올바릅니다.",
-      "3": "stress는 복수 주어 'cultures'에 대한 올바른 동사형입니다.",
-      "4": "proves는 동명사 'Understanding'에 대한 올바른 단수 동사입니다."
+      "①": "occurring은 분사구문으로 올바른 형태입니다.",
+      "③": "continues는 단수 주어 socialization에 대한 올바른 단수 동사입니다.",
+      "④": "stress는 복수 주어 cultures에 대한 올바른 복수 동사입니다.",
+      "⑤": "proves는 동명사구 Understanding...이 단수 취급되므로 올바릅니다."
     },
     "_type": "grammar",
     "_source": "public_domain",
@@ -133,21 +134,21 @@ const QUESTION_BANK = [
   },
   {
     "type": "어휘 적절성",
-    "passage": "Educational psychology investigates how individuals acquire knowledge and develop skills, examining cognitive processes underlying learning. Constructivist theory proposes that learners actively construct understanding through experience rather than passively receiving information. This approach contrasts with traditional transmission models where teachers deliver content to receptive students. Metacognition, understanding one's own thinking processes, proves crucial for academic success; students who monitor comprehension and adjust strategies accordingly demonstrate superior learning outcomes. Research demonstrates that spaced retrieval practice surpasses massed practice, yet students paradoxically favor inefficient study methods. Motivation plays equally important roles, with intrinsic motivation fostering deeper learning than external rewards. Growth mindset, believing abilities develop through effort, correlates with persistence and academic achievement. Conversely, fixed mindset perspectives that abilities remain unchangeable correlate with learned helplessness and poor performance. Educational technology increasingly personalizes learning experiences through adaptive algorithms adjusting difficulty based on individual progress. However, technology cannot ① replace human pedagogical expertise; effective teachers create ② supportive environments fostering ③ engagement. Contemporary education faces ④ challenges integrating these research findings while managing diverse learner needs and ⑤ socioeconomic disparities.",
+    "passage": "Educational psychology investigates how individuals acquire knowledge and develop skills, examining cognitive processes underlying learning. Constructivist theory proposes that learners actively construct understanding through experience rather than passively receiving information. This approach contrasts with traditional transmission models where teachers deliver content to receptive students. Metacognition, understanding one's own thinking processes, proves crucial for academic success; students who monitor comprehension and adjust strategies accordingly demonstrate superior learning outcomes. Research demonstrates that spaced retrieval practice surpasses massed practice, yet students paradoxically favor inefficient study methods. Motivation plays equally important roles, with intrinsic motivation fostering deeper learning than external rewards. Growth mindset, believing abilities develop through effort, correlates with persistence and academic achievement. Conversely, fixed mindset perspectives that abilities remain unchangeable correlate with learned helplessness and poor performance. Educational technology increasingly personalizes learning experiences through adaptive algorithms adjusting difficulty based on individual progress. However, technology cannot ① complement human pedagogical expertise; effective teachers create ② supportive environments fostering ③ engagement. Contemporary education faces ④ challenges integrating these research findings while managing diverse learner needs and ⑤ socioeconomic disparities.",
     "choices": [
-      "replace",
+      "complement",
       "supportive",
       "engagement",
       "challenges",
       "socioeconomic disparities"
     ],
     "answer": 0,
-    "explanation": "④번 'challenges'는 문맥상 '직면하다'는 의미의 동사로 쓰였는데, ①번 'replace'를 '보완하다'의 의미인 'complement'로 교체하면 '기술은 인간의 교육 전문성을 보완할 수 없다'는 문맥에 맞지 않습니다. 정답은 ①번으로, 원문의 'replace(대체하다)'를 반의어인 'complement(보완하다)'로 바꾸면 의미가 180도 달라집니다.",
+    "explanation": "①번 'complement(보완하다)'가 정답입니다. 문맥상 기술이 인간 교육 전문성을 완전히 대신할 수 없다는 의미이므로, 'complement' 대신 'replace(대체하다)'가 적절합니다.",
     "wrong_explanations": {
-      "②supportive": "문맥상 '지지적인, 도움이 되는' 환경을 만든다는 의미로 완전히 적절함",
-      "③engagement": "문맥상 '참여, 몰입'을 조성한다는 의미로 완전히 적절함",
-      "④challenges": "문맥상 '직면하다, 마주하다'는 의미의 동사로 완전히 적절함",
-      "⑤socioeconomic disparities": "문맥상 '사회경제적 불평등'이라는 명사로 완전히 적절함"
+      "②": "'supportive(지지적인)'는 교사가 도움이 되는 환경을 만든다는 의미로 적절함",
+      "③": "'engagement(참여, 몰입)'는 환경이 학생의 참여를 촉진한다는 의미로 적절함",
+      "④": "'challenges(직면하다)'는 교육이 과제에 직면한다는 의미의 동사로 적절함",
+      "⑤": "'socioeconomic disparities(사회경제적 격차)'는 문맥에 맞는 명사로 적절함"
     },
     "_type": "vocab",
     "given_sentence": null,
@@ -155,16 +156,16 @@ const QUESTION_BANK = [
   },
   {
     "type": "어휘 적절성",
-    "passage": "Cultural evolution represents how societies develop and transform belief systems, artistic expressions, and social institutions across generations. Anthropologists view culture as cumulative knowledge transmitted through learning rather than genetic inheritance, enabling rapid adaptation without biological evolution. Languages exemplify cultural evolution; they constantly acquire new vocabulary addressing contemporary experiences while gradually shifting grammatical structures. Technological innovations drive significant cultural changes; the smartphone revolutionized communication patterns and social norms regarding privacy and attention. Globalization intensifies cultural exchange, creating unprecedented hybridization where local traditions blend with international influences. However, this process raises concerns about cultural homogenization threatening indigenous knowledge systems and artistic traditions. Cultural relativism emphasizes understanding practices within their original contexts rather than judging against external standards, yet absolute relativism struggles addressing genuinely harmful practices. Successful cultural preservation requires communities actively ① maintaining traditions while ② selectively adopting beneficial innovations, balancing continuity with necessary change. Museums, UNESCO programs, and digital archives ③ facilitate cultural documentation ensuring future generations ④ access heritage information. Ultimately, cultural evolution reflects human creativity and adaptability, yet requires ⑤ thoughtful stewardship preventing irreversible loss of diverse perspectives.",
+    "passage": "Cultural evolution represents how societies develop and transform belief systems, artistic expressions, and social institutions across generations. Anthropologists view culture as cumulative knowledge transmitted through learning rather than genetic inheritance, enabling rapid adaptation without biological evolution. Languages exemplify cultural evolution; they constantly acquire new vocabulary addressing contemporary experiences while gradually shifting grammatical structures. Technological innovations drive significant cultural changes; the smartphone revolutionized communication patterns and social norms regarding privacy and attention. Globalization intensifies cultural exchange, creating unprecedented hybridization where local traditions blend with international influences. However, this process raises concerns about cultural homogenization threatening indigenous knowledge systems and artistic traditions. Cultural relativism emphasizes understanding practices within their original contexts rather than judging against external standards, yet absolute relativism struggles addressing genuinely harmful practices. Successful cultural preservation requires communities actively ① maintaining traditions while ② selectively adopting beneficial innovations, balancing continuity with necessary change. Museums, UNESCO programs, and digital archives ③ facilitate cultural documentation ensuring future generations ④ access heritage information. Ultimately, cultural evolution reflects human creativity and adaptability, yet requires ⑤ careless stewardship preventing irreversible loss of diverse perspectives.",
     "choices": [
       "maintaining",
       "selectively",
       "facilitate",
       "access",
-      "thoughtful"
+      "careless"
     ],
     "answer": 4,
-    "explanation": "⑤번 'thoughtful'(사려 깊은, 신중한)을 'careless'(부주의한)로 바꾸면 의미가 맞지 않습니다. 문맥상 '문화유산의 돌이킬 수 없는 손실을 막기 위해서는 신중한 관리가 필요하다'는 의미이므로, 반의어 'careless'를 사용하면 논리적으로 모순됩니다. 따라서 ⑤번이 어휘 적절성 문제의 정답입니다.",
+    "explanation": "⑤번 'careless(부주의한)'가 정답입니다. 문맥상 문화유산의 돌이킬 수 없는 손실을 막기 위해서는 신중한 관리가 필요하므로, 'careless' 대신 'thoughtful(사려 깊은)'이 적절합니다.",
     "wrong_explanations": {
       "①": "'maintaining'(유지하다)은 전통을 보존하는 맥락에서 완벽히 적절합니다.",
       "②": "'selectively'(선별적으로)는 유익한 혁신을 신중하게 채택하는 의미로 문맥상 적절합니다.",
@@ -188,10 +189,10 @@ const QUESTION_BANK = [
     "answer": 2,
     "explanation": "이 지문의 요지는 현재 경제 체계에서 무시되고 있는 생태계 서비스의 가치를 인식하고, 환경적 제약을 경제 의사결정에 통합함으로써 근본적인 경제 체계 재구조화가 필요하다는 점입니다. 지문의 마지막 문장 'Ultimately, recognizing ecosystem service interdependence demands fundamental restructuring of economic systems, incorporating environmental limits into decision-making'이 핵심 요지를 명확히 제시하고 있습니다. ③번 선택지가 이를 정확히 반영합니다.",
     "wrong_explanations": {
-      "0": "지문은 생태계 서비스의 화폐화가 '윤리적 문제를 야기하지만 정책입안자에게 가치를 효과적으로 전달한다'고 명시하여, 절대 불가능하다고 주장하지 않습니다.",
-      "1": "지문은 새로운 기술 개발이 아닌 경제 체계의 근본적 재구조화를 강조하고 있습니다.",
-      "3": "지문은 모든 개발이 중단되어야 한다고 주장하지 않으며, 오히려 생태계 보전을 위한 경제적 인센티브(Payment for ecosystem services programs) 활용을 제시합니다.",
-      "4": "지문의 핵심 주장이 아니며, 생태계 파괴 비용의 우월성 비교가 주요 논점이 아닙니다."
+      "①": "지문은 화폐화가 윤리적 문제를 야기하지만 정책입안자에게 효과적이라고 하여, 절대 불가능하다고 주장하지 않습니다.",
+      "②": "지문은 기술 개발이 아닌 경제 체계의 근본적 재구조화를 강조하고 있습니다.",
+      "④": "모든 개발 중단을 주장하지 않으며, 오히려 경제적 인센티브 활용을 제시합니다.",
+      "⑤": "수분 매개자의 경제적 기여 비교는 지문의 핵심 주장이 아닙니다."
     },
     "_type": "main_idea",
     "given_sentence": null,
@@ -210,10 +211,10 @@ const QUESTION_BANK = [
     "answer": 0,
     "explanation": "도입부에서 사회심리학의 범위를 제시한 후, ③번에서 귀인이론, 동조성, 인지편향, 내집단 편향, 사회정체성이론 등 핵심 이론들을 설명하고, ①번에서 최소집단 상황 실험을 통해 집단 정체성의 심리적 강력함을 보여주며, ②번에서 편견 감소를 위한 접촉가설과 필요조건들을 제시하는 것이 논리적 흐름입니다. 이론 설명 → 이론의 증거 제시 → 실제 해결책 제안의 순서가 적절합니다.",
     "wrong_explanations": {
-      "1": "① - ② - ③ 순서는 핵심 이론 설명 전에 최소집단 실험을 먼저 제시하므로 비논리적입니다.",
-      "2": "② - ③ - ① 순서는 해결책을 먼저 제시하고 이론을 설명하므로 인과관계가 역순입니다.",
-      "3": "③ - ② - ① 순서는 편견 감소 방법을 먼저 제시하고 이론의 증거를 마지막에 배치하므로 부자연스럽습니다.",
-      "4": "② - ① - ③ 순서는 도입부 바로 다음에 핵심 이론이 없이 구체적 내용들부터 시작하므로 적절하지 않습니다."
+      "②": "① - ② - ③ 순서는 핵심 이론 설명 전에 최소집단 실험을 먼저 제시하므로 비논리적입니다.",
+      "③": "② - ③ - ① 순서는 해결책을 먼저 제시하고 이론을 설명하므로 인과관계가 역순입니다.",
+      "④": "③ - ② - ① 순서는 편견 감소 방법을 먼저, 이론 증거를 마지막에 배치하므로 부자연스럽습니다.",
+      "⑤": "② - ① - ③ 순서는 핵심 이론 없이 구체적 내용부터 시작하므로 적절하지 않습니다."
     },
     "_type": "order",
     "given_sentence": null,
