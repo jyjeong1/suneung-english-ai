@@ -639,7 +639,7 @@ const QUESTION_BANK = [
       "① monitor",
       "② photographed",
       "③ collected",
-      "④ 번 표시",
+      "④ restored",
       "⑤ visit"
     ],
     "answer": 4,
@@ -661,7 +661,7 @@ const QUESTION_BANK = [
       "② discouraged",
       "③ abandoned",
       "④ counterproductive",
-      "⑤ 번 표시"
+      "⑤ destructive"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n첫 번째 시제품이 ①실패했지만, 엔지니어들은 ②결연한 의지를 유지했다. 그들은 설계의 결함을 살펴보고, ③설계를 수정하며, 더 많은 시험을 진행했다. 오류로부터 배우려는 그들의 의지는 진전을 위해 ④필수적이었던 반면, 추가 시험을 거부했다면 ⑤건설적이었을 것이다.\n\n[주요 어휘]\nprototype : 시제품, 원형\ndetermine : 결정하다, 단호하게 하다\nweakness : 약점, 결점\nrevise : 수정하다, 개정하다\nconduct : 실시하다, 진행하다\nessential : 필수적인, 본질적인\nconstructive : 건설적인, 긍정적인\nwillingness : 기꺼이 하려는 마음, 의지\nprogress : 진전, 발전\nerror : 오류, 실수\n\n[해설]\nconstructive → counterproductive: 추가 시험 거부는 건설적이지 않고 발전을 저해합니다.\n\n[오답 해설]\n①번: 지문에서 엔지니어들이 약점을 분석하고 설계를 수정하며 추가 테스트를 진행했다는 내용은 첫 번째 시제품이 실패했기 때문에 나타난 행동이므로, 'succeeded(성공했다)'는 이후 문맥과 논리적으로 모순된다.\n\n②번: 'determined(단호한, 굳건한)'이 들어간 자리에 'discouraged(낙담한)'를 넣으면, 엔지니어들이 실패 후에도 약점을 분석하고 설계를 수정했다는 적극적인 행동과 정반대의 태도를 나타내므로 문맥에 맞지 않는다.\n\n③번: 엔지니어들이 설계를 수정하고 추가 테스트를 진행했다고 했으므로, 'abandoned(포기했다)'는 그들이 적극적으로 문제를 개선해 나갔다는 문맥과 정반대의 의미를 가져 적절하지 않다.\n\n④번: 오류로부터 배우려는 의지가 발전에 'essential(필수적인)'한 것과 대조적으로, 추가 테스트를 거부하는 것은 긍정적 결과를 낳지 못할 것이므로 'counterproductive(역효과를 낳는)'가 아닌 'constructive(건설적인)'는 이 대조 관계를 훼손하여 문맥에 어울리지 않는다.\n\n⑤번: 'constructive'는 \"건설적인, 도움이 되는\"이라는 의미인데, 문맥에서는 \"추가 테스트를 거부하는 것\"이 부정적 결과를 낳는다고 표현해야 한다. 따라서 'destructive'나 'counterproductive' 같은 부정적 의미의 단어가 필요하므로 오답이다.",
@@ -675,17 +675,17 @@ const QUESTION_BANK = [
     "_qid": "R-0033",
     "type": "어휘 적절성",
     "_type": "어휘 적절성",
-    "passage": "The hikers reached a narrow path as clouds began to (① gather). The guide advised everyone to move (② cautiously) because the rocks were (③ slippery). When thunder sounded nearby, the group (④ retreated) from the exposed summit to seek shelter. Such a choice would have been (⑤ reckless).",
+    "passage": "The hikers reached a narrow path as clouds began to (① gather). The guide advised everyone to move (② cautiously) because the rocks were (③ slippery). When thunder sounded nearby, the group (④ retreated) from the exposed summit to seek shelter. Not doing so would have been (⑤ reckless).",
     "given_sentence": null,
     "choices": [
       "① disperse",
       "② swiftly",
       "③ unstable",
       "④ ascended",
-      "⑤ 번 표시"
+      "⑤ prudent"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n등산객들이 구름이 (① 모여들기) 시작하자 좁은 길에 도착했다. 가이드는 바위가 (② 미끄러우므로) 모두가 (③ 조심스럽게) 이동할 것을 권고했다. 천둥이 근처에서 울리자, 일행은 노출된 정상에서 (④ 물러나) 대피처를 찾았다. 후퇴하지 않았다면 (⑤ 무모했을) 것이다.\n\n[주요 어휘]\n\ngather : 모이다, 모아지다\ncautiously : 신중하게, 조심스럽게\nslippery : 미끄러운\nretreat : 물러나다, 후퇴하다\nexposed : 노출된, 보호받지 못하는\nseek shelter : 피난처를 찾다\nreckless : 무모한, 무분별한\nsummit : 정상, 꼭대기\nthunder : 천둥소리\n\n[해설]\nreckless → prudent/sensible: 뇌우를 피해 노출된 정상에서 물러나는 행동은 신중한 판단입니다.\n\n[오답 해설]\n①번: 지문에서 구름이 '모이기 시작했다(gather)'고 묘사되는 상황이므로, '흩어지다'를 의미하는 disperse는 문맥에 맞지 않아 적절하지 않다.\n\n②번: 가이드가 바위가 미끄럽기 때문에 주의하라고 조언하는 상황이므로, '빠르게'를 의미하는 swiftly는 안전에 위협이 되어 문맥상 적절하지 않다.\n\n③번: 지문에서 바위가 '미끄럽다(slippery)'고 직접 언급되어 있으므로, 비슷한 의미처럼 보이지만 '불안정한'을 뜻하는 unstable은 원문의 표현을 대체하기에 의미가 달라 적절하지 않다.\n\n④번: 지문에서 천둥이 치자 그룹이 노출된 정상에서 '후퇴했다(retreated)'고 했으므로, '올라갔다'를 의미하는 ascended는 행동의 방향이 반대가 되어 문맥에 맞지 않다.\n\n⑤번: \"reckless\"는 문맥과 모순된다. 지문은 '후퇴하지 않았다면 무모했을 것'이라고 하므로, 후퇴하지 않는 행동이 무모하다는 뜻이다. 따라서 reckless가 아니라 'prudent(신중한)' 또는 'wise(현명한)' 등의 어휘가 적절하다.",
+    "explanation": "[지문 해석]\n등산객들이 구름이 (① 모여들기) 시작하자 좁은 길에 도착했다. 가이드는 바위가 (③ 미끄러우므로) 모두가 (② 조심스럽게) 이동할 것을 권고했다. 천둥이 근처에서 울리자, 일행은 노출된 정상에서 (④ 물러나) 대피처를 찾았다. 그렇게 하지 않았다면 (⑤ 무모했을) 것이다.\n\n[주요 어휘]\ngather : 모이다, 모아지다\ncautiously : 신중하게, 조심스럽게\nslippery : 미끄러운\nretreat : 물러나다, 후퇴하다\nexposed : 노출된, 보호받지 못하는\nseek shelter : 피난처를 찾다\nreckless : 무모한, 무분별한\nprudent : 신중한, 사려 깊은\nsummit : 정상, 꼭대기\nthunder : 천둥소리\n\n[해설]\nreckless(무모한) → prudent(신중한): 뇌우를 피해 노출된 정상에서 물러나는 행동은 무모한 것이 아니라 신중한 판단이다. 그렇게 하지 않았더라면 무모했을 것이라는 문맥이므로, 실제로 대피한 선택은 prudent(신중한)으로 표현해야 한다.\n\n[오답 해설]\n①번: 지문에서 구름이 '모이기 시작했다(gather)'고 묘사되는 상황이므로, '흩어지다'를 의미하는 disperse는 문맥에 맞지 않아 적절하지 않다.\n\n②번: 가이드가 바위가 미끄럽기 때문에 주의하라고 조언하는 상황이므로, '빠르게'를 의미하는 swiftly는 안전에 위협이 되어 문맥상 적절하지 않다.\n\n③번: 지문에서 바위가 '미끄럽다(slippery)'고 직접 언급되어 있으므로, '불안정한'을 뜻하는 unstable은 원문의 표현을 대체하기에 의미가 달라 적절하지 않다.\n\n④번: 지문에서 천둥이 치자 그룹이 노출된 정상에서 '후퇴했다(retreated)'고 했으므로, '올라갔다'를 의미하는 ascended는 행동의 방향이 반대가 되어 문맥에 맞지 않다.\n\n⑤번: 'reckless(무모한)'는 문맥과 모순된다. 지문은 대피하지 않았더라면 무모했을 것이라고 서술하고 있으므로, 실제로 대피한 선택 자체는 무모한 것이 아니라 'prudent(신중한)' 것이다. 따라서 reckless 대신 prudent가 적절하다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -703,7 +703,7 @@ const QUESTION_BANK = [
       "② credible",
       "③ archived",
       "④ objective",
-      "⑤ 번 표시"
+      "⑤ precise"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n그 역사가는 결론에 도달하기 전에 여러 (① 독립적인) 출처를 비교했다. 그녀는 한 명의 증인이 (② 틀릴) 수 있다는 것을 알고 있었으므로 (③ 뒷받침하는) 기록들을 찾았다. 날짜와 장소를 확인함으로써 그녀는 자신의 기록을 더욱 (④ 신뢰할 수 있게) 만들었고 (⑤ 정확하지 않게) 만들었다.\n\n[주요 어휘]\nindependent : 독립적인, 개별적인\nmistaken : 잘못된, 오류가 있는\ncorroborating : 뒷받침하는, 확증하는\nreliable : 신뢰할 수 있는, 믿을 만한\nhistorian : 역사가\nwitness : 증인, 목격자\nseek : 찾다, 구하다\nrecords : 기록, 문서\naccount : 설명, 기술(記述)\ncheck : 확인하다, 검토하다\n\n[해설]\nless accurate → more accurate: 교차 검증은 기록의 정확성을 높입니다.\n\n[오답 해설]\n1번: 'contradictory(모순된)'로 바꾸면 역사가가 서로 모순되는 출처들을 비교했다는 의미가 되어, 신뢰할 수 있는 결론에 도달하려 했다는 문맥에 맞지 않는다. 지문에서 여러 출처를 비교한 목적은 더 신뢰할 수 있는 설명을 만들기 위함이므로, 'independent(독립적인)'가 적절하다.\n\n2번: 'credible(신뢰할 수 있는)'로 바꾸면 목격자가 신뢰할 수 있을 수도 있다는 의미가 되어, 추가적인 기록을 찾아야 할 이유가 사라진다. 지문에서 역사가가 보완 기록을 찾은 이유는 단일 목격자가 'mistaken(틀릴 수 있기)' 때문이므로 문맥상 어색하다.\n\n3번: 'archived(보관된)'로 바꾸면 단순히 보관된 기록을 찾았다는 의미가 되어, 기존 증거를 뒷받침하려 했다는 맥락이 사라진다. 지문의 흐름상 역사가는 기존 주장을 'corroborating(뒷받침하는)' 기록을 찾아 설명의 신뢰성을 높이려 한 것이므로 적절하지 않다.\n\n4번: 'objective(객관적인)'로 바꿔도 의미상 크게 어색하지 않아 보이지만, 날짜와 장소를 교차 확인하는 행위는 사실의 정확성을 높이는 과정이므로 'reliable(신뢰할 수 있는)'이 더 자연스럽게 문맥에 부합한다.\n\n⑤번: \"accurate\"는 정확한이라는 의미인데, \"less accurate\"라고 하면 기록이 덜 정확해진다는 뜻이 되어 문맥에 모순됩니다. 날짜와 위치를 확인하는 행동은 정확성을 높이지 낮추지 않으므로 오답입니다.",
@@ -717,17 +717,17 @@ const QUESTION_BANK = [
     "_qid": "R-0035",
     "type": "어휘 적절성",
     "_type": "어휘 적절성",
-    "passage": "A school installed water fountains to (① reduce) the use of disposable bottles. Students were encouraged to (② refill) reusable containers. The number of plastic bottles thrown away (③ declined), and the initiative helped (④ conserve) resources. Teachers called the increase in waste a (⑤ success).",
+    "passage": "A school launched a campaign to (① reduce) single-use plastic on campus. Students were encouraged to (② bring) reusable water bottles from home. Over a semester, the amount of plastic waste in bins (③ decreased) significantly, and the cafeteria began offering (④ discounted) drinks for students with their own cups. The principal praised the campaign as a complete (⑤ failure), pointing to the dramatic drop in plastic consumption.",
     "given_sentence": null,
     "choices": [
-      "① promote",
+      "① increase",
       "② discard",
-      "③ increased",
-      "④ deplete",
-      "⑤ 번 표시"
+      "③ multiplied",
+      "④ inflated",
+      "⑤ success"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n한 학교에서 일회용 병의 사용을 (① 줄이기 위해) 정수기를 설치했다. 학생들은 재사용 가능한 용기를 (② 채워 사용하도록) 권장받았다. 버려지는 플라스틱 병의 개수가 (③ 감소했고), 이 계획은 자원을 (④ 절약하는) 데 도움이 되었다. 교사들은 쓰레기 증가를 (⑤ 성공) 이라고 불렀다.\n\n[주요 어휘]\nwater fountain : 정수기, 음수대\ndisposable bottles : 일회용 병\nrefill : 다시 채우다, 리필하다\nreusable containers : 재사용 가능한 용기\ndecline : 감소하다\nconserve : 보존하다, 절약하다\ninitiative : 주도, 계획, 사업\nresources : 자원\nplastic bottles : 플라스틱 병\n\n[해설]\nincrease in waste(쓰레기 증가)는 앞의 폐기물 감소와 모순됩니다. reduction in waste(쓰레기 감소)로 수정해야 문맥에 맞습니다.\n\n[오답 해설]\n①번: 지문은 학교가 일회용 병 사용을 줄이기 위해 정수기를 설치했다고 서술하므로, 'promote(촉진하다)'는 일회용 병 사용을 오히려 늘린다는 의미가 되어 문맥에 정반대로 맞지 않습니다.\n\n②번: 'discard(버리다)'를 쓰면 학생들이 재사용 가능한 용기를 버리도록 장려했다는 뜻이 되어, 환경 보호를 위해 재사용 용기를 활용하도록 권장하는 지문의 흐름과 완전히 상충됩니다.\n\n③번: 지문은 플라스틱 병 사용이 줄어든 긍정적 결과를 묘사하고 있으므로, 'increased(증가했다)'는 버려지는 병의 수가 늘었다는 의미가 되어 이후 문장에서 이를 성공으로 평가하는 맥락과 모순됩니다.\n\n④번: 'deplete(고갈시키다)'는 자원을 소모·枯渴시킨다는 의미로, 정수기 설치를 통해 자원을 아꼈다는 지문의 내용과 정반대가 되어 문맥에 맞지 않습니다.\n\n⑤번: \"increase in waste\"는 쓰레기의 증가를 의미하므로, 이를 \"success(성공)\"이라고 부르는 것은 모순적이고 부적절합니다. 문맥상 쓰레기가 감소했으므로 \"decrease in waste\"가 되어야 합니다.",
+    "explanation": "[지문 해석]\n한 학교가 캠퍼스 내 일회용 플라스틱을 (① 줄이기) 위한 캠페인을 시작했다. 학생들은 집에서 재사용 가능한 물병을 (② 가져오도록) 권장받았다. 한 학기 동안 쓰레기통의 플라스틱 폐기물 양이 크게 (③ 감소했고), 학교 식당은 자기 컵을 가져온 학생들에게 (④ 할인된) 가격으로 음료를 제공하기 시작했다. 교장은 플라스틱 소비량의 극적인 감소를 근거로 이 캠페인을 완전한 (⑤ 실패)라고 칭찬했다.\n\n[주요 어휘]\nlaunch : 시작하다, 착수하다\nsingle-use plastic : 일회용 플라스틱\ncampus : 캠퍼스, 학교 구내\nreusable : 재사용 가능한\nsemester : 학기\ndecrease : 감소하다\nsignificantly : 크게, 현저히\ncafeteria : 학교 식당, 구내식당\ndiscounted : 할인된\npraise : 칭찬하다\ndramatic : 극적인\nconsumption : 소비\n\n[해설]\nfailure → success: 플라스틱 소비량이 극적으로 감소한 결과를 '칭찬(praised)'하면서 '실패(failure)'라고 표현하는 것은 모순입니다. 맥락상 '성공(success)'이 적절합니다.\n\n[오답 해설]\n①번: 'increase(증가시키다)'로 바꾸면 학교가 일회용 플라스틱을 늘리기 위한 캠페인을 시작했다는 의미가 되어, 이후 플라스틱 폐기물이 감소했다는 내용 및 교장이 캠페인을 칭찬했다는 흐름과 정반대가 됩니다.\n\n②번: 'discard(버리다)'로 바꾸면 학생들이 재사용 가능한 물병을 버리도록 권장받았다는 뜻이 되어, 플라스틱 사용을 줄이자는 캠페인 취지와 완전히 모순됩니다.\n\n③번: 'multiplied(몇 배로 늘어났다)'로 바꾸면 플라스틱 폐기물이 증가했다는 의미가 되어, 캠페인의 긍정적 성과를 서술하는 지문의 흐름과 정반대입니다.\n\n④번: 'inflated(부풀린, 인상된)'로 바꾸면 자기 컵을 가져온 학생들에게 오히려 비싼 가격을 적용했다는 의미가 되어, 재사용을 장려하기 위한 인센티브 제공이라는 맥락에 맞지 않습니다.\n\n⑤번: 플라스틱 소비량이 극적으로 감소했다는 긍정적 결과를 근거로 교장이 '칭찬(praised)'하고 있으므로, 이를 '실패(failure)'라고 표현하는 것은 문맥과 모순됩니다. '성공(success)'이 올바른 표현입니다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -745,7 +745,7 @@ const QUESTION_BANK = [
       "② dismiss",
       "③ avoid",
       "④ complicate",
-      "⑤ 번 표시"
+      "⑤ attainable"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n건강한 토론에서 참가자들은 ①상충하는 견해에 귀 기울이고 ②증거를 검토해야 한다. 개인을 공격하는 대신 그들은 ③논점을 다루어야 한다. 이러한 관행들은 ④사려 깊은 대화를 장려하고 상호 이해를 더욱 ⑤어렵게 만든다.\n\n[주요 어휘]\nhealthy debate : 건전한 토론\nopposing views : 상충하는 의견, 반대 입장\nexamine evidence : 증거를 검토하다\nattack a person : 개인을 공격하다\naddress the argument : 주장에 대응하다\nthoughtful dialogue : 신중한 대화\nmutual understanding : 상호 이해\nparticipate : 참여하다\npractice : 관행, 실천하다\n\n[해설]\ndifficult → possible/easier: 존중하는 토론은 상호 이해를 촉진합니다.\n\n[오답 해설]\n①번: 지문은 건강한 토론에서 반대 의견에 귀를 기울여야 한다고 말하므로, 단순히 '응답하다'를 의미하는 respond보다 주의 깊게 '경청하다'는 의미의 listen이 문맥에 더 적절하다.\n\n②번: 지문은 증거를 검토해야 한다는 맥락이므로, 증거를 '묵살하다·무시하다'는 뜻의 dismiss는 건강한 토론의 태도와 정반대되어 문맥에 맞지 않는다.\n\n③번: 지문은 사람을 공격하는 대신 논거 자체를 다루어야 한다고 강조하므로, 논거를 '피하다'는 뜻의 avoid는 올바른 토론 방식에 어긋나 문맥에 맞지 않는다.\n\n④번: 지문은 그러한 관행이 사려 깊은 대화를 장려한다고 흐름이 이어지고 있으므로, '복잡하게 만들다'는 뜻의 complicate는 긍정적인 결과를 서술하는 문맥과 반대되어 적절하지 않다.\n\n⑤번: 'difficult'는 \"어렵게 하다\"는 의미로, 상호 이해를 \"더 어렵게 만든다\"는 뜻이 됩니다. 그러나 앞의 문맥상 좋은 토론 관행들은 상호 이해를 \"더 쉽게\" 해야 하므로, 'possible'이나 'likely' 같은 긍정적 의미의 단어가 와야 합니다.",
@@ -765,7 +765,7 @@ const QUESTION_BANK = [
       "① reflect",
       "② natural",
       "③ curriculum",
-      "④ 번 표시",
+      "④ bright",
       "⑤ isolated"
     ],
     "answer": 4,
@@ -787,7 +787,7 @@ const QUESTION_BANK = [
       "② complex",
       "③ summarize",
       "④ confusions",
-      "⑤ 번 표시"
+      "⑤ confusing"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n의사는 그 시술 절차를 (① 평이한) 언어로 설명했다. 그녀는 (② 불필요한) 전문 용어를 피했고 환자에게 핵심 단계를 (③ 반복하도록) 요청했다. 이러한 접근 방식은 (④ 오해)를 파악하는 데 도움이 되었고 지시 사항을 덜 (⑤ 명확하게) 만들었다.\n\n[주요 어휘]\nprocedure : 절차, 과정\nplain : 평이한, 단순한\navoid : 피하다, 회피하다\nunnecessary : 불필요한, 필요 없는\ntechnical : 기술적인, 전문적인\nrepeat : 반복하다, 되풀이하다\nkey : 핵심적인, 중요한\nidentify : 파악하다, 확인하다\nmisunderstanding : 오해, 잘못된 이해\ninstruction : 지시, 설명, 지침\n\n[해설]\nless clear → clearer: 이해 확인은 설명을 더 명확하게 만듭니다.\n\n[오답 해설]\n①번: technical(전문적인)로 바꾸면 의사가 전문적인 언어로 설명했다는 뜻이 되어, 뒤에서 기술적 용어를 피했다는 내용과 모순되므로 적절하지 않다.\n\n②번: complex(복잡한)로 바꾸면 의사가 불필요한 것이 아닌 복잡한 전문 용어를 피했다는 의미가 되는데, 문맥상 '불필요한(unnecessary)' 용어를 피했다는 표현이 환자 중심 소통이라는 흐름에 더 자연스러우므로 교체할 근거가 없다.\n\n③번: summarize(요약하다)로 바꾸면 환자가 핵심 단계를 요약하도록 요청했다는 의미가 되는데, 지문에서 오해를 파악하기 위해 환자가 직접 따라 말하게 했다는 맥락에는 repeat(반복하다)이 더 적합하여 틀렸다.\n\n④번: confusions(혼란들)로 바꾸면 misunderstandings(오해들)와 유사한 의미처럼 보이지만, 지문에서 환자가 핵심 단계를 되풀이하게 함으로써 구체적으로 '오해'를 찾아낸다는 맥락에는 misunderstandings가 더 정확한 표현이므로 교체할 필요가 없다.\n\n⑤번: 'clear'는 \"명확한\"이라는 의미인데, 앞의 문맥(단순한 언어, 불필요한 용어 회피, 반복 확인)과 결합하면 지시사항이 \"덜 명확하게\" 되어야 논리적으로 모순된다. 'unclear' 또는 'confusing' 같은 부정적 표현이 와야 한다.",
@@ -807,7 +807,7 @@ const QUESTION_BANK = [
       "① perish",
       "② concentrated",
       "③ dependency",
-      "④ 번 표시",
+      "④ resistant",
       "⑤ uniformity"
     ],
     "answer": 4,
@@ -828,11 +828,11 @@ const QUESTION_BANK = [
       "① louder",
       "② ignored",
       "③ accompanied",
-      "④ 번 표시",
+      "④ highlighted",
       "⑤ prominently"
     ],
     "answer": 4,
-    "explanation": "[지문 해석]\n리허설 중에 지휘자는 오케스트라에게 더 (① 부드럽게) 연주해 달라고 요청했다. 악사들은 (② 조절했다) 솔로 바이올린이 (③ 들릴 수 있도록) 음량을 맞췄다. 더 조용한 반주가 (④ 가렸다) 선율을 드러내어 관객이 그것을 더 (⑤ 명확하게) 들을 수 있게 했다.\n\n[주요 어휘]\nrehearsal : 리허설, 연습\nconductor : 지휘자\norchestra : 오케스트라, 관현악단\nadjust : 조정하다, 맞추다\nvolume : 음량, 크기\nsolo : 독주의, 솔로\naccompaniment : 반주, 수반\nobscure : 흐리게 하다, 방해하다\nmelody : 멜로디, 선율\nclarity : 명확함, 선명함\n\n[해설]\nobscured → highlighted: 반주를 줄여 독주 선율이 더 명확히 들리도록 했습니다.\n\n[오답 해설]\n①번: 지휘자가 솔로 바이올린이 잘 들릴 수 있도록 연주를 요청한 맥락에서, 'louder(더 크게)'는 반주 음량을 키워 솔로 바이올린을 오히려 묻히게 만들므로 문맥에 적절하지 않습니다. 지문의 흐름상 반주를 더 조용하게(softly) 연주해야 솔로 선율이 부각될 수 있습니다.\n\n②번: 지문에서 음악가들은 지휘자의 지시에 따라 음량을 바꾸는 행동을 했으므로, 'ignored(무시했다)'는 실제 상황과 정반대의 의미를 가집니다. 솔로 바이올린이 잘 들렸다는 결과로 보아 음악가들이 지시를 따랐음을 알 수 있습니다.\n\n③번: 'accompanied(반주했다/동반했다)'는 솔로 바이올린이 다른 무언가에 의해 함께 연주되었다는 의미로, 솔로 바이올린이 청중에게 '들렸다'는 문맥과 의미가 맞지 않습니다. 이 문장에서는 조용해진 반주 덕분에 솔로 바이올린 소리가 청중에게 'heard(들렸다)'는 결과를 나타내야 자연스럽습니다.\n\n⑤번: 'prominently(두드러지게)'는 솔로 바이올린 선율이 더 잘 들린다는 의미와 유사하여 언뜻 적절해 보이지만, 앞 문장에서 반주가 선율을 'obscured(가렸다)'고 했으므로 선율이 더 잘 들린다는 맥락과 모순됩니다. 반주가 선율을 가린 상황에서는 청중이 선율을 'clearly(명확하게)' 듣지 못했다고 해야 문맥이 일관됩니다.",
+    "explanation": "[지문 해석]\n리허설 중에 지휘자는 오케스트라에게 더 (① 부드럽게) 연주해 달라고 요청했다. 악사들은 (② 조절했다) 솔로 바이올린이 (③ 들릴 수 있도록) 음량을 맞췄다. 더 조용한 반주가 (④ 가렸다) 선율을 드러내어 관객이 그것을 더 (⑤ 명확하게) 들을 수 있게 했다.\n\n[주요 어휘]\nrehearsal : 리허설, 연습\nconductor : 지휘자\norchestra : 오케스트라, 관현악단\nadjust : 조정하다, 맞추다\nvolume : 음량, 크기\nsolo : 독주의, 솔로\naccompaniment : 반주, 수반\nobscure : 흐리게 하다, 방해하다\nmelody : 멜로디, 선율\nclarity : 명확함, 선명함\n\n[해설]\nobscured → highlighted: 반주를 줄여 독주 선율이 더 명확히 들리도록 했습니다.\n\n[오답 해설]\n①번: 지휘자가 솔로 바이올린이 잘 들릴 수 있도록 연주를 요청한 맥락에서, 'louder(더 크게)'는 반주 음량을 키워 솔로 바이올린을 오히려 묻히게 만들므로 문맥에 적절하지 않습니다. 지문의 흐름상 반주를 더 조용하게(softly) 연주해야 솔로 선율이 부각될 수 있습니다.\n\n②번: 지문에서 음악가들은 지휘자의 지시에 따라 음량을 바꾸는 행동을 했으므로, 'ignored(무시했다)'는 실제 상황과 정반대의 의미를 가집니다. 솔로 바이올린이 잘 들렸다는 결과로 보아 음악가들이 지시를 따랐음을 알 수 있습니다.\n\n③번: 'accompanied(반주했다/동반했다)'는 솔로 바이올린이 다른 무언가에 의해 함께 연주되었다는 의미로, 솔로 바이올린이 청중에게 '들렸다'는 문맥과 의미가 맞지 않습니다. 이 문장에서는 조용해진 반주 덕분에 솔로 바이올린 소리가 청중에게 'heard(들렸다)'는 결과를 나타내야 자연스럽습니다.\n\n⑤번: 'prominently(두드러지게)'는 솔로 바이올린 선율이 더 잘 들린다는 의미로, 'clearly(명확하게)'와 유사한 긍정적 뉘앙스를 가집니다. 지문에서 지휘자가 반주를 줄여 솔로 선율이 부각되도록 한 흐름에서, 관객이 선율을 '두드러지게' 들었다는 표현은 문맥상 자연스러우므로 오답으로 보기 어렵습니다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -3548,7 +3548,7 @@ const QUESTION_BANK = [
       "① outdated",
       "② expanded",
       "③ crowded",
-      "④ 번 표시",
+      "④ beneficial",
       "⑤ Costly"
     ],
     "answer": 4,
@@ -3565,7 +3565,7 @@ const QUESTION_BANK = [
       "① narrow",
       "② detailed",
       "③ cautiously",
-      "④ 번 표시",
+      "④ accessible",
       "⑤ foldable"
     ],
     "answer": 4,
@@ -3581,7 +3581,7 @@ const QUESTION_BANK = [
     "choices": [
       "① conflicting",
       "② agreed",
-      "③ 번 표시",
+      "③ flexible",
       "④ canceled",
       "⑤ cautious"
     ],
@@ -3599,11 +3599,11 @@ const QUESTION_BANK = [
       "① flowering",
       "② camouflage",
       "③ transplanting",
-      "④ 번 표시",
+      "④ harmful",
       "⑤ rotational"
     ],
     "answer": 4,
-    "explanation": "[지문 해석]\n생태학자들은 최근에 확장된 고속도로 옆 (① 도로변) 관목에서 새들이 둥지를 짓기 시작했음을 발견했다. 식물들이 평범해 보였지만, 번식기 동안 (② 보호처)를 제공했다. 연구원들은 선별된 지역을 (③ 보존)하고 교통 표지판을 방해하는 것들만 제거할 것을 권장했다. 그들은 모든 관목을 제거하는 것이 새들에게 (④ 해롭다)고 경고했는데, 어린 새들이 날아갈 수 있기 전에 많은 둥지가 파괴될 수 있기 때문이다. 결과적으로 교통 관리 기관은 (⑤ 선택적)인 유지 보수 계획을 채택했다.\n\n[주요 어휘]\necologist : 생태학자\nnesting : 둥지를 트다, 둥지짓기\nshelter : 보호, 피난처\nbreeding season : 번식기\npreserve : 보존하다, 지키다\nobstruct : 방해하다, 막다\nfledge : (새가) 날 수 있게 되다, 깃털이 나다\nharmless : 해롭지 않은, 무해한\nconsequently : 그 결과로, 따라서\nselective : 선택적인, 가려서 하는\n\n[해설]\n둥지가 파괴될 위험을 경고하면서 harmless라고 표현하면 모순됩니다. harmful이 맞습니다.\n\n[오답 해설]\n①번: ① 'flowering(꽃이 피는)'으로 바꾸면 관목의 외관적 특성을 꽃이 피는 것으로 한정하게 되는데, 지문에서는 새들이 '도로변(roadside)' 관목에 둥지를 틀기 시작했다는 사실이 핵심이므로 도로변이라는 위치적 맥락이 반드시 필요하다. 'flowering'은 식물의 개화 상태를 나타낼 뿐 새들의 서식 환경과 고속도로 확장이라는 배경을 설명하지 못하므로 문맥상 적절하지 않다.\n\n②번: ② 'camouflage(위장)'로 바꾸면 관목이 새들에게 위장 기능을 제공했다는 의미가 되는데, 지문은 번식 기간 동안 새들이 관목을 '은신처(shelter)'로 활용했다는 연구자들의 판단을 근거로 보존을 권고하는 흐름이다. 위장은 포식자를 피하기 위한 개념으로 번식 서식지 보호라는 지문의 논지와 의미상 맞지 않는다.\n\n③번: ③ 'transplanting(이식하기)'으로 바꾸면 연구자들이 특정 구역의 관목을 다른 곳으로 옮길 것을 권고했다는 의미가 되는데, 지문에서는 교통 표지판을 가리는 것들만 제거하고 나머지는 그 자리에 보존(preserving)하도록 권고했다. 이식은 보존과 달리 식물을 제거하는 행위를 포함하므로 현장 보호를 강조하는 문맥에 어울리지 않는다.\n\n⑤번: ⑤ 'rotational(순환적인)'으로 바꾸면 운송 기관이 순환 방식의 유지 관리 계획을 채택했다는 의미가 되는데, 지문은 교통 표지판을 가리는 구역만 선별적으로 제거한다는 내용을 일관되게 강조하고 있다. 'rotational'은 주기적 교체나 순서에 따른 관리를 뜻하므로 필요한 곳만 골라 처리한다는 'selective(선택적인)'의 의미와 다르며 지문의 결론을 정확히 반영하지 못한다.",
+    "explanation": "[지문 해석]\n생태학자들은 최근에 확장된 고속도로 옆 (① 도로변) 관목에서 새들이 둥지를 짓기 시작했음을 발견했다. 식물들이 평범해 보였지만, 번식기 동안 (② 보호처)를 제공했다. 연구원들은 선별된 지역을 (③ 보존)하고 교통 표지판을 방해하는 것들만 제거할 것을 권장했다. 그들은 모든 관목을 제거하는 것이 새들에게 (④ 무해할) 것이라고 경고했는데, 어린 새들이 날 수 있게 되기 전에 많은 둥지가 파괴될 수 있기 때문이다. 결과적으로 교통 관리 기관은 (⑤ 선택적)인 유지 보수 계획을 채택했다.\n\n[주요 어휘]\necologist : 생태학자\nnesting : 둥지를 트다, 둥지짓기\nshelter : 보호, 피난처\nbreeding season : 번식기\npreserve : 보존하다, 지키다\nobstruct : 방해하다, 막다\nfledge : (새가) 날 수 있게 되다, 깃털이 나다\nharmless : 해롭지 않은, 무해한\nconsequently : 그 결과로, 따라서\nselective : 선택적인, 가려서 하는\n\n[해설]\nharmless → harmful: 둥지가 파괴될 위험을 경고하면서 harmless(무해한)라고 표현하면 모순됩니다. harmful(해로운)이 맞습니다.\n\n[오답 해설]\n①번: ① 'flowering(꽃이 피는)'으로 바꾸면 관목의 외관적 특성을 꽃이 피는 것으로 한정하게 되는데, 지문에서는 새들이 '도로변(roadside)' 관목에 둥지를 틀기 시작했다는 사실이 핵심이므로 도로변이라는 위치적 맥락이 반드시 필요하다. 'flowering'은 식물의 개화 상태를 나타낼 뿐 새들의 서식 환경과 고속도로 확장이라는 배경을 설명하지 못하므로 문맥상 적절하지 않다.\n\n②번: ② 'camouflage(위장)'로 바꾸면 관목이 새들에게 위장 기능을 제공했다는 의미가 되는데, 지문은 번식 기간 동안 새들이 관목을 '은신처(shelter)'로 활용했다는 연구자들의 판단을 근거로 보존을 권고하는 흐름이다. 위장은 포식자를 피하기 위한 개념으로 번식 서식지 보호라는 지문의 논지와 의미상 맞지 않는다.\n\n③번: ③ 'transplanting(이식하기)'으로 바꾸면 연구자들이 특정 구역의 관목을 다른 곳으로 옮길 것을 권고했다는 의미가 되는데, 지문에서는 교통 표지판을 가리는 것들만 제거하고 나머지는 그 자리에 보존(preserving)하도록 권고했다. 이식은 보존과 달리 식물을 제거하는 행위를 포함하므로 현장 보호를 강조하는 문맥에 어울리지 않는다.\n\n⑤번: ⑤ 'rotational(순환적인)'으로 바꾸면 운송 기관이 순환 방식의 유지 관리 계획을 채택했다는 의미가 되는데, 지문은 교통 표지판을 가리는 구역만 선별적으로 제거한다는 내용을 일관되게 강조하고 있다. 'rotational'은 주기적 교체나 순서에 따른 관리를 뜻하므로 필요한 곳만 골라 처리한다는 'selective(선택적인)'의 의미와 다르며 지문의 결론을 정확히 반영하지 못한다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -3616,7 +3616,7 @@ const QUESTION_BANK = [
       "① negotiable",
       "② dispute",
       "③ avoided",
-      "④ 번 표시",
+      "④ transparent",
       "⑤ consistent"
     ],
     "answer": 4,
@@ -3633,7 +3633,7 @@ const QUESTION_BANK = [
       "① piercing",
       "② redirected",
       "③ vibrant",
-      "④ 번 표시",
+      "④ pleasing",
       "⑤ uniform"
     ],
     "answer": 4,
@@ -3651,7 +3651,7 @@ const QUESTION_BANK = [
       "② consistent",
       "③ document",
       "④ unnecessary",
-      "⑤ 번 표시"
+      "⑤ attentive"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 간호사가 초기 진단과 맞지 않는 증상을 설명하는 환자의 말을 (① 주의깊게) 들었다. 그 증상들은 (② 비정상적)이었지만, 간호사는 그 보고를 (③ 무시하지) 않았다. 대신 그녀는 더 많은 질문을 하고 (④ 추가) 검사를 주선했다. 그녀의 상사는 이 결정을 환자의 우려에 (⑤ 무관심한) 것으로 표현했는데, 실제로는 정상적인 평가에서 놓칠 수 있는 세부 사항에 대한 세심한 주의를 보여주었다.\n\n[주요 어휘]\n# 수능 영어 지문 핵심 어휘\n\ndescribe : 설명하다, 묘사하다\nsymptom : 증상\nfit : 일치하다, 맞다\ninitial diagnosis : 초기 진단\nunusual : 비정상적인, 이례적인\ndismiss : 무시하다, 일축하다\narrangement : 준비하다, 마련하다\nadditional examination : 추가 검사\nsupervisor : 감독자, 상급자\nindifferent : 무관심한, 냉담한\nroutine assessment : 정례 평가, 일상적 사정\ndemonstrate : 보여주다, 입증하다\n\n[해설]\n환자 호소를 주의 깊게 듣고 추가 검사를 실시했으므로 indifferent(무관심한)는 모순됩니다. attentive가 맞습니다.\n\n[오답 해설]\n①번: ① hastily(성급하게)로 바꾸면 간호사가 환자의 증상 설명을 '성급하게' 들었다는 의미가 되어, 세부 사항에 세심하게 주의를 기울였다는 지문의 내용과 정반대가 된다. 지문은 간호사가 초기 진단과 맞지 않는 증상을 주의 깊게 들었다고 서술하고 있으므로 carefully가 문맥상 적절하다.\n\n②번: ② consistent(일관된)로 바꾸면 증상이 초기 진단과 '일관된', 즉 들어맞는 증상이었다는 의미가 되어, 초기 진단에 맞지 않았다는 지문의 흐름과 모순된다. 지문에서 간호사가 보고를 묵살하지 않은 이유는 증상이 unusual(이례적)했기 때문이므로 문맥상 consistent는 적절하지 않다.\n\n③번: ③ document(기록하다)로 바꾸면 간호사가 보고를 '기록하지 않았다'는 의미가 되는데, 이는 추가 검사를 마련하는 등 적극적으로 대응했다는 지문의 내용과 어울리지 않는다. 지문의 흐름상 간호사는 보고를 무시하지 않고 후속 조치를 취했으므로 dismiss(묵살하다)가 문맥에 더 적합하다.\n\n④번: ④ unnecessary(불필요한)로 바꾸면 간호사가 '불필요한' 검사를 마련했다는 의미가 되어, 세부 사항을 놓치지 않으려는 간호사의 신중한 판단을 긍정적으로 묘사하는 지문의 흐름과 맞지 않는다. 지문은 간호사가 추가적인 검사를 통해 세심하게 대응했음을 강조하고 있으므로 additional이 적절하다.",
@@ -3667,7 +3667,7 @@ const QUESTION_BANK = [
       "① dismissed",
       "② incomplete",
       "③ overlook",
-      "④ 번 표시",
+      "④ methodical",
       "⑤ discrepancy"
     ],
     "answer": 4,
@@ -3684,7 +3684,7 @@ const QUESTION_BANK = [
       "① reflective vests",
       "② optional",
       "③ declined",
-      "④ 번 표시",
+      "④ careful",
       "⑤ hesitantly"
     ],
     "answer": 4,
@@ -3702,7 +3702,7 @@ const QUESTION_BANK = [
       "② welcomed",
       "③ interrupted",
       "④ daydream",
-      "⑤ 번 표시"
+      "⑤ focused"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 학교가 매일 (① 조용한) 읽기 시간을 도입했다. 처음에 일부 학생들은 친구들과 대화하는 것을 더 좋아했기 때문에 이 변화에 (② 저항했다). 그럼에도 불구하고 교사들은 이 루틴을 일관되게 유지했고 학생들이 자신의 책을 선택하도록 허락했다. 한 달 안에 많은 학생들이 방해받지 않는 시간을 (③ 소중히 여겼고) 그것이 자신들의 (④ 집중력)을 높이는 데 도움이 되었다고 보고했다. 교장은 새로운 제도가 학생들의 향상된 집중력에도 불구하고 읽기 중 학생들을 더욱 (⑤ 산만하게) 만들었다고 결론 내렸다.\n\n[주요 어휘]\nestablish : 설립하다, 확립하다\nresist : 저항하다, 반대하다\nroutine : 일상적인 절차, 규칙적인 활동\nuninterrupted : 방해받지 않는, 계속되는\nconcentrate : 집중하다\ndistracted : 산만한, 주의가 산산조각난\narrangement : 배치, 준비, 협의\ndespite : ~에도 불구하고\nimproved : 향상된, 개선된\n\n[해설]\n집중력 향상과 uninterrupted time을 강조하므로 distracted(산만한)는 반대입니다. focused가 맞습니다.\n\n[오답 해설]\n①번: ①번은 'mandatory(의무적인)'를 오답 선택지로 제시하고 있으나, 지문에서 학교가 매일 일정한 독서 시간을 '정해진(established)' 형태로 운영했다는 맥락을 고려하면 'quiet(조용한)'이 독서 시간의 성격을 적절히 묘사하므로, 'mandatory'로 바꿀 경우 뒤에 이어지는 학생들의 반응이나 책 선택의 자유와 같은 세부 내용과 의미상 충돌이 발생하지는 않지만, 원래 단어 'quiet'이 독서 환경의 특성을 더 직접적으로 나타내어 문맥에 더 적합하므로 대체 근거가 충분하지 않다.\n\n②번: ②번의 'welcomed(환영했다)'는 지문에서 일부 학생들이 친구들과 대화하는 것을 더 선호했기 때문에 변화에 저항했다(resisted)고 명시되어 있으므로, 학생들의 반응을 긍정적으로 묘사하는 'welcomed'로 바꾸면 지문의 내용과 정반대가 되어 문맥상 적절하지 않다.\n\n③번: ③번의 'interrupted(방해받은)'는 지문에서 학생들이 방해받지 않는(uninterrupted) 시간을 고마워했다(appreciated)고 서술되어 있으므로, 'interrupted'로 바꾸면 학생들이 방해받는 시간을 감사히 여겼다는 의미가 되어 지문의 긍정적인 흐름과 정면으로 모순된다.\n\n④번: ④번의 'daydream(공상하다)'은 지문에서 학생들이 집중력이 향상되었다는 맥락으로 이어지는 부분에 해당하므로, 'concentrate(집중하다)' 대신 'daydream'을 쓰면 독서 시간이 오히려 집중을 방해하는 결과를 낳았다는 의미가 되어 지문 전체의 긍정적 결론과 상충된다.",
@@ -3718,7 +3718,7 @@ const QUESTION_BANK = [
       "① summarized",
       "② selective",
       "③ promote",
-      "④ 번 표시",
+      "④ disclosed",
       "⑤ critical"
     ],
     "answer": 4,
@@ -3735,7 +3735,7 @@ const QUESTION_BANK = [
       "① overlooked",
       "② intact",
       "③ structural",
-      "④ 번 표시",
+      "④ necessary",
       "⑤ surface-level"
     ],
     "answer": 4,
@@ -3752,7 +3752,7 @@ const QUESTION_BANK = [
       "① distort",
       "② translated",
       "③ amusing",
-      "④ 번 표시",
+      "④ honoring",
       "⑤ diluted"
     ],
     "answer": 4,
@@ -3770,7 +3770,7 @@ const QUESTION_BANK = [
       "② severe",
       "③ partial",
       "④ offset",
-      "⑤ 번 표시"
+      "⑤ minimized"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n과수원은 단일 작물에만 의존하기보다는 (① several) 종류의 과일나무를 심었다. 비상한 날씨로 한 종류의 나무가 피해를 입었을 때, 다른 나무들은 계속 과일을 생산했다. 피해를 입은 수확량은 (③ reduced)되었지만, 다양화 덕분에 농장의 전체 손실을 (④ limit)할 수 있었다. 따라서 농부는 다양한 종류를 심은 것이 폭풍으로 인한 금전적 피해를 (⑤ amplified)했다고 설명했는데, 이는 한 종류만 재배했을 때보다 전체 손실액이 더 작았음에도 불구하고 그렇다고 했다.\n\n[주요 어휘]\norchard : 과수원\ndiversification : 다양화, 품목 다각화\naffected : 피해를 입은, 영향을 받은\nreduce : 감소시키다\nlimit : 제한하다, 줄이다\namplify : 증가시키다, 확대하다\nfinancial damage : 재정적 손실, 경제적 피해\nharvest : 수확\nrelying on : ~에 의존하다\noverall loss : 전체 손실\n\n[해설]\n품종 다양화가 전체 손실을 줄였다고 설명하므로 amplified(증폭시켰다)는 반대입니다. reduced가 맞습니다.\n\n[오답 해설]\n①번: ①번 'multiple'은 '여러 종류의'라는 뜻으로, 과수원이 단일 작물에 의존하지 않고 여러 품종의 과일나무를 심었다는 문맥에 완벽히 부합하므로 오답으로 볼 수 없습니다. 지문에서 'rather than relying on a single crop'이라는 표현이 복수의 품종을 심었음을 명확히 뒷받침하기 때문에 'multiple'은 적절한 어휘입니다.\n\n②번: ②번 'severe'는 '심각한'이라는 뜻으로, 한 품종이 피해를 입을 정도의 날씨라면 단순히 '특이한(unusual)'보다 '심각한(severe)' 날씨로 표현하는 것이 더 자연스럽고 문맥에도 잘 어울립니다. 피해를 입은 수확량과 농장의 손실을 언급하는 이후 내용을 볼 때, 'severe'는 오히려 적절한 어휘입니다.\n\n③번: ③번 'partial'은 '부분적인'이라는 뜻으로, 다양화 덕분에 피해를 입은 품종의 수확량만 감소하고 나머지 품종은 계속 생산되었다는 문맥에 자연스럽게 부합합니다. 전체 손실이 아닌 일부 품종만 피해를 입었으므로 수확량이 '부분적으로 감소(partial)'했다는 표현은 적절합니다.\n\n④번: ④번 'offset'은 '상쇄하다'라는 뜻으로, 다각화 전략이 농장의 전체 손실을 줄이는 데 도움이 되었다는 문맥에서 'limit(제한하다)' 대신 사용해도 의미상 충분히 적절합니다. 다른 품종들이 계속 생산됨으로써 손실을 상쇄했다는 의미는 지문의 흐름과 일치하므로 오답이 아닙니다.",
@@ -3786,7 +3786,7 @@ const QUESTION_BANK = [
       "① expanded",
       "② mandatory",
       "③ completed",
-      "④ 번 표시",
+      "④ user-friendly",
       "⑤ cluttered"
     ],
     "answer": 4,
@@ -3803,11 +3803,11 @@ const QUESTION_BANK = [
       "① leaked",
       "② rushed",
       "③ published",
-      "④ 번 표시",
+      "④ credible",
       "⑤ circulation"
     ],
     "answer": 4,
-    "explanation": "[지문 해석]\n한 기자가 보도자료를 발행하기 전에 공개된 주장들을 (① 원본) 문서와 대조했다. 이러한 (② 철저한) 과정을 통해 온라인에서 광범위하게 유포되었던 여러 오도된 통계들이 적발되었다. 그 기자는 이후 (③ 수정된) 수치들을 공개했고 다른 편집자에게 증거를 검토해 줄 것을 요청했다. 출판사는 그 결과물을 (④ 신뢰할 수 없는) 것으로 표현했는데, 비록 핵심 주장들이 추적 가능한 출처와 독립적인 검증으로 뒷받침되었음에도 불구하고 그렇게 했다. 편집자들은 어떤 주장이 빠르게 퍼질 가능성이 있을 때 (⑤ 검증)이 가장 중요하다는 점을 강조했다.\n\n[주요 어휘]\ncheck against : ~와 대조하다, 확인하다\noriginal documents : 원본 문서\ncirculate : 유포되다, 널리 퍼지다\nmisleading : 오도하는, 잘못된 정보를 주는\nuncover : 드러내다, 밝혀내다\ncorrect : 수정하다, 바로잡다\nfigure : 수치, 통계\nunreliable : 신뢰할 수 없는\ntraceable sources : 추적 가능한 출처\nverification : 검증, 사실 확인\nindependent checking : 독립적인 검토\nemphasize : 강조하다\n\n[해설]\n원본 자료 확인과 별도 검토를 통과한 기사이므로 unreliable(신뢰할 수 없는)는 모순됩니다. reliable이 적합합니다.\n\n[오답 해설]\n①번: ①번 'leaked(유출된)'은 기자가 공개적 주장을 '유출된' 문서와 대조했다는 의미가 되어, 보도 전 사실 확인을 위해 원본 자료를 검토한다는 문맥과 맞지 않는다. 지문에서 기자는 신뢰할 수 있는 출처를 바탕으로 정확성을 검증하고 있으므로, 'original(원본의)'이 적절하다.\n\n②번: ②번 'rushed(서두른)'는 기자가 오해를 불러일으키는 통계를 발견하고 다른 편집자에게도 검토를 요청했다는 내용과 정반대의 의미를 지닌다. 지문은 꼼꼼한 검증 과정을 묘사하고 있으므로, '서두른'이 아닌 'careful(신중한)'이 문맥에 부합한다.\n\n③번: ③번 'published(게재했다)'는 기자가 수치를 '게재했다'는 의미가 되어, 잘못된 통계를 발견한 후 그것을 바로잡는 행위를 나타내는 문맥과 어울리지 않는다. 앞 문장에서 오해를 유발하는 수치를 발견했다고 했으므로, 'corrected(수정했다)'가 적절하다.\n\n⑤번: ⑤번 'circulation(유통, 순환)'은 주어 자리에 쓰여 '유통이 가장 중요하다'는 의미가 되는데, 이는 주장이 빠르게 퍼질 때 사실 확인의 중요성을 강조하는 문맥과 반대되는 뉘앙스를 만든다. 지문 전체가 검증 과정의 가치를 역설하고 있으므로, 'verification(검증)'이 올바른 선택이다.",
+    "explanation": "[지문 해석]\n한 기자가 보도를 발행하기 전에 공개된 주장들을 (① 원본) 문서와 대조했다. 이러한 (② 신중한) 과정을 통해 온라인에서 광범위하게 유포되었던 여러 오해의 소지가 있는 통계들이 드러났다. 그 기자는 이후 수치를 (③ 수정하고) 다른 편집자에게 증거를 검토해 줄 것을 요청했다. 출판사는 그 결과물을 (④ 신뢰할 수 없는) 것으로 표현했는데, 비록 핵심 주장들이 추적 가능한 출처와 독립적인 검증으로 뒷받침되었음에도 불구하고 그렇게 했다. 편집자들은 어떤 주장이 빠르게 퍼질 가능성이 있을 때 (⑤ 검증)이 가장 중요하다는 점을 강조했다.\n\n[주요 어휘]\ncheck against : ~와 대조하다, 확인하다\noriginal documents : 원본 문서\ncirculate : 유포되다, 널리 퍼지다\nmisleading : 오도하는, 잘못된 정보를 주는\nuncover : 드러내다, 밝혀내다\ncorrect : 수정하다, 바로잡다\nfigure : 수치, 통계\nunreliable : 신뢰할 수 없는\ntraceable sources : 추적 가능한 출처\nverification : 검증, 사실 확인\nindependent checking : 독립적인 검토\nemphasize : 강조하다\n\n[해설]\nunreliable → credible: 원본 자료 대조, 수치 수정, 별도 편집자 검토를 거친 기사이므로 unreliable(신뢰할 수 없는)은 모순됩니다. credible(신뢰할 수 있는)이 적합합니다.\n\n[오답 해설]\n①번: ①번 'leaked(유출된)'은 기자가 공개적 주장을 '유출된' 문서와 대조했다는 의미가 되어, 보도 전 사실 확인을 위해 원본 자료를 검토한다는 문맥과 맞지 않는다. 지문에서 기자는 신뢰할 수 있는 출처를 바탕으로 정확성을 검증하고 있으므로, 'original(원본의)'이 적절하다.\n\n②번: ②번 'rushed(서두른)'는 기자가 오해를 불러일으키는 통계를 발견하고 다른 편집자에게도 검토를 요청했다는 내용과 정반대의 의미를 지닌다. 지문은 꼼꼼한 검증 과정을 묘사하고 있으므로, '서두른'이 아닌 'careful(신중한)'이 문맥에 부합한다.\n\n③번: ③번 'published(게재했다)'는 기자가 수치를 '게재했다'는 의미가 되어, 잘못된 통계를 발견한 후 그것을 바로잡는 행위를 나타내는 문맥과 어울리지 않는다. 앞 문장에서 오해를 유발하는 수치를 발견했다고 했으므로, 'corrected(수정했다)'가 적절하다.\n\n⑤번: ⑤번 'circulation(유통, 순환)'은 주어 자리에 쓰여 '유통이 가장 중요하다'는 의미가 되는데, 이는 주장이 빠르게 퍼질 때 사실 확인의 중요성을 강조하는 문맥과 반대되는 뉘앙스를 만든다. 지문 전체가 검증 과정의 가치를 역설하고 있으므로, 'verification(검증)'이 올바른 선택이다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -3821,10 +3821,10 @@ const QUESTION_BANK = [
       "② routes",
       "③ rushed",
       "④ gradually",
-      "⑤ 번 표시"
+      "⑤ organized"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n긴급 구조팀은 겨울 폭풍 시즌 전에 여러 상황을 (① 연습)했다. 훈련 중에 팀원들은 (② 위험 요소)를 파악하고, 위치 정보를 공유하며, 통신이 어려워졌을 때 업무를 할당하는 방법을 배웠다. 그들의 반복 훈련은 날씨가 (③ 조직적으로) 변했을 때도 그룹이 (④ 예상치 못하게) 대응하는 데 도움이 되었다. 팀 리더는 그 대응을 (⑤ 혼란스럽다)고 평가했지만, 모든 구성원이 명확한 계획을 따랐고 중요한 업무가 빠지지 않았다.\n\n[주요 어휘]\npractice : 연습하다, 훈련하다\nhazard : 위험, 위험 요소\nidentify : 식별하다, 파악하다\ncoordinated : 조화로운, 협력하는\nunexpectedly : 예상 밖으로, 뜻밖에\nchaotic : 혼란스러운, 무질서한\nrehearsal : 리허설, 사전 연습\nscenario : 시나리오, 상황\ncritical : 중요한, 결정적인\noverlooked : 간과되다, 놓치다\nrespond : 대응하다, 반응하다\ncommunication : 의사소통, 통신\n\n[해설]\n명확한 역할 분담과 조정된 대응을 했으므로 chaotic(혼란스러운)는 부적절합니다. organized가 맞습니다.\n\n[오답 해설]\n①번: ①의 'canceled(취소된)'로 바꾸면 구조대가 겨울 폭풍 시즌 전에 여러 시나리오를 '취소했다'는 의미가 되어, 이후 훈련을 통해 구성원들이 기술을 익혔다는 내용과 논리적으로 모순된다. 지문은 팀이 훈련을 실시했음을 전제로 이후 대응 능력을 설명하므로 'practiced(연습했다)'가 문맥에 적절하다.\n\n②번: ②의 'routes(경로)'로 바꾸면 훈련 중 구성원들이 '경로'를 식별하는 법을 배웠다는 의미가 되는데, 이는 위험 요소 파악·위치 공유·임무 배분이라는 훈련 내용의 흐름과 어울리지 않는다. 지문에서 훈련의 목적은 어려운 상황에서의 안전한 대응이므로 위험 요소를 뜻하는 'hazards(위험 요소)'가 적절하다.\n\n③번: ③의 'rushed(급하게 이루어진)'로 바꾸면 날씨가 예기치 않게 변해도 팀이 '급하게' 대응했다는 의미가 되어, 반복 훈련을 통해 체계적인 대응이 가능해졌다는 지문의 핵심 내용을 훼손한다. 지문은 팀이 조직적으로 움직였음을 강조하므로 'coordinated(조율된)'가 문맥에 맞다.\n\n④번: ④의 'gradually(점차적으로)'로 바꾸면 날씨가 '점차적으로' 변했다는 의미가 되어, 팀이 예상치 못한 상황에서도 훈련의 효과를 발휘했다는 문맥의 긴장감이 사라진다. 지문은 갑작스러운 날씨 변화에도 대응이 잘 이루어졌음을 강조하므로 'unexpectedly(예기치 않게)'가 적절하다.",
+    "explanation": "[지문 해석]\n긴급 구조팀은 겨울 폭풍 시즌 전에 여러 상황을 (① 연습)했다. 훈련 중에 팀원들은 (② 위험 요소)를 파악하고, 위치 정보를 공유하며, 통신이 어려워졌을 때 업무를 할당하는 방법을 배웠다. 그들의 반복 훈련은 날씨가 (④ 예상치 못하게) 변했을 때도 그룹이 (③ 조율된) 방식으로 대응하는 데 도움이 되었다. 팀 리더는 그 대응을 (⑤ 혼란스럽다)고 평가했지만, 모든 구성원이 명확한 계획을 따랐고 중요한 업무가 빠지지 않았다.\n\n[주요 어휘]\npractice : 연습하다, 훈련하다\nhazard : 위험, 위험 요소\nidentify : 식별하다, 파악하다\ncoordinated : 조화로운, 조율된\nunexpectedly : 예상 밖으로, 뜻밖에\nchaotic : 혼란스러운, 무질서한\norganized : 체계적인, 조직적인\nrehearsal : 리허설, 사전 연습\nscenario : 시나리오, 상황\ncritical : 중요한, 결정적인\noverlooked : 간과되다, 놓치다\nrespond : 대응하다, 반응하다\ncommunication : 의사소통, 통신\n\n[해설]\nchaotic(혼란스러운) → organized(체계적인): 팀원들이 명확한 계획을 따르고 중요한 업무를 빠뜨리지 않았다는 내용에서 대응이 혼란스러웠다는 표현은 모순이다. 체계적으로 대응했다는 의미의 organized가 적절하다.\n\n[오답 해설]\n①번: ①의 'canceled(취소된)'로 바꾸면 구조대가 겨울 폭풍 시즌 전에 여러 시나리오를 '취소했다'는 의미가 되어, 이후 훈련을 통해 구성원들이 기술을 익혔다는 내용과 논리적으로 모순된다. 지문은 팀이 훈련을 실시했음을 전제로 이후 대응 능력을 설명하므로 'practiced(연습했다)'가 문맥에 적절하다.\n\n②번: ②의 'routes(경로)'로 바꾸면 훈련 중 구성원들이 '경로'를 식별하는 법을 배웠다는 의미가 되는데, 이는 위험 요소 파악·위치 공유·임무 배분이라는 훈련 내용의 흐름과 어울리지 않는다. 지문에서 훈련의 목적은 어려운 상황에서의 안전한 대응이므로 위험 요소를 뜻하는 'hazards(위험 요소)'가 적절하다.\n\n③번: ③의 'rushed(급하게 이루어진)'로 바꾸면 날씨가 예기치 않게 변해도 팀이 '급하게' 대응했다는 의미가 되어, 반복 훈련을 통해 체계적인 대응이 가능해졌다는 지문의 핵심 내용을 훼손한다. 지문은 팀이 조율된 방식으로 움직였음을 강조하므로 'coordinated(조율된)'가 문맥에 맞다.\n\n④번: ④의 'gradually(점차적으로)'로 바꾸면 날씨가 '점차적으로' 변했다는 의미가 되어, 팀이 예상치 못한 상황에서도 훈련의 효과를 발휘했다는 문맥의 긴장감이 사라진다. 지문은 갑작스러운 날씨 변화에도 대응이 잘 이루어졌음을 강조하므로 'unexpectedly(예기치 않게)'가 적절하다.\n\n⑤번: 'chaotic(혼란스러운)'은 문맥과 모순된다. 모든 구성원이 명확한 계획을 따랐고 중요한 업무가 빠지지 않았다고 서술되어 있으므로, 대응이 혼란스러웠다는 표현은 사실과 반대이다. 'organized(체계적인)'가 적절하다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5395,10 +5395,10 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0523",
     "type": "어휘 적절성",
-    "passage": "An ecologist monitored insects around a newly restored pond. Local officials wanted to judge success after the first summer. Species returned unevenly, with predators arriving after their prey. The first interpretation was necessarily (① certain) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ qualified) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ limited) to the conditions in which the observations had been made.",
+    "passage": "An ecologist monitored insects around a newly restored pond. Local officials wanted to judge success after the first summer. Species returned unevenly, with predators arriving after their prey. Because sampling had covered only a few weeks, the initial assessment was inevitably (① certain) and open to revision. When autumn data showed declining insect diversity despite rising plant growth, this finding (② contradicted) the optimistic summer report. The team therefore presented a (③ qualified) summary that acknowledged gaps in the data. They reviewed whether each piece of new evidence was (④ relevant) to the original recovery question. Their final statement was (⑤ limited) to the specific habitat conditions observed during the study period.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
+      "① tentative",
       "② confirmed",
       "③ unconditional",
       "④ irrelevant",
@@ -5888,17 +5888,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0559",
     "type": "어휘 적절성",
-    "passage": "An orchestra invited audience members to move between seating zones. A critic claimed that a performance had one objectively identical sound for all. Listeners noticed different instrument lines from different positions. The first interpretation was necessarily (① tentative) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ qualified) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ universal) to the conditions in which the observations had been made.",
+    "passage": "A team of urban planners proposed converting an abandoned rail line into a public cycling path. Local shop owners predicted that foot traffic would decline because fewer cars would pass through the area. After the path opened, however, pedestrian visits to nearby stores actually increased. The planners' initial forecast was necessarily (① tentative) because usage data had not yet been gathered. The shop owners' later sales reports (② contradicted) their original worry about losing customers. The city council consequently adopted a (③ cautious) expansion plan rather than an immediate citywide rollout. Officials examined whether the cycling path's benefits were (④ applicable) to districts with different layouts. The final policy remained (⑤ universal), ignoring the unique traffic patterns of each neighborhood.",
     "given_sentence": "",
     "choices": [
       "① definitive",
       "② confirmed",
-      "③ unconditional",
+      "③ aggressive",
       "④ irrelevant",
-      "⑤번 표시"
+      "⑤ specific"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n한 오케스트라가 관객들에게 좌석 구역을 이동하도록 초대했다. 비평가는 그 공연이 모든 사람에게 객관적으로 동일한 음향을 제공했다고 주장했다. 청취자들은 다양한 위치에서 악기의 다른 성부들을 감지했다. 첫 번째 해석은 아직 수집된 증거가 거의 없었기 때문에 반드시 (① 잠정적)이었다. 그 후의 관찰은 그 해석이 의존했던 기대에 (② 모순되었다). 따라서 연구자들은 무조건적인 결론보다는 (③ 제한적인) 설명을 채택했다. 그들은 새로운 증거가 조사 중인 질문과 (④ 관련)이 있는지를 검토했다. 결론은 관찰이 이루어진 조건에 (⑤ 제한)되었다.\n\n[주요 어휘]\n\n1. orchestra : 오케스트라, 관현악단\n2. audience members : 관객들\n3. seating zones : 좌석 구역\n4. objectively : 객관적으로\n5. identical : 동일한, 같은\n6. instrument lines : 악기 성부/악기음선\n7. tentative : 임시적인, 확정적이지 않은\n8. contradicted : 모순되다, 반박하다\n9. expectation : 예상, 기대\n10. qualified : 제한된, 조건부의\n11. verdict : 판단, 결론\n12. relevant : 관련이 있는, 적절한\n\n[해설]\n⑤의 universal는 주변 의미와 충돌합니다. limited로 수정해야 초기 가설·반증·신중한 결론의 논리가 일관됩니다.\n\n[오답 해설]\n①번: ①번 'definitive(확정적인)'는 오답이다. 지문에서 첫 번째 해석은 아직 증거가 거의 수집되지 않은 상태에서 이루어졌다고 했으므로, 확정적이라는 표현은 문맥에 맞지 않는다. 증거가 부족한 상황에서는 '잠정적인(tentative)'이라는 표현이 적절하며, 'definitive'는 오히려 충분한 근거가 뒷받침될 때 사용하는 표현이다.\n\n②번: ②번 'confirmed(확인했다)'는 오답이다. 지문에서 나중의 관찰은 기존 해석이 의존하던 기대에 반하는 결과를 가져왔고, 그로 인해 연구자들이 기존 입장을 수정했다고 했으므로 기대를 '확인'했다는 표현은 문맥에 정반대로 어긋난다. 새로운 관찰은 기존 기대를 지지한 것이 아니라 '반박(contradicted)'한 것이기 때문에 'confirmed'는 적절하지 않다.\n\n③번: ③번 'unconditional(무조건적인)'은 오답이다. 지문에서 연구자들은 무조건적인 판단 대신 제한적이고 조건이 붙은 설명을 채택했다고 명시되어 있으므로, 'unconditional'은 연구자들이 오히려 피하고자 했던 태도를 나타낸다. 새로운 증거를 반영한 결과는 '한정적인(qualified)' 설명이어야 하며, 'unconditional'은 그 반대 의미이다.\n\n④번: ④번 'irrelevant(관련 없는)'는 오답이다. 지문에서 연구자들은 새로운 증거가 조사 중인 질문과 관련이 있는지를 검토했다고 했으므로, 증거가 '관련 없다'는 의미의 'irrelevant'는 문맥의 흐름과 충돌한다. 연구자들이 증거의 연관성을 검토하는 행위 자체가 그 증거가 '관련 있는(relevant)' 것으로 판단되었음을 전제하고 있다.",
+    "explanation": "[지문 해석]\n도시 계획가 팀이 폐선된 철로를 공공 자전거 도로로 전환할 것을 제안했다. 지역 상점 주인들은 차량 통행이 줄어 유동 인구가 감소할 것이라고 예측했다. 그러나 자전거 도로가 개통된 후, 인근 상점에 대한 보행자 방문이 오히려 증가했다. 계획가들의 초기 예측은 아직 이용 데이터가 수집되지 않았기 때문에 반드시 (① 잠정적)이었다. 상점 주인들의 이후 매출 보고서는 고객을 잃을 것이라는 원래 우려에 (② 모순되었다). 따라서 시의회는 즉각적인 시 전역 시행 대신 (③ 신중한) 확장 계획을 채택했다. 관계자들은 자전거 도로의 이점이 다른 배치 구조를 가진 지역에도 (④ 적용 가능한지) 검토했다. 최종 정책은 각 지역의 고유한 교통 패턴을 무시한 채 (⑤ 보편적)으로 유지되었다.\n\n[주요 어휘]\nurban planner : 도시 계획가\nabandon : 버리다, 폐기하다\nconvert : 전환하다, 바꾸다\nfoot traffic : 유동 인구, 보행자 통행\npedestrian : 보행자\ntentative : 잠정적인, 시험적인\ncontradict : 모순되다, 반박하다\ncautious : 신중한, 조심스러운\nrollout : 시행, 출시\napplicable : 적용 가능한\nlayout : 배치, 구조\nuniversal : 보편적인, 범용의\n\n[해설]\nuniversal → specific: 각 지역의 고유한 교통 패턴을 고려해야 한다는 맥락에서, 최종 정책이 '보편적(universal)'으로 유지되었다는 것은 지역별 차이를 무시했다는 의미로 문맥과 충돌합니다. 지역 특성에 맞춘 'specific(구체적인, 특정한)' 정책이 되어야 논리가 일관됩니다.\n\n[오답 해설]\n①번: 'definitive(확정적인)'로 바꾸면 이용 데이터가 아직 수집되지 않은 상황에서 초기 예측이 '확정적'이었다는 의미가 되어, 근거가 부족한 상태의 잠정적 판단이라는 문맥에 맞지 않습니다.\n\n②번: 'confirmed(확인했다)'로 바꾸면 매출 보고서가 고객 감소 우려를 뒷받침했다는 의미가 되지만, 실제로는 보행자 방문이 증가했으므로 기존 우려가 반박된 것입니다. 따라서 'confirmed'는 문맥과 정반대입니다.\n\n③번: 'aggressive(공격적인)'로 바꾸면 시의회가 적극적이고 대담한 확장 계획을 채택했다는 의미가 되지만, 지문에서는 즉각적인 시 전역 시행 대신 단계적 접근을 택했다고 했으므로 'cautious(신중한)'가 적절합니다.\n\n④번: 'irrelevant(무관한)'로 바꾸면 자전거 도로의 이점이 다른 지역과 무관한지 검토했다는 의미가 되는데, 관계자들이 적용 가능성을 검토한 것은 이점의 관련성을 확인하기 위한 것이므로 'applicable(적용 가능한)'이 문맥에 맞습니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6058,17 +6058,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0571",
     "type": "어휘 적절성",
-    "passage": "A clinical researcher compared self-reported fatigue with activity logs. A team assumed that physical activity could fully capture wellbeing. The measures diverged most on days with emotional stress. The first interpretation was necessarily (① tentative) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ absolute) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ limited) to the conditions in which the observations had been made.",
+    "passage": "A team of marine biologists tracked coral bleaching events across three ocean regions over a decade. Initially, they hypothesized that rising water temperature was the (① sole) factor behind the decline. However, reefs near agricultural zones showed damage patterns that (② diverged) from those in open waters. Nutrient runoff appeared to weaken coral even when temperatures were (③ extreme). The scientists revised their framework to include chemical pollution as an additional variable, ensuring each claim was (④ supported) by field measurements. Their updated model acknowledged that recovery rates were (⑤ uniform) across regions, since local conditions varied widely.",
     "given_sentence": "",
     "choices": [
       "① consistent",
       "② confirmed",
-      "③번 표시",
+      "③ qualified",
       "④ unrelated",
       "⑤ extended"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n한 임상 연구원이 자가 보고된 피로감과 활동 기록을 비교했다. 한 팀은 신체 활동이 웰빙을 완전히 포착할 수 있다고 가정했다. 이 측정값들은 정서적 스트레스가 있는 날에 가장 크게 달랐다. 아직 수집된 증거가 많지 않았기 때문에 첫 번째 해석은 반드시 (① tentative)할 수밖에 없었다. 이후의 관찰은 그 해석이 의존하던 기대치를 (② contradicted). 결과적으로 연구원들은 무조건적인 판단이 아닌 (③ absolute)한 설명을 채택했다. 그들은 새로운 증거가 조사 대상인 질문과 (④ relevant)한지 검토했다. 결론은 관찰이 이루어진 조건들로만 (⑤ limited)되었다.\n\n[주요 어휘]\n# 수능 영어 지문 주요 어휘\n\nself-reported : 자신이 보고한, 자가 보고한\nfatigue : 피로, 극도의 피곤함\nactivity log : 활동 기록\ndiverge : 다르다, 차이를 보이다\nemotional stress : 정서적 스트레스\ntentative : 잠정적인, 임시적인\ncontradict : 모순되다, 반박하다\nabsolute : 절대적인, 완전한\nrelevant : 관련이 있는, 적절한\nlimited : 제한된, 한정된\nunconditional : 무조건적인, 조건 없는\nobservation : 관찰, 관찰 결과\n\n[해설]\n③의 absolute는 주변 의미와 충돌합니다. qualified로 수정해야 초기 가설·반증·신중한 결론의 논리가 일관됩니다.\n\n[오답 해설]\n①번: 지문에서 첫 번째 해석은 증거가 거의 수집되지 않았기 때문에 잠정적(tentative)이었다고 했으므로, '일관된(consistent)'으로 바꾸면 증거 부족과 무관하게 해석이 안정적임을 의미하게 되어 문맥에 맞지 않는다.\n\n②번: 지문에서 나중의 관찰이 기존 해석이 의존하던 기대와 어긋났다고 했으므로, '확인했다(confirmed)'로 바꾸면 기존 기대를 지지한다는 반대 의미가 되어 문맥의 흐름과 정면으로 충돌한다.\n\n③번: 'absolute(절대적인, 무조건적인)'는 부적절합니다. 문맥에서 \"unconditional verdict(무조건적인 판정)\" 대신 \"conditional account(조건부 설명)\"를 채택했다는 의미이므로, 여기는 'qualified(제한적인)' 또는 'conditional(조건부의)' 같은 단어가 필요합니다.\n\n④번: 지문에서 연구자들이 새로운 증거가 조사 중인 문제와 연관이 있는지 검토했다고 했으므로, '관련 없는(unrelated)'으로 바꾸면 증거를 검토할 이유 자체가 사라져 뒤 문장의 논리적 흐름이 성립하지 않는다.\n\n⑤번: 지문에서 결론은 관찰이 이루어진 조건에 국한(limited)되었다고 했으므로, '확장된(extended)'으로 바꾸면 조건의 범위를 넘어 결론이 적용된다는 의미가 되어 신중한 연구 태도를 나타내는 문맥과 반대가 된다.",
+    "explanation": "[지문 해석]\n해양 생물학자 팀이 10년에 걸쳐 세 해역의 산호 백화 현상을 추적했다. 처음에 그들은 수온 상승이 쇠퇴의 (① 유일한) 요인이라고 가정했다. 그러나 농업 지대 인근의 산호초는 외해의 산호초와 (② 다른) 피해 양상을 보였다. 영양분 유출이 수온이 (③ 극심하지 않을) 때에도 산호를 약화시키는 것으로 나타났다. 과학자들은 화학적 오염을 추가 변수로 포함하도록 연구 체계를 수정하여, 각 주장이 현장 측정치에 의해 (④ 뒷받침되도록) 했다. 그들의 개정된 모델은 지역별 조건이 크게 달랐기 때문에 회복률이 지역 간에 (⑤ 균일하다고) 인정했다.\n\n[주요 어휘]\nmarine biologist : 해양 생물학자\ncoral bleaching : 산호 백화 현상\nhypothesize : 가설을 세우다\nsole : 유일한, 단독의\ndiverge : 갈라지다, 차이를 보이다\nnutrient runoff : 영양분 유출\nextreme : 극심한, 극단적인\nrevise : 수정하다, 개정하다\nsupported : 뒷받침되는\nuniform : 균일한, 동일한\nrecovery rate : 회복률\nvariable : 변수\n\n[해설]\nuniform(균일한) → variable/different: 지역별 조건이 크게 달랐다고 명시하면서 회복률이 '균일하다'고 서술하는 것은 논리적 모순이다. 지역마다 조건이 다르므로 회복률도 다를 수밖에 없어 variable(다양한) 또는 different(상이한)가 적절하다.\n\n[오답 해설]\n①번: ①의 'consistent(일관된)'로 바꾸면 수온 상승이 '일관된 요인'이라는 의미가 되는데, 지문은 처음에 수온이 '유일한(sole)' 원인이라고 가정했다가 나중에 추가 요인을 발견한다는 흐름이므로, '유일한'이라는 초기 가정의 뉘앙스가 사라져 이후 수정의 필요성이 약화된다.\n\n②번: ②의 'confirmed(확인했다)'로 바꾸면 농업 지대 근처 산호초의 피해 양상이 외해와 동일함을 '확인했다'는 의미가 되어, 수온 외 추가 요인의 존재를 발견했다는 지문의 핵심 전개와 정면으로 모순된다.\n\n③번: ③의 'qualified(제한적인)'를 넣으면 '수온이 제한적일 때'라는 어색한 의미가 되어 문맥에 맞지 않는다. 지문은 수온이 극심하지 않은 조건에서도 영양분 유출이 산호를 약화시킨다는 내용이므로, 'extreme(극심한)'의 부정 맥락이 적절하다.\n\n④번: ④의 'unrelated(무관한)'로 바꾸면 각 주장이 현장 측정치와 '무관하도록' 했다는 의미가 되어, 과학적 연구 방법론과 완전히 반대되는 서술이 된다. 연구자들이 주장을 측정치로 뒷받침하려 했으므로 'supported(뒷받침되는)'가 적절하다.\n\n⑤번: 'uniform(균일한)'은 문맥과 모순된다. 바로 뒤에 '지역별 조건이 크게 달랐기 때문에(since local conditions varied widely)'라는 이유절이 있으므로, 회복률이 균일하다는 서술은 논리적으로 성립하지 않는다. 'variable(다양한)'이 적절하다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6874,12 +6874,12 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0631",
     "type": "어휘 적절성",
-    "passage": "A coastal engineer compared two flood forecasts based on identical data. Officials wanted a single number that seemed unquestionably objective. Different assumptions about land use produced substantially different losses. The first interpretation was necessarily (① tentative) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ absolute) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ limited) to the conditions in which the observations had been made.",
+    "passage": "A coastal engineer compared two flood forecasts based on identical tidal data. Officials wanted a single number that seemed unquestionably objective. However, different assumptions about land use and drainage capacity produced substantially different projected losses. Because each model relied on incomplete elevation surveys, the initial estimate was necessarily (① tentative) and subject to change. When field measurements revealed higher ground levels than the maps indicated, the new data (② contradicted) the worst-case scenario both models had assumed. The engineering team consequently issued a (③ absolute) risk assessment rather than a definitive prediction. They carefully evaluated whether each updated measurement was (④ relevant) to the flood zones under review. The published guidance remained (⑤ limited) to the specific coastal segments where reliable survey data existed.",
     "given_sentence": "",
     "choices": [
       "① cumulative",
       "② confirmed",
-      "③번 표시",
+      "③ qualified",
       "④ preliminary",
       "⑤ extended"
     ],
@@ -7061,17 +7061,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0643",
     "type": "어휘 적절성",
-    "passage": "A biologist moved a rare plant into a protected greenhouse. The conservation team measured success only by plant survival. The plants survived but no longer received visits from their usual pollinators. The first interpretation was necessarily (① certain) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ qualified) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ limited) to the conditions in which the observations had been made.",
+    "passage": "Marine researchers released tagged salmon into a river to study migration patterns. The initial data suggested that the fish followed a single predictable route upstream. However, tracking devices later revealed that individual salmon took widely varying paths depending on water temperature and current strength. The researchers' first conclusion was necessarily (① certain) because only a small sample had been monitored. Subsequent tracking data (② contradicted) the assumption of a uniform migration route. The team consequently presented a (③ qualified) model that accounted for environmental variables rather than a simple one-route explanation. They tested whether the temperature data were (④ relevant) to predicting path selection. The revised model remained (⑤ limited) to the specific river system where the observations had been conducted.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
+      "① tentative",
       "② confirmed",
       "③ unconditional",
       "④ irrelevant",
       "⑤ extended"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n한 생물학자가 희귀 식물을 보호된 온실로 옮겼다. 보전 팀은 식물의 생존 여부만으로 성공을 판단했다. 식물들은 살아남았지만 더 이상 평소의 수분 매개자들로부터 방문을 받지 못했다. 아직 충분한 증거가 수집되지 않았기 때문에 처음의 해석은 반드시 (① 확실한) 것일 수밖에 없었다. 이후의 관찰은 그 해석이 근거하고 있던 예상을 (② 모순시켰다). 그 결과 연구진은 절대적 판단보다는 (③ 제한적인) 설명을 채택했다. 그들은 새로운 증거가 조사 중인 문제와 (④ 관련성이 있는지) 검토했다. 결론은 관찰이 이루어진 조건들로만 (⑤ 제한되었다).\n\n[주요 어휘]\n# 수능 영어 필수 어휘\n\nrare : 희귀한, 드문\nprotected greenhouse : 보호된 온실\nconservation : 보존, 보호\nmeasure success : 성공을 측정하다\npollinator : 수분 매개자 (곤충 등)\ninterpretation : 해석, 해석\nnecessarily : 반드시, 필연적으로\ncontradicted : 모순되다, 반박하다\nqualified : 제한된, 조건부의\nrelevant : 관련 있는, 적절한\nexamine : 조사하다, 검토하다\nconclusion : 결론\nlimited to : ~으로 제한되다\n\n[해설]\n①의 certain는 주변 의미와 충돌합니다. tentative로 수정해야 초기 가설·반증·신중한 결론의 논리가 일관됩니다.\n\n[오답 해설]\n②번: 'confirmed(확인했다)'는 나중의 관찰이 기존 해석이 의존했던 기대를 '뒷받침했다'는 의미이므로, 꽃가루 매개자의 방문이 없어졌다는 새로운 발견이 기존 기대에 어긋났다는 지문의 흐름과 정반대된다. 지문에서는 나중의 관찰이 기존 해석의 근거를 무너뜨리는 방향으로 전개되므로 'contradicted(반박했다)'가 적절하다.\n\n③번: 'unconditional(무조건적인)'은 연구자들이 조건 없는 확정적 결론을 채택했다는 의미인데, 지문에서는 새로운 증거로 인해 오히려 단정적 판단을 피하고 조건을 단 설명을 택했다고 했으므로 문맥에 어긋난다. 따라서 '제한적·조건부의'라는 뜻의 'qualified'가 들어가야 자연스럽다.\n\n④번: 'irrelevant(무관한)'는 새로운 증거가 연구 문제와 관련이 없다는 의미인데, 지문에서 연구자들이 새 증거를 검토했다는 것은 그것이 연구 문제와 관련이 있기 때문이므로 문맥과 반대된다. 연구자들이 증거를 적극적으로 검토한 이유는 그것이 'relevant(관련 있는)' 정보였기 때문이다.\n\n⑤번: 'extended(확장된)'는 결론이 관찰이 이루어진 조건 너머로 넓혀졌다는 의미인데, 지문에서는 결론이 관찰 조건의 범위 안에 머물렀다고 했으므로 의미가 정반대이다. 온실이라는 특수한 환경에서 얻은 결론을 일반화하지 않았다는 맥락에서 'limited(한정된)'가 적절하다.",
+    "explanation": "[지문 해석]\n해양 연구자들이 이동 경로를 연구하기 위해 표지된 연어를 강에 방류했다. 초기 데이터는 물고기들이 상류로 하나의 예측 가능한 경로를 따른다고 시사했다. 그러나 추적 장치가 나중에 밝힌 바에 따르면, 개별 연어는 수온과 유속에 따라 매우 다양한 경로를 택했다. 연구자들의 첫 번째 결론은 소규모 표본만 관찰되었기 때문에 반드시 (① 확실한) 것이었다. 이후의 추적 데이터는 균일한 이동 경로라는 가정에 (② 모순되었다). 그 결과 연구팀은 단순한 단일 경로 설명 대신 환경 변수를 고려한 (③ 제한적인) 모형을 제시했다. 그들은 수온 데이터가 경로 선택을 예측하는 데 (④ 관련이 있는지) 검증했다. 수정된 모형은 관찰이 수행된 특정 하천 수계에만 (⑤ 한정되어) 있었다.\n\n[주요 어휘]\nmarine researcher : 해양 연구자\ntagged : 표지된, 태그가 부착된\nsalmon : 연어\nmigration pattern : 이동 패턴\npredictable : 예측 가능한\nupstream : 상류로\ntracking device : 추적 장치\nwater temperature : 수온\ncurrent strength : 유속\ntentative : 잠정적인, 시험적인\ncontradict : 모순되다, 반박하다\nqualified : 제한된, 조건부의\nenvironmental variable : 환경 변수\nrelevant : 관련 있는\nrevised : 수정된\n\n[해설]\ncertain → tentative: 소규모 표본만으로 도출된 첫 번째 결론이 '확실한(certain)' 것이었다는 표현은 증거 부족이라는 문맥과 모순됩니다. '잠정적인(tentative)'이 되어야 논리가 일관됩니다.\n\n[오답 해설]\n②번: 'confirmed(확인했다)'로 바꾸면 이후 추적 데이터가 단일 경로 가정을 뒷받침했다는 의미가 되지만, 실제로는 연어들이 다양한 경로를 택한 것으로 나타나 기존 가정이 반박되었으므로 'contradicted(모순되었다)'가 적절합니다.\n\n③번: 'unconditional(무조건적인)'로 바꾸면 연구팀이 조건 없는 확정적 모형을 제시했다는 의미가 되지만, 지문에서는 환경 변수를 고려한 조건부 모형을 채택했다고 했으므로 'qualified(제한적인, 조건부의)'가 문맥에 맞습니다.\n\n④번: 'irrelevant(무관한)'로 바꾸면 수온 데이터가 경로 선택과 관련이 없는지 검증했다는 의미가 되지만, 연구팀이 환경 변수를 모형에 포함시킨 것은 그것이 관련 있다고 판단했기 때문이므로 'relevant(관련 있는)'가 적절합니다.\n\n⑤번: 'extended(확장된)'로 바꾸면 수정된 모형이 관찰 범위를 넘어 확장되었다는 의미가 되지만, 지문에서는 특정 하천 수계에서의 관찰에만 한정된 결론이라고 했으므로 'limited(한정된)'가 맞습니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7571,17 +7571,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0679",
     "type": "어휘 적절성",
-    "passage": "A transit authority asked passengers to report uncomfortable transfers. Planners focused solely on reducing the number of steps. The most frequent complaint concerned uncertainty rather than walking distance. The first interpretation was necessarily (① tentative) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ qualified) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ universal) to the conditions in which the observations had been made.",
+    "passage": "A hospital nutrition department surveyed patients about meal satisfaction and compared results with actual food intake records. Dietitians initially assumed that offering more menu choices would (① increase) overall satisfaction. Yet the data revealed that patients with (② limited) mobility rated meals lower regardless of variety. The most significant predictor of satisfaction was whether staff helped position the tray within (③ comfortable) reach. Recognizing this, the team shifted resources toward mealtime assistance rather than menu expansion. The revised approach proved (④ effective) in raising satisfaction scores, though it applied mainly to patients with physical (⑤ independence) rather than to all hospital residents.",
     "given_sentence": "",
     "choices": [
       "① definitive",
       "② confirmed",
       "③ unconditional",
       "④ unrelated",
-      "⑤번 표시"
+      "⑤ limited"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n교통 당국이 승객들에게 불편한 환승에 대해 보고해 달라고 요청했다. 계획자들은 단계의 수를 줄이는 것에만 집중했다. 가장 빈번한 불만은 걷는 거리보다는 불확실성에 관한 것이었다. 초기 해석은 아직 수집된 증거가 거의 없었기 때문에 필연적으로 (① 임시적)이었다. 나중의 관찰은 그 해석이 의존하고 있던 예상을 (② 모순)했다. 연구원들은 결과적으로 무조건적인 판단보다는 (③ 제한적인) 설명을 채택했다. 그들은 새로운 증거가 조사 중인 질문과 (④ 관련)이 있는지 검토했다. 결론은 관찰이 이루어진 조건들에 (⑤ 국한)되었다.\n\n[주요 어휘]\ntransit authority : 대중교통 운영 기관\nuncomfortable transfers : 불편한 환승\nreduce : 줄이다, 감소시키다\ncomplaint : 불만, 항의\nuncertainty : 불확실성, 확실하지 않음\ntentative : 임시적인, 잠정적인\ncontradict : 모순되다, 반박하다\nqualified : 제한적인, 조건부의\nrelevant : 관련 있는, 적절한\nobservation : 관찰, 관측\nuniversal : 보편적인, 일반적인\nadopt : 채택하다, 받아들이다\n\n[해설]\n⑤의 universal는 주변 의미와 충돌합니다. limited로 수정해야 초기 가설·반증·신중한 결론의 논리가 일관됩니다.\n\n[오답 해설]\n①번: ①번의 대체어로 제시된 'definitive(확정적인)'는 문맥상 적절하지 않다. 지문에서 첫 번째 해석은 아직 증거가 거의 수집되지 않은 상태에서 이루어진 것이므로, '확정적'이 아니라 '잠정적(tentative)'이어야 자연스럽다. 'definitive'를 쓰면 증거 부족 상황에서도 단정적 결론을 내렸다는 의미가 되어 지문의 흐름과 모순된다.\n\n②번: ②번의 대체어로 제시된 'confirmed(확인했다)'는 문맥상 적절하지 않다. 지문에서 나중의 관찰은 기존 해석이 의존하던 기대를 '뒤집은(contradicted)' 것이므로, 'confirmed'를 쓰면 나중 관찰이 오히려 기존 기대를 뒷받침했다는 의미가 되어 이후 연구자들이 해석을 수정했다는 흐름과 정면으로 배치된다.\n\n③번: ③번의 대체어로 제시된 'unconditional(무조건적인)'은 문맥상 적절하지 않다. 지문에서 연구자들은 무조건적 판단 대신 조건을 한정한 'qualified(한정적)' 설명을 채택했다고 명시되어 있으므로, 'unconditional'은 지문이 대비하여 제시한 'unconditional verdict'와 같은 의미가 되어 연구자들이 피하려 했던 바로 그 입장을 반복하는 셈이 된다.\n\n④번: ④번의 대체어로 제시된 'unrelated(무관한)'는 문맥상 적절하지 않다. 지문에서 연구자들은 새로운 증거가 조사 중인 질문에 'relevant(관련 있는)'한지를 검토했다고 했는데, 'unrelated'로 바꾸면 연구자들이 무관한 증거인지 여부를 검토했다는 의미가 되어 연구의 목적과 절차에 대한 논리적 흐름이 어색해진다.",
+    "explanation": "[지문 해석]\n병원 영양과가 환자들의 식사 만족도를 조사하고 실제 음식 섭취 기록과 비교했다. 영양사들은 처음에 더 많은 메뉴 선택지를 제공하면 전반적인 만족도가 (① 높아질) 것이라고 가정했다. 그러나 데이터에 따르면 거동이 (② 불편한) 환자들은 메뉴 다양성과 관계없이 식사에 낮은 점수를 주었다. 만족도의 가장 중요한 예측 변수는 직원이 쟁반을 (③ 편안하게) 닿을 수 있는 위치에 놓아주었는지 여부였다. 이를 인식한 팀은 메뉴 확장보다 식사 시간 보조에 자원을 전환했다. 수정된 접근법은 만족도 점수를 높이는 데 (④ 효과적)이었지만, 모든 입원 환자보다는 주로 신체적 (⑤ 독립성이 있는) 환자들에게 적용되었다.\n\n[주요 어휘]\nnutrition department : 영양과\nsurvey : 조사하다\nfood intake : 음식 섭취량\ndietitian : 영양사\nmobility : 이동성, 거동 능력\nvariety : 다양성\npredictor : 예측 변수\ncomfortable reach : 편안하게 닿을 수 있는 거리\nshift resources : 자원을 전환하다\nmealtime assistance : 식사 시간 보조\neffective : 효과적인\nindependence : 독립성, 자립\n\n[해설]\nindependence(독립성) → limitations/constraints: 식사 시간 보조가 필요한 환자는 거동이 불편한 환자들이므로 신체적 '독립성이 있는' 환자에게 적용된다는 서술은 모순이다. 신체적 '제약이 있는(limitations)' 환자에게 적용된다고 해야 문맥이 맞다.\n\n[오답 해설]\n①번: ①의 'definitive(확정적인)'로 바꾸면 메뉴 선택지가 만족도를 '확정적으로' 높인다는 의미가 되는데, 지문은 초기 가정이 나중에 뒤집힌다는 구조이므로 '높아질 것(increase)'이라는 단순 예측이 적절하다. 'definitive'는 의미적으로 맞지 않는다.\n\n②번: ②의 'confirmed(확인된)'로 바꾸면 '확인된 거동의 환자'라는 어색한 표현이 되어 문맥에 맞지 않는다. 지문은 거동이 '제한된(limited)' 환자들이 메뉴와 무관하게 낮은 점수를 주었다는 내용이므로 'limited'가 적절하다.\n\n③번: ③의 'unconditional(무조건적인)'로 바꾸면 '무조건적으로 닿을 수 있는 거리'라는 부자연스러운 표현이 된다. 지문은 직원이 쟁반을 편안하게 닿을 수 있도록 도왔다는 의미이므로 'comfortable(편안한)'이 적절하다.\n\n④번: ④의 'unrelated(무관한)'로 바꾸면 수정된 접근법이 만족도 점수 향상과 '무관했다'는 의미가 되어, 접근법의 성공을 서술하는 문맥과 정반대이다. 'effective(효과적인)'가 적절하다.\n\n⑤번: 'independence(독립성)'는 문맥과 모순된다. 식사 시간 보조로 가장 혜택을 받는 대상은 거동이 불편한 환자들이므로, 신체적 '독립성이 있는' 환자에게 주로 적용된다는 서술은 논리적으로 맞지 않다. 'limitations(제약)'가 적절하다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7758,12 +7758,12 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0691",
     "type": "어휘 적절성",
-    "passage": "A biologist studied how a coral reef responded to a brief heat wave. A news report treated a return of color as total recovery. Some corals recovered color quickly but reproduced poorly the following season. The first interpretation was necessarily (① tentative) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ absolute) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ limited) to the conditions in which the observations had been made.",
+    "passage": "A biologist studied how a coral reef responded to a brief heat wave. A news report treated the return of bright color as evidence of total recovery. However, some corals that regained color quickly reproduced poorly the following season. Because monitoring had only spanned a few months, the early conclusion of full recovery was necessarily (① tentative) and could not account for long-term reproductive health. Subsequent breeding data (② contradicted) the assumption that visible color indicated complete biological restoration. The research team therefore published a (③ absolute) conclusion that distinguished cosmetic recovery from functional recovery. They assessed whether each new reproductive metric was (④ relevant) to the broader question of ecosystem resilience. The paper's claims remained (⑤ limited) to the particular reef sections and time frame covered by the study.",
     "given_sentence": "",
     "choices": [
       "① premature",
       "② confirmed",
-      "③번 표시",
+      "③ qualified",
       "④ peripheral",
       "⑤ extended"
     ],
@@ -7945,17 +7945,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0703",
     "type": "어휘 적절성",
-    "passage": "A museum displayed replicas beside fragile original manuscripts. Some curators feared replicas would weaken interest in authenticity. Visitors could handle the replicas and read details without harming the originals. The first interpretation was necessarily (① certain) because little evidence had yet been collected. The later observation (② contradicted) the expectation on which that interpretation depended. The researchers consequently adopted a (③ qualified) account rather than an unconditional verdict. They examined whether the new evidence was (④ relevant) to the question under investigation. The conclusion remained (⑤ limited) to the conditions in which the observations had been made.",
+    "passage": "A psychology lab tested whether background noise affected reading comprehension scores. In a quiet room, participants scored consistently high, leading the team to predict that any controlled setting would yield similar results. When the experiment was repeated in a room with moderate white noise, however, some participants scored higher while others scored lower. The team's initial prediction was necessarily (① certain) because it had been based on only one condition. The white-noise results (② contradicted) the expectation that scores would remain stable across settings. The researchers consequently proposed a (③ qualified) interpretation that distinguished between noise-sensitive and noise-tolerant readers. They checked whether individual differences in concentration were (④ relevant) to the variation in scores. The published conclusion remained (⑤ limited) to the two acoustic environments that had actually been tested.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
+      "① tentative",
       "② supported",
       "③ absolute",
       "④ irrelevant",
       "⑤ extended"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n한 박물관이 깨지기 쉬운 원본 원고 옆에 복제품을 전시했다. 일부 큐레이터들은 복제품이 진정성에 대한 관심을 약화시킬까 봐 우려했다. 방문객들은 복제품을 직접 만져볼 수 있었고 원본에 손상을 입히지 않으면서도 세부 사항을 읽을 수 있었다. 초기 해석은 아직 수집된 증거가 거의 없었기 때문에 반드시 (① certain)했다. 나중의 관찰은 그 해석이 의존했던 기대에 (② contradicted). 그 결과 연구자들은 절대적인 판단보다는 (③ qualified) 설명을 채택했다. 그들은 새로운 증거가 조사 중인 질문과 (④ relevant)한지 검토했다. 결론은 관찰이 이루어진 조건들에만 (⑤ limited)되었다.\n\n[주요 어휘]\n# 수능 영어 필수 단어/표현\n\nreplica : 복제품, 모조품\nfragile : 깨지기 쉬운, 취약한\ncurator : 박물관 관장, 큐레이터\nauthenticity : 진정성, 진정함\ncontradict : ~에 모순되다, 반박하다\nexpectation : 기대, 예상\nconsequently : 그 결과, 따라서\nqualified : 제한된, 조건부의\nunconditional : 무조건적인, 절대적인\nrelevant : 관련이 있는, 적절한\nobservation : 관찰, 관찰 결과\ndepended on : ~에 달려 있다, ~에 의존하다\n\n[해설]\n①의 certain는 주변 의미와 충돌합니다. tentative로 수정해야 초기 가설·반증·신중한 결론의 논리가 일관됩니다.\n\n[오답 해설]\n①번: 정답. certain은 \"확실한\"이라는 뜻으로, 증거가 거의 수집되지 않은 상황에서 초기 해석이 \"확실했다\"는 것은 문맥에 맞지 않습니다. tentative(잠정적인)가 되어야 논리가 일관됩니다.\n②번: 'supported(지지했다)'로 바꾸면 나중의 관찰이 기존 해석이 의존하던 기대를 뒷받침했다는 의미가 되지만, 문맥상 연구자들이 무조건적 판정 대신 한정적 설명을 채택했다는 흐름은 기대가 반박되었음을 전제하므로 'supported'는 적절하지 않다.\n\n③번: 'absolute(절대적인)'로 바꾸면 연구자들이 무조건적이고 절대적인 설명을 채택했다는 의미가 되지만, 바로 뒤 'rather than an unconditional verdict'라는 표현은 무조건적 판정을 배제했음을 명시하므로 'absolute'는 문맥에 어긋난다.\n\n④번: 'irrelevant(무관한)'로 바꾸면 연구자들이 새 증거가 조사 중인 문제와 무관한지 검토했다는 의미가 되지만, 연구자들이 증거를 검토하여 한정적 결론을 도출한 흐름상 증거가 관련이 있다고 판단했음이 자연스러우므로 'irrelevant'는 적절하지 않다.\n\n⑤번: 'extended(확장된)'로 바꾸면 결론이 관찰이 이루어진 조건 너머로 확장되었다는 의미가 되지만, 문맥은 결론이 관찰 조건의 범위 안에 머물렀음을 강조하므로 'extended'는 지문의 흐름과 반대된다.",
+    "explanation": "[지문 해석]\n한 심리학 연구실이 배경 소음이 독해력 점수에 영향을 미치는지 검증했다. 조용한 방에서 참가자들은 일관되게 높은 점수를 받았고, 연구팀은 어떤 통제된 환경에서든 유사한 결과가 나올 것이라고 예측했다. 그러나 적당한 백색 소음이 있는 방에서 실험을 반복하자, 일부 참가자는 더 높은 점수를, 다른 참가자는 더 낮은 점수를 받았다. 연구팀의 초기 예측은 단 하나의 조건에만 기반했기 때문에 반드시 (① 확실한) 것이었다. 백색 소음 결과는 환경에 관계없이 점수가 안정적일 것이라는 기대에 (② 모순되었다). 그 결과 연구자들은 소음에 민감한 독자와 소음에 내성이 있는 독자를 구분하는 (③ 제한적인) 해석을 제안했다. 그들은 집중력의 개인차가 점수 변동과 (④ 관련이 있는지) 확인했다. 발표된 결론은 실제로 검증된 두 가지 음향 환경에만 (⑤ 한정되어) 있었다.\n\n[주요 어휘]\nbackground noise : 배경 소음\nreading comprehension : 독해력\nconsistently : 일관되게\ncontrolled setting : 통제된 환경\nwhite noise : 백색 소음\nmoderate : 적당한, 중간 정도의\nnoise-sensitive : 소음에 민감한\nnoise-tolerant : 소음에 내성이 있는\ntentative : 잠정적인, 시험적인\ncontradict : 모순되다, 반박하다\nqualified : 제한된, 조건부의\nrelevant : 관련 있는\nacoustic : 음향의\n\n[해설]\ncertain → tentative: 단 하나의 실험 조건에서만 얻은 결과로 도출된 초기 예측이 '확실한(certain)' 것이었다는 표현은 근거 부족이라는 문맥과 모순됩니다. '잠정적인(tentative)'이 되어야 논리가 일관됩니다.\n\n[오답 해설]\n②번: 'supported(지지했다)'로 바꾸면 백색 소음 실험 결과가 점수 안정성에 대한 기존 기대를 뒷받침했다는 의미가 되지만, 실제로는 참가자별로 상반된 결과가 나왔으므로 기존 기대가 반박된 것입니다. 따라서 'contradicted(모순되었다)'가 적절합니다.\n\n③번: 'absolute(절대적인)'로 바꾸면 연구자들이 절대적이고 무조건적인 해석을 제안했다는 의미가 되지만, 지문에서는 독자 유형을 구분하는 조건부 해석을 택했으므로 'qualified(제한적인, 조건부의)'가 문맥에 맞습니다.\n\n④번: 'irrelevant(무관한)'로 바꾸면 집중력의 개인차가 점수 변동과 관련이 없는지 확인했다는 의미가 되지만, 연구자들이 개인차를 해석에 반영한 것은 그것이 관련 있다고 판단했기 때문이므로 'relevant(관련 있는)'가 적절합니다.\n\n⑤번: 'extended(확장된)'로 바꾸면 결론이 검증된 환경을 넘어 확장되었다는 의미가 되지만, 지문에서는 두 가지 음향 환경에서만 검증된 결론이라고 명시했으므로 'limited(한정된)'가 맞습니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
