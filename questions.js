@@ -1476,11 +1476,11 @@ const QUESTION_BANK = [
     "passage": "Mina checked the clock again as she waited outside the auditorium. She had never spoken before such a large audience, and her hands felt cold. When she stepped onto the stage, her first sentence came out shakily. Then she noticed her classmates smiling in encouragement. By the end of the speech, she was speaking clearly and enjoyed answering questions.",
     "given_sentence": null,
     "choices": [
-      "① bored → excited",
-      "② nervous → confident",
-      "③ angry → disappointed",
-      "④ relaxed → frightened",
-      "⑤ confident → ashamed"
+      "지루한 → 흥분한",
+      "긴장한 → 자신감 있는",
+      "화난 → 실망한",
+      "편안한 → 겁먹은",
+      "자신감 있는 → 부끄러운"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n미나는 강당 밖에서 기다리며 계속 시계를 확인했다. 그렇게 많은 청중 앞에서 말해본 적이 없었고, 손이 차가워졌다. 무대에 올라섰을 때 첫 문장이 떨리는 목소리로 나왔다. 그러다 반 친구들이 격려의 미소를 짓고 있는 것을 눈치챘다. 연설을 마칠 무렵에는 명확하게 말하고 있었고, 질문에 답하는 것을 즐기기까지 했다.\n\n[주요 어휘]\n# 수능 영어 학습 어휘\n\n1. auditorium : 강당, 공연장\n2. audience : 청중, 관객\n3. shakily : 떨리는 목소리로, 불안정하게\n4. in encouragement : 격려하며, 응원하며\n5. by the end of : ~의 끝 무렵에는\n6. clearly : 명확하게, 또렷하게\n7. check the clock : 시간을 확인하다\n8. come out : 나오다, 발표되다\n9. notice : 주목하다, 눈에 띄다\n10. step onto : ~에 올라서다, 무대에 나서다\n\n[해설]\n처음에는 무대에 긴장했으나 격려를 받고 자신감을 회복했습니다.\n\n[오답 해설]\n①번: 지문에서 Mina가 처음에는 긴장했지만, 끝에서 명확하게 말하고 질문에 답하는 것을 즐겼다고 했으므로 흥분으로의 변화는 부정확합니다.\n\n②번: \"hands felt cold\"와 \"first sentence came out shakily\"로 처음 긴장 상태를 보여주고, 격려를 받은 후 \"speaking clearly and enjoyed\"로 자신감 있게 변하는 과정을 정확히 나타냅니다.\n\n③번: 지문에서 Mina의 감정 변화에 분노나 실망이 나타나지 않으므로 부적절합니다.\n\n④번: 지문의 시작 부분에서 Mina는 이미 긴장 상태(\"hands felt cold\")이므로 처음부터 편안함을 느끼지 않았습니다.\n\n⑤번: 지문에서 Mina가 마지막에 질문에 답하는 것을 즐겼다고 했으므로, 수치심으로의 변화는 지문의 내용과 정반대입니다.",
@@ -1497,11 +1497,11 @@ const QUESTION_BANK = [
     "passage": "Daniel opened the envelope expecting news of a scholarship. Instead, he learned that he had not been selected. He sat quietly for a while, disappointed by months of effort that seemed wasted. Later, his teacher pointed out how much his research skills had grown and encouraged him to apply again. Daniel began outlining a stronger proposal.",
     "given_sentence": null,
     "choices": [
-      "① delighted → confused",
-      "② indifferent → furious",
-      "③ disappointed → hopeful",
-      "④ fearful → ashamed",
-      "⑤ proud → jealous"
+      "기쁜 → 혼란스러운",
+      "무관심한 → 격분한",
+      "실망한 → 희망에 찬",
+      "두려운 → 부끄러운",
+      "자랑스러운 → 질투하는"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n다니엘은 장학금 소식을 기대하며 봉투를 열었다. 그러나 그는 자신이 선발되지 않았다는 것을 알게 되었다. 그는 한동안 조용히 앉아 있었는데, 수개월간의 노력이 헛수고인 것 같아 실망했다. 나중에 그의 선생님은 그의 연구 능력이 얼마나 향상되었는지 지적해 주었고 다시 지원할 것을 격려했다. 다니엘은 더욱 견고한 제안서를 작성하기 시작했다.\n\n[주요 어휘]\nenvelope : 봉투\nscholarship : 장학금\nselected : 선택된\ndisappointed : 실망한\nwasted : 낭비된\nresearch skills : 연구 능력\nencouraged : 격려하다\nproposal : 제안서, 계획안\noutlining : 개요를 잡다\nstronger : 더 강한, 더 나은\n\n[해설]\n장학금 탈락으로 실망했다가 재도전 가능성을 보고 희망을 얻습니다.\n\n[오답 해설]\n①번: Daniel은 장학금 소식을 기대했으므로 처음부터 기쁜 상태가 아니었고, 혼란스러워 보이지도 않습니다. 지문의 감정 변화와 맞지 않습니다.\n\n②번: Daniel은 장학금 결과에 대해 명백히 실망감을 드러냈으므로 무관심하지 않았고, 분노하는 모습도 보이지 않습니다.\n\n③번: Daniel은 처음에 노력이 낭비되었다고 느껴 \"disappointed\"하지만, 선생님의 격려 후 \"stronger proposal\"을 작성하기 시작하며 \"hopeful\"로 변합니다. 문맥상 명확한 감정 변화를 나타냅니다.\n\n④번: 지문에서 Daniel이 두려움이나 수치심을 느끼는 모습은 나타나지 않습니다. 단순히 실망감과 그 이후의 희망만 드러납니다.\n\n⑤번: Daniel이 자신의 성과를 자랑스러워하거나 질투심을 보이는 내용이 없습니다. 지문의 감정 흐름과 무관합니다.",
@@ -1518,11 +1518,11 @@ const QUESTION_BANK = [
     "passage": "When Hana entered the unfamiliar forest trail, every rustle in the bushes made her stop. She worried that she had taken the wrong turn. Soon she found the official trail marker and recognized the distant tower from her map. She slowed her breathing and continued, enjoying the sound of birds around her.",
     "given_sentence": null,
     "choices": [
-      "① anxious → relieved",
-      "② joyful → resentful",
-      "③ calm → terrified",
-      "④ disappointed → angry",
-      "⑤ curious → guilty"
+      "불안한 → 안도한",
+      "기쁜 → 분개한",
+      "차분한 → 겁에 질린",
+      "실망한 → 화가 난",
+      "호기심 있는 → 죄책감을 느끼는"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n하나가 낯선 숲길에 들어섰을 때, 수풀에서 나는 작은 소리마다 그녀는 발을 멈췄다. 길을 잘못 들었을 것이라는 불안감이 들었다. 곧 공식 이정표를 발견했고 지도에서 본 멀리 있는 탑을 알아보았다. 그녀는 숨을 고르고 걸음을 이어갔으며, 주변에서 울어대는 새소리를 즐기며 길을 걸었다.\n\n[주요 어휘]\nunfamiliar : 낯선, 익숙하지 않은\nrustle : (바스락거리는) 소리\ntrail marker : 길 표지, 경로 표시\nrecognize : 알아보다, 인식하다\ndistant : 먼\nanxiety : 불안감, 걱정\nrelief : 안도감, 완화\nbreathing : 숨, 호흡\ntake the wrong turn : 잘못된 방향으로 가다\nenjoy : 즐기다\n\n[해설]\n길을 잃었을까 불안했다가 이정표를 확인하고 안도합니다.\n\n[오답 해설]\n①번: 정답. 지문에서 Hana는 처음에 \"every rustle\"에 멈추고 길을 잃을까 \"worried\"하다가, 표지판을 발견하고 지도상의 탑을 인식한 후 \"breathing을 느리게\"하고 \"enjoying\"하며 계속 진행하므로 불안에서 안도로의 심경 변화가 명확히 드러난다.\n\n②번: 오답. 지문에서 Hana가 처음부터 기쁨(joyful)을 느꼈다는 증거가 없으며, 끝까지 분노(resentful)로 변한다는 내용도 없다.\n\n③번: 오답. 처음 불안(anxious)한 상태는 맞지만, 지문은 최종적으로 안도하며 새소리를 즐기는 모습을 보이므로 공포(terrified)로 악화되지 않는다.\n\n④번: 오답. Hana가 실망(disappointed)한 상태라는 구체적 증거가 없으며, 지문 끝에서 분노(angry)를 드러내는 표현이 전혀 없다.\n\n⑤번: 오답. 호기심(curious)과 죄책감(guilty) 모두 지문의 맥락에서 주된 심경이 아니며, 지문은 안전성 확인에 따른 정서 변화를 다룬다.",
@@ -1539,11 +1539,11 @@ const QUESTION_BANK = [
     "passage": "Leo had been looking forward to the outdoor concert all week. When dark clouds gathered and the organizers announced its cancellation, he sighed and put away his ticket. A moment later, a message arrived: the musicians would perform an acoustic set inside the library. Leo grabbed his coat and hurried out again.",
     "given_sentence": null,
     "choices": [
-      "① grateful → bored",
-      "② angry → ashamed",
-      "③ terrified → calm",
-      "④ disappointed → delighted",
-      "⑤ confident → frustrated"
+      "감사한 → 지루한",
+      "화난 → 부끄러운",
+      "두려운 → 차분한",
+      "실망한 → 기쁜",
+      "자신 있는 → 좌절한"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n레오는 일주일 내내 야외 콘서트를 손꼽아 기다리고 있었다. 먹구름이 몰려오고 주최 측이 공연 취소를 발표하자 그는 한숨을 쉬며 표를 치워 버렸다. 그 순간 메시지가 날아왔다. 뮤지션들이 도서관 안에서 어쿠스틱 세트 공연을 진행하기로 한 것이었다. 레오는 재빨리 코트를 입고 다시 밖으로 나갔다.\n\n[주요 어휘]\nlook forward to : ~을 기대하다\ndark clouds : 먹구름\norganizers : 주최자, 운영자\nannouncement : 공고, 발표\ncancellation : 취소\nsigh : 한숨을 쉬다\nacoustic set : 어쿠스틱 공연\nhurried out : 서둘러 나가다\ngather : 모이다, 모아지다\nput away : 치워두다\n\n[해설]\n공연 취소로 실망했지만 실내 공연 소식에 기뻐합니다.\n\n[오답 해설]\n①번: Leo가 티켓을 치워두며 한숨을 쉰 것으로 보아 실망한 상태이지만, 콘서트가 취소되었다고 해서 지루해하지는 않았습니다. 감정의 변화가 맞지 않습니다.\n\n②번: 지문에서 Leo가 화내거나 부끄러워하는 모습이 나타나지 않습니다. 콘서트 취소 후 긍정적으로 대응하므로 이 감정 변화는 부적절합니다.\n\n③번: Leo는 처음부터 테러 같은 두려움을 느끼지 않았으며, 음악회 장소 변경에 대해 침착함을 유지하고 있습니다. 지문의 상황과 맞지 않습니다.\n\n④번: Leo는 콘서트 취소 소식에 한숨을 쉬며 실망(disappointed)했지만, 실내 공연 소식을 받자 즉시 코트를 입고 서둘러 나가므로 기뻐하고 만족(delighted)하는 감정으로 변합니다. 이것이 정답입니다.\n\n⑤번: Leo가 처음부터 자신감 있는 상태였다는 근거가 없으며, 계획 변경에도 불구하고 좌절하지 않고 적극적으로 대응합니다. 감정 변화가 부적절합니다.",
@@ -1560,11 +1560,11 @@ const QUESTION_BANK = [
     "passage": "Sora proudly showed her handmade robot to the judges. During the demonstration, one wheel suddenly stopped moving. She felt her face grow warm and wanted to hide the device. A judge asked her to explain the problem, and she described how she would redesign the connection. The judges praised her analysis, and she left smiling.",
     "given_sentence": null,
     "choices": [
-      "① curious → frightened",
-      "② embarrassed → encouraged",
-      "③ relaxed → jealous",
-      "④ excited → indifferent",
-      "⑤ grateful → furious"
+      "호기심 있는 → 겁먹은",
+      "당황스러운 → 용기를 얻은",
+      "편안한 → 질투하는",
+      "흥분한 → 무관심한",
+      "감사한 → 격분한"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n소라가 자신이 만든 로봇을 심사위원들에게 자랑스럽게 보여주었다. 시연 중에 한 바퀴가 갑자기 움직임을 멈췄다. 그녀는 얼굴이 화끈거리는 것을 느꼈고 그 기계를 숨기고 싶었다. 한 심사위원이 그 문제를 설명해달라고 요청했고, 그녀는 연결 부분을 어떻게 다시 설계할 것인지 설명했다. 심사위원들은 그녀의 분석을 칭찬했고, 그녀는 웃으며 떠났다.\n\n[주요 어휘]\nproudly : 자랑스럽게\nhandmade : 손으로 만든\njudges : 심사위원\ndemonstration : 시연, 실연\nwheel : 바퀴\nsuddenly : 갑자기\nstopped : 멈추다\nface grow warm : 얼굴이 화끈거리다\nhide : 숨기다\ndevice : 장치\nredesign : 다시 설계하다\nconnection : 연결\npraised : 칭찬하다\nanalysis : 분석\n\n[해설]\n시연 실패로 당황했지만 개선 계획에 대한 칭찬을 받고 격려받습니다.\n\n[오답 해설]\n①번: Sora가 처음부터 frightened 상태였다는 증거가 없으며, 지문에서 proud하게 시작하므로 curious → frightened는 맞지 않습니다.\n\n②번: 바퀴가 멈췄을 때 얼굴이 화끈거리고 숨고 싶어하는 부끄러움(embarrassed)을 느꼈고, 판사들의 칭찬 후 웃으며 떠나는 용기 또는 격려받은 상태(encouraged)로 변화합니다. ✓\n\n③번: Sora가 시연 중 문제가 발생했을 때 relaxed 상태가 아니었으며, 판사들로부터 칭찬받은 후 jealous를 느낄 이유가 없으므로 부적절합니다.\n\n④번: 지문에서 proudly 시작했지만 excited라고 명시되지 않았으며, 판사들의 긍정적 반응 이후 indifferent(무관심)해질 이유가 전혀 없습니다.\n\n⑤번: Sora가 grateful 상태라는 근거가 없으며, 판사들로부터 칭찬과 격려를 받은 후 furious(분노)를 느낄 만한 상황이 없으므로 틀렸습니다.",
@@ -1581,11 +1581,11 @@ const QUESTION_BANK = [
     "passage": "The letter from an old friend had remained unopened on Amir’s desk for days. He feared that their long silence had damaged the friendship. Finally he read it and discovered a warm invitation to meet again, along with memories of their school years. He immediately reached for his phone.",
     "given_sentence": null,
     "choices": [
-      "① resentful → ashamed",
-      "② confident → nervous",
-      "③ apprehensive → reassured",
-      "④ bored → hostile",
-      "⑤ delighted → regretful"
+      "억울한 → 부끄러운",
+      "자신감 있는 → 불안한",
+      "불안한 → 안도한",
+      "지루한 → 적대적인",
+      "기쁜 → 후회하는"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n오래된 친구로부터 온 편지가 며칠 동안 아미르의 책상 위에 뜯지 않은 채로 놓여 있었다. 그는 오랜 침묵이 둘의 우정을 손상시켰을 것이라는 두려움이 있었다. 결국 그가 편지를 읽어보니 다시 만나자는 따뜻한 초대와 함께 학창 시절의 추억들이 담겨 있었다. 그는 즉시 휴대폰을 집어 들었다.\n\n[주요 어휘]\nunopened : 열지 않은\nsilence : 침묵, 연락 끊김\ndamage : 손상시키다, 해치다\nwarm : 따뜻한, 정겹다\ninvitation : 초대\nalong with : ~와 함께\nmemory : 기억, 추억\nimmediately : 즉시, 곧바로\nreach for : ~을 집어들다, 손을 뻗다\n\n[해설]\n편지 내용이 걱정되다가 따뜻한 초대에 안심합니다.\n\n[오답 해설]\n①번: Amir가 편지를 읽기 전에 우려하고 있었지만, 읽은 후에 부끄러움을 느꼈다는 것은 맥락에 맞지 않습니다. 지문에서 그가 즉시 전화기에 손을 뻗은 것은 긍정적 감정의 변화를 보여줍니다.\n\n②번: Amir가 처음부터 자신감이 있었다는 설정은 지문의 \"feared that their long silence had damaged\"라는 표현과 모순됩니다. 또한 편지를 읽은 후 신경쓰인다는 것도 상황에 맞지 않습니다.\n\n③번: Amir는 처음에 오랜 침묵이 우정을 손상시켰을 것이라는 우려(apprehensive)를 느꼈지만, 따뜻한 초대장을 읽은 후 안심(reassured)되어 즉시 전화를 거는 긍정적인 행동을 보여줍니다. 이는 심경의 자연스러운 변화입니다.\n\n④번: Amir가 처음부터 지루함을 느꼈다는 것은 편지가 도착했을 때의 두려움을 설명하지 못하며, 편지 내용이 따뜻하므로 적대감으로 변한다는 것도 전혀 맞지 않습니다.\n\n⑤번: 편지를 받았을 때 기뻤다면 \"feared that their long silence had damaged\"라는 표현이 불필요하며, 따뜻한 초대장을 받은 후 후회한다는 것은 지문의 긍정적 결말과 모순됩니다.",
@@ -1602,11 +1602,11 @@ const QUESTION_BANK = [
     "passage": "After months of training, Jisoo stood at the starting line feeling eager to test herself. But halfway through the race, she twisted an ankle and had to stop. She watched others finish while sitting beside the track, frustrated that she could not complete the course.",
     "given_sentence": null,
     "choices": [
-      "① eager → frustrated",
-      "② guilty → proud",
-      "③ fearful → relaxed",
-      "④ disappointed → thrilled",
-      "⑤ ashamed → grateful"
+      "의욕적인 → 좌절한",
+      "죄책감을 느끼는 → 자랑스러운",
+      "두려운 → 홀가분한",
+      "실망한 → 흥분한",
+      "부끄러운 → 감사하는"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n몇 개월간의 훈련을 마친 지수는 출발선에 서서 자신의 실력을 시험해보고 싶은 열정으로 가득 찼다. 하지만 경주 중반에 발목을 삐끗하게 되어 계속 나아갈 수 없었다. 그녀는 트랙 옆에 앉아 다른 선수들이 결승선을 통과하는 것을 지켜봐야 했고, 결국 완주하지 못한 자신의 상황에 답답함을 느꼈다.\n\n[주요 어휘]\n1. training : 훈련, 연습\n2. starting line : 출발선\n3. eager : 열망하는, 간절한\n4. halfway through : ~의 중간쯤에\n5. twisted an ankle : 발목을 삐끗하다\n6. frustrated : 답답한, 좌절한\n7. complete the course : 과정/코스를 마치다\n8. test oneself : 자신의 실력을 시험해보다\n9. sit beside the track : 트랙 옆에 앉다\n10. finish : 완주하다, 끝내다\n\n[해설]\n경주 전 기대감에서 부상 후 좌절로 심경이 변화합니다.\n\n[오답 해설]\n①번: 정답. 지문에서 Jisoo는 처음에 \"eager to test herself\"로 시작했으나, 발목을 삐끗하고 완주하지 못한 후 \"frustrated\"라고 명시되어 있어 심경의 변화를 정확히 나타낸다.\n\n②번: 오답. 지문에는 죄책감이나 자책에 대한 언급이 없으며, 완주하지 못했다는 것이 자신의 잘못이 아니라 부상 때문임이 명확하므로 부적절하다.\n\n③번: 오답. Jisoo가 처음부터 두렵거나 불안해하지 않았으며, 부상 후에도 안심하거나 편안해한다는 내용이 지문에 없으므로 맞지 않다.\n\n④번: 오답. 지문에서 Jisoo는 완주하지 못해 좌절감을 느꼈으며, 부상 후 경기를 마친 후 환희나 기쁨의 감정이 드러나지 않으므로 부적절하다.\n\n⑤번: 오답. 지문에는 수치심이나 감사의 감정이 표현되어 있지 않으며, Jisoo는 완주하지 못한 것에 대해 답답함을 느끼고 있을 뿐이다.",
@@ -1623,11 +1623,11 @@ const QUESTION_BANK = [
     "passage": "Noah was annoyed when his younger brother knocked over a model bridge he had spent days building. He raised his voice, but then saw that his brother was crying and had been trying to help move it. Noah took a breath, showed him the broken pieces, and suggested that they repair the bridge together.",
     "given_sentence": null,
     "choices": [
-      "① confident → jealous",
-      "② curious → terrified",
-      "③ hopeful → resentful",
-      "④ angry → understanding",
-      "⑤ relaxed → embarrassed"
+      "자신감 있는 → 질투하는",
+      "호기심 있는 → 겁에 질린",
+      "희망적인 → 분개한",
+      "화가 난 → 이해하는",
+      "느긋한 → 당혹스러운"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n노아는 며칠에 걸쳐 만든 모형 다리를 어린 동생이 쓰러뜨렸을 때 짜증을 냈다. 목소리를 높였지만 동생이 울고 있었고 다리를 옮기려고 도와주려던 참이었다는 것을 알았다. 노아는 심호흡을 한 후 부서진 조각들을 보여주고 함께 다리를 수리해보자고 제안했다.\n\n[주요 어휘]\nannoyed : 짜증난, 화난\nknock over : ~을 넘어뜨리다\nraise one's voice : 목소리를 높이다\nbroken pieces : 부서진 조각들\nrepair : 수리하다, 고치다\ntake a breath : 숨을 쉬다, 진정하다\nsuggest : 제안하다, 제시하다\nemotion regulation : 감정 조절\nempathy : 공감, 감정 이입\ncompassion : 동정심, 연민\n\n[해설]\n처음 화가 났지만 동생의 의도를 이해하고 함께 수리합니다.\n\n[오답 해설]\n①번: Noah는 처음부터 자신감이 있었고, 마지막에 질투심을 느끼지 않았으므로 부적절합니다.\n\n②번: Noah는 호기심이 많은 상태가 아니었고, 지문에서 공포감으로 변하는 모습도 나타나지 않습니다.\n\n③번: Noah가 처음부터 희망적이었다는 근거가 없으며, 끝내 형을 원망하지 않고 함께 수리하자고 제안합니다.\n\n④번: \"annoyed\"와 \"raised his voice\"로 분노한 상태에서 시작하지만, 형의 울음과 의도를 알게 된 후 \"took a breath\"하며 공감과 이해로 태도가 변합니다.\n\n⑤번: Noah가 처음부터 편한 상태가 아니었고, 마지막에 수치심을 느낀다는 근거가 지문에 없습니다.",
@@ -1644,11 +1644,11 @@ const QUESTION_BANK = [
     "passage": "Yuna entered the art contest believing that her unusual design would be rejected. As the judges studied her work, she avoided their eyes. They then announced that her painting had won a special award for originality. She stared at the certificate, hardly able to believe what she heard.",
     "given_sentence": null,
     "choices": [
-      "① proud → ashamed",
-      "② uncertain → astonished",
-      "③ angry → indifferent",
-      "④ amused → bored",
-      "⑤ hopeful → disappointed"
+      "자랑스러운 → 부끄러운",
+      "불안한 → 놀란",
+      "화난 → 무관심한",
+      "즐거운 → 지루한",
+      "희망찬 → 실망한"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n유나는 자신의 독특한 디자인이 떨어질 것이라고 생각하며 미술 대회에 출전했다. 심사위원들이 그녀의 작품을 살펴보자, 그녀는 그들의 시선을 피했다. 그러자 그들은 그녀의 그림이 독창성으로 특별상을 수상했다고 발표했다. 그녀는 자신이 들은 말을 거의 믿을 수 없다는 듯 인증서를 바라봤다.\n\n[주요 어휘]\n\n1. enter a contest : 대회에 참가하다\n2. unusual : 특이한, 평범하지 않은\n3. be rejected : 거절되다, 탈락하다\n4. avoid one's eyes : (누군가의) 눈을 피하다\n5. judge : 심사위원\n6. announce : 발표하다, 공고하다\n7. win an award : 상을 받다, 수상하다\n8. originality : 독창성, 창의성\n9. stare at : ~을 응시하다, 바라보다\n10. certificate : 증명서, 상장\n11. hardly : 거의 ~지 않다, 간신히\n12. believe : 믿다, 신뢰하다\n\n[해설]\n자신이 없어하던 중 뜻밖의 수상 소식에 놀랍니다.\n\n[오답 해설]\n①번: Yuna가 작품이 거절될 것이라고 믿었고 심사위원들의 눈을 피했으므로 처음부터 자랑스러워하지 않았다. 따라서 proud → ashamed의 심경 변화는 지문 내용과 맞지 않는다.\n\n②번: Yuna는 \"거절될 것이라 믿으며\" 불확실한(uncertain) 심정으로 대기했다가, 상을 받자 \"거의 믿을 수 없었다\"며 놀라움(astonished)을 드러낸다. 이는 예상 밖의 결과로 인한 자연스러운 심경 변화이다.\n\n③번: 지문에서 Yuna가 화나거나 무관심한 태도를 보이지 않았다. 오히려 초긍정적인 상황에 놀라워하므로 angry → indifferent는 전혀 부적절하다.\n\n④번: Yuna는 웃으며 즐거워하는 모습이 드러나지 않으며, 상을 받은 후에도 지루해하는 것이 아니라 놀라움을 느낀다. 따라서 amused → bored는 맞지 않다.\n\n⑤번: Yuna가 작품이 거절될 것이라고 생각했으므로 처음부터 희망적이지 않았다. hopeful → disappointed의 변화는 지문의 초기 심정과 맞지 않는다.",
@@ -1665,11 +1665,11 @@ const QUESTION_BANK = [
     "passage": "The rescue team searched the coastline throughout the night. With each hour, Captain Lee grew more worried about the missing kayaker. Just before dawn, the radio reported that the person had reached a nearby island safely. Lee leaned against the railing and finally smiled.",
     "given_sentence": null,
     "choices": [
-      "① impatient → jealous",
-      "② proud → regretful",
-      "③ worried → relieved",
-      "④ excited → afraid",
-      "⑤ calm → furious"
+      "조급한 → 질투하는",
+      "자랑스러운 → 후회하는",
+      "걱정되는 → 안도한",
+      "흥분한 → 두려운",
+      "차분한 → 격분한"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n구조대는 밤새도록 해안선을 수색했다. 시간이 지날수록 이 대장은 실종된 카약 선수에 대해 더욱 걱정이 커졌다. 새벽 직전, 라디오에서 그 사람이 근처 섬에 안전하게 도착했다는 보도가 흘러나왔다. 이 대장은 난간에 기대어 마침내 미소를 지었다.\n\n[주요 어휘]\nrescue team : 구조대\ncoastline : 해안선\nkayaker : 카약을 타는 사람\ngrow + 형용사 : (점점) ~해지다\ndawn : 새벽\nradio : 무선통신, 라디오\nreach : 도달하다\nsafely : 안전하게\nlean against : ~에 기대다\nrailing : 난간\nfinally : 마침내, 드디어\nrelieved : 안심한, 홀가분한\n\n[해설]\n실종자를 걱정하다 구조 소식에 안도합니다.\n\n[오답 해설]\n①번: 구조 자체는 심경 변화를 나타내지만, 지문에서 Captain Lee가 인내심이 없다거나 다른 사람을 질투한다는 근거가 전혀 없으므로 부적절하다.\n\n②번: Lee가 처음부터 걱정하고 있었으므로 자랑스러워하는 심경이 아니며, 구조 뉴스 이후 후회할 이유도 없기 때문에 맞지 않다.\n\n③번: 지문에서 \"With each hour, Captain Lee grew more worried\"로 처음 심경이 걱정이고, \"finally smiled\"로 마지막에 안도감을 보이므로 worry에서 relieved로의 명확한 심경 변화를 정확히 포착한 정답이다.\n\n④번: 지문에서 Lee가 흥분했다는 표현이 없으며, 구조 뉴스 이후 두려움이 생겨날 이유가 없으므로 논리적이지 않다.\n\n⑤번: 지문 전반에 걸쳐 Lee가 침착한 태도를 유지하고 있으며, 좋은 소식을 받은 후 분노할 이유가 전혀 없다.",
@@ -1896,11 +1896,11 @@ const QUESTION_BANK = [
     "passage": "An old city wall once separated the town from surrounding farms. Over the centuries, its military importance faded. Residents turned sections of it into walking paths, gardens, and outdoor galleries. The structure remains a link to the past, but it also serves new purposes. Its story illustrates how a city can adapt inherited spaces without erasing their history.",
     "given_sentence": null,
     "choices": [
-      "① Why Cities Must Remove Their Walls",
-      "② From Defense to Daily Life: A Wall Reimagined",
-      "③ The Hidden Cost of Modern Farming",
-      "④ Military Strategy in the Middle Ages",
-      "⑤ How to Build a Taller Wall"
+      "도시는 왜 성벽을 허물어야 하는가",
+      "방어에서 일상으로: 새롭게 태어난 성벽",
+      "현대 농업의 숨겨진 비용",
+      "중세의 군사 전략",
+      "더 높은 성벽을 쌓는 방법"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n옛날 도시 성벽은 한때 마을을 주변 농경지와 분리했다. 수 세기가 지나면서 그 군사적 중요성은 퇴색했다. 주민들은 성벽의 여러 구간을 산책로, 정원, 그리고 야외 갤러리로 변모시켰다. 이 건축물은 여전히 과거로의 연결고리 역할을 하지만, 동시에 새로운 목적도 수행한다. 그 이야기는 도시가 역사를 지우지 않으면서도 물려받은 공간을 어떻게 재창조할 수 있는지 잘 보여준다.\n\n[주요 어휘]\ncity wall : 도시 성벽\nseparate : 분리하다, 나누다\nsurrounding : 주변의, 둘러싼\nfade : 사라지다, 희미해지다\nresident : 주민, 거주자\nsection : 부분, 구간\nstructure : 구조물, 건축물\nlink : 연결, 고리\nadapt : 적응하다, 변형하다\ninherited : 물려받은, 상속된\nerase : 지우다, 없애다\n\n[해설]\n방어 시설에서 시민 공간으로 변한 성벽의 역할을 포괄합니다.\n\n[오답 해설]\n①번: 지문은 도시 벽을 제거하는 것이 아니라 유지하면서 새로운 목적으로 재해석하는 것을 강조하고 있으므로 부적절하다.\n\n②번: 군사 방어 시설에서 산책로, 정원, 갤러리 등 일상적인 공간으로 변화된 벽의 새로운 역할을 정확히 포착한 제목이다.\n\n③번: 지문의 중심 주제는 도시 벽의 변화와 적응이며, 현대 농업의 비용은 언급되지 않으므로 무관한 선지다.\n\n④번: 중세 군사 전략에 대한 내용은 지문에 없으며, 지문은 과거 역사를 보존하면서 현재적 활용을 강조하고 있다.\n\n⑤번: 더 높은 벽을 짓는 방법은 지문의 주제와 무관하며, 지문은 기존 구조를 어떻게 재해석하는지를 다루고 있다.",
@@ -1917,11 +1917,11 @@ const QUESTION_BANK = [
     "passage": "When a musician records a song, tiny imperfections may initially seem like defects. Yet an unexpected breath or slightly rough note can convey emotion that a perfectly edited performance lacks. Producers must decide when correction improves clarity and when it removes character. The strongest recording is not always the smoothest.",
     "given_sentence": null,
     "choices": [
-      "① Why Every Recording Needs More Editing",
-      "② The End of Studio Technology",
-      "③ When Imperfection Gives Music Its Character",
-      "④ The History of Electronic Instruments",
-      "⑤ How to Remove All Background Noise"
+      "모든 녹음에 더 많은 편집이 필요한 이유",
+      "스튜디오 기술의 종말",
+      "불완전함이 음악에 개성을 부여할 때",
+      "전자 악기의 역사",
+      "배경 소음을 모두 제거하는 방법"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n음악가가 노래를 녹음할 때, 작은 불완전함은 처음에는 결함처럼 보일 수 있다. 그러나 예상 밖의 숨소리나 약간 거친 음은 완벽하게 편집된 연주에는 없는 감정을 전달할 수 있다. 제작자들은 수정이 명확성을 향상시키는지, 아니면 개성을 제거하는지를 판단해야 한다. 가장 뛰어난 녹음이 항상 가장 매끄러운 것은 아니다.\n\n[주요 어휘]\nimperfection : 불완전함, 결점\nconvey : 전달하다, 나타내다\nemotion : 감정, 정서\nperfectly edited : 완벽하게 편집된\nproducer : 제작자, 프로듀서\ncorrection : 수정, 교정\nclarity : 명확성, 선명함\ncharacter : 특징, 개성\nsmoothest : 가장 부드러운, 가장 매끄러운\ndefect : 결함, 흠\nbreath : 숨소리, 호흡음\nrough : 거친, 울퉁불퉁한\n\n[해설]\n완벽한 수정이 아닌 불완전성이 음악의 개성을 살린다는 내용입니다.\n\n[오답 해설]\n①번: 지문은 모든 녹음이 더 많은 편집을 필요로 한다고 주장하지 않으며, 오히려 과도한 편집이 음악의 특성을 제거할 수 있음을 시사한다.\n\n②번: 스튜디오 기술의 종료에 대해 언급하지 않으며, 기술을 어떻게 사용할지에 대한 판단의 중요성을 다루는 지문과 무관하다.\n\n③번: 예상치 못한 숨소리나 거친 음표 같은 불완전함이 감정을 전달하고 음악의 개성을 만든다는 지문의 핵심 주장을 정확히 반영한다.\n\n④번: 전자악기의 역사에 대한 내용이 지문에 전혀 포함되어 있지 않으며, 녹음 편집 결정의 중요성이라는 주제와 관련이 없다.\n\n⑤번: 모든 배경음을 제거하는 방법을 제시하는 것이 아니라, 불완전함이 때로는 필요할 수 있다는 점을 강조하므로 지문의 의도와 반대된다.",
@@ -1938,11 +1938,11 @@ const QUESTION_BANK = [
     "passage": "A local market began offering customers the option to borrow containers for takeaway food. Customers returned them at collection points, where the containers were cleaned and reused. The system required coordination, but it reduced the need for disposable packaging. A small change in how products were delivered altered the amount of waste produced.",
     "given_sentence": null,
     "choices": [
-      "① Rethinking Packaging Through Reuse",
-      "② Why Restaurants Should Close Early",
-      "③ The Disappearance of Local Markets",
-      "④ The Health Effects of Cooking Oil",
-      "⑤ A Competition Among Delivery Drivers"
+      "재사용을 통한 포장재에 대한 새로운 사고",
+      "음식점이 일찍 문을 닫아야 하는 이유",
+      "지역 시장의 소멸",
+      "식용유가 건강에 미치는 영향",
+      "배달 기사들 간의 경쟁"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 지역 시장이 고객들에게 테이크아웃 음식을 담을 용기를 빌려주는 선택지를 제공하기 시작했다. 고객들은 수거 지점에서 용기를 반납했고, 그곳에서 용기는 세척되어 재사용되었다. 이 시스템은 조율을 필요로 했지만, 일회용 포장재의 필요성을 줄였다. 제품을 배달하는 방식의 작은 변화가 발생하는 폐기물의 양을 바꾸었다.\n\n[주요 어휘]\n# 수능 영어 핵심 어휘/표현\n\nborrow : 빌다\ntakeaway food : 테이크아웃 음식\ncollection point : 수거 지점\nreuse : 다시 사용하다\ndisposable packaging : 일회용 포장재\ncoordination : 조정, 협력\nreduce : 줄이다, 감소시키다\nalter : 바꾸다, 변경하다\nwaste : 낭비, 쓰레기\nsystem : 체계, 시스템\noption : 선택지, 옵션\n\n[해설]\n재사용 용기 체계로 포장 폐기물을 줄이는 내용입니다.\n\n[오답 해설]\n①번: 지문의 핵심은 재사용 가능한 용기 시스템을 통해 일회용 포장재를 줄였다는 내용이므로, 재사용을 통한 포장 방식의 재검토라는 의미의 이 선지가 정답이다.\n\n②번: 지문에서 음식점의 영업 시간 단축에 대한 언급이 전혀 없으므로 지문의 주제와 무관하다.\n\n③번: 지문은 지역 시장이 사라진다는 내용이 아니라, 현존하는 시장이 새로운 시스템을 도입했다는 긍정적 변화를 다루고 있다.\n\n④번: 지문에는 요리용 기름의 건강상 영향에 대한 어떤 정보도 제시되어 있지 않으므로 지문과 완전히 무관하다.\n\n⑤번: 지문에서 배달 운전자들 간의 경쟁에 대해 언급하지 않으며, 용기 반환 수거 시스템이 주요 내용이다.",
@@ -1959,11 +1959,11 @@ const QUESTION_BANK = [
     "passage": "Scientists using underwater microphones have detected sounds from ships across large stretches of the ocean. Such noise may interfere with animals that depend on sound to communicate or find food. Researchers are now investigating quieter propellers and alternative shipping routes. What is invisible from the deck can matter greatly below the surface.",
     "given_sentence": null,
     "choices": [
-      "① The Benefits of Louder Ship Engines",
-      "② Why Fish Avoid All Ocean Currents",
-      "③ The History of Marine Maps",
-      "④ Ocean Noise: The Unseen Cost of Shipping",
-      "⑤ How to Measure Wind With a Compass"
+      "더 시끄러운 선박 엔진의 이점",
+      "물고기가 모든 해류를 피하는 이유",
+      "해양 지도의 역사",
+      "해양 소음: 해운업의 보이지 않는 대가",
+      "나침반으로 바람을 측정하는 방법"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n과학자들은 수중 마이크를 이용하여 광활한 해양 지역에서 선박의 음향을 감지했다. 이러한 소음은 의사소통이나 먹이 찾기에 음성에 의존하는 동물들을 방해할 수 있다. 연구자들은 현재 더욱 조용한 프로펠러와 대체 해운로를 조사하고 있다. 선박 갑판에서는 보이지 않는 것이 해수면 아래에서는 매우 중요할 수 있다.\n\n[주요 어휘]\nunderwater microphones : 수중 마이크\ndetect : 감지하다, 발견하다\ninterfere with : ~을 방해하다\ndepend on : ~에 의존하다\npropellers : 프로펠러\nalternative shipping routes : 대체 해운 경로\ninvisible : 보이지 않는\nmatter : 중요하다\nbelow the surface : 표면 아래에\n\n[해설]\n선박 소음의 보이지 않는 해양 영향이 핵심입니다.\n\n[오답 해설]\n①번: 지문은 선박 소음의 부정적 영향을 다루고 있으므로 엔진 음량의 \"이점\"을 주장하는 선지는 지문의 핵심 내용과 완전히 반대된다.\n\n②번: 지문은 물고기가 해양 해류를 피하는 것에 대해 언급하지 않으며, 논의의 초점은 선박 소음이 동물의 소통과 먹이 찾기를 방해한다는 점이다.\n\n③번: 지문에 해양 지도의 역사에 대한 내용이 전혀 없으며, 연구의 대상은 해양 지도 제작이 아니라 수중 소음 문제이다.\n\n④번: 지문이 선박으로부터 발생하는 '보이지 않는' 소음이 수중 동물에게 미치는 부정적 영향을 설명하고 있으며, 마지막 문장 \"갑판에서 보이지 않는 것이 수심 아래에서 큰 영향을 미칠 수 있다\"가 이를 정확히 요약한다.\n\n⑤번: 지문은 나침반으로 바람을 측정하는 방법을 다루지 않으며, 연구 대상은 선박 소음 측정과 그 해양 생물에 대한 영향이다.",
@@ -1980,11 +1980,11 @@ const QUESTION_BANK = [
     "passage": "Many historical maps seem inaccurate by modern standards. Some enlarge a ruler’s territory or place sacred locations at the center. Rather than treating every distortion as a failure, historians read such choices as evidence of what mapmakers valued. Maps reveal not just geography but also the priorities of the societies that produced them.",
     "given_sentence": null,
     "choices": [
-      "① Maps as Mirrors of Cultural Values",
-      "② Why All Old Maps Were Accidental Errors",
-      "③ How Satellites Eliminate Political Boundaries",
-      "④ The Chemistry of Ancient Ink",
-      "⑤ The Fastest Way to Draw a Coastline"
+      "문화적 가치를 반영하는 거울로서의 지도",
+      "옛 지도의 오류가 모두 우연한 실수였던 이유",
+      "위성이 정치적 경계를 없애는 방법",
+      "고대 잉크의 화학적 성분",
+      "해안선을 가장 빠르게 그리는 방법"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n많은 역사 지도들은 현대의 기준으로 보면 부정확해 보인다. 어떤 지도들은 통치자의 영토를 과장하거나 신성한 장소를 중심에 배치하곤 한다. 역사가들은 모든 왜곡을 단순한 실수로 취급하기보다는 지도 제작자들이 무엇을 중요하게 여겼는지를 보여주는 증거로 읽는다. 지도는 단순히 지리 정보뿐만 아니라 그것을 만든 사회의 가치관도 드러낸다.\n\n[주요 어휘]\ninaccurate : 부정확한\nenlarge : 확대하다\nsacred : 신성한\ndistortion : 왜곡, 변형\nfailure : 실패\nevidence : 증거\nmapmaker : 지도 제작자\npriority : 우선순위, 중요하게 여기는 것\nreveal : 드러내다, 나타내다\ngeography : 지리\nproduce : 만들다, 생산하다\n\n[해설]\n옛 지도가 사회의 가치관을 반영한다는 관점을 다룹니다.\n\n[오답 해설]\n①번: 지문의 핵심입니다. 지문은 역사적 지도의 왜곡이 실수가 아니라 그 사회의 가치관과 우선순위를 반영한다는 점을 강조하므로, 지도가 문화적 가치의 거울이라는 제목이 가장 적절합니다.\n\n②번: 지문은 지도의 왜곡을 \"실수\"가 아니라 \"역사적 증거\"로 해석해야 한다고 명시하고 있으므로, '모든 지도가 우발적 오류였다'는 주장은 지문의 주장과 정반대입니다.\n\n③번: 지문은 위성 기술, 정치적 경계 제거 등에 대해 전혀 언급하지 않습니다. 지문의 논의는 역사적 지도와 문화적 의미에 국한되어 있습니다.\n\n④번: 지문은 고대 잉크의 화학적 성분에 대해 다루지 않습니다. 지문의 초점은 지도의 내용과 의미이지, 지도 제작에 사용된 물질이 아닙니다.\n\n⑤번: 해안선을 빠르게 그리는 방법에 대한 기술적 논의는 지문에 없습니다. 지문은 지도 제작의 기술보다는 지도가 반영하는 문화적 가치를 다룹니다.",
@@ -2001,11 +2001,11 @@ const QUESTION_BANK = [
     "passage": "Researchers asked volunteers to describe a familiar street after walking it at different speeds. Those who slowed down noticed shop signs, sounds, and architectural details that faster walkers overlooked. The route itself had not changed, but the experience of it had. Attention can transform an ordinary environment into a source of discovery.",
     "given_sentence": null,
     "choices": [
-      "① Why Walking Faster Always Improves Memory",
-      "② The Hidden Dangers of Small Shops",
-      "③ How Speed Shapes What We Notice",
-      "④ The Need for Wider Streets",
-      "⑤ The History of Street Lighting"
+      "빨리 걸을수록 기억력이 항상 향상되는 이유",
+      "작은 가게들의 숨겨진 위험",
+      "속도가 우리가 주목하는 것을 어떻게 결정하는가",
+      "더 넓은 도로의 필요성",
+      "가로등의 역사"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n연구자들은 자원자들에게 다양한 속도로 익숙한 거리를 걸은 후 그 거리를 설명하도록 요청했다. 속도를 늦춘 사람들은 빠르게 걸어간 사람들이 놓친 상점 간판, 소리, 건축 세부 사항들을 발견했다. 그 경로 자체는 변하지 않았지만, 그것을 경험하는 방식은 달라졌다. 주의 깊은 관찰은 평범한 환경을 발견의 원천으로 변화시킬 수 있다.\n\n[주요 어휘]\nresearcher : 연구자\nvolunteer : 자원자, 지원자\ndescribe : 설명하다, 묘사하다\nfamiliar : 익숙한, 친숙한\noverlook : 간과하다, 놓치다\narchitectural : 건축의, 건축 관련의\ntransform : 변환하다, 변모시키다\nattention : 주의, 관심\ndiscovery : 발견\nroute : 경로, 길\nexperience : 경험, 체험\n\n[해설]\n걷는 속도가 관찰과 경험에 미치는 영향을 포괄합니다.\n\n[오답 해설]\n①번: 지문은 걷기 속도와 관찰의 관계를 다루고 있지, 빠른 걷기가 기억력을 향상시킨다는 내용이 아니다. 또한 \"always\"라는 절대적 표현은 지문의 상대적 비교와 맞지 않는다.\n\n②번: 지문에서 상점 간판을 언급하지만, 이는 속도에 따른 관찰 차이를 보여주는 예시일 뿐 상점의 위험성을 논의하지 않는다.\n\n③번: 지문의 핵심은 동일한 경로를 다른 속도로 걸었을 때 관찰되는 것이 달라진다는 점이며, 이는 속도가 주의력과 인식에 영향을 미친다는 주제를 정확하게 포착한다.\n\n④번: 지문은 거리의 물리적 구조나 폭에 대해 논의하지 않으며, 오직 같은 경로를 어떻게 경험하는지의 차이에만 초점을 맞추고 있다.\n\n⑤번: 지문에서 거리 조명의 역사에 대한 언급이 전혀 없으며, 이는 지문의 주제와 무관한 내용이다.",
@@ -2022,11 +2022,11 @@ const QUESTION_BANK = [
     "passage": "A farmer avoided planting a single crop across all fields. Instead, she mixed crops that needed different nutrients and attracted different insects. The field was more complex to manage, but the diversity helped prevent one problem from threatening everything at once. Variety can be a practical form of resilience.",
     "given_sentence": null,
     "choices": [
-      "① The Case for Growing Just One Crop",
-      "② Crop Diversity as a Defense Against Risk",
-      "③ Why Farmers Should Abandon Planning",
-      "④ The Decline of Insects in Every Region",
-      "⑤ The Fastest Method of Harvesting Wheat"
+      "단일 작물 재배를 지지하는 근거",
+      "위험에 대한 방어 수단으로서의 작물 다양성",
+      "농부들이 계획을 포기해야 하는 이유",
+      "모든 지역에서 나타나는 곤충 감소",
+      "밀 수확의 가장 빠른 방법"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 농부는 모든 밭에 같은 작물만 심는 것을 피했다. 대신 서로 다른 영양분을 필요로 하고 서로 다른 곤충들을 유인하는 작물들을 섞어서 심었다. 밭을 관리하는 것이 더 복잡해졌지만, 이러한 다양성 덕분에 한 가지 문제가 모든 것을 한꺼번에 위협하는 것을 막을 수 있었다. 다양성은 실질적인 회복력의 형태가 될 수 있다.\n\n[주요 어휘]\navoid : 피하다\nsingle crop : 단일 작물\nmix : 섞다\nnutrient : 영양분\ndiversity : 다양성\nmanage : 관리하다\nresilience : 회복력, 탄력성\npractical : 실용적인\nthreaten : 위협하다\nat once : 한꺼번에, 동시에\n\n[해설]\n작물 다양화가 위험을 분산하는 장점에 초점을 맞춥니다.\n\n[오답 해설]\n①번: 지문은 한 가지 작물만 심지 않고 다양한 작물을 혼합하는 것의 장점을 설명하므로, 단일 작물 재배를 옹호하는 제목은 지문 내용과 정반대이다.\n\n②번: 지문의 핵심은 작물 다양성이 한 가지 문제가 전체를 위협하는 것을 방지하여 위험에 대한 방어 역할을 한다는 것으로, 제목과 정확히 일치한다.\n\n③번: 지문은 농부가 계획적으로 다양한 작물을 선택하는 것을 긍정적으로 묘사하므로, 계획을 포기해야 한다는 주장은 지문 내용을 왜곡한다.\n\n④번: 지문은 다양한 곡물이 다양한 곤충을 유인한다고만 언급할 뿐, 모든 지역에서 곤충이 감소한다는 내용은 다루지 않는다.\n\n⑤번: 지문은 밀 수확의 속도에 관해 언급하지 않으며, 다양한 작물 재배의 복잡성 관리가 주제이므로 적절하지 않다.",
@@ -2043,11 +2043,11 @@ const QUESTION_BANK = [
     "passage": "Schools sometimes remove difficult books from reading lists because students may initially struggle with them. But difficulty can also stimulate valuable conversation when teachers provide guidance and time. The aim is neither to overwhelm learners nor to eliminate challenge. Productive learning requires support that makes demanding work possible.",
     "given_sentence": null,
     "choices": [
-      "① Why Students Should Never Read Fiction",
-      "② The Best Way to Shorten Every Textbook",
-      "③ Reading Only What Is Already Familiar",
-      "④ Balancing Challenge and Support in Reading",
-      "⑤ Why All Difficult Books Lack Value"
+      "학생들이 소설을 절대 읽어서는 안 되는 이유",
+      "모든 교과서를 단축하는 최선의 방법",
+      "이미 익숙한 것만 읽기",
+      "독서에서 도전과 지원의 균형 맞추기",
+      "어려운 책은 모두 가치가 없는 이유"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n학교에서는 학생들이 처음에 어려움을 겪을 수 있다는 이유로 난해한 책들을 독서 목록에서 제외하기도 한다. 하지만 교사가 적절한 지도와 시간을 제공할 때, 어려움은 오히려 의미 있는 대화를 촉발할 수 있다. 목표는 학습자들을 압도하거나 도전을 제거하는 것 중 어느 쪽도 아니다. 생산적인 학습은 까다로운 과제를 가능하게 만드는 지원을 필요로 한다.\n\n[주요 어휘]\nremove : 제거하다\nstruggle with : ~와 힘겨워하다, ~에 어려움을 겪다\nstimulate : 자극하다, 촉발하다\nguidance : 지도, 안내\neliminate : 없애다, 제거하다\nchallenge : 도전, 어려움\nproductive : 생산적인, 효과적인\ndemanding : 힘든, 요구가 많은\nsupport : 지원, 도움\n\n[해설]\n독서 교육에서 도전과 지원의 균형이 핵심입니다.\n\n[오답 해설]\n①번: 지문은 어려운 책을 완전히 제거해야 한다고 주장하지 않으며, 픽션에 국한되지 않는 내용을 다루고 있으므로 부적절하다.\n\n②번: 지문은 교과서를 단축하는 방법에 관한 내용이 아니며, 오히려 도전 과제를 유지할 것을 권장하고 있다.\n\n③번: 지문은 이미 친숙한 것만 읽는 것이 좋다는 주장과 정반대이며, 적절한 지원과 함께 어려운 도전을 수용해야 한다고 주장한다.\n\n④번: 지문의 핵심은 '어려움을 제거하는 것도, 학생을 압도하는 것도 아닌' 균형 잡힌 접근이며, 지원과 함께 도전을 제공할 때 가치 있는 학습이 가능하다는 점을 정확히 반영한다.\n\n⑤번: 지문은 어려운 책이 가치가 없다고 주장하지 않으며, 오히려 적절한 지원 하에서 그들의 가치를 강조하고 있다.",
@@ -2064,11 +2064,11 @@ const QUESTION_BANK = [
     "passage": "When a town restores a stream, success may not be immediate. Newly planted banks need time to stabilize, and fish may return only after water quality improves. Officials who expect rapid visible results can underestimate slow ecological recovery. Environmental work often demands patience and long-term observation.",
     "given_sentence": null,
     "choices": [
-      "① Why Streams Should Be Covered With Roads",
-      "② The Immediate Effects of Every Restoration",
-      "③ When Nature’s Recovery Takes Time",
-      "④ How to Eliminate Seasonal Rain",
-      "⑤ The History of Artificial Fountains"
+      "하천을 도로로 덮어야 하는 이유",
+      "모든 복원 사업의 즉각적인 효과",
+      "자연의 회복에는 시간이 필요하다",
+      "계절성 강우를 없애는 방법",
+      "인공 분수의 역사"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n마을이 개울을 복원할 때, 성공이 즉시 나타나지 않을 수 있다. 새로 심은 제방이 안정화되는 데 시간이 필요하고, 물의 질이 개선된 후에야 물고기가 돌아올 수 있다. 빠른 가시적 결과를 기대하는 관계자들은 완만한 생태 복원 과정을 과소평가할 수 있다. 환경 사업은 종종 인내심과 장기적 관찰을 요구한다.\n\n[주요 어휘]\n# 수능 영어 지문 - 핵심 어휘\n\nrestore : 복구하다, 복원하다\nstabilize : 안정화되다, 안정되다\nunderestimate : 과소평가하다, 무시하다\necological recovery : 생태 회복\ndemand : 요구하다, 필요로 하다\npatience : 인내심, 참음\nlong-term : 장기적인, 오랜 기간의\nvisible results : 눈에 띄는 결과, 가시적 성과\nwater quality : 수질\nrapid : 빠른, 급속한\n\n[해설]\n하천 복원은 장기간 관찰과 인내를 요구한다는 내용입니다.\n\n[오답 해설]\n①번: 지문은 하천 복원에 관한 내용이지, 도로로 하천을 덮는 것에 대한 주제가 아니다. 전혀 무관한 내용으로 명백한 오답이다.\n\n②번: 지문의 핵심은 \"성공이 즉각적이지 않을 수 있다\"는 점인데, 이 선지는 모든 복원의 \"즉각적인 효과\"를 언급하고 있어 지문의 주요 메시지와 정반대이다.\n\n③번: 지문은 하천 복원 후 은행 안정화, 수질 개선, 어류 복귀 등이 시간을 필요로 한다는 내용을 중심으로 하고 있으며, 이는 \"자연의 회복이 시간을 걸린다\"는 주제와 정확히 일치한다.\n\n④번: 지문에는 계절 강우(seasonal rain) 제거에 대한 어떤 논의도 없으며, 하천 복원의 주제와 무관한 내용이다.\n\n⑤번: 지문은 자연 하천의 복원에 관한 것이지, 인공 분수의 역사나 개발에 대한 내용이 전혀 없으므로 오답이다.",
@@ -2085,11 +2085,11 @@ const QUESTION_BANK = [
     "passage": "At first, translators of scientific material may think only technical terms matter. Yet the sequence of explanations, examples, and definitions also affects whether readers understand the ideas. Accurate words alone cannot rescue a poorly organized explanation. Good scientific translation communicates a structure of reasoning, not merely a vocabulary list.",
     "given_sentence": null,
     "choices": [
-      "① Replacing Scientific Research With Stories",
-      "② Why Technical Terms Are Never Important",
-      "③ The Cost of Publishing in Two Languages",
-      "④ How to Memorize a Bilingual Dictionary",
-      "⑤ Scientific Translation Beyond Individual Words"
+      "과학 연구를 이야기로 대체하기",
+      "전문 용어가 중요하지 않은 이유",
+      "두 언어로 출판하는 데 드는 비용",
+      "이중 언어 사전을 암기하는 방법",
+      "개별 단어를 넘어선 과학 번역"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n처음에 과학 자료를 번역하는 사람들은 전문 용어만 중요하다고 생각할 수 있다. 그러나 설명, 예시, 정의의 순서 역시 독자들이 아이디어를 이해하는지에 영향을 미친다. 정확한 단어만으로는 조직이 잘못된 설명을 구할 수 없다. 좋은 과학 번역은 단순한 어휘 목록이 아니라 추론의 구조를 전달한다.\n\n[주요 어휘]\ntranslator : 번역가\ntechnical terms : 전문 용어\nsequence : 순서, 연쇄\naffect : 영향을 미치다\npoorly organized : 조직이 잘못된, 체계가 부실한\naccurate : 정확한\nrescue : 구하다, 살리다\nscientific translation : 과학 번역\ncommunicate : 전달하다, 전달하게 하다\nstructure of reasoning : 추론의 구조\nmerely : 단지, 오직\nvocabulary list : 어휘 목록\n\n[해설]\n과학 번역에는 단어를 넘어 논리 구조의 전달이 필요합니다.\n\n[오답 해설]\n①번: 지문은 과학 번역에서 단어뿐 아니라 설명의 구조가 중요하다고 논하지, 과학 연구를 이야기로 대체하는 것에 대해 다루지 않는다.\n\n②번: 지문의 첫 문장에서 \"translators may think only technical terms matter\"라고 했으므로, 기술 용어가 '절대 중요하지 않다'는 극단적 주장은 지문의 의도를 왜곡한다.\n\n③번: 지문은 두 언어로 출판하는 비용에 대해 언급하지 않으며, 과학 번역의 질적 측면에만 집중하고 있다.\n\n④번: 지문은 이중 언어 사전 암기 방법을 설명하지 않으며, 번역 시 단어만이 아닌 논리적 구조가 중요함을 강조한다.\n\n⑤번: 지문은 정확한 단어(individual words)만으로는 부족하며, 설명의 순서와 조직(structure of reasoning)이 과학 번역에서 중요하다고 명확히 주장한다.",
@@ -2525,11 +2525,11 @@ const QUESTION_BANK = [
     "passage": "A farming cooperative's seed exchange faced a problem that could not be solved simply by repeating its usual routine. Several farms depended on one high-yield crop variety. Members began saving and trading seeds suited to different conditions. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. An unusually dry summer damaged fewer fields than before. Diversity can help a community withstand unpredictable shocks.",
     "given_sentence": "",
     "choices": [
-      "① Seed exchanges become most productive when members focus on maximizing a single high-yield crop variety",
-      "② Cooperative farming networks thrive by standardizing seed selection across all member farms",
-      "③ Replacing damaged crops with a newer high-yield variety is the key to recovering from drought",
-      "④ The farming cooperative's success depended primarily on how quickly members responded to the dry summer",
-      "⑤ Communities that embrace variety are better equipped to handle unexpected disruptions"
+      "종자 교환은 회원들이 단일 고수확 작물 품종 극대화에 집중할 때 가장 생산적이 된다",
+      "협동 농업 네트워크는 모든 회원 농장의 종자 선택을 표준화함으로써 번영한다",
+      "손상된 작물을 새로운 고수확 품종으로 교체하는 것이 가뭄 회복의 핵심이다",
+      "농업 협동조합의 성공은 주로 회원들이 건조한 여름에 얼마나 빨리 대응했느냐에 달려 있었다",
+      "다양성을 받아들이는 공동체는 예상치 못한 혼란에 더 잘 대처할 수 있다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 농업협동조합의 종자 교환 프로그램이 기존의 관례적인 방식만으로는 해결할 수 없는 문제에 직면했다. 여러 농장이 단일한 고수익 작물 품종에만 의존하고 있었던 것이다. 조합원들은 서로 다른 환경에 적합한 종자를 저장하고 거래하기 시작했다. 그 결과는 광범위하지만 초점이 흐릿한 노력보다는 신중하게 선택된 변화가 더욱 생산적일 수 있음을 보여주었다. 유난히 건조했던 여름에도 이전보다 훨씬 적은 농지가 피해를 입었다. 이는 다양성이 공동체가 예측 불가능한 충격에 견디는 데 도움이 될 수 있음을 시사한다.\n\n[주요 어휘]\nfarming cooperative : 농업 협동조합\nseed exchange : 종자 교환\nhigh-yield : 높은 수확량의\nroutine : 일상적인 절차, 관례\nwithstand : ~을 견디다, 저항하다\nunpredictable : 예측할 수 없는\ndiversity : 다양성\noutcome : 결과\nsuited to : ~에 적합한\nunfocused : 초점이 맞지 않은\nshocks : 충격, 타격\n\n[해설]\n이 글은 사례의 결과를 통해 “Diversity can help a community withstand unpredictable shocks”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 단일 고수익 작물 품종에 집중하는 것이 가장 생산적이라고 주장하지만, 지문에서는 오히려 하나의 고수익 품종에만 의존하는 것이 문제의 출발점이었으며, 구성원들이 다양한 조건에 맞는 씨앗을 저장하고 교환하기 시작하면서 상황이 개선되었다고 설명하고 있으므로 지문의 내용과 정반대이다.\n\n②번: ②는 모든 회원 농장에 걸쳐 씨앗 선택을 표준화하는 것이 협동 농업 네트워크의 번영 비결이라고 하지만, 지문은 표준화가 아닌 다양화(diversity)를 통해 공동체가 예측 불가능한 충격을 견뎌낼 수 있었다고 말하고 있으므로 지문의 핵심 주제와 정면으로 배치된다.\n\n③번: ③은 가뭄 피해 복구의 핵심이 새로운 고수익 품종으로 교체하는 것이라고 주장하지만, 지문은 새로운 단일 품종으로의 교체가 아니라 다양한 조건에 맞는 여러 씨앗을 교환하고 다양성을 확보한 것이 피해를 줄인 원인이라고 설명하고 있어 지문 근거가 없다.\n\n④번: ④는 협동조합의 성공이 주로 구성원들이 건조한 여름에 얼마나 빠르게 대응했는지에 달려 있다고 하지만, 지문은 대응 속도를 성공 요인으로 언급하지 않으며, 오히려 사전에 다양한 씨앗을 저장하고 교환하는 준비, 즉 다양성 확보가 피해를 줄인 핵심이라고 강조하고 있다.",
@@ -2542,11 +2542,11 @@ const QUESTION_BANK = [
     "passage": "A wetland restoration team faced a problem that could not be solved simply by repeating its usual routine. An invasive plant had crowded out native grasses. Volunteers removed it gradually and monitored soil conditions. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. Native seedlings returned, but the ecosystem needed continued care. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Restoration is a long-term process rather than a single cleanup.",
     "given_sentence": "",
     "choices": [
-      "① Restoration teams should remove invasive species all at once to restore balance quickly.",
-      "② Gradual, evidence-based approaches to ecological problems yield more reliable improvements.",
-      "③ Native plant communities recover best when human intervention is kept to a minimum.",
-      "④ Monitoring outcomes is unnecessary once an invasive species has been partially removed.",
-      "⑤ Only professional ecologists should lead community restoration efforts."
+      "복원팀은 균형을 빠르게 회복하기 위해 침입 종을 한꺼번에 제거해야 한다.",
+      "생태 문제에 대한 점진적이고 근거 기반의 접근 방식이 더 신뢰할 수 있는 개선을 가져온다.",
+      "인간의 개입을 최소화할 때 자생 식물 군집이 가장 잘 회복된다.",
+      "침입 종이 부분적으로 제거된 이후에는 결과 모니터링이 불필요하다.",
+      "지역 사회 복원 활동은 전문 생태학자만이 이끌어야 한다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n습지 복원팀이 기존의 일상적인 방식으로는 단순히 해결할 수 없는 문제에 직면했다. 외래 식물이 자생 풀들을 밀어냈던 것이다. 자원봉사자들은 이를 서서히 제거하고 토양 상태를 모니터링했다. 언뜻 보기에 이런 조정은 실질적인 변화를 가져오기에는 너무 제한적으로 보였지만, 그 효과는 결과를 검토한 후에야 분명해졌다. 자생 묘목들이 돌아왔지만, 생태계는 지속적인 관리가 필요했다. 이것이 모든 상황에서 같은 대책이 성공할 것을 보장하지는 않는다. 왜냐하면 자원과 지역의 필요성이 다를 수 있기 때문이다. 우리는 이러한 시도들을 단지 그것의 참신함이나 규모만으로 평가해서는 안 된다. 대신, 의사결정자들은 누가 이익을 얻는지, 어떤 증거가 그 결과를 뒷받침하는지, 그리고 그 접근 방식이 지역의 특수성에 맞는지를 살펴봐야 한다. 복원은 일회적인 청소 사업이 아니라 장기적인 과정이다.\n\n[주요 어휘]\nwetland restoration : 습지 복원\ninvasive plant : 침입종 식물\ncrowd out : ~을 밀어내다, 제거하다\nnative grasses : 토착 풀, 자생 식물\nmonitor : 감시하다, 관찰하다\nat first glance : 언뜻 보기에는\nsubstantial : 상당한, 실질적인\nevaluate : 평가하다\nnovelty : 새로움, 독창성\ninitiative : 계획, 사업\nfit : 적합하다, 맞다\nlong-term process : 장기 과정\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: \"한 번에 침입 식물을 제거해야 한다\"는 내용은 지문의 핵심과 정반대입니다. 지문은 오히려 점진적 제거와 모니터링이 중요하며, 장기적 과정임을 강조하고 있습니다.\n\n②번: 지문은 침입 식물을 점진적으로 제거하고 토양 상태를 모니터링하며, 결과를 검토한 후에야 효과가 나타났다고 설명합니다. 또한 \"증거가 무엇을 지지하는지 검토\"해야 한다고 명시하여 증거 기반의 점진적 접근이 더 신뢰할 만한 개선을 낳는다는 주장과 일치합니다.\n\n③번: 지문은 \"생태계는 지속적인 관리가 필요하다\"고 명시하여 최소한의 인간 개입을 주장하지 않습니다. 오히려 능동적이고 지속적인 개입의 필요성을 강조하고 있습니다.\n\n④번: 지문에서 \"모니터링\"은 처음부터 중요한 활동으로 제시되며, \"지속적인 관리\"가 필요하다고 강조합니다. 침입 식물 부분 제거 후 모니터링이 불필요하다는 주장은 지문의 내용에 모순됩니다.\n\n⑤번: 지문은 자원봉사자들이 복원에 참여했음을 언급하며, 결정권자가 \"누가 이익을 얻는지\" 등을 검토해야 한다고만 할 뿐, 전문가만이 이를 주도해야 한다는 제한을 두지 않습니다.",
@@ -2576,11 +2576,11 @@ const QUESTION_BANK = [
     "passage": "A mountain trail's maintenance team faced a problem that could not be solved simply by repeating its usual routine. Hikers repeatedly took shortcuts across fragile slopes. Rangers improved signs and repaired the official path. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. Vegetation recovered where foot traffic was redirected. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. Protecting nature often requires guiding behavior, not merely prohibiting it.",
     "given_sentence": "",
     "choices": [
-      "① Repairing damaged trails and improving signage alone are sufficient to restore any mountain ecosystem.",
-      "② Redirecting foot traffic proves more effective than vegetation recovery in preserving fragile slopes.",
-      "③ Rangers should focus on enforcing strict penalties for shortcut usage rather than modifying trail infrastructure.",
-      "④ The recovery of vegetation on mountain trails demonstrates that early intervention always produces immediate visible results.",
-      "⑤ Conservation efforts succeed more when they shape habits rather than simply impose restrictions"
+      "훼손된 등산로를 보수하고 안내 표지판을 개선하는 것만으로도 어떤 산악 생태계든 복원하기에 충분하다.",
+      "보행자 흐름을 유도하는 것이 취약한 경사면을 보호하는 데 있어 식생 회복보다 더 효과적이다.",
+      "산림 감시원은 등산로 구조를 변경하는 것보다 지름길 이용에 대한 엄격한 제재를 가하는 데 집중해야 한다.",
+      "산악 등산로에서 식생이 회복된다는 것은 조기 개입이 항상 즉각적인 가시적 성과를 낸다는 것을 보여 준다.",
+      "행동 양식을 변화시킬 때 보전 노력이 더 성공적이다."
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n산악 트레일 유지보수팀은 기존의 일상적인 방식만으로는 해결할 수 없는 문제에 직면했다. 등산객들이 반복적으로 취약한 경사지를 가로질러 지름길을 이용했던 것이다. 레인저들은 표지판을 개선하고 공식 등산로를 정비했다. 언뜻 보기에 이 조치는 실질적인 변화를 가져오기에는 너무 제한적으로 보였지만, 결과를 검토한 후에야 그 효과가 분명해졌다. 발걸음이 우회된 곳에서 식생이 회복된 것이다. 이것이 모든 환경에서 같은 조치가 성공할 것을 보장하지는 않는데, 그것은 자원과 지역의 필요가 다를 수 있기 때문이다. 자연을 보호하는 것은 단순히 무언가를 금지하는 것이 아니라 행동을 올바른 방향으로 유도하는 것을 요구한다.\n\n[주요 어휘]\n# 수능 영어 지문 핵심 어휘\n\n1. maintenance team : 유지·관리팀\n2. routine : 일상적인 절차, 관례\n3. shortcut : 지름길\n4. fragile : 약한, 부서지기 쉬운\n5. adjustment : 조정, 수정\n6. substantial : 상당한, 실질적인\n7. redirect : 방향을 바꾸다, 다시 향하게 하다\n8. vegetation : 식생, 초목\n9. recover : 회복하다, 되살아나다\n10. guarantee : 보증하다, 보장하다\n11. prohibit : 금지하다, 막다\n12. guide behavior : 행동을 유도하다\n\n[해설]\n이 글은 사례의 결과를 통해 “Protecting nature often requires guiding behavior, not merely prohibiting it”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 '표지판 개선과 공식 등산로 보수만으로 모든 산악 생태계를 복원하기에 충분하다'고 주장하지만, 지문은 단순한 표지판 개선과 경로 보수가 처음에는 큰 차이를 만들기 어려워 보였으며, 실질적인 효과는 탐방객의 행동을 유도하는 방향으로 접근했을 때 나타났다고 설명한다. 또한 지문 마지막에서 '같은 조치가 모든 환경에서 성공한다는 보장은 없다'고 명시하여 ①의 단정적 주장을 직접적으로 반박한다.\n\n②번: ②는 '탐방객 동선 유도가 식생 회복보다 훼손된 사면 보전에 더 효과적임을 증명한다'고 하지만, 지문에서 동선 유도와 식생 회복은 원인과 결과의 관계로 제시될 뿐 두 가지를 서로 비교하여 우열을 가리는 내용은 전혀 등장하지 않는다. 지문의 핵심은 행동을 단순히 금지하는 것이 아니라 올바른 방향으로 유도하는 것의 중요성이며, 두 요소 간의 효과 비교가 아니다.\n\n③번: ③은 '산악 관리원이 지름길 사용에 대한 엄격한 처벌 집행에 집중해야 한다'고 주장하지만, 지문은 오히려 '자연 보호는 행동을 단순히 금지하는 것이 아니라 유도하는 것이 필요하다(not merely prohibiting it)'고 명확히 밝히고 있다. 처벌이나 금지 중심의 접근 방식은 지문이 비판적으로 대비시키는 방법이므로 ③은 지문의 요지와 정반대되는 내용이다.\n\n④번: ④는 '산악 등산로의 식생 회복은 조기 개입이 항상 즉각적인 가시적 결과를 낳는다는 것을 보여준다'고 하지만, 지문은 오히려 '그 효과는 결과를 살펴본 후에야 비로소 분명해졌다(its effect became apparent only after the outcome was examined)'고 서술하여 결과가 즉각적이지 않았음을 강조한다. 또한 지문은 같은 조치가 모든 환경에서 성공한다는 보장이 없다고 하여 ④의 '항상(always)'이라는 단정적 표현도 명백히 부정한다.",
@@ -2593,11 +2593,11 @@ const QUESTION_BANK = [
     "passage": "A theater's captioned performances faced a problem that could not be solved simply by repeating its usual routine. Some audience members could not follow dialogue clearly. The company added carefully timed captions beside the stage. Attendance increased among people with different hearing needs. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Accessibility can broaden participation without changing an artwork's core.",
     "given_sentence": "",
     "choices": [
-      "① Caption services should remain unchanged once they are introduced to an audience.",
-      "② Accessibility tools are most effective when refined through direct feedback from users.",
-      "③ Audio descriptions should always replace captions in theatrical performances.",
-      "④ Audiences with hearing difficulties prefer to receive printed scripts in advance.",
-      "⑤ Only large theaters have the resources needed to implement accessibility programs."
+      "자막 서비스는 도입된 이후 변경하지 않고 그대로 유지되어야 한다.",
+      "접근성 도구는 이용자의 직접적인 피드백을 통해 개선될 때 가장 효과적이다.",
+      "음성 해설은 공연에서 항상 자막을 대체해야 한다.",
+      "청각 장애가 있는 관객은 대본을 미리 인쇄물로 받는 것을 선호한다.",
+      "규모가 큰 극장만이 접근성 프로그램을 운영할 충분한 자원을 갖추고 있다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 극장의 자막 공연이 통상적인 관행만으로는 해결할 수 없는 문제에 직면했다. 일부 관객들은 대사를 명확하게 따라갈 수 없었던 것이다. 극단은 무대 옆에 정교하게 시간을 맞춘 자막을 추가했다. 청각 장애가 있는 다양한 관객들의 관람 수가 증가했다. 우리는 이러한 시도들을 단순히 참신성이나 규모만으로 평가해서는 안 된다. 대신 의사결정자들은 누가 혜택을 받는지, 어떤 증거가 결과를 뒷받침하는지, 그리고 그 방식이 지역 상황에 적합한지를 살펴봐야 한다. 접근성은 예술작품의 핵심을 변화시키지 않으면서도 참여의 폭을 넓힐 수 있다.\n\n[주요 어휘]\ncaptioned performances : 자막이 있는 공연\nroutine : 일상적인 방식, 관례\ndialogue : 대사, 대화\nattendance : 참석, 출석\ninitiatives : 주도권, 새로운 시도\nnovelty : 참신함, 새로움\nscale : 규모\ndecision-makers : 의사결정자, 결정권자\nevidence : 증거, 근거\naccessibility : 접근성, 이용 가능성\nbroaden participation : 참여를 확대하다\ncore : 핵심\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문에서는 \"decision-makers ought to examine who benefits\"라며 상황에 맞게 개선할 것을 강조하므로, 캡션 서비스가 도입 후 변하지 않아야 한다는 주장은 지문의 취지와 배치된다.\n\n②번: 지문의 핵심은 \"examine who benefits, what evidence supports the result, and whether the approach fits local conditions\"로, 실제 수혜자의 반응을 기반으로 접근성 도구를 검토하고 개선해야 한다는 주장과 일치한다.\n\n③번: 지문은 캡션이 효과적이었음을 보여주며, 오디오 설명이 캡션을 \"항상\" 대체해야 한다는 극단적 주장은 지문에서 제시되지 않았다.\n\n④번: 지문은 캡션이 \"공연 중에\" 무대 옆에 제공된다고 했으므로, 사전 배포 스크립트 선호도에 대한 내용은 지문에 근거가 없다.\n\n⑤번: 지문에서는 \"Accessibility can broaden participation without changing an artwork's core\"라며 규모가 아닌 접근성의 실질적 효과를 강조하므로, 대규모 극장만 가능하다는 주장은 거짓이다.",
@@ -2610,11 +2610,11 @@ const QUESTION_BANK = [
     "passage": "A household's energy diary faced a problem that could not be solved simply by repeating its usual routine. The family could not explain changes in its electricity bill. They recorded appliance use at different times of day. The records identified an old heater as a major source of consumption. Measurement can turn vague concerns into practical decisions.",
     "given_sentence": "",
     "choices": [
-      "① Monitoring household appliance usage is most useful when electricity bills remain stable and predictable",
-      "② Identifying the old heater as the problem source was possible without keeping any written records of daily consumption",
-      "③ Replacing the faulty heater automatically resolves every other energy inefficiency present in the household",
-      "④ Collecting and analyzing data transforms broad worries into actionable steps",
-      "⑤ The electricity bill problem would have resolved itself once the family resumed their standard daily routine"
+      "가정용 기기 사용량 모니터링은 전기 요금이 안정적이고 예측 가능할 때 가장 유용하다",
+      "오래된 난방기가 문제의 원인임을 파악하는 데 일일 소비량에 대한 기록이 필요하지 않았다",
+      "결함 있는 난방기를 교체하면 가정 내 모든 에너지 비효율 문제가 자동으로 해결된다",
+      "데이터를 수집하고 분석하면 막연한 걱정이 실행 가능한 조치로 바뀐다",
+      "가족이 일상적인 생활 방식으로 돌아가면 전기 요금 문제는 저절로 해결되었을 것이다"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 가족의 에너지 사용 기록이 일상적인 루틴을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 그들은 전기료 청구서의 변화를 설명할 수 없었다. 하루 중 다양한 시간대에 가전제품 사용 현황을 기록했다. 그 기록을 통해 낡은 난방기가 주요 전력 소비원임을 파악했다. 측정이란 모호한 우려를 실질적인 결정으로 바꿔놓을 수 있다.\n\n[주요 어휘]\nenergy diary : 에너지 사용 기록\nhousehold : 가정, 집\nroutine : 일상적인 일, 루틴\nelectricity bill : 전기료\nappliance : 전자기기\nconsumption : 소비, 사용량\nmeasurement : 측정, 계량\nvague : 모호한, 막연한\nconcern : 우려, 걱정\npractical : 실질적인, 실용적인\nturn into : ~으로 바꾸다, ~이 되게 하다\n\n[해설]\n이 글은 사례의 결과를 통해 “Measurement can turn vague concerns into practical decisions”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 가전제품 사용 모니터링이 전기요금이 안정적이고 예측 가능할 때 가장 유용하다고 주장하지만, 지문에서는 오히려 전기요금의 변화를 설명할 수 없는 문제 상황에서 사용 기록이 핵심적인 해결 단서가 되었다고 서술하고 있으므로 정반대의 내용이다.\n\n②번: ②는 일일 소비에 대한 기록 없이도 오래된 히터를 문제의 원인으로 파악할 수 있었다고 주장하지만, 지문에서는 가족이 시간대별로 가전제품 사용량을 직접 기록했기 때문에 히터를 주요 소비원으로 특정할 수 있었다고 명시하고 있으므로 사실과 다르다.\n\n③번: ③은 결함 있는 히터를 교체하면 가정 내 모든 에너지 비효율 문제가 자동으로 해결된다고 주장하지만, 지문은 히터를 주요 소비원으로 파악한 것까지만 언급할 뿐 히터 교체가 다른 모든 문제를 해결한다는 내용은 전혀 제시하지 않으므로 지나치게 과장된 진술이다.\n\n⑤번: ⑤는 가족이 평소의 일상적인 루틴으로 돌아가면 전기요금 문제가 저절로 해결되었을 것이라고 주장하지만, 지문 첫 문장에서 평소의 루틴을 반복하는 것만으로는 해결할 수 없는 문제였다고 명확히 밝히고 있으므로 지문의 내용과 직접적으로 모순된다.",
@@ -2627,11 +2627,11 @@ const QUESTION_BANK = [
     "passage": "A city's heat-warning messages faced a problem that could not be solved simply by repeating its usual routine. Alerts used technical temperature measures that many residents misunderstood. Public health staff added concrete advice about water and shaded areas. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. More people reported changing outdoor plans on very hot days. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Warnings work best when people know what action to take.",
     "given_sentence": "",
     "choices": [
-      "① Technical temperature data should be the primary measure in public health alerts.",
-      "② Heat warnings are only effective when distributed through official government channels.",
-      "③ Public health messages reach more people when expressed in familiar, everyday terms.",
-      "④ Residents can accurately interpret complex meteorological data without guidance.",
-      "⑤ Simplifying health alerts reduces their credibility among informed audiences."
+      "기술적인 기온 데이터가 공중 보건 경보의 주요 척도가 되어야 한다.",
+      "폭염 경보는 공식 정부 채널을 통해 배포될 때만 효과적이다.",
+      "공중 보건 메시지는 친숙하고 일상적인 표현으로 전달될 때 더 많은 사람에게 전달된다.",
+      "주민들은 별도의 안내 없이도 복잡한 기상 데이터를 정확히 해석할 수 있다.",
+      "건강 경보를 단순화하면 정보에 밝은 청중 사이에서 신뢰성이 떨어진다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n어떤 도시의 폭염 경보 메시지가 관례적인 방식의 반복만으로는 해결할 수 없는 문제에 직면했다. 기존의 경보는 기술적인 기온 수치를 사용했는데, 많은 주민들이 이를 제대로 이해하지 못했다. 보건당국 담당자들은 물 섭취와 그늘진 장소에 대한 구체적인 조언을 추가했다. 그 결과는 광범위하지만 초점이 흐린 노력보다 신중하게 선택된 작은 변화가 더 효과적일 수 있음을 시사했다. 매우 더운 날씨에 야외 계획을 변경한다고 보고한 사람들이 늘어났다. 우리는 그러한 정책들을 단순히 새로움이나 규모만으로 평가해서는 안 된다. 대신 의사결정자들은 누가 혜택을 받는지, 어떤 증거가 그 결과를 뒷받침하는지, 그리고 그 방식이 지역 상황에 맞는지를 살펴봐야 한다. 경보는 사람들이 어떤 조치를 취해야 하는지 알 때 가장 효과적이다.\n\n[주요 어휘]\n1. heat-warning messages : 폭염 경고 메시지\n2. routine : 일상적인 방식, 관례\n3. technical : 기술적인, 전문적인\n4. misunderstand : 잘못 이해하다\n5. concrete advice : 구체적인 조언\n6. outcome : 결과, 결말\n7. productive : 효과적인, 생산적인\n8. unfocused : 초점이 맞지 않은, 산만한\n9. evaluate : 평가하다\n10. novelty : 새로움, 참신함\n11. initiative : 정책, 사업, 주도권\n12. fit local conditions : 지역 상황에 맞다\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 기술적 온도 측정이 주민들의 오해를 초래했다며 문제점을 지적하므로, 이를 주요 척도로 삼아야 한다는 주장은 지문의 핵심 논지에 모순된다.\n\n②번: 지문은 경고의 효과를 배포 경로가 아닌 메시지의 명확성과 실행 가능한 조언에 초점을 맞추고 있으므로, 공식 채널이라는 조건은 핵심 논점이 아니다.\n\n③번: 지문에서 \"기술적 온도 측정으로 인한 오해\" → \"구체적인 조언 추가\" → \"더 많은 사람이 반응\"이라는 구조로, 친숙한 용어 사용이 더 효과적임을 보여주고 있다.\n\n④번: 지문은 주민들이 기술적 데이터를 \"오해했다\"고 명시하므로, 주민들이 지도 없이 복잡한 데이터를 정확히 해석할 수 있다는 주장은 지문 내용과 반대다.\n\n⑤번: 지문은 단순화된 알림이 더 많은 사람들의 행동 변화를 이끌었다고 평가하고 있으므로, 신뢰성 감소를 초래한다는 주장은 지문의 증거와 맞지 않는다.",
@@ -2644,11 +2644,11 @@ const QUESTION_BANK = [
     "passage": "A recycling center's sorting guide faced a problem that could not be solved simply by repeating its usual routine. Residents frequently placed unsuitable materials in collection bins. Staff replaced dense instructions with photographs of common mistakes. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. Contamination fell after the guide was distributed. Visual examples can improve compliance with everyday rules.",
     "given_sentence": "",
     "choices": [
-      "① Replacing written instructions with photos guarantees higher recycling rates in any community.",
-      "② Clear visual guidance helps people follow everyday rules more reliably",
-      "③ Reducing contamination in collection bins matters more than educating residents about sorting rules.",
-      "④ The recycling center should have expanded its collection bins before revising its sorting guide.",
-      "⑤ Distributing printed guides to residents is effective only when staff members explain them in person."
+      "문자 안내를 사진으로 교체하면 어느 지역 사회에서든 재활용률이 높아진다.",
+      "명확한 시각적 안내가 사람들로 하여금 일상적인 규칙을 더 잘 따르게 한다.",
+      "수거함의 오염 감소가 분리배출 규칙 교육보다 더 중요하다.",
+      "재활용 센터는 분류 안내를 개정하기 전에 먼저 수거함을 늘렸어야 했다.",
+      "주민에게 인쇄물을 배포하는 것은 직원이 직접 설명할 때만 효과적이다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n재활용 센터의 분류 안내서는 기존의 일상적인 방식 반복만으로는 해결할 수 없는 문제에 직면했다. 주민들이 수집 상자에 부적절한 물질을 자주 넣었기 때문이다. 직원들은 복잡한 지시사항을 일반적인 실수 사진으로 대체했다. 그 결과는 광범위하지만 초점이 흐린 노력보다 신중하게 선택된 변화가 더 효과적일 수 있음을 시사했다. 안내서가 배포된 후 오염도가 감소했다. 시각적 사례는 일상의 규칙 준수를 개선할 수 있다.\n\n[주요 어휘]\nrecycling center : 재활용 센터\nsorting guide : 분류 안내서\nunsuitable : 부적절한, 맞지 않는\ncollection bins : 수거 용기\ndense instructions : 복잡한 지시사항\ncontamination : 오염, 불순물 혼입\ncompliance : 준수, 따름\nvisual examples : 시각적 예시\nproductive : 효과적인, 생산적인\nunfocused effort : 초점이 맞지 않은 노력\nroutine : 일상적인 절차\ndistributed : 배포된, 나누어진\n\n[해설]\n이 글은 사례의 결과를 통해 “Visual examples can improve compliance with everyday rules”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: 지문은 사진 자료로의 교체가 오염을 줄이는 데 효과적이었다고 설명할 뿐, 어떤 지역사회에서도 반드시 더 높은 재활용률을 보장한다고는 말하지 않으므로, '보장한다'는 단정적 표현은 지문의 범위를 벗어난 과도한 일반화이다.\n\n②번: 지문에서 \"사진으로 된 시각적 예시\"로 변경한 후 \"오염도가 감소했다\"고 명시되어 있으며, \"시각적 예시가 일상적 규칙 준수를 개선할 수 있다\"는 결론과 정확히 일치한다.\n\n③번: 지문은 오염 감소와 주민 교육 모두를 하나의 연결된 과정으로 제시하고 있으며, 두 가지 중 어느 것이 더 중요한지를 비교하거나 우열을 가리는 내용은 전혀 언급하지 않는다.\n\n④번: 지문에서 수거함 확대에 관한 내용은 전혀 등장하지 않으며, 센터가 취한 핵심 조치는 수거함 확충이 아니라 분류 안내서를 시각 자료 중심으로 개선한 것이었다.\n\n⑤번: 지문은 인쇄된 안내서 배포가 직원의 대면 설명 없이도 오염 감소라는 긍정적 결과를 가져왔다고 서술하고 있으므로, 직원의 직접 설명이 반드시 수반되어야 한다는 주장은 지문의 내용과 상반된다.",
@@ -2661,11 +2661,11 @@ const QUESTION_BANK = [
     "passage": "A neighborhood history walk faced a problem that could not be solved simply by repeating its usual routine. Visitors knew the district mainly through its new apartment towers. Residents marked former workshops and markets along a walking route. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. Participants discovered how earlier industries had shaped local streets. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Everyday places can hold layers of history that are easy to overlook.",
     "given_sentence": "",
     "choices": [
-      "① Urban history tours are most engaging when focused on recently constructed landmarks.",
-      "② Neighborhoods with new buildings have little historical value worth preserving.",
-      "③ Residents' memories are unreliable sources for understanding local history.",
-      "④ Highlighting overlooked community stories can deepen visitors' sense of a place.",
-      "⑤ History walks should avoid mentioning buildings that no longer exist."
+      "도시 역사 투어는 최근 건설된 랜드마크에 초점을 맞출 때 가장 흥미롭다.",
+      "새 건물이 들어선 지역은 보존할 만한 역사적 가치가 거의 없다.",
+      "주민들의 기억은 지역 역사를 이해하는 데 신뢰할 수 없는 자료이다.",
+      "간과된 지역 사회 이야기를 부각시키면 방문자들의 장소 감각을 심화시킬 수 있다.",
+      "역사 탐방 프로그램은 더 이상 존재하지 않는 건물들을 언급하는 것을 피해야 한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 지역사 산책 프로그램이 단순히 기존의 일상적 방식을 반복해서는 해결할 수 없는 문제에 직면했다. 방문객들은 주로 새로운 아파트 타워를 통해 그 지역을 알고 있었다. 주민들은 산책로를 따라 예전의 공장과 시장들을 표시했다. 언뜻 보기에 이러한 조정은 실질적인 변화를 가져오기에는 너무 제한적으로 보일 수 있었지만, 그 효과는 결과를 검토한 후에야 분명해졌다. 참가자들은 과거의 산업들이 지역의 거리들을 어떻게 형성해왔는지 발견했다. 이것이 모든 상황에서 같은 조치가 성공할 것을 보장하지는 않는다. 왜냐하면 자원과 지역의 필요성이 다를 수 있기 때문이다. 우리는 이러한 계획들을 단순히 참신성이나 규모로만 평가해서는 안 된다. 대신, 정책 담당자들은 누가 혜택을 받는지, 어떤 증거가 그 결과를 뒷받침하는지, 그리고 그 접근 방식이 지역의 상황에 맞는지를 살펴봐야 한다. 일상적인 장소들은 쉽게 간과되기 쉬운 역사의 층들을 담고 있을 수 있다.\n\n[주요 어휘]\nneighborhood history walk : 지역 역사 답사\nroutine : 일상적인 절차, 관행\nsubstantial : 상당한, 의미 있는\nadjustment : 조정, 변경\noutcome : 결과\nformer : 이전의, 예전의\ninitiative : 주도, 계획\nnovelty : 새로움, 참신함\nscale : 규모, 크기\ndecision-maker : 의사결정자\nevidence : 증거, 근거\nfit : 적합하다, 맞다\noverlook : 간과하다, 놓치다\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 새로운 아파트 타워보다는 과거 산업과 워크숍, 시장 같은 간과된 역사에 초점을 맞춘 것이 효과적이었다고 설명하므로, \"최근 건설된 랜드마크에 초점을 맞출 때 가장 매력적\"이라는 주장은 지문과 상반된다.\n\n②번: 지문은 새로운 건물들이 있는 지역도 그 아래 \"여러 겹의 역사\"를 가지고 있을 수 있다고 명시하므로, \"새로운 건물이 있는 지역은 보존 가치가 거의 없다\"는 주장은 거짓이다.\n\n③번: 지문에서 주민들의 기억(\"Residents marked former workshops and markets\")이 역사 이해의 중요한 출처로 제시되었으며, 이를 통해 참여자들이 발견을 했으므로 주민의 기억이 신뢰할 수 없다는 주장은 지문과 모순된다.\n\n④번: 지문은 간과되기 쉬운 과거 산업과 지역 이야기를 강조함으로써 참여자들이 \"지역 거리가 어떻게 형성되었는지\" 이해하게 되었고, 이는 장소에 대한 깊이 있는 이해를 제공한다는 취지와 일치한다.\n\n⑤번: 지문에서 주민들이 \"former workshops and markets\"(더 이상 존재하지 않는 건물들)을 표시한 것이 긍정적인 결과를 낳았으므로, 이러한 건물들을 언급하지 말아야 한다는 주장은 지문의 내용과 맞지 않는다.",
@@ -2678,11 +2678,11 @@ const QUESTION_BANK = [
     "passage": "A mountain rescue group's route notices faced a problem that could not be solved simply by repeating its usual routine. Hikers often missed warnings hidden in lengthy online documents. Rescuers placed concise notices at trail entrances and transit stops. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. More visitors learned about closures before reaching hazardous areas. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. Important information should reach people where decisions are made.",
     "given_sentence": "",
     "choices": [
-      "① Placing notices at trail entrances removes the need to maintain any online safety documents.",
-      "② Shortening warning messages at transit stops is sufficient to prevent all hiking-related accidents.",
-      "③ The success of concise trail notices confirms they will produce identical results across all rescue operations.",
-      "④ Rescuers should prioritize reaching hazardous areas quickly over informing hikers about trail closures.",
-      "⑤ Bringing key information directly to decision-makers increases its practical value"
+      "등산로 입구에 안내문을 설치하면 온라인 안전 문서를 유지할 필요가 없어진다.",
+      "대중교통 정류장에서 경고 메시지를 간략히 줄이는 것만으로 모든 등산 관련 사고를 예방할 수 있다.",
+      "간결한 등산로 안내문의 성공은 모든 구조 활동에서도 동일한 결과를 가져올 것임을 증명한다.",
+      "구조대원은 등산로 폐쇄를 등산객에게 알리는 것보다 위험 지역에 신속히 도달하는 것을 우선시해야 한다.",
+      "핵심 정보를 의사결정자에게 직접 전달하면 그 실질적 가치가 높아진다."
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n산악 구조 단체의 안내 공지가 통상적인 방식만으로는 해결할 수 없는 문제에 직면했다. 등산객들은 길고 복잡한 온라인 문서에 숨겨진 경고를 자주 놓쳤다. 구조대원들은 등산로 입구와 중간 지점에 간결한 공지를 설치했다. 언뜻 보면 이러한 조정이 너무 제한적이어서 실질적인 효과를 거두기 어려울 것으로 보였지만, 결과를 검토한 후에야 그 효과가 명확해졌다. 더 많은 방문객들이 위험한 지역에 도달하기 전에 통행 금지 정보를 알게 되었다. 다만 자원과 지역의 필요성이 다를 수 있으므로, 같은 조치가 모든 상황에서 성공하리란 보장은 없다. 중요한 정보는 사람들이 결정을 내리는 바로 그 지점에서 전달되어야 한다.\n\n[주요 어휘]\n1. route notices : 경로 안내문\n2. routine : 일상적인 절차, 관례\n3. concise : 간결한, 간단한\n4. at first glance : 언뜻 보기에는, 처음 보기에는\n5. substantial : 상당한, 실질적인\n6. hazardous : 위험한\n7. guarantee : 보장하다\n8. resources : 자원, 수단\n9. measure : 조치, 방안\n10. reach : (정보가) 전달되다\n11. outcome : 결과, 성과\n12. setting : 상황, 환경\n\n[해설]\n이 글은 사례의 결과를 통해 “Important information should reach people where decisions are made”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 등산로 입구에 안내문을 배치하면 온라인 안전 문서를 유지할 필요가 없어진다고 주장하지만, 지문은 단지 간결한 안내문을 추가 배치하여 경고 정보의 전달력을 높였다고 설명할 뿐, 기존 온라인 문서를 대체하거나 폐지해야 한다는 내용은 전혀 언급하지 않는다.\n\n②번: ②는 경유지(transit stops)에서 경고 메시지를 짧게 만드는 것만으로 모든 등산 관련 사고를 예방할 수 있다고 주장하지만, 지문은 같은 조치가 모든 환경에서 반드시 성공한다고 보장할 수 없으며 자원과 현지 상황에 따라 다를 수 있다고 명시하고 있어 이러한 절대적 주장은 지문과 상충한다.\n\n③번: ③은 간결한 등산로 안내문의 성공이 모든 구조 활동에서 동일한 결과를 낼 것임을 확인해 준다고 주장하지만, 지문은 자원과 지역적 필요가 다를 수 있기 때문에 동일한 조치가 모든 환경에서 성공한다고 보장할 수 없다고 명확히 밝히고 있다.\n\n④번: ④는 구조대원이 등산객에게 등산로 폐쇄를 알리는 것보다 위험 지역에 신속히 도달하는 것을 우선시해야 한다고 주장하지만, 지문은 오히려 사람들이 의사결정을 내리는 장소에서 중요한 정보가 전달되어야 한다고 강조하며 사전 정보 제공의 중요성을 핵심으로 삼고 있다.",
@@ -2695,11 +2695,11 @@ const QUESTION_BANK = [
     "passage": "A museum's tactile models faced a problem that could not be solved simply by repeating its usual routine. Visitors could look at ancient sculptures but were not allowed to touch them. Curators introduced durable replicas with detailed verbal descriptions. People with visual impairments explored forms that had been inaccessible. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Alternative formats can open experiences to more people.",
     "given_sentence": "",
     "choices": [
-      "① Enabling hands-on engagement with replicas can make museum collections more accessible.",
-      "② Original artifacts should never be reproduced for public interaction.",
-      "③ Tactile models are most useful for visitors with visual impairments only.",
-      "④ Curators should prioritize visual displays over interactive alternatives.",
-      "⑤ Physical contact with replicas reduces visitors' appreciation of the originals."
+      "복제품을 직접 체험할 수 있게 하면 박물관 소장품에 대한 접근성이 높아질 수 있다.",
+      "원본 유물은 대중과의 상호작용을 위해 절대 복제되어서는 안 된다.",
+      "촉각 모형은 시각 장애인 방문객에게만 유용하다.",
+      "큐레이터는 체험형 대안보다 시각적 전시를 우선시해야 한다.",
+      "복제품을 직접 만지면 방문객의 원본에 대한 감상이 줄어든다."
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n어느 박물관의 촉각 모형은 일상적인 관행을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 관람객들은 고대 조각상을 볼 수는 있었지만 만져볼 수 없었다. 학예사들은 상세한 언어 설명과 함께 튼튼한 복제품을 소개했다. 시각 장애가 있는 사람들은 그때까지 접할 수 없었던 형태를 탐색할 수 있게 되었다. 우리는 이러한 시도들을 단순히 참신성이나 규모만으로 평가해서는 안 된다. 오히려 의사결정자들은 누가 혜택을 받는지, 어떤 증거가 그 결과를 뒷받침하는지, 그리고 그 접근 방식이 지역 상황에 맞는지 살펴봐야 한다. 대안적 형식들은 더 많은 사람들에게 경험의 문을 열어줄 수 있다.\n\n[주요 어휘]\ntactile models : 촉각 모형\nreplicas : 복제품\nvisual impairments : 시각 장애\ninaccessible : 접근할 수 없는\nevaluate : 평가하다\nnovelty : 새로움\ncurators : 박물관 큐레이터/관리자\ndecision-makers : 의사결정자\nevidence : 증거\nalternative formats : 대체 형식\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문에서 박물관이 복제품을 도입하여 시각장애인을 포함한 더 많은 방문객이 작품에 접근할 수 있게 했다는 내용이 직접 언급되므로 정답입니다. 지문에서 박물관이 복제품을 도입하여 관람객 참여를 높인 사례가 이에 해당합니다.\n\n②번: 지문은 복제품 도입의 긍정적 효과를 설명하며, 원본을 절대 복제하면 안 된다는 극단적 주장은 제시하지 않으므로 과도한 해석이다.\n\n③번: 지문에서 복제품이 \"more people\"에게 경험을 열어준다고 했으므로, 시각장애인만을 위한 것이라는 주장은 지문의 의도를 축소 해석한 것이다.\n\n④번: 지문은 대안 형식이 더 많은 사람들에게 경험을 열어줄 수 있다고 긍정적으로 평가하므로, 시각 전시를 우선시해야 한다는 주장과 배치된다.\n\n⑤번: 지문에서 복제품과의 상호작용이 접근성을 높인다고 언급할 뿐, 원본 감상을 감소시킨다는 부정적 영향에 대해서는 언급하지 않았다.",
@@ -2712,11 +2712,11 @@ const QUESTION_BANK = [
     "passage": "A conservation group's camera traps faced a problem that could not be solved simply by repeating its usual routine. Wildlife counts based only on daytime sightings were misleading. Researchers installed motion-activated cameras along animal paths. The images revealed that several species were active mostly at night. Observation methods influence what investigators are able to detect.",
     "given_sentence": "",
     "choices": [
-      "① Installing motion-activated cameras along animal paths guarantees a complete record of all species in the area.",
-      "② Switching from daytime to nighttime observation is sufficient to resolve any wildlife monitoring challenge.",
-      "③ The methods chosen for observation shape the kinds of discoveries researchers can make",
-      "④ Nocturnal species are inherently more difficult to conserve than those active during the day.",
-      "⑤ Camera traps are most valuable when researchers already know which species they are looking for."
+      "동물 이동 경로를 따라 동작 감지 카메라를 설치하면 해당 지역의 모든 종을 완전히 기록할 수 있다.",
+      "주간 관찰에서 야간 관찰로 전환하는 것만으로도 모든 야생동물 모니터링 과제를 해결하기에 충분하다.",
+      "관찰에 선택하는 방법이 연구자가 발견할 수 있는 내용을 결정한다",
+      "야행성 동물은 본질적으로 낮에 활동하는 동물보다 보전하기가 더 어렵다.",
+      "카메라 트랩은 연구자들이 이미 찾고 있는 종을 알고 있을 때 가장 가치 있다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 보존 단체의 카메라 덫이 통상적인 방식의 반복만으로는 해결할 수 없는 문제에 직면했다. 오직 낮 시간의 목격 사례만을 바탕으로 한 야생동물 개체 수 조사는 오해의 소지가 있이었다. 연구원들은 동물의 이동 경로를 따라 동작 감지 카메라를 설치했다. 그 영상들은 여러 종의 동물이 주로 밤에 활동한다는 것을 보여주었다. 관찰 방법은 조사자들이 무엇을 감지할 수 있는지에 영향을 미친다.\n\n[주요 어휘]\nconservation group : 보존 단체, 보호 단체\ncamera traps : 카메라 덫 (자동 촬영 카메라)\nmisleading : 오도하는, 잘못된 인상을 주는\nmotion-activated : 동작 감지식의, 움직임으로 작동하는\nwildlife counts : 야생동물 개수 조사\nnocturnal : 야행성의, 밤에 활동하는\nobservation methods : 관찰 방법\ndetect : 감지하다, 발견하다\nroutine : 일상적인 절차, 관례\nreveal : 드러내다, 밝혀내다\n\n[해설]\n이 글은 사례의 결과를 통해 “Observation methods influence what investigators are able to detect”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 모션 감지 카메라를 동물 이동 경로에 설치하면 해당 지역의 모든 종을 완전히 기록할 수 있다고 주장하지만, 지문은 카메라 설치가 야간에 활동하는 종들을 발견하는 데 도움을 주었다는 사실을 언급할 뿐, 모든 종을 빠짐없이 기록한다고 보장한다는 내용은 없습니다. 지문의 핵심은 관찰 방법이 발견 가능한 것을 결정한다는 것이지, 특정 장비의 완전성을 보장하는 것이 아닙니다.\n\n②번: ②는 주간 관찰에서 야간 관찰로 전환하는 것만으로 모든 야생동물 모니터링 문제를 해결하기에 충분하다고 주장하지만, 지문은 단순히 관찰 시간대를 바꾸는 것의 효과를 강조한 것이 아니라 관찰 방법 자체가 연구자가 감지할 수 있는 것에 영향을 미친다는 점을 말하고 있습니다. 또한 지문 어디에도 야간 관찰로의 전환이 모든 모니터링 문제를 충분히 해결한다고 언급하지 않습니다.\n\n④번: ④는 야행성 종이 주간에 활동하는 종보다 본질적으로 보전하기 더 어렵다고 주장하지만, 지문은 야행성 종의 보전 난이도를 비교하는 내용을 전혀 다루고 있지 않습니다. 지문은 단지 야간에 활동하는 종들이 주간 관찰만으로는 발견되지 않았다는 사실을 언급할 뿐, 보전의 어려움을 종의 활동 시간대와 연결 짓지 않습니다.\n\n⑤번: ⑤는 카메라 트랩이 연구자들이 이미 찾고 있는 종을 알고 있을 때 가장 유용하다고 주장하지만, 지문의 사례는 오히려 그 반대로 기존 방법으로는 발견하지 못했던 야간 활동 종들을 카메라를 통해 새롭게 발견했음을 보여줍니다. 즉, 카메라 트랩의 가치는 미리 알지 못했던 사실을 드러내는 데 있으므로 ⑤의 내용은 지문의 취지와 정반대됩니다.",
@@ -2729,11 +2729,11 @@ const QUESTION_BANK = [
     "passage": "A public transit agency's transfer signs faced a problem that could not be solved simply by repeating its usual routine. Passengers missed connections between two nearby train lines. Planners tested signs at points where travelers actually hesitated. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. Wayfinding improved without constructing a new passageway. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Better information can sometimes solve a problem more cheaply than construction.",
     "given_sentence": "",
     "choices": [
-      "① Small, targeted improvements to signage can significantly reduce passenger confusion.",
-      "② Transit maps should remain standardized to avoid confusing regular commuters.",
-      "③ Transfer connections between lines should be physically separated to prevent crowding.",
-      "④ Passengers who miss connections should be redirected by station staff rather than signs.",
-      "⑤ Infrastructure redesign is always preferable to signage changes in transit systems."
+      "소규모의 표적화된 안내판 개선이 승객의 혼란을 크게 줄일 수 있다.",
+      "정기 통근자의 혼란을 막기 위해 대중교통 노선도는 표준화된 형태를 유지해야 한다.",
+      "노선 간 환승 연결은 혼잡을 방지하기 위해 물리적으로 분리되어야 한다.",
+      "환승을 놓친 승객은 안내판이 아닌 역 직원이 안내해야 한다.",
+      "대중교통 시스템에서는 안내판 변경보다 인프라 재설계가 항상 더 바람직하다."
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 공공 대중교통 기관의 안내 표지판이 통상적인 관행을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 승객들이 인근의 두 열차 노선 간 연결을 놓치고 있었던 것이다. 계획담당자들은 여행객들이 실제로 망설이는 지점에 표지판을 설치해 시험했다. 그 결과는 광범위하지만 초점이 흐린 노력보다 신중하게 선택된 작은 변화가 더 효과적일 수 있음을 시사했다. 새로운 통로를 건설하지 않고도 길 찾기가 개선되었다. 우리는 이러한 시도들을 단순히 참신함이나 규모만으로 평가해서는 안 된다. 대신 의사결정자들은 누가 혜택을 받는지, 어떤 증거가 그 결과를 뒷받침하는지, 그리고 그 접근법이 지역의 특수성에 맞는지 살펴봐야 한다. 때로는 건설보다 더 나은 정보 제공이 문제를 더 저렴하게 해결할 수 있다.\n\n[주요 어휘]\n1. transfer : 환승, 연결\n2. missed connections : 환승 실패, 연결 놓침\n3. hesitated : 망설였다, 주저했다\n4. outcome : 결과, 성과\n5. productive : 생산적인, 효과적인\n6. unfocused : 초점이 맞지 않은, 산만한\n7. wayfinding : 길찾기, 방향 안내\n8. initiatives : 계획, 사업, 주도적 행동\n9. novelty : 새로움, 참신성\n10. evaluate : 평가하다, 검토하다\n11. approach : 방법, 접근법\n12. cheaply : 저렴하게, 비용을 적게 들여서\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 정답. 지문에서 \"carefully chosen change can be more productive than a broad but unfocused effort\"라고 명시했으며, 실제로 새로운 통로 건설 없이 표지판 개선만으로 경로 안내가 개선되었으므로 선택지가 지문의 주장을 정확히 반영한다.\n\n②번: 오답. 지문은 표지판의 표준화를 주장하지 않으며, 오히려 \"local conditions\"에 맞는 접근을 강조하므로 모든 지역에 동일한 표지판을 유지해야 한다는 주장과 상충한다.\n\n③번: 오답. 지문에서 다루는 문제는 물리적 분리가 아니라 정보 제공의 문제이며, \"better information can sometimes solve a problem more cheaply than construction\"이라고 표현했으므로 물리적 분리를 제안하지 않는다.\n\n④번: 오답. 지문은 표지판 개선을 통한 해결 방안을 제시했으며, 직원에 의한 재배치를 해결책으로 제안하지 않았다. 또한 이는 \"better information\"을 활용하는 효율적 접근과 배치된다.\n\n⑤번: 오답. 지문의 핵심 주장은 \"better information can sometimes solve a problem more cheaply than construction\"이므로, 기반시설 재설계가 항상 더 선호된다는 주장은 지문의 취지와 정반대이다.",
@@ -2746,11 +2746,11 @@ const QUESTION_BANK = [
     "passage": "A school orchestra's rotating roles faced a problem that could not be solved simply by repeating its usual routine. The same students always selected the leading parts. The director rotated section responsibilities during practice. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. More players learned to give cues and listen to the ensemble. Shared responsibility can develop skills that fixed hierarchies overlook.",
     "given_sentence": "",
     "choices": [
-      "① Assigning section leaders based on consistent performance ensures that orchestras maintain the highest musical standards.",
-      "② The director's intervention succeeded because the original role selection process had already distributed responsibilities evenly among all players.",
-      "③ Rotating leadership roles helps participants build capabilities that rigid structures tend to suppress",
-      "④ Rotating section responsibilities works best when each player has already mastered every instrument in the ensemble.",
-      "⑤ The ensemble's improvement demonstrates that frequent changes in leadership roles will inevitably disrupt the overall coordination of a group."
+      "일관된 성과를 바탕으로 파트 리더를 배정하는 것은 오케스트라가 최고의 음악적 수준을 유지하도록 보장한다.",
+      "지휘자의 개입이 성공할 수 있었던 것은 원래의 역할 선발 과정이 이미 모든 연주자에게 균등하게 역할을 배분하고 있었기 때문이다.",
+      "리더십 역할을 순환하면 경직된 구조에서 억눌리기 쉬운 역량을 키울 수 있다.",
+      "파트 역할 순환은 각 연주자가 이미 앙상블의 모든 악기를 완전히 익혔을 때 가장 효과적이다.",
+      "앙상블의 향상은 리더십 역할을 자주 바꾸면 집단 전체의 조율이 불가피하게 흐트러진다는 것을 보여 준다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n학교 오케스트라의 역할 순환 제도는 기존의 관례적인 방식만으로는 해결할 수 없는 문제에 직면했다. 항상 같은 학생들만 주요 파트를 맡게 되었기 때문이다. 지휘자는 연습 중에 섹션별 역할을 바꿔가며 진행했다. 그 결과는 광범위하지만 초점이 흐릿한 노력보다 신중하게 선택된 변화가 더 효과적일 수 있음을 시사했다. 더 많은 단원들이 신호를 주고 앙상블의 소리를 경청하는 법을 배웠다. 공동의 책임은 고정된 위계질서에서는 간과될 수 있는 기술들을 개발할 수 있다.\n\n[주요 어휘]\nrotating roles : 역할을 번갈아 맡기\nleading parts : 주요 역할, 중심 부분\nsection responsibilities : 섹션별 책임\nproductive : 생산적인, 효율적인\nunfocused effort : 초점 없는 노력\ngive cues : 신호를 주다\nensemble : 앙상블, 전체 합주\nshared responsibility : 공동 책임\nfixed hierarchies : 고정된 계층 구조\noverlook : 간과하다, 무시하다\n\n[해설]\n이 글은 사례의 결과를 통해 “Shared responsibility can develop skills that fixed hierarchies overlook”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 '일관된 성과를 기반으로 섹션 리더를 배정하는 것이 최고의 음악적 기준을 유지하게 한다'고 주장하지만, 지문은 오히려 항상 같은 학생들이 주요 역할을 선택하는 고정된 구조가 문제였음을 명시하고 있으므로, 이는 지문의 핵심 메시지와 정반대되는 내용이다.\n\n②번: ②는 '원래의 역할 선택 과정이 이미 책임을 균등하게 분배하고 있었기 때문에 감독의 개입이 성공했다'고 설명하지만, 지문은 같은 학생들이 항상 주요 역할을 독점하는 불균형한 구조가 존재했으며 그것이 바로 해결해야 할 문제였다고 밝히고 있으므로 사실과 다르다.\n\n④번: ④는 '순환 리더십이 모든 연주자가 이미 모든 악기를 완전히 습득했을 때 가장 효과적이다'라고 주장하지만, 지문에는 사전 악기 숙달을 전제 조건으로 언급한 내용이 전혀 없으며, 오히려 역할 순환 자체가 새로운 기술을 개발하는 수단임을 강조하고 있다.\n\n⑤번: ⑤는 '잦은 역할 변화가 필연적으로 그룹의 전반적인 조율을 방해한다'고 주장하지만, 지문은 역할 순환이 더 많은 연주자들이 신호를 주고 앙상블에 귀를 기울이게 함으로써 오히려 역량을 향상시켰다고 설명하므로 지문의 결론과 완전히 상충된다.",
@@ -2763,11 +2763,11 @@ const QUESTION_BANK = [
     "passage": "A city's winter sidewalk plan faced a problem that could not be solved simply by repeating its usual routine. Snow-clearing crews focused first on roads used by cars. Residents explained how icy pavements prevented short walking trips. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. Officials added busy pedestrian crossings to the priority list. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Transport planning should consider more than vehicle movement.",
     "given_sentence": "",
     "choices": [
-      "① Winter road maintenance should prioritize major car routes above all other concerns.",
-      "② Snow-clearing decisions should be made exclusively by transportation engineers.",
-      "③ Incorporating residents' input into service planning leads to more equitable outcomes.",
-      "④ Pedestrian pathways are a lower priority than roads during winter weather events.",
-      "⑤ Community complaints about ice conditions are rarely actionable in the short term."
+      "겨울철 도로 유지 관리는 무엇보다 주요 차량 도로를 최우선으로 해야 한다.",
+      "제설 결정은 교통 엔지니어들만이 전적으로 내려야 한다.",
+      "서비스 계획에 주민의 의견을 반영하면 더 공평한 결과로 이어진다.",
+      "보행자 통로는 겨울철 기상 상황에서 도로보다 우선순위가 낮다.",
+      "빙판 상태에 대한 지역 사회의 불만은 단기간에 실질적인 조치로 이어지기 어렵다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n어느 도시의 겨울 보도 관리 계획은 기존의 일상적인 방식을 단순히 반복하는 것으로는 해결할 수 없는 문제에 직면했다. 제설 작업팀은 자동차가 다니는 도로를 우선적으로 정리했다. 주민들은 얼음으로 덮인 보도가 짧은 거리의 도보 이동을 방해한다고 설명했다. 언뜻 보기에 이러한 조정은 실질적인 변화를 가져오기에는 너무 제한적으로 보였지만, 결과를 살펴본 후에야 그 효과가 드러났다. 관계자들은 붐비는 보행자 횡단보도를 우선순위 목록에 추가했다. 자원과 지역의 필요가 다를 수 있기 때문에 이 같은 조치가 모든 상황에서 성공을 보장하지는 않는다. 우리는 이러한 대책들을 단순히 참신함이나 규모로 평가해서는 안 된다. 대신 의사결정자들은 누가 혜택을 받는지, 어떤 근거가 결과를 뒷받침하는지, 그리고 그 방식이 지역의 조건에 맞는지를 살펴봐야 한다. 교통 계획은 차량 이동만을 고려해서는 안 된다.\n\n[주요 어휘]\n1. sidewalk plan : 보도 계획\n2. routine : 일상적인 절차, 루틴\n3. icy pavement : 얼음으로 덮인 포장도로\n4. at first glance : 언뜻 보기에, 일견\n5. substantial difference : 실질적인 차이\n6. pedestrian crossing : 보행자 횡단보도\n7. priority list : 우선순위 목록\n8. guarantee : 보장하다\n9. novelty : 새로움, 참신함\n10. decision-maker : 의사결정자\n11. initiative : 계획, 사업\n12. fit local conditions : 지역 상황에 맞다\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 차량 도로만 우선시하는 관례적 방식의 한계를 지적하며, 주민의 의견을 반영하여 보행 횡단보도도 우선순위에 포함시킨 사례를 긍정적으로 제시하므로 본 선지는 오답이다.\n\n②번: 지문은 \"의사결정자들은 누가 혜택을 받는지, 어떤 증거가 결과를 지지하는지, 접근법이 지역 조건에 맞는지 살펴봐야 한다\"고 주장하며 다양한 관점의 검토를 강조하므로, 기술자만의 의사결정을 배제하는 오답이다.\n\n③번: 지문에서 주민들이 얼음 포장도로의 문제를 설명했고, 이에 따라 관계자들이 보행 횡단보도를 우선순위에 추가하여 실질적 효과를 얻은 사례를 통해, 주민 의견 반영이 더욱 공정한 결과를 낳는다는 필자의 주장을 직접 뒷받침한다.\n\n④번: 지문은 보행자 횡단보도를 우선순위 목록에 추가하는 것이 실질적 차이를 만들었다고 긍정적으로 평가하므로, 보행로를 낮은 우선순위로 보는 본 선지는 지문의 의도와 반대된다.\n\n⑤번: 지문은 주민들의 불만 제기 이후 관계자들이 신속하게 조치를 취해 긍정적 결과를 얻었다고 서술하므로, 주민 항의가 거의 실행 불가능하다는 선지는 사실적 근거가 없다.",
@@ -2780,11 +2780,11 @@ const QUESTION_BANK = [
     "passage": "A coffee cooperative's direct-trade reports faced a problem that could not be solved simply by repeating its usual routine. Customers saw prices but knew little about farmers' production costs. The cooperative published summaries of payments and seasonal risks. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. Buyers discussed fairness using more than the shop price. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. Transparent supply chains can make economic choices better informed.",
     "given_sentence": "",
     "choices": [
-      "① Publishing seasonal risk summaries alone is sufficient to resolve all disputes between buyers and farmers",
-      "② Cooperatives benefit most when payment details remain confidential between producers and distributors",
-      "③ The cooperative's price disclosure succeeded primarily because it was introduced before any customer complaints arose",
-      "④ When supply-chain origins are openly shared, consumers can make more thoughtful choices",
-      "⑤ Once a cooperative publishes cost breakdowns, the same reporting model guarantees fairness across all farming regions"
+      "계절별 위험 요약만 발표하는 것으로도 구매자와 농민 간의 모든 분쟁을 해결하기에 충분하다",
+      "협동조합은 생산자와 유통업자 간에 지급 세부 정보를 비공개로 유지할 때 가장 큰 이익을 얻는다",
+      "협동조합의 가격 공개는 고객 불만이 제기되기 전에 도입되었기 때문에 성공할 수 있었다",
+      "공급망의 출처가 공개적으로 공유되면 소비자는 보다 신중한 선택을 할 수 있다",
+      "협동조합이 비용 명세를 공개하면 동일한 보고 방식이 모든 농업 지역에서 공정성을 보장한다"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 커피 협동조합의 직거래 보고서는 통상적인 방식의 반복만으로는 해결할 수 없는 문제에 직면했다. 고객들은 가격은 알았지만 농민들의 생산 비용에 대해서는 거의 알지 못했다. 협동조합은 지급액과 계절적 위험에 관한 요약 정보를 공개했다. 언뜻 보기에는 이러한 조정이 실질적인 변화를 가져오기에는 너무 제한적으로 보였지만, 그 효과는 결과를 검토한 후에야 드러났다. 구매자들은 상점의 가격보다 더 많은 것을 고려하여 공정성을 논의하기 시작했다. 이것이 모든 상황에서 같은 방식이 성공할 것을 보장하지는 않는데, 이는 자원과 지역의 필요가 서로 다를 수 있기 때문이다. 투명한 공급망은 경제적 선택을 보다 합리적으로 만들 수 있다.\n\n[주요 어휘]\n# 수능 영어 필수 어휘\n\n1. cooperative : 협동조합\n2. direct-trade : 직거래\n3. routine : 일상적인 절차, 관례\n4. production costs : 생산 비용\n5. adjustment : 조정, 개선\n6. substantial : 상당한, 의미 있는\n7. outcome : 결과, 성과\n8. fairness : 공정성\n9. guarantee : 보장하다\n10. transparent : 투명한\n11. supply chain : 공급망\n12. informed : 정보에 바탕을 둔\n\n[해설]\n이 글은 사례의 결과를 통해 “Transparent supply chains can make economic choices better informed”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 '계절적 위험 요약 공개만으로도 구매자와 농부 사이의 모든 분쟁을 해결하기에 충분하다'고 주장하지만, 지문에서는 협동조합이 지불 내역 요약과 계절적 위험을 공개한 것이 구매자들의 공정성 논의에 도움을 주었을 뿐이며, 모든 분쟁을 해결했다는 내용은 전혀 언급되지 않는다.\n\n②번: ②는 '지불 세부 사항이 생산자와 유통업자 사이에서 기밀로 유지될 때 협동조합이 가장 큰 이익을 얻는다'고 주장하지만, 지문은 오히려 협동조합이 지불 요약 내역을 공개(published summaries of payments)함으로써 구매자들이 공정성을 더 폭넓게 논의하게 되었다고 설명하므로, 이는 지문의 내용과 정반대이다.\n\n③번: ③은 '협동조합의 가격 공개가 성공한 주된 이유는 고객 불만이 발생하기 전에 도입되었기 때문'이라고 주장하지만, 지문에는 가격 공개가 고객 불만 이전에 도입되었다는 내용이 전혀 없으며, 성공 원인을 도입 시점으로 설명하는 근거도 찾을 수 없다.\n\n⑤번: ⑤는 '협동조합이 비용 내역을 공개하면 동일한 보고 모델이 모든 농업 지역에서 공정성을 보장한다'고 주장하지만, 지문에서는 자원과 지역적 필요가 다를 수 있기 때문에 같은 조치가 모든 환경에서 성공한다는 보장은 없다(This does not guarantee that the same measure will succeed in every setting)고 명시적으로 경고하고 있다.",
@@ -2797,11 +2797,11 @@ const QUESTION_BANK = [
     "passage": "A music archive's digitization choices faced a problem that could not be solved simply by repeating its usual routine. Fragile recordings were being copied without notes about their origins. Archivists recorded performer names and recording conditions alongside files. Future listeners could interpret the audio more accurately. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Preservation requires context as well as a technical copy.",
     "given_sentence": "",
     "choices": [
-      "① Digitizing fragile recordings is worthwhile only when the original format is severely damaged.",
-      "② Preserving context alongside content makes archival materials significantly more useful.",
-      "③ Audio archives should focus on quantity of digitized recordings over metadata accuracy.",
-      "④ Provenance information is unnecessary when the audio quality of a recording is high.",
-      "⑤ Community music archives serve a narrower purpose than professionally managed collections."
+      "취약한 녹음물의 디지털화는 원본 형태가 심각하게 손상된 경우에만 가치 있다.",
+      "내용과 함께 맥락을 보존하면 기록 자료의 활용 가치가 크게 높아진다.",
+      "음성 기록 보관소는 메타데이터 정확도보다 디지털화된 녹음물의 양에 집중해야 한다.",
+      "녹음물의 음질이 높은 경우 출처 정보는 불필요하다.",
+      "지역 사회 음악 기록 보관소는 전문적으로 관리되는 컬렉션보다 더 좁은 목적에 기여한다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n음악 자료관의 디지털화 선택이 기존의 통상적인 방식을 단순히 반복하는 것으로는 해결할 수 없는 문제에 직면했다. 취약한 녹음물들이 그 출처에 대한 기록 없이 복사되고 있었던 것이다. 사료 관리자들은 연주자의 이름과 녹음 조건을 파일과 함께 기록했다. 그럼으로써 미래의 청취자들은 오디오를 더욱 정확하게 해석할 수 있게 되었다. 우리는 이러한 사업들을 단순히 그 참신성이나 규모만으로 평가해서는 안 된다. 대신 의사결정자들은 누가 혜택을 받는지, 어떤 증거가 그 결과를 뒷받침하는지, 그리고 그 방식이 지역의 상황에 맞는지를 검토해야 한다. 보존은 기술적인 사본뿐만 아니라 맥락도 필요하다.\n\n[주요 어휘]\n# 수능 영어 핵심 어휘\n\n1. archive : 기록 보관소, 자료실\n2. digitization : 디지털화\n3. fragile : 부서지기 쉬운, 취약한\n4. archivist : 기록 보관 담당자\n5. performer : 공연자, 연주자\n6. interpret : 해석하다, 이해하다\n7. evaluate : 평가하다\n8. novelty : 새로움, 참신성\n9. decision-maker : 의사결정권자\n10. preserve : 보존하다, 지키다\n11. context : 맥락, 배경\n12. approach : 방식, 접근법\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문에서는 \"심각하게 손상된 경우에만\"이라는 조건을 제시하지 않으며, 오히려 맥락 정보 기록의 중요성을 강조하므로 틀렸다.\n\n②번: 지문의 핵심인 \"Preservation requires context as well as a technical copy\"와 아카이브 직원들이 출처 정보를 기록함으로써 청취자의 해석을 더 정확하게 만든다는 내용과 정확히 일치하므로 정답이다.\n\n③번: 지문은 \"메타데이터 정확성보다 양을 우선시해야 한다\"고 주장하지 않으며, 오히려 맥락 정보 기록의 필요성을 강조하므로 틀렸다.\n\n④번: 지문에서는 \"Future listeners could interpret the audio more accurately\"라고 출처 정보의 필요성을 명시하므로, 음질이 높아도 출처 정보가 불필요하다는 주장은 틀렸다.\n\n⑤번: 지문은 커뮤니티 아카이브와 전문 기관의 목적 범위를 비교하지 않으며, 의사결정이 \"local conditions에 맞아야 한다\"고만 언급하므로 틀렸다.",
@@ -2814,11 +2814,11 @@ const QUESTION_BANK = [
     "passage": "A city's reusable-cup program faced a problem that could not be solved simply by repeating its usual routine. Most commuters purchased drinks in disposable containers. Participating cafés offered a small deposit for returnable cups. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. Returns increased when collection points appeared near subway exits. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Convenient infrastructure can matter more than good intentions alone.",
     "given_sentence": "",
     "choices": [
-      "① Reusable cup programs require major infrastructure investment before they can succeed.",
-      "② Convenience-focused design is essential for encouraging sustainable behavior change.",
-      "③ Deposit systems for cups are only effective in cafés near public transit stations.",
-      "④ Environmental habits change most quickly when financial penalties are introduced.",
-      "⑤ Consumers are unlikely to adopt reusable containers without direct regulation."
+      "재사용 컵 프로그램이 성공하려면 대규모 인프라 투자가 선행되어야 한다.",
+      "지속 가능한 행동 변화를 유도하려면 편의성 중심의 설계가 필수적이다.",
+      "컵 보증금 제도는 대중교통 인근 카페에서만 효과적이다.",
+      "환경적 습관은 금전적 제재가 도입될 때 가장 빠르게 변화한다.",
+      "직접적인 규제 없이는 소비자가 재사용 용기를 채택하기 어렵다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n어느 도시의 재사용 컵 프로그램이 일상적인 방식을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 대부분의 통근자들은 일회용 용기에 담긴 음료를 구매했다. 참여 카페들은 반환 가능한 컵에 대해 소액의 보증금을 제공했다. 그 결과는 광범위하지만 초점이 흐린 노력보다 신중하게 선택된 변화가 더 효과적일 수 있음을 시사했다. 지하철 출구 근처에 회수 지점이 생기자 반환율이 증가했다. 우리는 이러한 시도들을 단순히 참신성이나 규모만으로 평가해서는 안 된다. 대신 의사결정자들은 누가 이득을 보는지, 어떤 근거가 그 결과를 뒷받침하는지, 그리고 그 접근 방식이 지역의 상황에 맞는지 살펴봐야 한다. 편리한 인프라는 좋은 의도만큼이나 중요할 수 있다.\n\n[주요 어휘]\n1. reusable-cup program : 재사용 가능한 컵 프로그램\n2. disposable containers : 일회용 용기\n3. deposit : 보증금, 예치금\n4. returnable cups : 반환 가능한 컵\n5. collection points : 수거 지점\n6. evaluate : 평가하다\n7. novelty : 새로움, 참신함\n8. decision-makers : 의사결정자, 정책 담당자\n9. infrastructure : 기반시설, 인프라\n10. fit local conditions : 지역 상황에 맞다\n11. broad but unfocused effort : 광범위하지만 초점이 맞지 않은 노력\n12. examine : 살펴보다, 검토하다\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문에서 \"major infrastructure investment\"를 요구한다고 명시하지 않았으며, 오히려 \"carefully chosen change\"와 \"convenient infrastructure\"가 중요하다고 강조했으므로 과도한 표현이다.\n\n②번: 지문의 핵심 주장인 \"Convenient infrastructure can matter more than good intentions alone\"과 \"collection points appeared near subway exits\"일 때 returns가 증가했다는 사례가 편의성 중심의 설계가 지속 가능한 행동 변화를 유도하는 데 필수적임을 보여준다.\n\n③번: 지문은 지하철 출구 근처에 수거 지점이 있을 때 효과적이었다고 했으나, deposit 시스템 자체가 \"only\" 이곳에서만 유효하다고 단정하지 않았고 지역 조건의 중요성을 강조했을 뿐이다.\n\n④번: 지문에서 financial penalties가 언급되지 않았으며, 오히려 deposit(작은 보상)과 convenient infrastructure가 강조되었으므로 근거 없는 추론이다.\n\n⑤번: 지문은 deposit 시스템과 편리한 수거 지점만으로도 참여가 증가했다고 제시했으므로, direct regulation 없이도 행동 변화가 가능함을 보여준다.",
@@ -2831,11 +2831,11 @@ const QUESTION_BANK = [
     "passage": "A university's research archive faced a problem that could not be solved simply by repeating its usual routine. Old laboratory notebooks were scattered across different offices. Staff scanned the pages and added searchable descriptions. Researchers found experiments that would otherwise have been repeated. Preserving records can prevent unnecessary duplication of effort.",
     "given_sentence": "",
     "choices": [
-      "① Digitizing old laboratory notebooks is more important than training researchers to document their findings properly.",
-      "② Scattered records across different offices should be discarded rather than reorganized to save storage space.",
-      "③ Scanning and describing archival pages is worthwhile only when the number of repeated experiments exceeds a certain threshold.",
-      "④ Well-maintained and accessible records help organizations avoid repeating completed work",
-      "⑤ Researchers who discover existing records should update and expand them rather than relying on the original descriptions."
+      "오래된 실험 노트를 디지털화하는 것이 연구자들에게 연구 결과를 제대로 기록하도록 훈련시키는 것보다 더 중요하다.",
+      "여러 사무실에 흩어진 기록물은 보관 공간을 절약하기 위해 재정리하기보다 폐기해야 한다.",
+      "기록 페이지를 스캔하고 설명하는 것은 반복된 실험 횟수가 일정 기준을 초과할 때만 가치가 있다.",
+      "잘 관리되고 접근 가능한 기록은 조직이 이미 완료된 작업을 반복하는 것을 방지하는 데 도움이 된다.",
+      "기존 기록을 발견한 연구자는 원래의 설명에 의존하기보다는 그것을 업데이트하고 보완해야 한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 대학의 연구 자료실이 일상적인 방식만으로는 해결할 수 없는 문제에 직면했다. 오래된 실험실 노트들이 여러 사무실에 흩어져 있었던 것이다. 직원들은 페이지들을 스캔한 후 검색 가능한 설명을 추가했다. 덕분에 연구자들은 그렇지 않았다면 반복했을 실험들을 찾아낼 수 있었다. 이처럼 기록을 보존하면 불필요한 중복 작업을 방지할 수 있다.\n\n[주요 어휘]\narchive : 기록 보관소, 자료실\nscatter : 흩어져 있다, 분산되다\nscan : (문서를) 스캔하다\nsearchable : 검색 가능한\ndescription : 설명, 기술\nduplication : 중복, 반복\npreserve : 보존하다, 지키다\nprevent : 방지하다, 막다\nunnecessary : 불필요한, 필요 없는\nroutine : 일상적인 절차, 관례\nlaboratory notebook : 실험실 노트북\neffort : 노력, 시간과 에너지\n\n[해설]\n이 글은 사례의 결과를 통해 “Preserving records can prevent unnecessary duplication of effort”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 '오래된 실험실 노트를 디지털화하는 것이 연구자들이 기록을 문서화하도록 훈련하는 것보다 더 중요하다'고 주장하지만, 지문은 두 방법 중 어느 것이 더 중요한지를 비교하는 내용이 전혀 없다. 지문의 핵심은 기록 보존이 불필요한 중복을 방지한다는 것이며, 디지털화와 연구자 훈련 간의 우열을 논하는 것은 지문에서 근거를 찾을 수 없는 내용이다.\n\n②번: ②는 '다른 사무실에 흩어진 기록들을 저장 공간을 절약하기 위해 재정리하는 대신 폐기해야 한다'고 주장하지만, 지문은 오히려 흩어진 기록들을 스캔하고 설명을 추가하여 적극적으로 보존한 것이 긍정적인 결과를 낳았다고 서술한다. 기록을 버려야 한다는 주장은 지문의 방향과 정반대이다.\n\n③번: ③은 '반복된 실험의 수가 일정 기준을 초과할 때만 아카이브 페이지를 스캔하고 설명하는 것이 가치 있다'고 주장하지만, 지문은 그러한 수치적 조건이나 임계값에 대해 전혀 언급하지 않는다. 지문은 조건 없이 기록 보존 자체가 불필요한 중복을 막는 데 효과적임을 말하고 있다.\n\n⑤번: ⑤는 '기존 기록을 발견한 연구자들이 원래 설명에 의존하는 대신 그것을 업데이트하고 확장해야 한다'고 주장하지만, 지문은 연구자들이 기존 기록을 활용하여 중복 실험을 피했다는 사실만을 전달할 뿐, 기록을 갱신하거나 확장해야 한다는 내용은 전혀 제시되지 않는다.",
@@ -2848,11 +2848,11 @@ const QUESTION_BANK = [
     "passage": "A neighborhood's flood map faced a problem that could not be solved simply by repeating its usual routine. Residents relied on memories of the last major storm. Volunteers combined interviews with publicly available elevation data. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. The map identified low streets overlooked by older planning documents. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. We should not evaluate such initiatives merely by their novelty or scale. Instead, decision-makers ought to examine who benefits, what evidence supports the result, and whether the approach fits local conditions. Different kinds of evidence can reveal hidden vulnerabilities.",
     "given_sentence": "",
     "choices": [
-      "① Flood risk maps should rely exclusively on historical storm records for accuracy.",
-      "② Residents' memories of past floods are too subjective to be used in planning.",
-      "③ Combining local experience with technical data produces more comprehensive risk assessments.",
-      "④ Flood mapping should be conducted only by certified civil engineers.",
-      "⑤ Community volunteers lack the expertise needed to contribute to hazard planning."
+      "홍수 위험 지도는 정확성을 위해 역사적 폭풍 기록에만 의존해야 한다.",
+      "과거 홍수에 대한 주민들의 기억은 너무 주관적이어서 계획에 활용할 수 없다.",
+      "지역 주민의 경험과 기술적 데이터를 결합하면 더 종합적인 위험 평가를 얻을 수 있다.",
+      "홍수 지도 작성은 공인된 토목 엔지니어만이 수행해야 한다.",
+      "지역 사회 자원봉사자들은 재해 계획에 기여할 전문성이 부족하다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 지역사회의 홍수 지도가 기존의 일상적인 방식만으로는 해결할 수 없는 문제에 직면했다. 주민들은 지난 대형 폭풍우의 기억에 의존했다. 자원봉사자들은 인터뷰와 공개적으로 이용 가능한 고도 데이터를 결합했다. 언뜻 보기에 이 조정은 실질적인 변화를 가져오기에는 너무 제한적으로 보였으나, 그 효과는 결과를 검토한 후에야 명확해졌다. 그 지도는 오래된 계획 문서에서 간과된 저지대 거리들을 파악했다. 이것이 모든 상황에서 동일한 조치가 성공한다는 것을 보장하지는 않는데, 자원과 지역의 필요성이 다를 수 있기 때문이다. 우리는 그러한 이니셔티브를 단순히 그 참신성이나 규모로만 평가해서는 안 된다. 대신 의사결정자들은 누가 혜택을 받는지, 어떤 증거가 결과를 뒷받침하는지, 그리고 그 접근 방식이 지역 조건에 맞는지를 살펴봐야 한다. 다양한 종류의 증거는 숨겨진 취약점을 드러낼 수 있다.\n\n[주요 어휘]\n# 수능 영어 지문 주요 단어/표현\n\nflood map : 홍수 지도\n\nroutine : 일상적인 절차, 관례\n\nrelied on : ~에 의존하다\n\nelevation data : 고도 데이터\n\nadjustment : 조정, 수정\n\nsubstantial : 상당한, 실질적인\n\nidentify : 파악하다, 확인하다\n\noverlook : 간과하다, 놓치다\n\nguarantee : 보장하다\n\nmeasure : 조치, 방법\n\nnovelty : 새로움, 신기함\n\ninitiative : 주도권, 주요 사업\n\nevidence : 증거, 근거\n\nvulnerabilities : 취약점, 약점\n\n[해설]\n필자는 새 방안의 규모·신기함보다 이용자 요구와 실제 결과를 평가해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 주민의 기억과 공개 데이터를 결합했다고 명시하므로, 역사적 기록만 사용해야 한다는 주장은 지문의 핵심과 배치된다.\n\n②번: 지문은 주민의 기억이 공개 데이터와 함께 사용될 때 효과적임을 보여주므로, 주민의 기억이 너무 주관적이어서 사용할 수 없다는 주장은 거짓이다.\n\n③번: 지문에서 \"자원봉사자들이 인터뷰(지역 경험)와 공개 가용 표고 데이터(기술 데이터)를 결합\"하여 더 포괄적인 위험 평가를 만들었으므로, 이 선지가 지문의 주요 주장을 정확히 반영한다.\n\n④번: 지문은 결정권자가 누가 혜택을 받는지, 증거, 지역 조건 적합성을 검토해야 한다고만 말할 뿐, 공인된 토목기술자만 수행해야 한다는 제한을 언급하지 않는다.\n\n⑤번: 지문에서 \"자원봉사자들이 인터뷰와 데이터를 결합\"하여 성공적인 결과를 도출했으므로, 자원봉사자가 기여할 수 없다는 주장은 지문의 내용과 모순된다.",
@@ -2865,11 +2865,11 @@ const QUESTION_BANK = [
     "passage": "A harbor town's seawall debate faced a problem that could not be solved simply by repeating its usual routine. Residents assumed a higher wall was the only flood solution. Engineers compared barriers with restored marshes and revised drainage. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. The combined proposal addressed several risks rather than just wave height. Complex problems often require multiple complementary responses.",
     "given_sentence": "",
     "choices": [
-      "① Raising the seawall height remains the most reliable solution when coastal flooding threatens a harbor town.",
-      "② Restoring marshes and improving drainage can fully replace the need for any structural flood barriers in coastal areas.",
-      "③ The engineers' comparison of barriers and marshes shows that flood prevention is best handled by specialists without resident input.",
-      "④ A community's initial assumption about flood risk should guide the final engineering decision even when alternatives exist.",
-      "⑤ Tackling multifaceted challenges is more effective when several coordinated strategies are combined"
+      "해수면 상승 위협을 받는 항구 도시에서 방벽 높이를 높이는 것이 가장 신뢰할 수 있는 해결책이다",
+      "습지 복원과 배수 개선은 연안 지역의 모든 구조적 홍수 방벽의 필요성을 완전히 대체할 수 있다",
+      "방벽과 습지를 비교한 엔지니어들의 연구는 홍수 예방이 주민 의견 없이 전문가에 의해 처리되어야 함을 보여준다",
+      "대안이 있더라도 홍수 위험에 대한 지역 사회의 초기 가정이 최종 공학적 결정을 이끌어야 한다",
+      "다면적인 과제는 여러 가지 조율된 전략을 결합할 때 더 효과적으로 해결된다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 항구 도시의 방조제 논쟁이 관례적인 방식으로는 해결할 수 없는 문제에 직면했다. 주민들은 더 높은 방조제만이 유일한 홍수 대책이라고 생각했다. 기술자들은 방벽과 복원된 습지, 그리고 개선된 배수 시스템을 비교했다. 그 결과는 광범위하지만 초점이 흐린 노력보다 신중하게 선택된 변화가 더 효과적일 수 있음을 시사했다. 통합 제안은 단순히 파도의 높이뿐만 아니라 여러 위험 요소를 해결했다. 복잡한 문제들은 종종 여러 개의 상호보완적인 해결책을 필요로 한다.\n\n[주요 어휘]\nseawall : 방파제, 해안 제방\nflood : 홍수, 범람\nbarrier : 장벽, 방어물\nrestored marshes : 복원된 습지\nrevised drainage : 개선된 배수 체계\noutcome : 결과, 결말\ncarefully chosen : 신중하게 선택된\nproductive : 생산적인, 효과적인\nbroad : 광범위한, 포괄적인\nunfocused : 초점이 맞지 않은, 산만한\ncomplementary : 상호보완적인\nmultiple : 다수의, 여러 개의\n\n[해설]\n이 글은 사례의 결과를 통해 “Complex problems often require multiple complementary responses”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 방벽 높이를 높이는 것이 가장 신뢰할 수 있는 해결책이라고 주장하지만, 지문에서는 주민들이 더 높은 벽만을 해결책으로 가정했던 것이 문제였으며, 엔지니어들은 습지 복원 및 배수 개선 등의 대안을 비교함으로써 복합적 접근이 더 효과적임을 보여주었으므로 이 선택지는 지문의 핵심 내용과 정반대된다.\n\n②번: ②는 습지 복원과 배수 개선이 구조적 방벽의 필요성을 완전히 대체할 수 있다고 주장하지만, 지문은 방벽과 습지 복원·배수 개선을 비교한 후 이를 결합한 제안(combined proposal)이 여러 위험에 대응했다고 설명하므로, 어느 한 방법이 다른 방법을 완전히 대체한다는 주장은 지문의 내용과 다르다.\n\n③번: ③은 홍수 예방이 주민 의견 없이 전문가만이 처리해야 한다고 주장하지만, 지문은 주민들의 가정(더 높은 벽)을 출발점으로 삼아 엔지니어들이 대안을 비교한 과정을 서술할 뿐, 주민 참여를 배제해야 한다는 내용은 전혀 언급하지 않는다.\n\n④번: ④는 대안이 존재하더라도 지역사회의 초기 가정이 최종 공학적 결정을 이끌어야 한다고 주장하지만, 지문에서는 주민들의 초기 가정(높은 벽만이 해결책)이 한계를 가졌고 엔지니어들이 이를 넘어서는 복합적 대안을 제시한 것이 더 효과적이었다고 설명하므로, 이 선택지는 지문의 교훈과 정반대 방향을 제시한다.",
@@ -2882,11 +2882,11 @@ const QUESTION_BANK = [
     "passage": "A community radio station's translation project faced a problem that could not be solved simply by repeating its usual routine. Emergency announcements reached only speakers of the majority language. Volunteers prepared versions in the languages used locally. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. More residents understood where to find assistance during a storm. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. Inclusive communication improves the reach of essential information.",
     "given_sentence": "",
     "choices": [
-      "① Translating emergency announcements into local languages guarantees equal outcomes across all communities.",
-      "② Adapting messages to varied audiences extends the impact of important information",
-      "③ The delay in recognizing the translation project's impact suggests that volunteer efforts are rarely worth pursuing.",
-      "④ Broadcasting emergency information in the majority language alone is sufficient when resources for translation are limited.",
-      "⑤ Community radio stations should prioritize expanding their volunteer base rather than adjusting the content of their announcements."
+      "긴급 방송을 지역 언어로 번역하면 모든 지역 사회에서 동등한 결과가 보장된다.",
+      "메시지를 다양한 청중에 맞게 조정하면 중요한 정보의 영향력이 확대된다",
+      "번역 프로젝트의 효과를 인식하는 데 걸린 시간은 자원봉사 활동이 추구할 가치가 거의 없음을 시사한다.",
+      "번역 자원이 부족할 때 다수 언어로만 긴급 정보를 방송하는 것으로 충분하다.",
+      "지역 사회 라디오 방송국은 방송 내용을 조정하기보다 자원봉사자 기반을 확대하는 데 우선순위를 두어야 한다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n지역사회 라디오 방송국의 번역 프로젝트는 기존의 관례적 방식을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 긴급 공지사항은 주류 언어 사용자들에게만 전달되고 있었던 것이다. 자원봉사자들은 지역에서 실제로 사용되는 여러 언어로 된 버전을 준비했다. 언뜻 보기에 이러한 조치는 너무 제한적이어서 실질적인 변화를 만들어내기 어려워 보였으나, 그 효과는 결과를 검토한 후에야 명확해졌다. 폭풍우 발생 시 더 많은 주민들이 지원을 받을 수 있는 장소를 파악할 수 있게 된 것이다. 다만 이 방법이 모든 상황에서 성공을 보장하는 것은 아닌데, 이는 지역마다 보유한 자원과 필요한 것들이 다르기 때문이다. 포용적인 소통은 필수 정보가 더 많은 사람들에게 도달하도록 한다.\n\n[주요 어휘]\n1. community radio station : 지역 라디오 방송국\n2. translation project : 번역 프로젝트\n3. routine : 일상적인 절차, 관례\n4. emergency announcements : 긴급 공지사항\n5. majority language : 다수 언어\n6. substantial difference : 실질적인 차이\n7. outcome : 결과, 성과\n8. inclusive communication : 포용적 의사소통\n9. essential information : 필수 정보\n10. resources : 자원, 수단\n\n[해설]\n이 글은 사례의 결과를 통해 “Inclusive communication improves the reach of essential information”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①번은 긴급 방송을 현지 언어로 번역하면 모든 지역사회에서 동등한 결과를 보장한다고 주장하지만, 지문은 '자원과 지역 수요가 다를 수 있기 때문에 동일한 조치가 모든 환경에서 성공한다는 보장은 없다'고 명시적으로 밝히고 있어 지문의 내용과 정반대된다.\n\n③번: ③번은 번역 프로젝트의 효과를 인식하는 데 지연이 있었다는 점을 근거로 자원봉사 노력은 추구할 가치가 거의 없다고 주장하지만, 지문은 오히려 번역 작업 덕분에 더 많은 주민들이 폭풍 시 도움을 받을 곳을 알게 되었다고 긍정적인 결과를 제시하고 있어 자원봉사 노력의 가치를 부정하는 것은 지문의 흐름과 맞지 않는다.\n\n④번: ④번은 번역 자원이 부족할 때 다수 언어만으로 긴급 정보를 방송하는 것으로 충분하다고 주장하지만, 지문은 다수 언어 사용자에게만 긴급 방송이 전달되는 것이 문제였음을 출발점으로 삼고 있으며 현지 언어 번역을 통해 더 많은 주민이 정보를 얻었다고 서술하므로 이 선택지는 지문의 핵심 메시지와 정면으로 배치된다.\n\n⑤번: ⑤번은 지역사회 라디오 방송국이 방송 내용 조정보다 자원봉사자 기반 확대를 우선시해야 한다고 주장하지만, 지문은 자원봉사자 수 확대가 아니라 현지 언어로 방송 내용을 조정한 것이 더 많은 주민에게 필수 정보를 전달하는 데 효과적이었다고 강조하고 있어 지문의 요지와 어긋난다.",
@@ -2899,11 +2899,11 @@ const QUESTION_BANK = [
     "passage": "A music school's instrument loans faced a problem that could not be solved simply by repeating its usual routine. Children from lower-income families struggled to afford instruments. The school created a lending program supported by donations. More students could join ensembles before deciding what to purchase. Reducing upfront costs can widen access to an activity.",
     "given_sentence": "",
     "choices": [
-      "① Donation-based lending programs succeed only when the donated instruments are of professional quality",
-      "② Students from lower-income families benefit most when they are encouraged to purchase instruments before joining ensembles",
-      "③ A school's instrument lending program works best when it limits participation to students who have already chosen a specific instrument",
-      "④ Lowering the initial cost barrier allows a broader range of people to engage in an activity",
-      "⑤ Any improvement proves that the same intervention will work in every location."
+      "기부 기반 대출 프로그램은 기증된 악기가 전문가 수준일 때만 성공한다.",
+      "저소득 가정 학생들은 앙상블에 참여하기 전에 악기를 구입하도록 권장될 때 가장 큰 혜택을 받는다.",
+      "학교의 악기 대출 프로그램은 이미 특정 악기를 선택한 학생으로 참여를 제한할 때 가장 잘 운영된다.",
+      "초기 비용 장벽을 낮추면 더 많은 사람들이 활동에 참여할 수 있다.",
+      "어떤 개선이든 동일한 방법이 모든 곳에서 효과적임을 증명한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n음악학교의 악기 대출 문제는 기존의 일상적인 방식을 반복하는 것만으로는 해결할 수 없었다. 저소득 가정의 아이들은 악기를 구입할 여유가 없었다. 학교는 기부금으로 지원되는 대출 프로그램을 만들었다. 더 많은 학생들이 악기 구입을 결정하기 전에 앙상블에 참여할 수 있게 되었다. 초기 비용을 줄이면 활동에 대한 접근성을 넓힐 수 있다.\n\n[주요 어휘]\ninstrument loan : 악기 대출\nlower-income families : 저소득 가정\nlending program : 대출 프로그램\ndonations : 기부금\nensembles : 앙상블, 연주단\nupfront costs : 초기 비용\nwiden access : 접근성을 넓히다\nafford : 여유가 있다, 구입할 수 있다\nroutine : 일상적인 방식, 관례\nstruggling : 어려움을 겪다\n\n[해설]\n이 글은 사례의 결과를 통해 “Reducing upfront costs can widen access to an activity”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 기부된 악기가 전문가 수준의 품질이어야만 대여 프로그램이 성공한다고 주장하지만, 지문에서는 악기의 품질에 대한 언급이 전혀 없으며 단지 기부를 통한 대여 프로그램이 더 많은 학생들의 참여를 가능하게 했다는 점만 서술하고 있으므로 지문의 내용과 무관한 조건을 추가한 오답이다.\n\n②번: ②는 저소득층 학생들이 앙상블에 참여하기 전에 악기를 먼저 구매하도록 장려받을 때 가장 큰 혜택을 얻는다고 하지만, 지문은 오히려 초기 구매 비용 부담을 줄여 학생들이 구매를 결정하기 전에 앙상블에 참여할 수 있도록 한 것이 핵심이므로 지문의 내용과 정반대되는 오답이다.\n\n③번: ③은 대여 프로그램이 이미 특정 악기를 선택한 학생들로 참여를 제한할 때 가장 효과적이라고 주장하지만, 지문에서는 더 많은 학생들이 구매를 결정하기 전에 앙상블에 참여할 수 있도록 접근성을 넓히는 것이 목적이었으므로 지문의 방향과 정반대되는 오답이다.\n\n⑤번: ⑤는 어떤 개선이든 동일한 개입이 모든 지역에서 효과가 있음을 증명한다고 주장하지만, 지문은 특정 음악 학교의 대여 프로그램 사례를 통해 초기 비용 절감이 접근성을 높인다는 점을 말하고 있을 뿐, 모든 환경에서의 보편적 적용 가능성에 대해서는 전혀 언급하지 않으므로 지문에서 근거를 찾을 수 없는 오답이다.",
@@ -2916,11 +2916,11 @@ const QUESTION_BANK = [
     "passage": "A university's open lecture series faced a problem that could not be solved simply by repeating its usual routine. Academic talks were advertised mainly within departments. Organizers added plain-language summaries and evening sessions. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. Residents without university affiliations began attending regularly. Changing the invitation can change who feels welcome.",
     "given_sentence": "",
     "choices": [
-      "① Adding plain-language summaries alone is sufficient to make academic lectures accessible to outside residents.",
-      "② Evening sessions proved more influential than any change to the wording of invitations in drawing new attendees.",
-      "③ Advertising lectures across multiple departments simultaneously is the most reliable way to broaden audience participation.",
-      "④ Revising how an event is promoted can attract participants who would otherwise feel excluded",
-      "⑤ Once non-affiliated residents begin attending, extending the lecture series to additional venues ensures continued growth."
+      "쉬운 언어로 된 요약문을 추가하는 것만으로도 학술 강연을 외부 주민들이 접근 가능하게 만들기에 충분하다.",
+      "저녁 시간대 강연은 초대장의 문구를 바꾸는 것보다 새로운 참석자를 모으는 데 더 큰 영향을 미쳤다.",
+      "여러 학과에 동시에 강연을 홍보하는 것이 청중 참여를 넓히는 가장 확실한 방법이다.",
+      "행사 홍보 방식을 수정하면 그렇지 않았으면 소외감을 느꼈을 참가자들을 끌어들일 수 있다.",
+      "비소속 주민들이 참석하기 시작하면, 강연 시리즈를 추가 장소로 확대하는 것이 지속적인 성장을 보장한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 대학의 공개 강연 시리즈가 기존의 관행을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 학술 강연은 주로 각 학과 내에서만 광고되었다. 주최측은 일반인을 위한 요약본을 추가하고 저녁 시간대 강연을 개설했다. 그 결과는 광범위하지만 초점이 흐릿한 노력보다 신중하게 선택된 변화가 훨씬 더 효과적일 수 있음을 시사했다. 대학 소속이 아닌 지역 주민들이 정기적으로 참석하기 시작했다. 초대 방식을 바꾸면 누가 환영받는다고 느끼는지도 달라진다.\n\n[주요 어휘]\nopen lecture series : 공개 강연 시리즈\nadvertise : 광고하다, 알리다\nplain-language : 평이한 언어의, 일반인이 이해하기 쉬운\naffiliation : 소속, 관계\noutcome : 결과, 성과\ncarefully chosen : 신중하게 선택된\nproductive : 효과적인, 생산적인\nunfocused : 초점이 맞지 않은, 산만한\nroutine : 일상적인 방식, 관례\nbroad : 광범위한, 폭넓은\nfeel welcome : 환영받는 느낌을 받다\ninvitation : 초대, 제시 방식\n\n[해설]\n이 글은 사례의 결과를 통해 “Changing the invitation can change who feels welcome”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 '평이한 언어 요약본 추가만으로도 외부 주민의 접근성을 높이기에 충분하다'고 주장하지만, 지문은 평이한 언어 요약본과 저녁 세션 추가를 포함한 복합적인 변화가 함께 이루어졌음을 언급하며, 어느 하나만으로 충분하다고 단정짓지 않는다. 지문의 핵심은 '초대 방식의 변화'가 참여자를 바꾼다는 것이지, 특정 단일 조치의 충분성이 아니다.\n\n②번: ②는 '저녁 세션이 초대 문구 변경보다 더 큰 영향을 미쳤다'고 주장하지만, 지문은 저녁 세션과 평이한 언어 요약본을 동등하게 나열할 뿐 둘 중 어느 것이 더 효과적이었는지 비교하거나 우열을 가리지 않는다. 오히려 지문의 결론은 '초대 방식의 변화가 누가 환영받는다고 느끼는지를 바꾼다'는 전반적인 메시지에 초점을 맞추고 있다.\n\n③번: ③은 '여러 학과에 동시에 강연을 홍보하는 것이 청중 참여를 넓히는 가장 확실한 방법'이라고 주장하지만, 지문은 오히려 기존에 학과 내부 위주로 광고하던 방식이 문제였음을 지적하며, 단순히 더 많은 학과로 홍보를 확대하는 것은 해결책으로 제시되지 않는다. 지문은 넓고 초점 없는 노력보다 신중하게 선택된 변화가 더 생산적임을 강조한다.\n\n⑤번: ⑤는 '비소속 주민들이 참석하기 시작하면 강연 시리즈를 추가 장소로 확장하는 것이 지속적인 성장을 보장한다'고 주장하지만, 지문은 추가 장소 확장에 대해 전혀 언급하지 않는다. 지문의 결론은 장소 확장이 아니라 '초대 방식을 바꾸는 것'이 소외감을 느끼던 사람들을 참여하게 만든다는 것이며, ⑤는 지문에 근거 없는 내용을 임의로 추가한 오답이다.",
@@ -2933,11 +2933,11 @@ const QUESTION_BANK = [
     "passage": "A museum's children-led tours faced a problem that could not be solved simply by repeating its usual routine. Adult guides usually decided which objects deserved attention. The museum invited children to select exhibits and prepare questions. At first glance, the adjustment might have seemed too limited to make a substantial difference; its effect became apparent only after the outcome was examined. Families noticed unusual details that standard tours overlooked. This does not guarantee that the same measure will succeed in every setting, because resources and local needs may differ. New perspectives can reveal value in familiar collections.",
     "given_sentence": "",
     "choices": [
-      "① Involving children in museum tours guarantees that every family will find the experience equally engaging",
-      "② Applying a fresh perspective to existing materials can uncover value that was previously overlooked",
-      "③ The museum's improvement came primarily from adult guides revising the questions they had always used",
-      "④ Standard tours led by adult guides remain the most reliable method for highlighting the true value of museum collections",
-      "⑤ Once children's perspectives are introduced to museum tours, the same approach can be applied universally across all institutions"
+      "어린이를 박물관 관람에 참여시키면 모든 가족이 동등하게 흥미를 느낄 것이 보장된다.",
+      "기존 자료에 새로운 시각을 적용하면 그동안 간과되었던 가치를 발견할 수 있다.",
+      "박물관의 개선은 주로 성인 안내원이 기존에 사용하던 질문을 수정한 데서 비롯되었다.",
+      "성인 안내원이 이끄는 표준 관람은 박물관 소장품의 진정한 가치를 부각하는 가장 신뢰할 수 있는 방법으로 남아 있다.",
+      "어린이의 시각이 박물관 관람에 도입되면, 동일한 방식을 모든 기관에 보편적으로 적용할 수 있다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n어린이 중심의 박물관 투어는 일상적인 루틴을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 성인 안내자들은 보통 어떤 전시물에 주목할 가치가 있는지를 결정했다. 박물관은 어린이들에게 전시물을 선택하고 질문을 준비하도록 초대했다. 언뜻 보면 이러한 변화는 의미 있는 차이를 만들기에는 너무 제한적으로 보였지만, 그 효과는 결과를 검토한 후에야 분명해졌다. 가족들은 표준 투어에서 놓친 특이한 세부 사항들을 발견했다. 이것이 모든 환경에서 같은 조치가 성공할 것을 보장하지는 않는데, 그 이유는 자원과 지역의 필요가 다를 수 있기 때문이다. 새로운 관점은 익숙한 소장품들 속에서 가치를 드러낼 수 있다.\n\n[주요 어휘]\n1. children-led tours : 어린이 주도 투어\n2. routine : 일상적인 절차, 관례\n3. deserved attention : 주목할 가치가 있다\n4. select : 선택하다\n5. at first glance : 언뜻 보기에, 처음에는\n6. substantial difference : 상당한 차이\n7. overlooked : 놓치다, 간과하다\n8. guarantee : 보장하다\n9. resources : 자원, 수단\n10. reveal value : 가치를 드러내다\n11. familiar collections : 익숙한 컬렉션\n12. perspectives : 관점, 시각\n\n[해설]\n이 글은 사례의 결과를 통해 “New perspectives can reveal value in familiar collections”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①번은 어린이가 박물관 투어에 참여하면 '모든 가족'이 '동등하게' 흥미로운 경험을 한다고 주장하지만, 지문에서는 '같은 조치가 모든 환경에서 성공한다는 보장은 없다(This does not guarantee that the same measure will succeed in every setting)'고 명시적으로 경고하고 있으므로 지문의 내용과 정면으로 배치된다.\n\n③번: ③번은 박물관의 개선이 '성인 가이드가 기존에 사용하던 질문을 수정한 것'에서 비롯되었다고 하지만, 지문에서는 오히려 어린이들이 전시물을 직접 선택하고 질문을 준비하도록 한 것이 변화의 핵심이라고 설명하고 있어, 성인 가이드의 역할 수정이 아닌 어린이의 새로운 시각 도입이 개선의 원인임을 간과한 오답이다.\n\n④번: ④번은 성인 가이드가 이끄는 표준 투어가 '박물관 소장품의 진정한 가치를 부각하는 가장 신뢰할 수 있는 방법'이라고 주장하지만, 지문에서는 표준 투어가 가족들이 주목하는 특이한 세부 사항들을 놓쳤다(overlooked)고 직접적으로 언급하고 있어 지문의 내용과 반대되는 주장이다.\n\n⑤번: ⑤번은 어린이의 시각이 도입되면 '모든 기관에 보편적으로 동일한 접근법을 적용할 수 있다'고 하지만, 지문에서는 자원과 지역적 필요가 다를 수 있기 때문에 같은 방식이 모든 환경에서 성공한다는 보장은 없다고 명시하고 있어 지문의 경고를 정면으로 무시한 오답이다.",
@@ -2950,11 +2950,11 @@ const QUESTION_BANK = [
     "passage": "A countryside observatory's dark-sky policy faced a problem that could not be solved simply by repeating its usual routine. Powerful outdoor lamps washed out faint stars above the village. Residents installed shielded lights aimed toward the ground. Night visibility remained usable while the sky grew darker. Careful design can reconcile competing environmental needs.",
     "given_sentence": "",
     "choices": [
-      "① Shielding outdoor lamps from the sky is ultimately too costly for small rural communities to adopt",
-      "② Replacing powerful lamps with shielded ones forces residents to sacrifice nighttime visibility for astronomical goals",
-      "③ The observatory's dark-sky problem was resolved only after the village agreed to eliminate all outdoor lighting entirely",
-      "④ Thoughtful engineering can allow different environmental priorities to be met simultaneously",
-      "⑤ The most effective strategy is to ignore the original problem until it disappears."
+      "야외 조명을 하늘로부터 차단하는 것은 소규모 농촌 지역 사회가 도입하기에는 궁극적으로 비용이 너무 많이 든다",
+      "강력한 조명을 차광 조명으로 교체하면 주민들은 천문학적 목적을 위해 야간 가시성을 희생해야 한다",
+      "천문대의 어두운 하늘 문제는 마을이 모든 야외 조명을 완전히 없애기로 합의한 후에야 해결되었다",
+      "사려 깊은 공학적 설계는 서로 다른 환경적 우선순위를 동시에 충족할 수 있다",
+      "가장 효과적인 전략은 문제가 사라질 때까지 원래 문제를 무시하는 것이다"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n시골 천문대의 어두운 밤하늘 정책은 통상적인 방식의 반복만으로는 해결할 수 없는 문제에 직면했다. 마을 위의 강력한 실외 조명이 희미한 별들을 사라지게 했다. 주민들은 지면을 향하도록 설계된 차폐 조명을 설치했다. 밤의 가시성은 충분히 유지되면서 하늘은 더욱 어두워졌다. 신중한 설계를 통해 서로 상충하는 환경 관련 요구 사항들을 조화시킬 수 있다.\n\n[주요 어휘]\n# 수능 영어 어휘 학습 리스트\n\nobservatory : 천문대\ndark-sky policy : 밤하늘 보존 정책\nwash out : 희미하게 하다, 없애다\nfaint : 희미한, 약한\nshield : 보호하다, 차단하다\nvisibility : 시야, 가시성\nreconcile : 조화시키다, 양립시키다\ncompeting : 상충하는, 경쟁하는\nenvironmental needs : 환경적 필요\nroutine : 일상적인 절차, 루틴\n\n[해설]\n이 글은 사례의 결과를 통해 “Careful design can reconcile competing environmental needs”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: 지문은 차폐 조명 설치가 실제로 효과적으로 이루어졌다고 서술하고 있으므로, 소규모 농촌 공동체에 비용 부담이 너무 크다는 내용은 지문 어디에도 언급되지 않은 근거 없는 주장입니다.\n\n②번: 지문은 차폐 조명을 설치한 후에도 야간 시야가 여전히 사용 가능한 수준으로 유지되었다고 명시하고 있으므로, 주민들이 야간 시야를 희생해야 했다는 내용은 지문의 사실과 정반대입니다.\n\n③번: 지문은 주민들이 모든 외부 조명을 완전히 제거한 것이 아니라 차폐 조명으로 교체하는 방식으로 문제를 해결했다고 설명하고 있으므로, 야외 조명을 전부 없앴다는 내용은 지문과 일치하지 않습니다.\n\n④번: 지문의 핵심은 shielded lights라는 신중한 설계(thoughtful engineering)를 통해 밤하늘 어두움(dark sky)과 주민 안전(ground visibility)이라는 서로 다른 환경 목표를 동시에 달성했다는 것이다.\n\n⑤번: 지문은 문제를 무시하지 않고 실제로 shielded lights를 설치하여 적극적으로 해결했으므로, 문제를 외면하는 전략은 지문의 내용과 반대된다.",
@@ -2967,11 +2967,11 @@ const QUESTION_BANK = [
     "passage": "A neighborhood gym's beginner hours faced a problem that could not be solved simply by repeating its usual routine. New members avoided busy sessions because they felt inexperienced. The gym offered guided quiet periods with introductory demonstrations. The outcome suggested that a carefully chosen change can be more productive than a broad but unfocused effort. More beginners returned and gradually joined regular classes. Reducing social pressure can make participation more inclusive.",
     "given_sentence": "",
     "choices": [
-      "① Scheduling dedicated beginner sessions is less effective than simply expanding the gym's overall capacity",
-      "② Introductory demonstrations are most beneficial when offered during the gym's busiest hours rather than quieter periods",
-      "③ Attracting new gym members depends more on upgrading equipment than on reducing the pressure of group settings",
-      "④ Once beginners feel comfortable in guided sessions, they rarely feel motivated to transition into regular classes",
-      "⑤ Easing the social expectations placed on newcomers can broaden participation in an activity"
+      "초보자 전용 시간을 배정하는 것은 단순히 헬스장 전체 수용 인원을 늘리는 것보다 덜 효과적이다",
+      "입문 시연은 조용한 시간대보다 헬스장이 가장 붐비는 시간에 제공될 때 가장 유익하다",
+      "새로운 헬스장 회원을 유치하는 것은 그룹 환경의 부담을 줄이는 것보다 시설 개선에 더 의존한다",
+      "초보자들이 지도 세션에서 편안함을 느끼게 되면 정규 수업으로 전환할 동기를 거의 느끼지 않는다",
+      "신규 참여자에 대한 사회적 기대를 낮추면 활동 참여를 더 넓힐 수 있다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 지역 체육관의 초급자 시간대는 평소 루틴을 반복하는 것만으로는 해결할 수 없는 문제에 직면했다. 신입 회원들은 자신이 미숙하다고 느껴 붐비는 시간을 피했다. 체육관은 입문자용 설명을 포함한 조용한 프로그램을 운영하기로 결정했다. 결과는 광범위하지만 초점이 흐릿한 노력보다 신중하게 선택된 변화가 더 효과적일 수 있음을 시사했다. 더 많은 초급자들이 복귀했고 점차 정규 수업에 참여하기 시작했다. 사회적 압박감을 줄이는 것이 참여를 더욱 포용적으로 만들 수 있다.\n\n[주요 어휘]\nbeginner hours : 초보자 시간대\navoid : 피하다, 회피하다\ninexperienced : 경험이 부족한\nguided quiet periods : 지도받는 조용한 시간\nintroductory demonstrations : 입문 시연\noutcome : 결과, 성과\ncarefully chosen change : 신중하게 선택된 변화\nproductive : 생산적인, 효과적인\nunfocused effort : 초점이 맞지 않은 노력\ninclusive : 포용적인, 모두를 포함하는\nsocial pressure : 사회적 압박\nparticipation : 참여\n\n[해설]\n이 글은 사례의 결과를 통해 “Reducing social pressure can make participation more inclusive”라는 핵심 요지를 전달합니다.\n\n[오답 해설]\n①번: ①은 초보자를 위한 전용 시간을 배정하는 것이 단순히 헬스장의 전체 수용 인원을 늘리는 것보다 덜 효과적이라고 주장하지만, 지문에서는 오히려 '신중하게 선택된 변화(초보자 전용 조용한 시간 운영)'가 광범위하고 초점 없는 노력보다 더 생산적임을 보여주므로 지문의 내용과 정반대이다.\n\n②번: ②는 입문 시연이 가장 붐비는 시간대에 제공될 때 가장 효과적이라고 주장하지만, 지문에서는 새 회원들이 바쁜 세션을 피했으며 '조용한 시간대'에 입문 시연을 제공한 것이 긍정적인 결과로 이어졌다고 명시하고 있어 지문의 내용과 상반된다.\n\n③번: ③은 새 회원 유치가 그룹 환경의 압박을 줄이는 것보다 장비 업그레이드에 더 의존한다고 주장하지만, 지문에서는 장비에 대한 언급은 전혀 없으며 오히려 사회적 압박을 줄이는 것이 참여를 더 포용적으로 만들었다고 명확히 서술하고 있다.\n\n④번: ④는 초보자들이 가이드 세션에서 편안함을 느끼게 된 후에도 정규 수업으로 전환하려는 동기를 거의 느끼지 못한다고 주장하지만, 지문에서는 더 많은 초보자들이 돌아와 '점차 정규 수업에 합류했다'고 서술하고 있어 지문의 내용과 직접적으로 모순된다.",
@@ -3834,11 +3834,11 @@ const QUESTION_BANK = [
     "passage": "A coastal biologist monitored a beach where tourism was increasing. The number of visitors rose, but nesting birds declined only on beaches where night lighting had also expanded. Restricting lights during nesting season helped protect birds without closing the beach. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook.",
     "given_sentence": "",
     "choices": [
-      "① visitor numbers alone determine the severity of harm to nesting birds",
-      "② complete beach closure is the only reliable method to preserve coastal wildlife",
-      "③ careful design can reconcile recreation and wildlife protection",
-      "④ nighttime lighting expansion is the primary cause of all coastal biodiversity loss",
-      "⑤ tourism growth and wildlife conservation are inherently incompatible goals"
+      "방문객 수만이 둥지를 트는 새에 대한 피해 정도를 결정한다.",
+      "해안 야생 동물을 보호하는 유일하고 신뢰할 수 있는 방법은 해변을 완전히 폐쇄하는 것이다.",
+      "세심한 설계를 통해 여가 활동과 야생 동물 보호를 양립시킬 수 있다.",
+      "야간 조명 확대가 모든 해안 생물 다양성 손실의 주요 원인이다.",
+      "관광 성장과 야생 동물 보전은 본질적으로 양립할 수 없는 목표이다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 연안 생물학자가 관광객이 증가하는 해변을 모니터링했다. 방문객의 수는 증가했지만, 야간 조명이 확대된 해변에서만 산란하는 새의 개체수가 감소했다. 산란 시즌 동안 조명을 제한하자 해변을 폐쇄하지 않으면서도 새들을 보호할 수 있었다. 이 사례는 겉보기에 단순해 보이는 결과가 사실은 간과하기 쉬운 조건들에 어떻게 좌우되는지를 보여준다.\n\n[주요 어휘]\ncoastal biologist : 해안 생물학자\nmonitor : 관찰하다, 모니터링하다\nnesting : 둥지를 짓는, 번식하는\ndecline : 감소하다\nexpand : 확대되다, 증가하다\nrestrict : 제한하다\nnesting season : 번식기\noverlook : 간과하다, 놓치다\nillustrate : 예시하다, 보여주다\nstraightforward : 단순한, 명백한\ndepend on : ~에 달려있다\ncondition : 조건, 상황\n\n[해설]\n사례의 핵심은 “careful design can reconcile recreation and wildlife protection”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 방문객 수만으로 둥지를 트는 새들에 대한 피해 정도가 결정된다고 주장하지만, 지문에서는 방문객 수가 증가했음에도 불구하고 야간 조명이 함께 확대된 해변에서만 조류가 감소했다고 명시하고 있어, 방문객 수 단독이 아닌 야간 조명이라는 조건이 핵심 변수임을 보여준다.\n\n②번: ②는 해안 야생동물을 보호하기 위한 유일한 방법이 해변 전면 폐쇄라고 주장하지만, 지문에서는 해변을 닫지 않고도 둥지 번식 시기에 조명을 제한하는 것만으로 새를 보호할 수 있었다고 설명하고 있어 전면 폐쇄 외의 대안적 방법이 효과적임을 직접적으로 반박한다.\n\n④번: ④는 야간 조명 확대가 모든 해안 생물다양성 손실의 주된 원인이라고 일반화하고 있지만, 지문은 특정 해변의 둥지 조류 감소와 야간 조명의 관계만을 다루고 있을 뿐, 모든 해안 생물다양성 손실 전반으로 그 원인을 확대하는 근거는 제시하지 않는다.\n\n⑤번: ⑤는 관광 성장과 야생동물 보호가 본질적으로 양립할 수 없다고 주장하지만, 지문에서는 조명 제한이라는 설계적 조치를 통해 해변을 폐쇄하지 않으면서도 조류를 보호하는 데 성공했다고 설명하며, 두 목표가 충분히 공존 가능함을 보여준다.",
@@ -3851,11 +3851,11 @@ const QUESTION_BANK = [
     "passage": "A town offered free public buses on weekends. Ridership increased, yet many new passengers had previously walked rather than driven. The policy improved mobility but did less to cut car traffic than its supporters expected. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① policy success must be measured against its stated goal",
-      "② how free bus services guarantee a reduction in car usage",
-      "③ the importance of increasing ridership as the primary measure of transit success",
-      "④ why unexpected passengers undermine the value of public transportation",
-      "⑤ the tendency of weekend bus policies to worsen urban traffic congestion"
+      "정책의 성공은 명시된 목표를 기준으로 측정되어야 한다",
+      "무료 버스 서비스가 자동차 이용 감소를 보장하는 방법",
+      "승차율 증가를 대중교통 성공의 주요 지표로 삼는 것의 중요성",
+      "예상치 못한 승객들이 대중교통의 가치를 훼손하는 이유",
+      "주말 버스 정책이 도시 교통 혼잡을 악화시키는 경향"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n어떤 도시가 주말에 무료 공중버스 운행을 시작했다. 승객 수는 증가했지만, 새로 탑승한 많은 승객들은 이전에 자동차를 타지 않고 걸어 다니던 사람들이었다. 이 정책은 이동성을 개선했지만 지지자들이 기대했던 것만큼 자동차 통행량 감소에는 효과적이지 못했다. 이 사례는 겉으로는 단순해 보이는 결과가 실제로는 간과하기 쉬운 여러 조건에 달려 있다는 점을 보여준다. 이러한 관찰의 의미는 더 넓은 함의를 고려할 때 비로소 더욱 의미 있게 된다.\n\n[주요 어휘]\nridership : 승객 수, 대중교통 이용률\ncut car traffic : 자동차 통행량을 줄이다\nstraightforward : 단순한, 명확한\noverlook : 간과하다, 놓치다\nimplications : 함축된 의미, 영향\ntaken into account : 고려하다, 고려에 넣다\nmobility : 이동성, 이동의 자유\nsupporters : 지지자, 후원자\npolicy : 정책\npreviously : 이전에, 과거에\napparent : 겉으로는, 명백한\ncondition : 조건, 상황\n\n[해설]\n사례의 핵심은 “policy success must be measured against its stated goal”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: 정답입니다. 지문은 무료 버스 정책이 승객 증가라는 표면적 성과를 거뒀지만, 실제 목표인 자동차 이용 감소 목표는 덜 달성했다는 점을 강조하며, 정책의 성공 여부는 진정한 목표에 대해 측정해야 함을 보여줍니다.\n\n②번: 무료 버스 서비스가 자동차 이용을 반드시 줄인다고 단정하고 있으나, 지문에서는 새로운 승객 중 다수가 자동차가 아닌 도보에서 전환된 경우였다고 명시하며 차량 감소 효과가 기대에 미치지 못했다고 설명하므로, 이 선택지는 지문의 핵심 사례와 정반대되는 주장을 담고 있어 오답이다.\n\n③번: 승객 수 증가 자체를 대중교통 성공의 주된 척도로 삼는 것의 중요성을 주장하고 있으나, 지문은 오히려 탑승객이 늘었음에도 차량 감소라는 본래 목표 달성에는 미흡했다는 점을 들어 단순한 이용률 증가가 성공의 충분한 기준이 될 수 없음을 보여주므로 오답이다.\n\n④번: 예상치 못한 승객들이 대중교통의 가치를 훼손한다고 주장하고 있으나, 지문에서는 도보 이용자들이 버스로 전환된 현상을 대중교통 자체의 문제로 보지 않고 정책 효과를 평가할 때 간과하기 쉬운 조건의 예시로 활용하고 있어 오답이다.\n\n⑤번: 주말 버스 정책이 도시 교통 혼잡을 악화시키는 경향이 있다고 주장하고 있으나, 지문은 차량 감소 효과가 기대보다 적었다고만 언급할 뿐 혼잡이 오히려 심해졌다는 내용은 전혀 제시하지 않으므로 오답이다.",
@@ -3868,11 +3868,11 @@ const QUESTION_BANK = [
     "passage": "An engineer compared two insulation materials for housing. One cost less initially, while the other saved more heating energy over a decade. The best choice depended on the time horizon used to compare them. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① initial cost determines the optimal choice of building materials",
-      "② energy savings outweigh upfront expenses in housing decisions",
-      "③ the engineer's conclusion applies equally to all construction contexts",
-      "④ long-term value differs from immediate cost",
-      "⑤ hidden conditions rarely affect engineering comparisons"
+      "초기 비용이 건축 자재의 최적 선택을 결정한다.",
+      "주거 결정에서 에너지 절감 효과가 초기 비용을 능가한다.",
+      "엔지니어의 결론은 모든 건설 상황에 동일하게 적용된다.",
+      "장기적 가치는 즉각적인 비용과 다를 수 있다.",
+      "숨겨진 조건이 엔지니어링 비교에 영향을 미치는 경우는 드물다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 엔지니어가 주택용 단열재 두 가지를 비교했다. 하나는 초기 비용이 적게 들었고, 다른 하나는 10년에 걸쳐 난방 에너지를 더 많이 절약했다. 최선의 선택은 두 재료를 비교하는 데 사용되는 시간 범위에 따라 달라졌다. 이 사례는 겉보기에 단순해 보이는 결론이 간과하기 쉬운 조건들에 얼마나 크게 좌우되는지를 보여준다. 이러한 관찰은 그 더 넓은 함의까지 고려할 때 더욱 의미 있는 것이 된다.\n\n[주요 어휘]\ninsulation material : 단열재\ninitial cost : 초기 비용\nheating energy : 난방 에너지\ntime horizon : 시간 범위, 평가 기간\nstraightforward : 간단한, 명확한\noverlook : 간과하다, 놓치다\nbroader implications : 더 넓은 함의\ntake into account : 고려하다, 고려에 넣다\ndepend on : ~에 달려있다\nlong-term savings : 장기적 절감\n\n[해설]\n사례의 핵심은 “long-term value differs from immediate cost”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: 지문은 초기 비용이 낮은 재료와 장기 에너지 절감 효과가 큰 재료 중 최선의 선택이 비교에 사용된 시간적 관점에 따라 달라진다고 설명하므로, 초기 비용만이 최적의 선택을 결정한다는 것은 지문의 핵심 내용과 정반대이다.\n\n②번: 지문은 에너지 절감과 초기 비용 중 어느 것이 더 중요한지를 단정 짓지 않고, 어떤 시간적 기준을 적용하느냐에 따라 최선의 선택이 달라진다고 설명하므로, 에너지 절감이 초기 비용보다 우선한다고 단정하는 것은 지문의 내용을 지나치게 단순화한 것이다.\n\n③번: 지문은 엔지니어의 사례가 더 넓은 함의를 가진다고 언급하지만, 모든 건설 맥락에 동일하게 적용된다고 주장하지는 않으며, 오히려 결과가 간과하기 쉬운 조건에 따라 달라질 수 있음을 강조하므로 이 선택지는 지문을 과도하게 일반화한 오류를 범하고 있다.\n\n④번: 지문은 저렴한 초기 비용과 장기적 에너지 절감이라는 두 가치가 시간 범위에 따라 우선순위가 달라진다는 점을 보여줍니다. 이는 단기 비용과 장기 가치의 차이를 명확히 드러냅니다.\n\n⑤번: 지문은 겉보기에 명확해 보이는 결과도 간과하기 쉬운 조건에 의존한다고 명시하고 있으므로, 숨겨진 조건이 공학적 비교에 거의 영향을 미치지 않는다는 주장은 지문의 내용과 정면으로 배치된다.",
@@ -3885,11 +3885,11 @@ const QUESTION_BANK = [
     "passage": "A language teacher replaced vocabulary lists with short conversations. Students began using new expressions appropriately even when they could not recite formal definitions. Learning improved when words were embedded in meaningful exchanges. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. A conclusion drawn from only the most obvious measure would miss an important part of the explanation; the example therefore invites a distinction between appearances and underlying mechanisms.",
     "given_sentence": "",
     "choices": [
-      "① memorizing definitions as the foundation of vocabulary acquisition",
-      "② context supports flexible language learning",
-      "③ the advantage of formal instruction over conversational practice",
-      "④ the claim that surface-level measures fully capture learning outcomes",
-      "⑤ the irrelevance of teaching methods to language retention"
+      "어휘 습득의 기초로서 정의 암기",
+      "맥락이 유연한 언어 학습을 뒷받침한다는 것",
+      "대화식 연습보다 형식적 교육의 장점",
+      "표면적인 지표가 학습 성과를 완전히 파악한다는 주장",
+      "교수법이 언어 보유에 무관하다는 것"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n어떤 언어 교사가 어휘 목록을 짧은 대화로 대체했다. 학생들은 형식적인 정의를 외우지 못했음에도 불구하고 새로운 표현을 적절하게 사용하기 시작했다. 단어들이 의미 있는 상호작용 속에 포함될 때 학습이 향상되었다. 이 사례는 얼핏 보기에 단순해 보이는 결과가 사실은 간과하기 쉬운 조건들에 어떻게 달려 있는지를 보여준다. 가장 명백한 측도만으로 도출한 결론은 설명의 중요한 부분을 놓칠 것이다. 따라서 이 예시는 겉으로 드러난 현상과 그 밑에 있는 메커니즘 사이의 차이를 구분해야 한다는 점을 시사한다.\n\n[주요 어휘]\nvocabulary list : 어휘 목록\nembed : 내포하다, 포함시키다\nmeaningful exchange : 의미 있는 상호작용\nillustrate : 예시로 보여주다\nstraightforward : 간단한, 명확한\noverlook : 간과하다, 놓치다\nrecite : 암송하다, 말하다\nformal definition : 형식적인 정의\nunderlying mechanism : 기저 메커니즘, 근본 원인\nconclusion : 결론\nappropriate : 적절하게, 올바르게\ndistinction : 구별, 차이\n\n[해설]\n사례의 핵심은 “context supports flexible language learning”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: 지문은 단어를 암기하는 방식 대신 대화 속에 단어를 녹여 넣었을 때 학습이 향상되었다고 설명하므로, 정의 암기를 어휘 습득의 토대로 보는 이 선택지는 지문의 주요 사례와 정반대 방향을 가리킨다.\n\n②번: 지문의 핵심은 의미 있는 대화(맥락) 속에서 어휘를 학습할 때 학생들이 정의를 외우지 못해도 표현을 유연하게 사용할 수 있다는 점을 보여준다.\n\n③번: 지문은 대화식 연습(short conversations)을 통해 학습이 개선되었음을 긍정적으로 제시하고 있으므로, 형식적 수업이 대화 연습보다 우월하다는 주장은 지문의 내용과 정면으로 배치된다.\n\n④번: 지문은 가장 명백한 측정치만으로 내린 결론은 설명의 중요한 부분을 놓친다고 경고하므로, 표면적 측정치가 학습 결과를 완전히 포착한다는 주장은 지문이 명시적으로 반박하는 견해이다.\n\n⑤번: 지문은 교수법(어휘 목록 대신 대화 사용)의 차이가 학습 결과에 뚜렷한 영향을 미쳤음을 보여 주므로, 교수 방법이 언어 retention과 무관하다는 주장은 지문의 핵심 사례와 정반대되는 결론이다.",
@@ -3902,11 +3902,11 @@ const QUESTION_BANK = [
     "passage": "A neighborhood converted an empty lot into a pocket park. Residents began organizing informal events, but the benefit was greatest where paths made the park easy to reach. Accessibility shaped how much the new space was used. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① community events alone determine how a shared space is used",
-      "② converting vacant lots into parks always revitalizes neighborhoods equally",
-      "③ the layout of a park matters more than its location within a neighborhood",
-      "④ residents' initiative is the primary factor in a pocket park's success",
-      "⑤ public amenities depend on practical access"
+      "지역 사회 행사만이 공유 공간의 활용 방식을 결정한다",
+      "빈 땅을 공원으로 전환하면 항상 모든 동네가 동등하게 활성화된다",
+      "공원의 배치가 동네 내 위치보다 더 중요하다",
+      "주민들의 주도성이 소형 공원 성공의 주요 요인이다",
+      "공공시설은 실질적인 접근성에 달려 있다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 주택가에서 비어있던 땅을 작은 공원으로 변모시켰다. 주민들은 비공식적인 행사를 개최하기 시작했지만, 길이 공원에 쉽게 접근하게 해주는 곳에서 효과가 가장 컸다. 접근성이 새로운 공간이 얼마나 활용되는지를 결정했다. 이 사례는 겉으로 단순해 보이는 결과가 간과하기 쉬운 조건들에 얼마나 달려 있는지를 보여준다. 이 관찰은 그 더 광범위한 함의를 고려할 때 더욱 의미 있는 것이 된다.\n\n[주요 어휘]\npocket park : 소규모 공원\naccessibility : 접근성, 접근 가능성\nbenefit : 이점, 혜택\norganize : 조직하다, 준비하다\nillustrate : 예시로 보여주다, 설명하다\napparently : 겉보기에는, 명백하게\nstraightforward : 단순한, 직설적인\noverlook : 간과하다, 놓치다\nimplication : 함축된 의미, 시사점\ntake into account : ~을 고려하다, ~을 감안하다\n\n[해설]\n사례의 핵심은 “public amenities depend on practical access”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 공유 공간의 활용이 '커뮤니티 행사만으로' 결정된다고 주장하지만, 지문은 주민들이 비공식 행사를 조직했음에도 접근성이 좋은 경로가 있는 곳에서 혜택이 가장 컸다고 명시하고 있어, 행사 외에 접근성이 핵심 조건임을 보여준다.\n\n②번: ②는 빈 공간을 공원으로 전환하면 '항상 균등하게' 지역을 활성화한다고 주장하지만, 지문은 접근성에 따라 공간 활용도가 달랐다고 설명하며 오히려 조건에 따라 결과가 달라진다는 점을 강조하고 있다.\n\n③번: ③은 공원의 '배치(layout)'가 '위치(location)'보다 더 중요하다고 주장하지만, 지문에서는 배치와 위치를 직접 비교한 내용이 전혀 없으며, 단지 경로를 통한 접근 용이성이 활용도에 영향을 미쳤다는 점만 언급되어 있다.\n\n④번: ④는 주민들의 자발적 참여가 포켓 파크 성공의 '주된 요인'이라고 주장하지만, 지문은 주민들의 행사 조직보다 접근성이 공간 활용에 더 결정적인 역할을 했다고 설명하고 있어 주민 주도성을 주요 요인으로 볼 수 없다.",
@@ -3919,11 +3919,11 @@ const QUESTION_BANK = [
     "passage": "An environmental historian studied a city’s forgotten canals. Old maps showed that many streets followed waterways that had later been buried. The maps helped explain why some neighborhoods still flooded regularly. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook.",
     "given_sentence": "",
     "choices": [
-      "① buried canals are the primary cause of urban flooding worldwide",
-      "② modern mapping technology has made old urban records obsolete",
-      "③ historical evidence can illuminate present infrastructure problems",
-      "④ street layouts in historical cities were designed without regard to waterways",
-      "⑤ relocating buried canals is the most effective remedy for neighborhood flooding"
+      "매립된 운하가 전 세계 도시 침수의 주요 원인이다.",
+      "현대 지도 기술이 오래된 도시 기록을 쓸모없게 만들었다.",
+      "역사적 증거가 현재의 인프라 문제를 밝혀줄 수 있다.",
+      "역사적 도시의 도로 배치는 수로를 고려하지 않고 설계되었다.",
+      "매립된 운하를 이전하는 것이 주거 지역 침수에 가장 효과적인 해결책이다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 환경 역사학자가 도시의 잊혀진 운하들을 연구했다. 오래된 지도들은 나중에 매장된 수로를 따라 형성된 많은 거리들을 보여주었다. 이 지도들은 왜 일부 지역이 여전히 정기적으로 홍수에 잠기는지를 설명하는 데 도움이 되었다. 이 사례는 겉으로는 단순해 보이는 결과가 실제로는 간과하기 쉬운 조건들에 어떻게 달려 있는지를 보여준다.\n\n[주요 어휘]\nenvironmental historian : 환경사학자\nforgotten : 잊혀진, 버려진\ncanal : 운하\nwaterway : 수로, 물길\nbury : 묻다, 매장하다\nneighborhood : 주택가, 근처 지역\nflood : 범람하다, 물에 잠기다\nregularly : 규칙적으로, 자주\nillustrate : 설명하다, 예시하다\napparently : 겉보기에는, 명백히\nstraightforward : 단순한, 직관적인\noverlook : 간과하다, 놓치다\n\n[해설]\n사례의 핵심은 “historical evidence can illuminate present infrastructure problems”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: 지문은 매몰된 운하가 특정 도시의 홍수 원인을 설명하는 사례를 소개할 뿐이며, 이를 '전 세계 도시 홍수의 주요 원인'으로 일반화하는 내용은 없다. 지문의 범위를 훨씬 벗어난 과도한 일반화이므로 오답이다.\n\n②번: 지문에서 오래된 지도(old maps)는 현재의 문제를 이해하는 데 실질적인 도움을 준 것으로 묘사되어 있으므로, 과거 도시 기록이 현대 기술에 의해 쓸모없어졌다는 설명은 지문의 내용과 정반대이다.\n\n③번: 환경 역사가가 과거 지도를 통해 현재의 침수 문제를 설명했듯이, 역사적 증거가 현재의 인프라 문제를 조명할 수 있음을 보여준다. 지문의 핵심 메시지와 정확히 일치한다.\n\n④번: 지문은 오히려 많은 거리가 수로를 따라 형성되었음(many streets followed waterways)을 보여 주며, 이는 역사적 도시의 거리 배치가 수로를 고려했음을 시사하므로 선택지의 주장은 지문과 반대되는 내용이다.\n\n⑤번: 매몰된 운하를 이전하는 것이 홍수의 가장 효과적인 해결책이라는 내용은 지문 어디에도 언급되지 않으며, 지문은 해결책을 제시하는 것이 아니라 역사적 증거가 현재 문제를 설명하는 데 도움이 된다는 점을 강조하고 있다.",
@@ -3936,11 +3936,11 @@ const QUESTION_BANK = [
     "passage": "A hospital tested appointment reminders in several languages. Missed visits fell most among patients who had struggled with previous messages. The improvement came from removing a communication barrier rather than changing medical treatment. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① effective access requires comprehensible communication",
-      "② how language barriers alone determine overall patient health outcomes",
-      "③ the value of translating medical records rather than appointment reminders",
-      "④ the claim that missed appointments stem primarily from patient indifference",
-      "⑤ why removing communication barriers eliminates the need for further medical reform"
+      "효과적인 접근성은 이해할 수 있는 의사소통을 필요로 한다",
+      "언어 장벽만으로 환자의 전반적인 건강 결과가 결정되는 방법",
+      "예약 안내문보다 의료 기록 번역의 가치",
+      "예약 불이행이 주로 환자의 무관심에서 비롯된다는 주장",
+      "의사소통 장벽을 제거하면 추가적인 의료 개혁의 필요성이 사라지는 이유"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 병원이 여러 언어로 된 진료 예약 알림을 시험했다. 이전 메시지 이해에 어려움을 겪었던 환자들 중에서 방문 누락이 가장 크게 감소했다. 이러한 개선은 의료 치료를 변경한 것이 아니라 의사소통 장벽을 제거함으로써 나타났다. 이 사례는 겉보기에 단순해 보이는 결과가 실제로는 간과하기 쉬운 조건들에 어떻게 달려있는지를 보여준다. 이러한 관찰은 더 광범위한 함의를 고려할 때 더욱 의미 있게 된다.\n\n[주요 어휘]\nappointment reminder : 진료 약속 알림\nmissed visits : 약속 불참, 방문 누락\nstruggled with : ~으로 어려움을 겪다\ncommunication barrier : 의사소통 장벽\nstraightforward result : 단순한 결과\noverlook : 간과하다, 놓치다\nbroader implications : 더 넓은 의미, 광범위한 함의\ntake into account : 고려하다, 참작하다\nimprovement : 개선, 향상\nremoving : 제거하다\nmedical treatment : 의료 치료\nobservation : 관찰, 관찰 결과\n\n[해설]\n사례의 핵심은 “effective access requires comprehensible communication”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n②번: 이 선택지는 '언어 장벽만으로 환자의 전반적인 건강 결과가 결정된다'고 주장하지만, 지문은 언어 장벽 제거가 진료 예약 미방문을 줄이는 데 기여했다는 사례를 제시할 뿐, 언어 장벽이 건강 결과 전체를 단독으로 결정한다는 극단적 주장은 하지 않는다.\n\n③번: 이 선택지는 '진료 예약 알림이 아닌 의무 기록 번역의 가치'를 언급하지만, 지문은 의무 기록 번역에 대해 전혀 언급하지 않으며, 오히려 예약 알림을 여러 언어로 제공한 사례를 중심으로 의사소통 장벽 제거의 효과를 설명하고 있다.\n\n④번: 이 선택지는 '예약 미방문이 주로 환자의 무관심 때문'이라고 주장하지만, 지문은 오히려 이전 메시지를 이해하는 데 어려움을 겪었던 환자들에서 개선이 나타났다고 밝히며, 문제의 원인이 환자 무관심이 아니라 의사소통 장벽에 있었음을 보여준다.\n\n⑤번: 이 선택지는 '의사소통 장벽 제거가 추가적인 의료 개혁의 필요성을 없앤다'고 주장하지만, 지문은 의사소통 장벽 제거가 하나의 중요한 조건임을 설명할 뿐, 그것이 모든 의료 문제를 해결하여 추가 개혁이 불필요하다는 주장은 전혀 하지 않는다.",
@@ -3953,11 +3953,11 @@ const QUESTION_BANK = [
     "passage": "An orchestra let musicians discuss difficult passages before rehearsal. They identified conflicting interpretations that had caused repeated mistakes. When they played again, the group sounded more unified without rehearsing longer. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① longer rehearsal time guarantees a more unified musical performance",
-      "② identifying conflicting interpretations is sufficient to resolve all musical errors",
-      "③ the value of group discussion depends solely on the difficulty of the passage",
-      "④ shared understanding can be more valuable than repetition",
-      "⑤ pre-rehearsal discussion benefits performance only when musicians share equal skill levels"
+      "더 긴 연습 시간이 더 통일된 연주를 보장한다.",
+      "상충되는 해석을 파악하는 것만으로도 모든 음악적 오류를 해결하기에 충분하다.",
+      "집단 토론의 가치는 오롯이 악절의 난이도에 달려 있다.",
+      "공통된 이해가 반복 연습보다 더 가치 있을 수 있다.",
+      "연습 전 토론이 연주에 도움이 되는 것은 연주자들의 실력이 동등할 때만이다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 오케스트라가 리허설 전에 어려운 악절에 대해 악사들이 논의하도록 했다. 그들은 반복된 실수를 야기한 상충하는 해석들을 파악했다. 다시 연주했을 때, 그 악단은 더 오래 리허설하지 않았음에도 불구하고 더욱 통일된 소리를 냈다. 이 사례는 겉보기에 단순해 보이는 결과가 간과하기 쉬운 조건들에 얼마나 의존하는지를 보여준다. 이 관찰은 그 더 넓은 함의들을 고려할 때 더욱 의미 있어진다.\n\n[주요 어휘]\n1. orchestra : 오케스트라, 관현악단\n2. passage : (음악의) 악절, 구간\n3. rehearsal : 리허설, 연습\n4. conflicting : 상충하는, 모순되는\n5. interpretation : 해석, 표현\n6. unified : 통일된, 조화로운\n7. apparently : 겉보기에는, 명백해 보이는\n8. straightforward : 간단한, 직관적인\n9. overlook : 간과하다, 놓치다\n10. implication : 함축된 의미, 영향\n\n[해설]\n사례의 핵심은 “shared understanding can be more valuable than repetition”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 '더 긴 연습 시간이 더 통일된 연주를 보장한다'고 주장하지만, 지문에서는 오히려 더 오래 연습하지 않고도(without rehearsing longer) 연주가 더 통일되었다고 명시하고 있어, 긴 연습 시간의 효과를 정면으로 반박하는 사례가 제시되어 있으므로 틀렸다.\n\n②번: ②는 '상충되는 해석을 파악하는 것만으로 모든 음악적 오류를 해결하기에 충분하다'고 주장하지만, 지문은 토론을 통해 특정 반복 실수를 개선한 사례를 소개할 뿐이며 '모든 오류(all musical errors)'를 해결한다는 과도한 일반화는 지문에서 근거를 찾을 수 없으므로 틀렸다.\n\n③번: ③은 '그룹 토론의 가치가 오직 악절의 난이도에만 달려 있다'고 주장하지만, 지문의 핵심은 토론을 통한 상호 이해의 형성에 있으며, 난이도가 토론의 유일한 결정 요인이라는 내용은 지문 어디에도 언급되지 않으므로 틀렸다.\n\n⑤번: ⑤는 '연주 전 토론이 연주자들의 기량 수준이 동일할 때만 효과가 있다'고 주장하지만, 지문에는 연주자들의 기량 수준에 관한 언급이 전혀 없으며, 오케스트라가 토론을 통해 해석의 불일치를 해소함으로써 연주가 개선되었다는 내용만 있으므로 틀렸다.",
@@ -3970,11 +3970,11 @@ const QUESTION_BANK = [
     "passage": "A farmer installed sensors to measure moisture in different sections of a field. Water use fell because dry areas received more irrigation while wet areas received less. The farm improved production by avoiding uniform treatment of unequal conditions. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. A conclusion drawn from only the most obvious measure would miss an important part of the explanation; the example therefore invites a distinction between appearances and underlying mechanisms.",
     "given_sentence": "",
     "choices": [
-      "① uniform irrigation practices guarantee higher crop yields",
-      "② targeted intervention can outperform blanket solutions",
-      "③ sensor data alone determines the success of farming methods",
-      "④ visible water distribution reflects the actual needs of each field section",
-      "⑤ reducing total water usage always leads to improved agricultural output"
+      "획일적인 관개 방식이 더 높은 작물 수확량을 보장한다",
+      "표적화된 개입이 일괄적인 해결책보다 뛰어난 성과를 낼 수 있다",
+      "센서 데이터만으로 농업 방식의 성공이 결정된다",
+      "눈에 보이는 물 분배가 각 경작지 구역의 실제 필요를 반영한다",
+      "총 물 사용량을 줄이면 항상 농업 생산성이 향상된다"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n어떤 농부가 밭의 여러 구역에서 토양 수분을 측정하는 센서를 설치했다. 그 결과 건조한 지역에는 더 많은 관개를 하고 습한 지역에는 적게 함으로써 물의 사용량이 감소했다. 농장은 불균등한 조건을 획일적으로 처리하는 것을 피함으로써 생산량을 향상시켰다. 이 사례는 겉으로는 단순해 보이는 결과가 실제로는 간과하기 쉬운 조건들에 어떻게 달려 있는지를 보여준다. 가장 명백한 측정값만으로 도출한 결론은 설명의 중요한 부분을 놓치게 될 것이다. 따라서 이 예시는 외형과 그 아래 숨겨진 메커니즘 사이의 구분이 필요함을 시사한다.\n\n[주요 어휘]\nsensor : 센서, 감지기\nmoisture : 수분, 습도\nirrigation : 관개, 물 공급\nuniform : 균일한, 동일한\nunequal conditions : 불균등한 조건들\noverlook : 간과하다, 놓치다\nconclusion : 결론\nunderlying mechanism : 내재된 원리, 기저의 작동 방식\ndistinguish between : ~을 구분하다\nappearance : 외관, 표면적 모습\n\n[해설]\n사례의 핵심은 “targeted intervention can outperform blanket solutions”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 '획일적인 관개 방식이 높은 작물 수확량을 보장한다'고 주장하지만, 지문에서는 오히려 균일한 처리(uniform treatment)를 피함으로써 생산성이 향상되었다고 명시하고 있으므로 지문의 내용과 정반대된다.\n\n③번: ③은 '센서 데이터만으로 농업 방법의 성공이 결정된다'고 주장하지만, 지문은 센서를 활용한 사례를 통해 조건에 따른 차별적 개입의 효과를 설명하는 것이지 센서 데이터 자체가 성공의 유일한 결정 요인이라고 말하지 않는다.\n\n④번: ④는 '눈에 보이는 물 분포가 각 구역의 실제 필요를 반영한다'고 주장하지만, 지문은 오히려 겉으로 드러나는 현상(appearances)과 그 이면의 메커니즘(underlying mechanisms)을 구별해야 한다고 강조하므로 지문의 핵심 주장과 어긋난다.\n\n⑤번: ⑤는 '총 물 사용량 감소가 항상 농업 생산성 향상으로 이어진다'고 주장하지만, 지문에서 물 사용량이 줄어든 것은 차별화된 관개의 결과이지 물 절감 자체가 생산성 향상의 원인은 아니며, 'always(항상)'라는 표현도 지문이 뒷받침하지 않는 과도한 일반화이다.",
@@ -3987,11 +3987,11 @@ const QUESTION_BANK = [
     "passage": "A museum collected recordings of workers describing old industrial tools. Visitors understood the objects better when they heard how people used them each day. The tools became evidence of human experiences rather than isolated technical artifacts. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① oral accounts alone are sufficient to preserve museum collections",
-      "② technical artifacts lose their value once workers' stories are attached",
-      "③ industrial tools are best understood through their mechanical functions",
-      "④ visitor engagement depends primarily on the rarity of displayed objects",
-      "⑤ personal testimony can enrich material history"
+      "구술 증언만으로 박물관 소장품을 보존하기에 충분하다",
+      "기술적 유물은 작업자의 이야기가 덧붙여지면 그 가치를 잃는다",
+      "산업 도구는 기계적 기능을 통해 가장 잘 이해된다",
+      "관람객 참여는 주로 전시된 유물의 희귀성에 달려 있다",
+      "개인적 증언은 물질 역사를 풍부하게 할 수 있다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 박물관이 오래된 산업용 도구에 대해 설명하는 노동자들의 녹음 기록을 수집했다. 방문객들은 사람들이 그 도구들을 매일 어떻게 사용했는지 들었을 때 그 물건들을 더 잘 이해했다. 도구들은 고립된 기술적 유물이 아니라 인간의 경험을 보여주는 증거가 되었다. 이 사례는 겉보기에 단순해 보이는 결과가 간과하기 쉬운 조건들에 얼마나 크게 달려 있는지를 보여준다. 그 관찰 결과는 더 넓은 의미까지 고려했을 때 훨씬 더 의미 있게 된다.\n\n[주요 어휘]\nrecording : 녹음, 기록\ndescribe : 설명하다, 묘사하다\nisolated : 고립된, 단절된\nartifact : 인공물, 유물\nevidence : 증거, 증거물\nhuman experience : 인간의 경험\nstraightforward : 간단한, 직설적인\noverlook : 간과하다, 놓치다\nimplication : 함축, 의미\ntake into account : 고려하다, 고려에 넣다\n\n[해설]\n사례의 핵심은 “personal testimony can enrich material history”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 '구술 기록만으로 박물관 소장품을 보존하기에 충분하다'고 주장하지만, 지문은 구술 기록이 실물 도구와 결합될 때 이해를 높인다고 설명할 뿐, 구술 기록만으로 충분하다는 내용은 언급하지 않습니다. 지문의 핵심은 구술 기록의 단독 충분성이 아니라 실물 유물과의 상호 보완적 관계입니다.\n\n②번: ②는 '노동자의 이야기가 덧붙여지면 기술적 유물의 가치가 사라진다'고 하지만, 지문은 오히려 노동자들의 구술 증언이 도구를 고립된 기술적 유물에서 인간 경험의 증거로 격상시킨다고 설명합니다. 이는 가치 상실이 아니라 가치 증대를 의미하므로 지문의 내용과 정반대입니다.\n\n③번: ③은 '산업 도구는 기계적 기능을 통해 가장 잘 이해된다'고 주장하지만, 지문은 도구가 단순한 기술적 유물로 고립될 때보다 사람들이 그것을 어떻게 사용했는지 들었을 때 방문객이 더 잘 이해했다고 설명합니다. 즉 지문은 기계적 기능 중심의 이해를 오히려 한계로 제시하고 있습니다.\n\n④번: ④는 '방문객 참여는 주로 전시 유물의 희귀성에 달려 있다'고 하지만, 지문에서 방문객의 이해를 높인 요인은 유물의 희귀성이 아니라 노동자들의 일상적 사용 경험을 담은 구술 기록이었습니다. 희귀성에 관한 내용은 지문 어디에도 언급되지 않습니다.",
@@ -4004,11 +4004,11 @@ const QUESTION_BANK = [
     "passage": "A bookstore introduced staff recommendations instead of ranking everything by sales. Readers discovered unfamiliar genres and returned to discuss their choices. The store gained loyalty without merely duplicating online bestseller lists. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook.",
     "given_sentence": "",
     "choices": [
-      "① sales rankings reflect readers' genuine literary preferences",
-      "② bookstore loyalty depends primarily on discounted pricing strategies",
-      "③ human curation offers value beyond popularity metrics",
-      "④ staff recommendations succeed only when limited to bestselling titles",
-      "⑤ online bestseller lists drive stronger reader loyalty than staff picks"
+      "판매 순위는 독자들의 진정한 문학적 선호를 반영한다.",
+      "서점 충성도는 주로 할인 가격 전략에 달려 있다.",
+      "사람에 의한 큐레이션은 인기 지표 이상의 가치를 제공한다.",
+      "직원 추천은 베스트셀러 도서로만 제한될 때 성공한다.",
+      "온라인 베스트셀러 목록이 직원 추천보다 더 강한 독자 충성도를 이끌어낸다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 서점이 판매량 순위 중심에서 직원 추천으로 전환했다. 독자들은 낯선 장르를 발견하게 되었고 자신의 선택에 대해 이야기하러 돌아왔다. 그 서점은 단순히 온라인 베스트셀러 목록을 복제하지 않으면서도 고객 충성도를 얻었다. 이 사례는 겉으로 단순해 보이는 결과가 실제로는 간과하기 쉬운 조건들에 얼마나 크게 좌우되는지를 보여준다.\n\n[주요 어휘]\nstaff recommendations : 직원의 추천\n\nranking : 순위를 매기다, 순위\n\nduplicate : 모방하다, 똑같이 하다\n\nbestseller lists : 베스트셀러 목록\n\nillustrate : 예시를 들어 설명하다\n\nstraightforward : 간단해 보이는, 명백한\n\noverlook : 간과하다, 놓치다\n\nloyalty : 충성도, 단골 고객\n\nunfamiliar genres : 낯선 장르\n\ncondition : 조건, 상황\n\n[해설]\n사례의 핵심은 “human curation offers value beyond popularity metrics”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 판매 순위가 독자들의 진정한 문학적 취향을 반영한다고 주장하지만, 지문에서 서점은 오히려 판매 순위 중심의 방식을 탈피해 직원 추천을 도입했고 그 결과 독자들이 낯선 장르를 발견했다고 서술하므로, 판매 순위가 독자의 실제 취향을 대변한다는 주장은 지문의 흐름과 정반대이다.\n\n②번: ②는 서점 충성도가 주로 할인 가격 전략에 달려 있다고 주장하지만, 지문에는 가격 할인에 관한 언급이 전혀 없으며, 오히려 직원 추천이라는 큐레이션 방식을 통해 고객 충성도를 얻었다고 명시되어 있어 근거가 없는 선택지이다.\n\n④번: ④는 직원 추천이 베스트셀러 타이틀로만 한정될 때 성공한다고 주장하지만, 지문에서는 직원 추천 덕분에 독자들이 '낯선 장르'를 발견했다고 하여 베스트셀러가 아닌 작품들로의 확장이 핵심임을 강조하므로, 이 선택지는 지문 내용과 정면으로 배치된다.\n\n⑤번: ⑤는 온라인 베스트셀러 목록이 직원 추천보다 더 강한 독자 충성도를 이끈다고 주장하지만, 지문에서는 서점이 온라인 베스트셀러 목록을 단순히 복제하지 않음으로써 오히려 충성도를 얻었다고 서술하고 있어 지문의 결론과 정반대되는 선택지이다.",
@@ -4021,11 +4021,11 @@ const QUESTION_BANK = [
     "passage": "A marine scientist compared reef surveys made by divers and underwater cameras. Cameras recorded more nighttime activity, while divers noticed subtle daytime behavior. Neither method captured the full ecosystem alone. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① different observation methods can complement one another",
-      "② why underwater cameras outperform divers in reef surveys",
-      "③ the limitation of daytime observation in studying marine ecosystems",
-      "④ the need to prioritize nighttime data in coral reef research",
-      "⑤ how a single survey method can capture the full picture of reef life"
+      "서로 다른 관찰 방법은 상호 보완적일 수 있다",
+      "수중 카메라가 산호초 조사에서 잠수부보다 뛰어난 이유",
+      "해양 생태계 연구에서 주간 관찰의 한계",
+      "산호초 연구에서 야간 데이터를 우선시해야 할 필요성",
+      "단일 조사 방법으로 산호초 생태의 전체 모습을 포착할 수 있는 방법"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n해양 과학자가 다이버들이 수행한 산호초 조사와 수중 카메라 영상을 비교했다. 카메라는 야간 활동을 더 많이 기록했고, 다이버들은 낮 시간의 미묘한 행동을 포착했다. 어느 방법도 생태계 전체를 단독으로 포착하지 못했다. 이 사례는 겉보기에 단순해 보이는 결과가 간과하기 쉬운 조건들에 얼마나 크게 좌우되는지를 보여준다. 그 관찰은 더 넓은 함의를 고려했을 때 더욱 의미 있는 것이 된다.\n\n[주요 어휘]\nreef surveys : 산호초 조사\nunderwater cameras : 수중 카메라\nnighttime activity : 야간 활동\nsubtle daytime behavior : 미묘한 낮 시간 행동\ncapture : 포착하다, 담아내다\necosystem : 생태계\nstraightforward : 간단명백한, 단순한\nconditions : 조건, 상황\noverlook : 간과하다, 놓치다\nbroader implications : 더 넓은 의미/함축\ntake into account : 고려하다, 염두에 두다\n\n[해설]\n사례의 핵심은 “different observation methods can complement one another”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n②번: 이 선택지는 수중 카메라가 다이버보다 우수하다고 단정짓고 있지만, 지문에서는 카메라가 야간 활동을 더 잘 포착한 반면 다이버는 낮 동안의 미세한 행동을 더 잘 관찰했다고 서술하며 어느 한쪽이 더 뛰어나다는 결론을 내리지 않는다. 오히려 두 방법 모두 단독으로는 생태계 전체를 포착하지 못한다고 명시하고 있으므로, 카메라의 우월성을 주장하는 이 선택지는 지문의 핵심 논지에 어긋난다.\n\n③번: 이 선택지는 주간 관찰의 한계에만 초점을 맞추고 있으나, 지문은 주간 관찰의 한계를 단독으로 강조하는 것이 아니라 야간과 주간 각각의 관찰 방법이 서로 다른 정보를 제공한다는 점을 설명하는 데 목적이 있다. 주간 관찰의 한계는 두 방법의 상호보완적 관계를 설명하기 위한 하나의 사례에 불과하므로, 이를 지문의 주제로 보는 것은 지나치게 부분적인 해석이다.\n\n④번: 이 선택지는 야간 데이터를 우선시해야 한다는 주장을 담고 있으나, 지문은 야간 데이터가 더 중요하다거나 우선순위를 두어야 한다는 내용을 전혀 언급하지 않는다. 지문의 핵심은 야간과 주간 관찰이 각각 다른 정보를 제공하므로 두 방법을 함께 활용해야 한다는 것이므로, 야간 데이터의 우선성을 강조하는 이 선택지는 지문의 의도를 왜곡한 것이다.\n\n⑤번: 이 선택지는 단일 조사 방법으로 산호초 생태계의 전체 모습을 포착할 수 있다고 주장하지만, 지문에서는 어떤 단일 방법도 생태계 전체를 혼자서는 담아낼 수 없다(Neither method captured the full ecosystem alone)고 명확히 반박하고 있다. 따라서 이 선택지는 지문의 내용과 정반대되는 주장을 담고 있어 오답이다.",
@@ -4038,11 +4038,11 @@ const QUESTION_BANK = [
     "passage": "A company replaced annual employee surveys with short monthly discussions. Managers learned about small problems before they became persistent grievances. The shift mattered because feedback could influence decisions while issues were still manageable. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① frequent surveys eliminate the need for managerial judgment",
-      "② replacing annual reviews guarantees higher employee satisfaction",
-      "③ monthly discussions reduce grievances only in large companies",
-      "④ timely feedback enables earlier correction",
-      "⑤ shifting from annual to monthly feedback removes the need to identify underlying issues"
+      "잦은 설문 조사는 관리자의 판단이 필요 없게 만든다.",
+      "연간 평가를 대체하면 직원 만족도가 높아지는 것이 보장된다.",
+      "월별 토론은 대기업에서만 불만을 줄인다.",
+      "시의적절한 피드백은 더 이른 시점의 문제 수정을 가능하게 한다.",
+      "연간 피드백을 월별 피드백으로 전환하면 근본적인 문제를 파악할 필요가 없어진다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 회사가 연간 직원 설문조사를 짧은 월간 면담으로 바꾸었다. 관리자들은 작은 문제들이 지속적인 불만으로 커지기 전에 이를 파악할 수 있었다. 이러한 변화가 중요했던 이유는 피드백이 문제들이 여전히 관리 가능한 상태일 때 의사결정에 영향을 미칠 수 있었기 때문이다. 이 사례는 겉으로 간단해 보이는 결과가 실제로는 간과하기 쉬운 조건들에 어떻게 달려 있는지를 보여준다. 이러한 관찰은 더 넓은 함의를 고려할 때 더욱 의미 있는 것이 된다.\n\n[주요 어휘]\nannual employee surveys : 연간 직원 설문조사\npersistent grievances : 지속적인 불만/민원\nmanageable : 관리 가능한, 다룰 수 있는\nshift : 변화, 전환\nfeedback : 피드백, 의견/반응\nimplications : 함축된 의미, 영향\noverlook : 간과하다, 놓치다\nstraightforward : 간단한, 직설적인\ncondition : 조건, 상황\nillustrate : 예시하다, 설명하다\n\n[해설]\n사례의 핵심은 “timely feedback enables earlier correction”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 '잦은 설문조사가 관리자의 판단 필요성을 없앤다'고 주장하지만, 지문에서는 오히려 관리자들이 월별 토론을 통해 작은 문제들을 직접 파악하고 판단했다고 서술하고 있으므로, 관리자의 역할이 제거된다는 내용은 지문과 정반대의 방향이다.\n\n②번: ②는 '연간 평가를 월별로 교체하면 직원 만족도가 반드시 높아진다'고 단정하지만, 지문은 단순히 형식을 바꾸는 것만으로 결과가 보장되지 않으며 간과하기 쉬운 조건들이 중요하다고 강조하고 있어, 보장(guarantee)이라는 절대적 표현은 지문의 핵심 취지와 어긋난다.\n\n③번: ③은 '월별 토론이 대기업에서만 불만을 줄인다'고 주장하지만, 지문 어디에도 회사 규모를 조건으로 언급한 내용이 없으며, 지문은 규모와 무관하게 시의적절한 피드백의 효과를 설명하고 있다.\n\n⑤번: ⑤는 '연간에서 월별 피드백으로 전환하면 근본적인 문제를 파악할 필요가 없어진다'고 주장하지만, 지문은 오히려 겉으로 단순해 보이는 결과도 간과하기 쉬운 조건들을 세심하게 살펴야 한다고 강조하고 있어, 문제의 근본 원인 파악이 불필요해진다는 내용은 지문과 정면으로 배치된다.",
@@ -4055,11 +4055,11 @@ const QUESTION_BANK = [
     "passage": "A city redesigned a busy crossing after observing pedestrians. People regularly took an informal route that the marked crossing ignored. Moving the crossing closer to the actual route reduced dangerous shortcuts. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. A conclusion drawn from only the most obvious measure would miss an important part of the explanation; the example therefore invites a distinction between appearances and underlying mechanisms.",
     "given_sentence": "",
     "choices": [
-      "① why pedestrian behavior remains constant regardless of crossing placement",
-      "② good design responds to real behavior",
-      "③ the priority of visible road markings over actual foot traffic patterns",
-      "④ the claim that relocating crossings always increases overall traffic danger",
-      "⑤ the sufficiency of observing pedestrian routes without adjusting infrastructure"
+      "횡단보도 위치에 관계없이 보행자 행동이 일정하게 유지되는 이유",
+      "좋은 디자인은 실제 행동에 반응한다는 것",
+      "실제 보행 패턴보다 눈에 보이는 도로 표시의 우선순위",
+      "횡단보도를 이전하면 항상 전체적인 교통 위험이 증가한다는 주장",
+      "기반 시설을 조정하지 않고 보행자 경로를 관찰하는 것만으로도 충분하다는 것"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 도시가 보행자들을 관찰한 후 붐비는 횡단보도를 다시 설계했다. 사람들은 표시된 횡단보도를 무시하고 정기적으로 비공식적인 경로를 이용했다. 횡단보도를 실제 이용 경로에 더 가깝게 옮기자 위험한 지름길 이용이 줄어들었다. 이 사례는 겉보기에 간단해 보이는 결과가 사실은 간과하기 쉬운 조건들에 어떻게 달려 있는지를 보여준다. 가장 명백한 측정치만으로 결론을 내렸다면 설명의 중요한 부분을 놓쳤을 것이다. 따라서 이 사례는 표면적 현상과 그 밑에 있는 메커니즘 사이의 구별이 필요함을 시사한다.\n\n[주요 어휘]\nredesign : 다시 설계하다, 재설계하다\ncrossing : 횡단보도, 교차로\npedestrians : 보행자들\ninformal route : 비공식적인 경로, 임의의 길\nmarked crossing : 표시된 횡단보도\nreduce : 줄이다, 감소시키다\ndangerous shortcuts : 위험한 지름길\nillustrate : 예시하다, 설명하다\nstraightforward : 직설적인, 간단한 것 같은\noverlook : 간과하다, 놓치다\nconclusion : 결론\nunderlying mechanisms : 근본적인 메커니즘, 기저 원인\ndistinction : 구분, 차이\nappearances : 외관, 겉으로 보이는 것\n\n[해설]\n사례의 핵심은 “good design responds to real behavior”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: 지문은 보행자들이 표시된 횡단보도를 무시하고 비공식 경로를 택했다고 서술하며, 횡단보도 위치에 따라 보행자 행동이 실제로 달라졌음을 보여주므로, 보행자 행동이 횡단보도 위치와 무관하게 일정하다는 설명은 지문 내용과 정반대이다.\n\n②번: 지문은 실제 보행자의 행동을 관찰하여 횡단보도를 재설계한 사례를 통해, 좋은 설계란 겉보기보다는 실제 사람들의 행동 패턴에 반응해야 함을 보여준다.\n\n③번: 지문은 실제 보행 경로를 무시한 기존 도로 표시가 문제였음을 지적하며, 횡단보도를 실제 동선에 맞게 이동시킨 것이 해결책이었다고 설명하므로, 도로 표시가 실제 보행 패턴보다 우선시되어야 한다는 주장은 지문의 핵심 메시지와 정반대이다.\n\n④번: 지문은 횡단보도를 실제 경로에 가깝게 옮긴 결과 위험한 지름길이 줄었다고 서술하므로, 횡단보도 이전이 항상 전체적인 교통 위험을 증가시킨다는 주장은 지문의 사례와 직접적으로 모순된다.\n\n⑤번: 지문은 보행자 경로를 관찰한 뒤 횡단보도 위치를 실제로 조정한 것이 문제 해결의 핵심이었다고 강조하므로, 경로 관찰만으로 충분하고 인프라 조정은 불필요하다는 설명은 지문이 말하는 해결 과정과 맞지 않는다.",
@@ -4072,11 +4072,11 @@ const QUESTION_BANK = [
     "passage": "A school published examples of excellent essays alongside their revision histories. Students noticed that strong writing often emerged from several imperfect drafts. The examples reduced the belief that good work appeared effortlessly. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① revision history alone determines the quality of student essays",
-      "② sharing drafts publicly guarantees improved writing outcomes",
-      "③ imperfect drafts reflect a lack of effort rather than a natural process",
-      "④ the value of an essay depends solely on its final polished form",
-      "⑤ visible processes can reshape beliefs about achievement"
+      "수정 이력만이 학생 에세이의 질을 결정한다",
+      "초고를 공개적으로 공유하면 글쓰기 결과가 반드시 향상된다",
+      "불완전한 초고는 자연스러운 과정이 아니라 노력 부족을 반영한다",
+      "에세이의 가치는 오로지 최종 완성된 형태에 달려 있다",
+      "과정을 가시화하면 성취에 대한 인식을 바꿀 수 있다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 학교에서 우수 에세이 사례들을 그 수정 과정과 함께 공개했다. 학생들은 훌륭한 글쓰기가 여러 번의 불완전한 초안을 거쳐 나타난다는 것을 깨달았다. 이 사례들은 좋은 작품이 손쉽게 완성된다는 믿음을 약화시켰다. 이는 겉으로 보기에 단순한 결과물이 사실은 쉽게 간과될 수 있는 조건들에 의존한다는 점을 보여준다. 이러한 관찰은 그것의 더 넓은 함의까지 고려할 때 더욱 의미 있어진다.\n\n[주요 어휘]\nexcellent : 뛰어난, 우수한\nrevision history : 수정 과정, 개정 내역\neffortlessly : 쉽게, 노력 없이\noverlook : 간과하다, 놓치다\nstraightforward : 단순한, 명백한\nimplication : 함축, 시사하는 바\ntake into account : 고려하다, 생각에 넣다\nemerge : 나타나다, 드러나다\nimperfect : 불완전한, 결함 있는\nmeaningful : 의미 있는, 중요한\n\n[해설]\n사례의 핵심은 “visible processes can reshape beliefs about achievement”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 '수정 이력만으로 학생 에세이의 질이 결정된다'고 주장하지만, 지문은 수정 이력을 공개한 것이 좋은 글이 쉽게 나온다는 믿음을 줄였다는 점을 강조할 뿐, 수정 이력이 품질을 단독으로 결정한다고 말하지 않습니다.\n\n②번: ②는 '초고를 공개적으로 공유하면 글쓰기 결과가 반드시 향상된다'고 하지만, 지문은 공유를 통해 믿음이 바뀌었다는 사실을 서술할 뿐 공개 공유가 향상된 결과를 보장(guarantees)한다고는 언급하지 않습니다.\n\n③번: ③은 '불완전한 초고는 노력 부족을 반영한다'고 주장하지만, 지문은 오히려 훌륭한 글이 여러 번의 불완전한 초고에서 나온다고 설명하며 초고의 불완전함을 자연스러운 과정으로 제시하고 있습니다.\n\n④번: ④는 '에세이의 가치는 오직 최종적으로 다듬어진 형태에만 달려 있다'고 하지만, 지문은 초고와 수정 과정 자체가 중요한 의미를 지닌다는 점을 강조하므로 최종 결과물만을 가치의 기준으로 삼는 ④는 지문의 내용과 정반대입니다.",
@@ -4089,11 +4089,11 @@ const QUESTION_BANK = [
     "passage": "A researcher studied a rare flower that opened only at night. Daytime surveys had underestimated how often moths visited it. Changing the observation schedule revealed pollination that had previously been overlooked. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook.",
     "given_sentence": "",
     "choices": [
-      "① nocturnal flowers attract more pollinators than daytime flowers",
-      "② moth visits alone determine the survival of rare flower species",
-      "③ measurement schedules influence what researchers discover",
-      "④ changing observation timing eliminates all errors in field research",
-      "⑤ night surveys are more reliable than daytime surveys in every study"
+      "야행성 꽃은 주간 꽃보다 더 많은 수분 매개자를 유인한다.",
+      "나방의 방문만이 희귀 꽃 종의 생존을 결정한다.",
+      "관측 일정이 연구자가 발견하는 것에 영향을 미친다.",
+      "관찰 시간을 바꾸면 현장 연구의 모든 오류가 제거된다.",
+      "야간 조사는 모든 연구에서 주간 조사보다 더 신뢰할 수 있다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 연구자가 밤에만 피는 희귀한 꽃을 연구했다. 낮 시간에 실시한 조사는 나방이 그 꽃을 방문하는 빈도를 과소평가했다. 관찰 시간을 변경하자 이전에 간과되었던 수분 현상이 드러났다. 이 사례는 겉으로 보기에 간단해 보이는 결과가 사실은 쉽게 놓치기 쉬운 조건들에 어떻게 좌우되는지를 잘 보여준다.\n\n[주요 어휘]\n\nrare : 드문, 희귀한\nunderestimate : 과소평가하다\nobservation schedule : 관찰 일정\nreveal : 드러내다, 밝혀내다\npollination : 수분(꽃가루받이)\noverlook : 간과하다, 놓치다\napparently : 겉보기에는, 명백히\nstraightforward : 간단한, 직설적인\ndepend on : ~에 달려있다, ~에 의존하다\nillustrate : 설명하다, 예시하 하다\npreviously : 이전에, 과거에\nsurvey : 조사하다, 살펴보다\n\n[해설]\n사례의 핵심은 “measurement schedules influence what researchers discover”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: 지문은 나방이 밤에 꽃을 방문한다는 사실이 간과되었다는 점을 다루고 있을 뿐, 야행성 꽃이 주간 꽃보다 더 많은 수분 매개자를 끌어들인다는 비교 주장은 전혀 언급되지 않으므로 지문의 핵심 요지와 무관한 선택지이다.\n\n②번: 지문은 나방의 방문이 간과되었다는 사실을 관찰 일정 조정의 중요성을 보여주는 사례로 활용하고 있을 뿐, 나방의 방문만이 희귀 꽃의 생존을 결정한다는 인과 관계는 지문 어디에도 제시되어 있지 않다.\n\n③번: 지문의 핵심은 '낮 시간 조사'라는 관찰 일정으로 인해 나방의 방문 빈도를 과소평가했고, '관찰 일정 변경'으로 이전에 간과된 수분을 발견했다는 것으로, 측정 일정이 연구 결과에 영향을 미친다는 내용과 정확히 일치한다.\n\n④번: 지문은 관찰 일정을 바꿈으로써 이전에 간과되었던 수분 활동을 발견했다고 말할 뿐, 관찰 시간대 변경이 현장 연구의 모든 오류를 제거한다는 과도한 일반화는 지문에서 근거를 찾을 수 없다.\n\n⑤번: 지문은 특정 사례에서 야간 관찰이 중요했음을 보여줄 뿐, 모든 연구에서 야간 조사가 주간 조사보다 항상 더 신뢰할 수 있다는 절대적 주장은 지문에 나타나 있지 않으며 지문의 요지를 지나치게 확대 해석한 것이다.",
@@ -4106,11 +4106,11 @@ const QUESTION_BANK = [
     "passage": "A recycling campaign emphasized how much waste could be prevented before purchase. Some residents began repairing appliances and borrowing seldom-used equipment. Less material entered the waste stream in the first place. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① prevention may achieve more than end-of-pipe treatment",
-      "② why residents prefer borrowing equipment over purchasing new items",
-      "③ the effectiveness of waste collection systems after disposal occurs",
-      "④ the claim that repairing appliances reduces community engagement",
-      "⑤ the tendency of recycling campaigns to overlook consumer behavior entirely"
+      "사전 예방이 사후 처리보다 더 큰 효과를 거둘 수 있다",
+      "주민들이 새 제품 구매보다 장비 대여를 선호하는 이유",
+      "폐기물 발생 이후 수거 시스템의 효율성",
+      "가전제품 수리가 지역 사회 참여를 감소시킨다는 주장",
+      "재활용 캠페인이 소비자 행동을 완전히 간과하는 경향"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 재활용 캠페인은 구매 전에 얼마나 많은 폐기물을 예방할 수 있는지를 강조했다. 일부 주민들은 가전제품을 수리하고 거의 사용하지 않는 장비를 빌려 쓰기 시작했다. 결국 더 적은 양의 물질이 폐기물 처리 과정으로 들어가게 되었다. 이 사례는 겉으로 단순해 보이는 결과가 얼마나 쉽게 간과할 수 있는 조건들에 달려 있는지를 보여준다. 이러한 관찰은 그것의 더 넓은 의미를 고려할 때 더욱 의미 있어진다.\n\n[주요 어휘]\nrecycling campaign : 재활용 캠페인\nwaste : 낭비, 폐기물\nprevent : 방지하다, 예방하다\nappliances : 가전제품\nborrow : 빌리다\nseldom-used : 거의 사용하지 않는\nwaste stream : 폐기물 흐름\nillustrate : 보여주다, 예시하다\napparently : 겉보기에는, 분명히\nstraightforward : 단순한, 명확한\noverlook : 간과하다, 놓치다\nbroader implications : 더 넓은 의미/함의\ntake into account : 고려하다, 감안하다\n\n[해설]\n사례의 핵심은 “prevention may achieve more than end-of-pipe treatment”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n②번: ②는 주민들이 장비를 구매하는 것보다 빌리는 것을 선호하는 이유를 다루고 있으나, 지문은 그 이유를 설명하는 것이 아니라 수리와 대여 행동이 폐기물 발생 자체를 줄였다는 사실을 하나의 사례로 제시하고 있으므로 지문 전체의 요지와 거리가 멀다.\n\n③번: ③은 폐기물이 발생한 이후의 수거 시스템 효과성을 다루고 있으나, 지문은 오히려 구매 이전 단계에서 폐기물을 예방하는 것의 중요성을 강조하고 있어 지문의 핵심 방향과 정반대이다.\n\n④번: ④는 가전제품 수리가 지역 사회 참여를 감소시킨다고 주장하지만, 지문에는 수리 행동이 공동체 참여에 부정적 영향을 준다는 내용이 전혀 없으며 오히려 주민들의 자발적 행동 변화를 긍정적 사례로 제시하고 있다.\n\n⑤번: ⑤는 재활용 캠페인이 소비자 행동을 완전히 간과하는 경향이 있다고 하지만, 지문의 캠페인은 오히려 소비자의 구매 전 행동 변화를 이끌어 낸 성공적 사례를 보여주고 있어 지문 내용과 반대된다.",
@@ -4123,11 +4123,11 @@ const QUESTION_BANK = [
     "passage": "A public library created a mobile service for distant neighborhoods. Borrowing increased among residents who had rarely visited the central branch. Distance, not lack of interest, had limited participation. The case illustrates how an apparently straightforward result depends on conditions that are easy to overlook. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① mobile library services always outperform fixed branches",
-      "② increased book availability alone drives higher borrowing rates",
-      "③ residents' indifference was the main obstacle to library use",
-      "④ physical barriers can suppress demand",
-      "⑤ relocating a central branch resolves all access inequalities"
+      "이동형 도서관 서비스는 항상 고정 지점보다 뛰어난 성과를 낸다.",
+      "도서 이용 가능 여부만으로 대출률이 높아진다.",
+      "주민의 무관심이 도서관 이용의 주된 장벽이었다.",
+      "물리적 장벽이 수요를 억제할 수 있다.",
+      "중앙 도서관을 이전하면 모든 접근성 불평등이 해소된다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 공공도서관이 먼 지역의 주민들을 위해 이동식 서비스를 만들었다. 중앙 지점을 거의 방문하지 않았던 주민들 중에서 책 대출이 증가했다. 참여를 제한한 것은 관심의 부족이 아니라 거리였다. 이 사례는 겉보기에 단순해 보이는 결과가 실제로는 간과하기 쉬운 조건들에 얼마나 많이 좌우되는지를 보여준다. 이 관찰은 더 넓은 의미를 고려할 때 더욱 의미 있게 된다.\n\n[주요 어휘]\n\nmobile service : 이동식 서비스\ndistant neighborhoods : 먼 지역사회\ncentral branch : 중앙점, 본점\nparticipation : 참여\napparently : 겉보기에는, 분명히\nstraightforward : 단순한, 명백한\noverlook : 간과하다, 놓치다\nimplication : 함축된 의미, 영향\ntake into account : 고려하다, 생각에 넣다\nlack of interest : 관심 부족\ninterest : 관심, 흥미\ncondition : 조건\n\n[해설]\n사례의 핵심은 “physical barriers can suppress demand”입니다. 나머지 선택지는 사례의 조건을 무시하거나 과도하게 일반화합니다.\n\n[오답 해설]\n①번: ①은 모바일 도서관 서비스가 항상 고정 지점보다 우수하다고 주장하지만, 지문은 단순히 모바일 서비스 도입 후 대출이 증가했다는 사례를 소개할 뿐, 두 방식을 비교하거나 모바일 서비스가 언제나 더 낫다는 결론을 내리지 않는다.\n\n②번: ②는 책의 가용성 증가만으로 대출률이 높아진다고 하지만, 지문은 거리(물리적 장벽)가 제거되었을 때 대출이 늘었음을 강조하며, 단순한 도서 공급 확대가 핵심 원인이라는 내용은 언급되지 않는다.\n\n③번: ③은 주민들의 무관심이 도서관 이용의 주된 장애물이었다고 하지만, 지문은 오히려 'Distance, not lack of interest'라고 명시하여 무관심이 아닌 거리가 참여를 제한했음을 직접적으로 반박한다.\n\n⑤번: ⑤는 중앙 지점을 이전하면 모든 접근 불평등이 해소된다고 하지만, 지문은 중앙 지점 이전이 아닌 모바일 서비스 도입 사례를 다루고 있으며, 모든 불평등을 해결한다는 포괄적 주장은 지문 어디에도 근거가 없다.",
@@ -4395,11 +4395,11 @@ const QUESTION_BANK = [
     "passage": "Dear Residents, the riverside trail will be closed on Tuesday while engineers repair loose railings. Please use the upper path until the safety inspection is complete. We appreciate your patience.",
     "given_sentence": "",
     "choices": [
-      "① to inform residents of a temporary trail closure",
-      "② to request residents to report damaged railings to the city office",
-      "③ to announce the permanent closure of the riverside trail for reconstruction",
-      "④ to remind residents of the regular maintenance schedule for the upper path",
-      "⑤ to apologize for the delay in completing the railing repair work"
+      "강변 산책로의 임시 폐쇄를 주민들에게 알리기 위해",
+      "주민들에게 파손된 난간을 시청에 신고해 달라고 요청하기 위해",
+      "재건축을 위한 강변 산책로의 영구 폐쇄를 공지하기 위해",
+      "주민들에게 상단 경로의 정기 유지보수 일정을 상기시키기 위해",
+      "난간 수리 완료 지연에 대해 사과하기 위해"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n주민 여러분께, 화요일에 강변 산책로가 안전 난간 수리를 위해 폐쇄됩니다. 안전 점검이 완료될 때까지 위쪽 산책로를 이용해 주시기 바랍니다. 양해해 주셔서 감사합니다.\n\n[주요 어휘]\nriverside trail : 강변 산책로\nclosed : 폐쇄된\nengineer : 엔지니어, 기술자\nrepair : 수리하다\nloose : 느슨한\nrailing : 난간, 울타리\nupper path : 위쪽 경로\nsafety inspection : 안전 점검\nappreciate : 감사하다\npatience : 인내심, 참을성\ntemporary : 임시의\nuntil : ~까지\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to inform residents of a temporary trail closure”입니다.\n\n[오답 해설]\n②번: 지문에서는 주민들에게 난간 수리를 위해 산책로가 폐쇄된다는 사실을 알리고 있을 뿐, 파손된 난간을 시청에 신고하도록 요청하는 내용은 전혀 언급되어 있지 않습니다. 신고 요청이 아니라 공사 일정과 우회로 안내가 글의 핵심입니다.\n\n③번: 지문에서는 'safety inspection is complete'라고 명시하여 안전 점검이 완료되면 재개방됨을 암시하고 있으므로, 재건축을 위한 영구 폐쇄(permanent closure)라는 내용은 사실과 정반대입니다. 이 글은 임시 폐쇄를 안내하는 것이지 영구 폐쇄를 공지하는 것이 아닙니다.\n\n④번: 지문에서 upper path(위쪽 길)는 riverside trail이 폐쇄되는 동안 이용할 우회로로 단순히 언급된 것이며, 상단 경로의 정기 유지보수 일정을 상기시키는 내용은 지문 어디에도 등장하지 않습니다.\n\n⑤번: 지문에서 'We appreciate your patience'라는 표현이 있지만 이는 협조에 대한 감사를 나타낼 뿐이며, 난간 수리 완료가 지연된 것에 대해 사과하는 내용은 전혀 없습니다. 글의 목적은 사과가 아니라 폐쇄 일정 안내에 있습니다.",
@@ -4412,11 +4412,11 @@ const QUESTION_BANK = [
     "passage": "Dear Festival Committee, I am writing to request a stall at next month’s local food fair. Our cooperative grows herbs within the town, and we would like to demonstrate how they can be used in cooking.",
     "given_sentence": "",
     "choices": [
-      "① to promote the health benefits of locally grown herbs",
-      "② to invite the committee to visit the cooperative's herb garden",
-      "③ to suggest adding a cooking demonstration stage to the food fair",
-      "④ to apply for a stall at a food fair",
-      "⑤ to seek funding for expanding the cooperative's herb production"
+      "지역에서 재배된 허브의 건강상 이점을 홍보하기 위해",
+      "위원회를 협동조합의 허브 정원에 초대하기 위해",
+      "식품 박람회에 요리 시연 무대 추가를 제안하기 위해",
+      "식품 박람회 판매 부스 신청을 하기 위해",
+      "협동조합의 허브 생산 확대를 위한 자금을 구하기 위해"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n축제 위원회 귀중,\n\n저는 다음 달 지역 음식 박람회에서 부스를 운영할 수 있게 해 달라는 요청 편지를 보냅니다. 저희 협동조합은 마을 내에서 허브를 재배하고 있으며, 이러한 허브들이 요리에서 어떻게 활용될 수 있는지 보여드리고 싶습니다.\n\n[주요 어휘]\n# 주요 단어/표현\n\nrequest : 요청하다\nstall : (박람회의) 판매 부스\ncooperative : 협동조합\ndemonstrate : 시연하다, 보여주다\nlocal food fair : 지역 식품 박람회\nherb : 허브, 향신료 식물\nconduct : 진행하다\ninteractive : 상호작용적인\nengage : 참여시키다, 관심을 끌다\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to apply for a stall at a food fair”입니다.\n\n[오답 해설]\n①번: 지문에서 허브의 건강상 이점(health benefits)을 홍보하려는 내용은 전혀 언급되지 않는다. 필자는 단지 허브를 요리에 활용하는 방법을 시연하고 싶다고 밝혔을 뿐, 건강 효능을 알리는 것이 목적이 아니다.\n\n②번: 지문에는 위원회를 허브 정원에 초대한다는 내용이 없다. 필자는 푸드 페어에서 판매 부스를 요청하고 있을 뿐, 협동조합의 허브 정원 방문을 권유하는 내용은 찾아볼 수 없다.\n\n③번: 필자는 푸드 페어에 요리 시연 무대를 추가하자고 제안하는 것이 아니라, 이미 열릴 예정인 푸드 페어에서 부스를 배정받아 허브 요리 시연을 직접 하겠다고 신청하는 것이다.\n\n⑤번: 지문에는 허브 생산 확대를 위한 자금 지원 요청과 관련된 내용이 전혀 없다. 필자의 목적은 푸드 페어 부스 신청에 있으며, 협동조합의 운영 자금이나 생산 확장에 대한 언급은 나타나지 않는다.",
@@ -4429,11 +4429,11 @@ const QUESTION_BANK = [
     "passage": "To all volunteers: the beach survey begins at 8 a.m. on Saturday. Please bring gloves and record the location of each collected sample. An orientation will be held at the entrance.",
     "given_sentence": "",
     "choices": [
-      "① to recruit new volunteers for the beach survey",
-      "② to announce the cancellation of the upcoming beach event",
-      "③ to request donations of equipment for coastal research",
-      "④ to report the results of a previously conducted beach survey",
-      "⑤ to give instructions for a volunteer survey"
+      "해변 조사에 참여할 새 자원봉사자를 모집하기 위해",
+      "예정된 해변 행사의 취소를 알리기 위해",
+      "해안 연구를 위한 장비 기증을 요청하기 위해",
+      "이전에 실시된 해변 조사 결과를 보고하기 위해",
+      "자원봉사 조사에 대한 안내를 제공하기 위해"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n모든 자원봉사자 여러분께: 해변 조사는 토요일 오전 8시에 시작됩니다. 장갑을 꼭 챙겨오시고 수집한 샘플 각각의 위치를 기록해 주시기 바랍니다. 입구에서 오리엔테이션이 진행될 예정입니다.\n\n[주요 어휘]\nvolunteer : 자원봉사자\nsurvey : 조사, 측량\norientation : 오리엔테이션, 안내\nlocation : 위치, 장소\nsample : 샘플, 표본\ncollect : 수집하다, 모으다\nentrance : 입구\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to give instructions for a volunteer survey”입니다.\n\n[오답 해설]\n①번: 이 선택지는 해변 조사에 참여할 새로운 자원봉사자를 모집하는 것이 목적이라고 보지만, 지문은 'To all volunteers'라고 명시하여 이미 자원봉사자로 확정된 사람들을 대상으로 하고 있으므로, 신규 모집과는 거리가 멀다.\n\n②번: 이 선택지는 다가오는 해변 행사의 취소를 알리는 것이 목적이라고 보지만, 지문에서는 오히려 토요일 오전 8시에 해변 조사가 시작된다고 명확히 일정을 안내하고 있어 취소와 관련된 내용은 전혀 찾아볼 수 없다.\n\n③번: 이 선택지는 해안 연구를 위한 장비 기부를 요청하는 것이 목적이라고 보지만, 지문에서는 장갑을 직접 가져오라고 안내할 뿐 장비 기부나 후원을 요청하는 내용은 전혀 언급되지 않는다.\n\n④번: 이 선택지는 이전에 실시된 해변 조사의 결과를 보고하는 것이 목적이라고 보지만, 지문은 토요일에 시작될 조사에 앞서 준비 사항과 오리엔테이션 일정을 안내하고 있어 과거 조사 결과와는 무관하다.",
@@ -4446,11 +4446,11 @@ const QUESTION_BANK = [
     "passage": "Dear Neighbors, we are gathering signatures to preserve the old market hall. The building can be renovated for community use rather than demolished. Please attend the public meeting on Thursday.",
     "given_sentence": "",
     "choices": [
-      "① to inform residents of the confirmed demolition plan for the market hall",
-      "② to invite local businesses to rent spaces in the renovated market hall",
-      "③ to propose a fundraising campaign for rebuilding the market hall from scratch",
-      "④ to announce the final decision made at the previous public meeting",
-      "⑤ to encourage support for preserving a public building"
+      "시장 건물의 철거 계획이 확정되었음을 주민들에게 알리려고",
+      "지역 상인들을 개조된 시장 건물의 임차인으로 초대하려고",
+      "시장 건물을 처음부터 새로 짓기 위한 모금 캠페인을 제안하려고",
+      "이전 주민 회의에서 내린 최종 결정을 발표하려고",
+      "공공 건물 보존에 대한 지지를 호소하려고"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n이웃 여러분께,\n\n저희는 오래된 시장 건물을 보존하기 위해 서명을 모으고 있습니다. 이 건물은 철거되는 것보다는 지역사회를 위해 개보수되어 사용될 수 있습니다. 목요일에 열리는 공개 회의에 참석해 주시기 바랍니다.\n\n[주요 어휘]\ngathering signatures : 서명을 모으다\npreserve : 보존하다, 지키다\nrenovated : 개축된, 새로 단장된\ndemolished : 철거된, 허물어진\ncommunity use : 공동 이용, 지역사회 용도\npublic meeting : 공개 회의\nrather than : ~보다는, ~이 아니라\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to encourage support for preserving a public building”입니다.\n\n[오답 해설]\n①번: ①은 시장 건물의 철거 계획이 '확정'되었음을 주민들에게 알리는 것이 목적이라고 했으나, 지문에서는 오히려 철거 대신 보존과 리모델링을 위한 서명을 모으고 있으므로 철거가 확정된 상황이 아니다.\n\n②번: ②는 리모델링된 시장 건물의 공간을 지역 상인들에게 임대하도록 초대하는 것이 목적이라고 했으나, 지문에서는 건물을 지역 사회 공동 용도로 활용하자는 취지를 밝힐 뿐 임대 모집에 대한 내용은 전혀 언급되지 않는다.\n\n③번: ③은 시장 건물을 완전히 새로 짓기 위한 모금 캠페인을 제안하는 것이 목적이라고 했으나, 지문에서는 기존 건물을 허물지 않고 보존·리모델링하자고 주장하고 있으므로 '처음부터 새로 건축'한다는 내용과 정반대이다.\n\n④번: ④는 이전 공개 회의에서 내려진 최종 결정을 발표하는 것이 목적이라고 했으나, 지문에서는 오는 목요일에 열릴 공개 회의에 참석해 달라고 요청하고 있으므로 아직 회의가 열리지 않은 상황임을 알 수 있다.",
@@ -4463,11 +4463,11 @@ const QUESTION_BANK = [
     "passage": "Maya entered the audition room with trembling hands. Halfway through, she missed a note but continued playing. When the judges smiled and invited her to the final round, she could hardly stop grinning.",
     "given_sentence": "",
     "choices": [
-      "① excited → disappointed and ashamed",
-      "② calm → frustrated and embarrassed",
-      "③ anxious → proud and confident",
-      "④ nervous → relieved and delighted",
-      "⑤ amused → suspicious"
+      "설레는 → 실망스럽고 부끄러운",
+      "차분한 → 답답하고 창피한",
+      "불안한 → 뿌듯하고 자신 있는",
+      "긴장한 → 안도하고 기쁜",
+      "즐거운 → 의심스러운"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n마야는 떨리는 손으로 오디션 실에 들어섰다. 중간에 한 음을 놓쳤지만 연주를 계속했다. 심사위원들이 웃으며 그녀를 최종 라운드에 초대했을 때, 그녀는 방긋거리는 것을 멈출 수 없었다.\n\n[주요 어휘]\naudition : 오디션, 실력 심사\ntrembling : 떨리는, 진동하는\nmiss a note : 음을 놓치다, 음정을 틀리다\njudges : 심사위원, 판사\ninvited her to : ~에 초대하다\nfinal round : 최종 라운드, 결선\nhardly : 거의~하지 않다, 간신히\ngrinning : 웃음을 지으며, 이를 드러내며 웃다\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “nervous → relieved and delighted”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: ①번은 처음 심경을 'excited(흥분한)'로 보았으나, 지문에서 Maya는 '떨리는 손(trembling hands)'으로 오디션 방에 들어섰다고 했으므로 처음 심경은 흥분이 아닌 긴장감에 해당합니다. 또한 최종 라운드에 초대받은 후 Maya가 '활짝 웃음을 멈출 수 없었다(could hardly stop grinning)'고 했으므로 나중 심경이 'disappointed and ashamed(실망하고 부끄러운)'라는 것도 지문의 내용과 정반대입니다.\n\n②번: ②번은 처음 심경을 'calm(차분한)'으로 보았으나, 지문에서 Maya가 '떨리는 손(trembling hands)'으로 입장했다고 명시되어 있어 처음 심경은 차분함이 아닌 불안과 긴장임을 알 수 있습니다. 나중 심경인 'frustrated and embarrassed(좌절하고 당혹스러운)' 역시 최종 라운드에 합격한 후 Maya가 활짝 웃었다는 지문 내용과 전혀 맞지 않습니다.\n\n③번: ③번은 처음 심경을 'anxious(불안한)'로 본 것은 '떨리는 손'이라는 지문 근거와 어느 정도 일치하지만, 나중 심경인 'proud and confident(자랑스럽고 자신감 있는)'는 적절하지 않습니다. 지문에서 Maya는 한 음을 틀리는 실수를 했음에도 최종 라운드에 초대받아 기쁨을 느끼는 상황이므로, 자신감보다는 안도감과 기쁨(relieved and delighted)이 훨씬 더 정확한 표현입니다.\n\n⑤번: ⑤번은 처음 심경을 'amused(재미있어 하는)'로 보았으나, 지문에서 Maya가 '떨리는 손'으로 오디션 방에 들어섰다고 했으므로 처음 심경은 즐거움이 아닌 긴장과 불안입니다. 나중 심경인 'suspicious(의심스러운)' 역시 심사위원들이 웃으며 최종 라운드에 초대했을 때 Maya가 활짝 웃음을 멈출 수 없었다는 지문 내용과 전혀 부합하지 않습니다.",
@@ -4480,11 +4480,11 @@ const QUESTION_BANK = [
     "passage": "An elderly gardener saw his seedlings flattened by rain. He sighed and gathered the broken trays. The next morning neighbors arrived with spare plants, and his eyes filled with tears.",
     "given_sentence": "",
     "choices": [
-      "① worried → grateful",
-      "② exhausted → relieved",
-      "③ discouraged → touched",
-      "④ lonely → hopeful",
-      "⑤ sorrowful → indifferent"
+      "걱정되는 → 감사한",
+      "지친 → 안도한",
+      "낙담한 → 감동받은",
+      "외로운 → 희망찬",
+      "슬픈 → 무관심한"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 노인 정원사가 빗에 의해 쓰러진 묘목들을 보았다. 그는 한숨을 쉬며 부러진 트레이들을 모았다. 다음날 아침 이웃들이 여분의 식물들을 들고 나타났고, 그의 눈에는 눈물이 맺혔다.\n\n[주요 어휘]\n\nelderly : 나이가 많은, 노인의\n\nseedling : 모종, 어린 식물\n\nflatten : 납작하게 하다, 누르다\n\nsigh : 한숨을 쉬다\n\ngather : 모으다, 거두다\n\nspare : 여유 있는, 남은\n\nfill with tears : 눈물로 가득 차다\n\narrive with : ~을 가지고 도착하다\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “discouraged → touched”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: 지문에서 노인이 비로 인해 모종이 쓰러진 것을 보고 한숨을 쉬며 부서진 트레이를 거두는 모습은 단순한 걱정(worried)이 아니라 낙담에 가까우며, 이웃들이 식물을 가져왔을 때 눈물을 흘린 것은 감사함(grateful)보다 감동(touched)에 해당하므로 적절하지 않다.\n\n②번: 지문에는 노인이 신체적으로 지쳐 있다는 묘사가 없으며, 이웃들의 방문 이후 느끼는 감정도 안도(relieved)보다는 깊은 감동(touched)에 해당하므로 지문의 맥락과 맞지 않는다.\n\n③번: 빗에 맞아 좌절한 노인(discouraged)이 이웃의 따뜻한 도움으로 감동하여 눈물까지 흘리는(touched) 긍정적인 심경 변화가 지문의 내용과 정확히 일치합니다.\n\n④번: 노인이 혼자 모종을 정리하는 장면만으로 외로움(lonely)을 단정하기 어려우며, 이웃들이 여분의 식물을 가져왔을 때 눈물을 흘린 반응은 단순한 희망(hopeful)이 아니라 감동(touched)을 나타내므로 적절하지 않다.\n\n⑤번: 노인이 비로 인한 피해를 보고 한숨을 쉬는 모습에서 슬픔(sorrowful)은 어느 정도 유추할 수 있으나, 이웃들이 식물을 가져오자 눈물을 흘린 것은 무관심(indifferent)이 아니라 감동받은 반응이므로 후반부 감정이 완전히 반대 방향으로 틀렸다.",
@@ -4497,11 +4497,11 @@ const QUESTION_BANK = [
     "passage": "A guide stood before a group on the first morning of a difficult hike. She worried about the sudden fog. As the clouds cleared and everyone followed instructions, her shoulders relaxed.",
     "given_sentence": "",
     "choices": [
-      "① anxious → reassured",
-      "② nervous → determined",
-      "③ cautious → relieved",
-      "④ hesitant → confident",
-      "⑤ overwhelmed → grateful"
+      "불안한 → 안도한",
+      "긴장한 → 단호한",
+      "조심스러운 → 안심한",
+      "망설이는 → 자신감 있는",
+      "압도된 → 감사한"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n어려운 등산의 첫 아침, 한 가이드가 단체 앞에 서 있었다. 그녀는 갑자기 낀 안개가 걱정되었다. 구름이 걷히고 모두가 지시를 따르자, 그녀의 어깨가 한결 편해졌다.\n\n[주요 어휘]\nguide : 안내자, 가이드\nsudden : 갑작스러운, 예상치 못한\nfog : 안개\nworried about : ~에 대해 걱정하다\nas : ~하면서, ~함에 따라\ncleared : 걷히다, 사라지다\nfollowed instructions : 지시를 따르다\nshoulders relaxed : 어깨가 풀리다\ndifficult : 어려운, 힘든\ngroup : 집단, 그룹\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “anxious → reassured”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: 정답. 가이드는 안개로 인해 걱정(anxious)했지만, 구름이 걷히고 모두가 지시를 따르자 어깨가 이완되어 안심(reassured)한 상태로 변화한다.\n\n②번: 지문에서 가이드가 안개로 인해 걱정하는 모습은 'nervous(긴장한)'와 연결될 수 있지만, 구름이 걷히고 상황이 나아진 후의 심경은 'determined(결연한)'이 아니라 긴장이 풀리고 안도하는 것으로, 의지나 결심을 다지는 맥락은 지문에서 찾을 수 없습니다.\n\n③번: 지문에서 가이드가 조심스럽게 행동했다는 'cautious(조심스러운)' 심경의 근거는 없으며, 후반부의 'shoulders relaxed'는 'relieved(안도한)'와 의미가 유사해 보이지만, 전반부 심경이 'cautious'가 아닌 'worried(걱정하는)'에 가까우므로 정확한 흐름을 반영하지 못합니다.\n\n④번: 지문에서 가이드가 망설이는('hesitant') 모습은 나타나지 않으며, 그녀의 초기 감정은 갑작스러운 안개에 대한 걱정과 불안이었으므로 'hesitant'는 적절한 표현이 아니고, 'confident(자신감 있는)' 역시 어깨가 풀렸다는 안도의 표현과는 다른 감정입니다.\n\n⑤번: 가이드가 압도당하는('overwhelmed') 감정을 보였다는 근거는 지문에 없으며, 상황이 해결된 후의 감정도 감사함('grateful')이 아니라 긴장이 해소된 안도감에 해당하므로, 두 심경 모두 지문의 내용과 일치하지 않습니다.",
@@ -4514,11 +4514,11 @@ const QUESTION_BANK = [
     "passage": "Nina arrived at the station certain she had missed her train. She saw the platform clock and hurried toward the empty track. Then an announcement said the departure was delayed.",
     "given_sentence": "",
     "choices": [
-      "① rushed → relieved",
-      "② panicked → relieved",
-      "③ anxious → grateful",
-      "④ nervous → embarrassed",
-      "⑤ hurried → disappointed"
+      "서두르는 → 안도하는",
+      "당황한 → 안도하는",
+      "불안한 → 감사하는",
+      "초조한 → 당혹스러운",
+      "서두르는 → 실망한"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n니나는 자신이 기차를 놓쳤을 것이 확실하다고 생각하며 역에 도착했다. 그녀는 플랫폼의 시계를 보고 텅 빈 선로를 향해 서둘러 달려갔다. 그러던 중 출발이 지연된다는 안내 방송이 나왔다.\n\n[주요 어휘]\n# 수능 영어 핵심 어휘\n\narrive at : ~에 도착하다\ncertain : 확실한, 확신하는\nmiss : (기차 등을) 놓치다\nplatform : (기차역의) 승강장\nhurry toward : ~을 향해 서둘러 가다\nempty : 비어있는\nannouncement : 공지, 발표\ndeparture : 출발\ndelay : 지연하다, 늦추다\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “panicked → relieved”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: ①번은 'rushed → relieved'로, 처음 심경을 'rushed(서두르는)'로 표현했으나 지문에서 Nina는 단순히 서두른 것이 아니라 기차를 놓쳤다고 확신하며 불안해하는 상태였으므로, 초반 심경을 정확히 반영하지 못한 오답입니다.\n\n③번: ③번은 'anxious → grateful'로, 초반 심경인 'anxious(불안한)'는 지문과 어느 정도 일치하지만 지연 안내 방송을 들은 후의 심경을 'grateful(감사한)'로 표현한 것은 지나치게 과장된 감정으로, 지문에서 감사함을 나타내는 근거는 찾을 수 없습니다.\n\n④번: ④번은 'nervous → embarrassed'로, 초반 심경 'nervous(긴장한)'는 지문과 어느 정도 부합하지만 출발이 지연된다는 방송을 들은 후 'embarrassed(당황스러운)'를 느낄 근거가 지문에 전혀 없으며, 오히려 안도감을 느끼는 상황입니다.\n\n⑤번: ⑤번은 'hurried → disappointed'로, 'hurried(서두르는)'는 Nina가 플랫폼으로 달려가는 행동을 묘사한 것일 뿐 심경을 나타내지 않으며, 지연 소식을 들은 후 'disappointed(실망한)'를 느낄 근거도 지문에 없습니다.",
@@ -4531,11 +4531,11 @@ const QUESTION_BANK = [
     "passage": "A student looked at his first draft covered with comments. He pushed it aside in frustration. Later he saw how each suggestion made the argument clearer and thanked his teacher.",
     "given_sentence": "",
     "choices": [
-      "① anxious → relieved",
-      "② indifferent → grateful",
-      "③ embarrassed → motivated",
-      "④ overwhelmed → confident",
-      "⑤ frustrated → appreciative"
+      "불안한 → 안도한",
+      "무관심한 → 감사하는",
+      "당혹스러운 → 의욕이 생긴",
+      "압도된 → 자신감 있는",
+      "좌절한 → 감사하는"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 학생이 첫 초안을 들었는데 온통 코멘트로 덮여 있었다. 그는 답답함에 그것을 밀어냈다. 나중에 각각의 지적이 논증을 얼마나 명확하게 만들었는지 깨닫고 선생님께 감사를 표했다.\n\n[주요 어휘]\nfirst draft : 초안, 첫 번째 작성본\ncovered with : ~로 덮여 있는\ncomments : 평가, 의견, 조언\npush aside : 밀어내다, 무시하다\nfrustration : 답답함, 좌절감\nsuggestion : 제안, 제언\nargument : 주장, 논증\nclearer : 더 명확한, 더 분명한\nthank : 감사하다\nrevision : 수정 (암묵적 개념)\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “frustrated → appreciative”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: 지문에서 학생은 초고를 보며 답답함을 느꼈을 뿐, 불안(anxious)했다는 근거가 없으며, 이후 선생님에게 감사함을 느꼈지만 이는 안도(relieved)가 아니라 고마움에 해당하므로 적절하지 않다.\n\n②번: 학생은 초고를 옆으로 밀쳐낼 만큼 강한 감정적 반응을 보였으므로 무관심(indifferent)했다고 볼 수 없으며, 지문의 흐름상 초반 심경은 좌절에 가깝다.\n\n③번: 지문에서 학생이 창피함(embarrassed)을 느꼈다는 표현은 등장하지 않으며, 이후 심경도 의욕적(motivated)이라기보다는 감사함을 느끼는 것으로 묘사되어 있다.\n\n④번: 학생이 압도당했다(overwhelmed)는 표현은 지문에 직접 나타나지 않고 '좌절하며 밀쳐냄'이 핵심 근거이며, 이후 심경도 자신감(confident)이 아니라 선생님에 대한 고마움으로 이어지고 있다.\n\n⑤번: 학생은 처음에 좌절감(frustrated)을 느껴 원고를 밀어냈지만, 피드백의 가치를 깨닫고 감사하는 태도(appreciative)로 변화하는 과정이 명확히 드러납니다.",
@@ -4548,11 +4548,11 @@ const QUESTION_BANK = [
     "passage": "Hana listened as her team rejected her design. She was silent at first. When a colleague offered to combine its best feature with a new plan, she eagerly reopened her notebook.",
     "given_sentence": "",
     "choices": [
-      "① embarrassed → relieved",
-      "② defensive → collaborative",
-      "③ indifferent → frustrated",
-      "④ hurt → hopeful",
-      "⑤ disappointed → resentful"
+      "당황한 → 안도한",
+      "방어적인 → 협력적인",
+      "무관심한 → 답답한",
+      "상처받은 → 희망찬",
+      "실망한 → 원망하는"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n하나는 자신의 디자인을 거부하는 팀의 의견을 들었다. 처음에는 말이 없었다. 동료가 그것의 최고의 특징을 새로운 계획과 결합하겠다고 제안했을 때, 그녀는 열정적으로 노트북을 다시 펼쳤다.\n\n[주요 어휘]\nreject : 거절하다, 거부하다\nsilent : 조용한, 침묵하는\ncolleague : 동료\ncombine : 결합하다, 합치다\nfeature : 특징, 특성\neagerly : 열심히, 간절히\nreopen : 다시 열다, 재개하다\nresilience : 회복력, 탄력성\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “hurt → hopeful”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: 지문에서 Hana는 팀의 거절에 처음에 침묵했을 뿐, 부끄러움(embarrassed)을 나타내는 표현이 없으며, 동료의 제안에 노트를 다시 펼치는 행동은 단순한 안도(relieved)가 아닌 희망적인 적극성을 보여주므로 적절하지 않다.\n\n②번: Hana가 처음에 침묵한 것은 방어적(defensive) 태도로 볼 수 있으나, 이후 동료의 제안에 적극적으로 호응하는 행동은 협력적(collaborative)이라기보다 희망을 되찾은 감정의 변화에 가까우므로 심경 변화의 초점이 어긋난다.\n\n③번: 지문에서 Hana는 팀의 거절에 침묵하는 등 무관심(indifferent)과는 거리가 먼 반응을 보이며, 동료의 제안에 노트를 다시 펼치는 행동은 좌절(frustrated)이 아니라 희망을 되찾은 긍정적인 감정을 나타내므로 적절하지 않다.\n\n④번: 자신의 디자인이 거절되어 침묵하며 상처받은 상태에서, 건설적인 해결책이 제시되자 열정적으로 반응하며 희망적으로 변합니다.\n\n⑤번: Hana가 디자인이 거절당한 상황에서 실망(disappointed)을 느꼈을 가능성은 있으나, 동료가 자신의 아이디어를 살려주겠다는 제안에 노트를 다시 펼치는 행동은 분개(resentful)가 아닌 희망적인 감정으로 이어지므로 후반부 심경이 잘못 파악된 선택지이다.",
@@ -4565,11 +4565,11 @@ const QUESTION_BANK = [
     "passage": "A runner fell behind during the first half of a race. She nearly gave up, but the crowd’s encouragement helped her finish strongly. She crossed the line smiling despite the time.",
     "given_sentence": "",
     "choices": [
-      "① anxious → relieved",
-      "② exhausted → grateful",
-      "③ hesitant → determined",
-      "④ overwhelmed → satisfied",
-      "⑤ discouraged → proud"
+      "불안한 → 안도한",
+      "지친 → 감사한",
+      "망설이는 → 결연한",
+      "압도된 → 만족스러운",
+      "낙담한 → 자랑스러운"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 선수가 경주의 전반전에서 뒤쳐졌다. 그녀는 거의 포기할 뻔했지만, 관중들의 응원이 그녀가 강하게 마무리하도록 도와주었다. 시간에도 불구하고 그녀는 웃으면서 결승선을 통과했다.\n\n[주요 어휘]\nfall behind : 뒤쳐지다\ngive up : 포기하다\nencouragement : 격려, 응원\nfinish strongly : 강하게 마무리하다\ncross the line : 결승선을 넘다\ndespite : ~에도 불구하고\nresilience : 회복력, 인내력\ndetermination : 결단력, 결의\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “discouraged → proud”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: 지문에서 주인공이 경기 초반 뒤처지며 포기를 고민하는 상황은 단순한 불안(anxious)과 거리가 있으며, 후반부 감정 역시 안도(relieved)보다는 자부심에 가깝기 때문에 적절하지 않다.\n\n②번: 주인공이 군중의 응원으로 힘을 내어 완주했다는 점에서 감사함(grateful)의 요소가 일부 있으나, 전반부 감정이 단순한 피로(exhausted)로만 표현되기에는 지문에서 포기를 고민하는 심리적 좌절감이 더 두드러지므로 정확한 심경 변화를 반영하지 못한다.\n\n③번: 주인공이 경기 초반 포기를 고민한 상황은 단순한 망설임(hesitant)이 아니라 낙담에 가까운 감정이며, 후반부에 결연한 의지(determined)를 보였다기보다 완주 후 미소 짓는 모습에서 자부심이 더 적합하게 나타나므로 전체적인 심경 변화를 정확히 담아내지 못한다.\n\n④번: 주인공이 군중의 응원을 받으며 완주한 점에서 만족감(satisfied)의 요소가 느껴질 수 있으나, 전반부 감정을 압도감(overwhelmed)으로 보기는 어려우며 지문에서는 포기를 고민할 만큼의 낙담(discouraged)이 핵심 감정으로 제시되어 있으므로 적절하지 않다.\n\n⑤번: 러너가 처음에는 포기하고 싶을 정도로 낙담했다가, 관중의 응원 덕분에 강하게 마무리하고 웃으며 통과했으므로 '낙담 → 자부심'의 감정 변화가 정확히 맞습니다.",
@@ -4582,11 +4582,11 @@ const QUESTION_BANK = [
     "passage": "An archivist thought the final page of a rare diary had been lost. He searched several boxes and discovered it inside another volume. He stared at the page with disbelief and satisfaction.",
     "given_sentence": "",
     "choices": [
-      "① frustrated → relieved",
-      "② doubtful → confident",
-      "③ concerned → delighted",
-      "④ indifferent → curious",
-      "⑤ anxious → exhausted"
+      "좌절한 → 안도한",
+      "의심스러운 → 확신에 찬",
+      "걱정스러운 → 기쁜",
+      "무관심한 → 호기심 있는",
+      "불안한 → 지친"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 아키비스트는 희귀한 일기의 마지막 페이지가 없어졌다고 생각했다. 그는 여러 상자를 뒤졌고 그것을 다른 책 속에서 발견했다. 그는 그 페이지를 믿기지 않으면서도 만족스러운 표정으로 바라봤다.\n\n[주요 어휘]\n1. archivist : 기록보관인, 자료 수집가\n2. rare : 드문, 희귀한\n3. diary : 일기, 일지\n4. search : 찾다, 수색하다\n5. discover : 발견하다\n6. stare at : ~을 응시하다\n7. disbelief : 의심, 믿지 않음\n8. satisfaction : 만족감\n9. final : 최종적인, 마지막의\n10. volume : 책, 권(冊)\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “concerned → delighted”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: 지문에서 기록사는 일기의 마지막 페이지를 잃어버렸다고 생각했으므로 초반 심경은 'frustrated(좌절한)'가 아닌 우려와 걱정에 가까우며, 페이지를 발견한 후 'disbelief and satisfaction'이 언급되어 단순한 'relieved(안도한)'보다 훨씬 강한 기쁨의 감정이 드러나므로 전체 심경 변화와 일치하지 않습니다.\n\n②번: 지문에서 기록사가 여러 상자를 뒤지며 페이지를 찾아 헤매는 상황은 의심이나 불확실함('doubtful')과는 거리가 있으며, 페이지를 발견한 후의 감정도 단순한 확신('confident')이 아니라 믿기 어려운 놀라움과 만족감으로 표현되어 있으므로 적절하지 않습니다.\n\n③번: 마지막 페이지가 잃어버렸다고 생각했을 때의 우려(concerned)와 실제로 발견한 후 불신과 함께 만족감(delighted)을 느끼는 감정의 흐름이 자연스럽게 일치합니다. 정답입니다.\n\n④번: 지문에서 기록사는 잃어버렸다고 생각한 페이지를 찾기 위해 여러 상자를 적극적으로 수색하고 있으므로 초반 심경이 무관심('indifferent')하다는 것은 근거가 없으며, 이미 처음부터 페이지에 대한 관심을 가지고 행동하고 있으므로 호기심이 나중에 생겨나는 흐름도 지문과 맞지 않습니다.\n\n⑤번: 지문에서 기록사의 초반 심경은 단순한 불안('anxious')보다 페이지를 잃었다는 걱정과 우려에 해당하며, 페이지를 발견한 후에는 'disbelief and satisfaction'으로 기쁨과 만족이 나타나므로 탈진('exhausted')으로 마무리되는 흐름은 지문의 내용과 전혀 부합하지 않습니다.",
@@ -4599,11 +4599,11 @@ const QUESTION_BANK = [
     "passage": "A historian explored letters written by ordinary sailors. They discussed food, illness, and family as much as grand voyages. The letters complicated official accounts focused solely on exploration and trade. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Official Trade Records Reveal Sailors' True Motivations",
-      "② Everyday voices can reshape historical narratives",
-      "③ Grand Voyages Define the Whole of Maritime History",
-      "④ Letters from Sailors Confirm the Accuracy of Exploration Accounts",
-      "⑤ Family Concerns Drove Sailors Away from Long-Distance Voyages"
+      "공식 무역 기록이 선원들의 진정한 동기를 드러낸다.",
+      "평범한 사람들의 목소리가 역사적 서술을 새롭게 형성할 수 있다.",
+      "원대한 항해가 해양 역사 전체를 규정한다.",
+      "선원들의 편지가 탐험 기록의 정확성을 뒷받침한다.",
+      "가족에 대한 염려가 선원들을 장거리 항해로부터 멀어지게 했다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 역사가가 평범한 선원들이 쓴 편지들을 조사했다. 그들은 웅대한 항해만큼이나 음식, 질병, 가족에 대해 많이 이야기했다. 이 편지들은 탐험과 무역에만 초점을 맞춘 공식 기록들을 더욱 복잡하게 만들었다. 이 결과를 이해하려면 사건의 가장 눈에 띄는 특징을 넘어서서 살펴봐야 한다. 그 관찰은 더 넓은 함의들을 고려할 때 더욱 의미 있게 된다.\n\n[주요 어휘]\nhistorian : 역사가\ncomplicated : 복잡하게 하다, 더욱 복잡하게 만들다\nofficial accounts : 공식 기록\nsolely : 오직, 단지\nexploration : 탐험\nlook beyond : ~을 넘어서 살펴보다\nvisible feature : 눈에 띄는 특징\nimplication : 함의, 영향\ntake into account : 고려하다\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: 지문은 공식 무역 기록이 아니라 평범한 선원들의 편지를 분석한 내용이며, 무역 기록이 선원들의 진정한 동기를 드러낸다는 내용은 지문 어디에도 언급되지 않는다. 오히려 편지는 공식 기록과 대조되며 그것을 복잡하게 만드는 역할을 한다.\n\n②번: 지문의 핵심은 일반 선원들의 편지라는 '보통 사람의 목소리'가 공식 기록과는 다른 역사상을 제시하면서 역사 해석을 재구성한다는 점이다. 따라서 정답이다.\n\n③번: 지문에서 선원들의 편지는 공식적인 항해 및 무역 중심의 기록에 의문을 제기하며 역사 서술을 복잡하게 만든다고 했으므로, 위대한 항해가 해양 역사의 전부를 정의한다는 주장은 지문의 핵심 내용과 정반대이다.\n\n④번: 지문은 선원들의 편지가 공식적인 탐험 기록을 복잡하게 만들고(complicated) 그에 의문을 제기한다고 명시하고 있으므로, 편지가 탐험 기록의 정확성을 확인해 준다는 내용은 지문과 반대되는 주장이다.\n\n⑤번: 지문에서 가족에 관한 이야기는 선원들의 편지에 담긴 여러 일상적 주제 중 하나로 언급될 뿐이며, 가족에 대한 걱정이 선원들을 장거리 항해로부터 멀어지게 했다는 인과관계는 지문에서 전혀 근거를 찾을 수 없다.",
@@ -4616,11 +4616,11 @@ const QUESTION_BANK = [
     "passage": "A school invited students to propose energy-saving ideas. They identified lights left on in empty rooms and organized a monitoring plan. The success depended on their ability to act, not just their awareness of the problem. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Awareness Alone Drives Students to Save Energy",
-      "② Monitoring Empty Rooms Solves All School Problems",
-      "③ Stricter Rules Replace the Need for Student Proposals",
-      "④ Visible Problems Are More Important Than Hidden Ones",
-      "⑤ Participation turns knowledge into practice"
+      "인식만으로도 학생들이 에너지를 절약하게 된다",
+      "빈 교실 감시가 모든 학교 문제를 해결한다",
+      "더 엄격한 규정이 학생 제안의 필요성을 대신한다",
+      "눈에 보이는 문제가 숨겨진 문제보다 더 중요하다",
+      "참여가 지식을 실천으로 바꾼다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 학교가 학생들에게 에너지 절약 아이디어를 제안하도록 초대했다. 학생들은 비어있는 방의 불이 켜진 채로 방치되어 있는 것을 파악하고 모니터링 계획을 수립했다. 이러한 성공은 문제에 대한 인식만이 아니라 실제로 행동할 수 있는 능력에 달려 있었다. 이 결과를 이해하려면 사건의 가장 눈에 띄는 특징을 넘어서 살펴봐야 한다. 관찰 결과는 더 광범위한 함의를 고려할 때 더욱 의미 있게 된다.\n\n[주요 어휘]\n\npropose : 제안하다\nenergy-saving : 에너지 절약의\nidentify : 확인하다, 파악하다\nmonitoring plan : 감시 계획\ndepend on : ~에 달려 있다\nawareness : 인식, 자각\nlook beyond : ~을 넘어서다\nvisible feature : 눈에 띄는 특징\nimplication : 함축적 의미, 영향\ntake into account : 고려하다, 계산에 넣다\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: 지문은 문제 인식만으로는 충분하지 않으며 실제로 행동할 수 있는 능력이 성공의 핵심이라고 강조하므로, 인식만으로 절약이 이루어진다는 설명은 지문의 핵심 메시지와 정반대입니다.\n\n②번: 지문은 빈 교실의 불을 끄는 모니터링 계획이 하나의 사례로 언급될 뿐이며, 이것이 학교의 모든 문제를 해결한다는 내용은 전혀 제시되어 있지 않습니다.\n\n③번: 지문은 학생들이 직접 아이디어를 제안하고 실천하는 과정을 긍정적으로 서술하고 있으므로, 엄격한 규칙이 학생 제안을 대체한다는 내용은 지문의 방향과 완전히 어긋납니다.\n\n④번: 지문은 가장 눈에 띄는 특징 너머를 바라보고 더 넓은 함의를 고려해야 한다고 명시적으로 언급하므로, 눈에 보이는 문제가 더 중요하다는 주장은 지문의 논지와 정반대입니다.\n\n⑤번: 학생들이 에너지 절감 문제에 대한 인식뿐만 아니라 실제 모니터링 계획을 실행함으로써 지식을 실천으로 전환했으며, 이것이 성공의 핵심이라는 지문의 주제를 정확히 반영한다.",
@@ -4633,11 +4633,11 @@ const QUESTION_BANK = [
     "passage": "A research group tested an artificial intelligence model on regional dialects. It performed well on standard speech but misinterpreted many local expressions. Training data diversity mattered for the system’s fairness and reliability. Understanding this result requires looking beyond the most visible feature of the case. A conclusion drawn from only the most obvious measure would miss an important part of the explanation; the example therefore invites a distinction between appearances and underlying mechanisms.",
     "given_sentence": "",
     "choices": [
-      "① Dialect Diversity Slows Down AI Development",
-      "② Standard Speech Outperforms Local Dialects in All Contexts",
-      "③ Technical performance depends on representative evidence",
-      "④ AI Models Succeed Once Trained on Any Language Sample",
-      "⑤ Surface-Level Accuracy Reflects True System Reliability"
+      "방언의 다양성이 AI 개발을 더디게 한다",
+      "표준어는 모든 맥락에서 지역 방언보다 우수하다",
+      "기술적 성능은 대표성 있는 증거에 달려 있다",
+      "AI 모델은 어떤 언어 샘플로든 훈련되면 성공한다",
+      "표면적인 정확도가 시스템의 진정한 신뢰성을 반영한다"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 연구팀이 인공지능 모델을 지역 방언으로 테스트했다. 표준 언어에서는 잘 작동했지만 많은 지역 표현을 잘못 해석했다. 훈련 데이터의 다양성이 시스템의 공정성과 신뢰성에 중요한 영향을 미쳤다. 이 결과를 이해하려면 사건의 가장 드러난 특징만 보아서는 안 된다. 가장 명백한 지표만으로 도출한 결론은 설명의 중요한 부분을 놓칠 것이고, 따라서 이 사례는 외형과 그 배경의 메커니즘을 구별할 필요성을 시사한다.\n\n[주요 어휘]\nartificial intelligence model : 인공지능 모델\nregional dialects : 지역 방언\nmisinterpret : 잘못 해석하다\ntraining data diversity : 훈련 데이터의 다양성\nfairness : 공정성\nreliability : 신뢰성\nlook beyond : ~을 넘어서 살펴보다\nvisible feature : 눈에 띄는 특징\nobvious measure : 명백한 척도\nunderlying mechanisms : 기저의 메커니즘\ndistinction : 구분, 차이\nappearances : 외양, 겉모습\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①은 '방언 다양성이 AI 개발을 늦춘다'고 주장하지만, 지문은 훈련 데이터의 다양성이 AI 시스템의 공정성과 신뢰성에 중요하다고 말할 뿐, 개발 속도가 느려진다는 내용은 전혀 언급하지 않는다.\n\n②번: ②는 '표준어가 모든 맥락에서 지역 방언보다 우수하다'고 주장하지만, 지문은 AI 모델이 표준어에서는 잘 수행했으나 지역 표현을 잘못 해석했다는 사실을 AI의 한계를 보여주는 사례로 제시할 뿐, 표준어 자체의 우월성을 일반화하는 내용은 없다.\n\n④번: ④는 'AI 모델이 어떤 언어 샘플로든 훈련되면 성공한다'고 주장하지만, 지문은 오히려 훈련 데이터가 다양하지 않으면 지역 방언을 잘못 해석하는 문제가 발생한다고 설명하므로, 이는 지문의 핵심 내용과 정반대되는 주장이다.\n\n⑤번: ⑤는 '표면적 정확도가 시스템의 진정한 신뢰성을 반영한다'고 주장하지만, 지문은 가장 눈에 띄는 지표만으로 내린 결론은 중요한 설명을 놓친다고 하며 외관과 내재적 메커니즘을 구별해야 한다고 강조하므로, 이는 지문의 주장과 정반대이다.",
@@ -4650,11 +4650,11 @@ const QUESTION_BANK = [
     "passage": "An orchard experimented with hedgerows along its boundaries. The plants provided habitat for predators of crop pests. Pest damage declined without a proportional increase in pesticide use. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Ecological relationships can provide practical services",
-      "② Pesticide Reduction Alone Restores Orchard Health",
-      "③ How Hedgerows Became Obstacles to Crop Growth",
-      "④ Predators in Hedgerows Threaten Agricultural Yields",
-      "⑤ Boundary Plants Signal the Decline of Pest Control"
+      "생태적 관계가 실질적인 이익을 제공할 수 있다",
+      "농약 감소만으로도 과수원 건강이 회복된다",
+      "산울타리가 작물 성장의 장애물이 된 과정",
+      "산울타리의 천적이 농업 생산량을 위협한다",
+      "경계 식물이 해충 방제의 쇠퇴를 알린다"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 과수원이 경계 부근에 울타리 식물을 심는 실험을 했다. 이 식물들은 농작물 해충의 천적들을 위한 서식지를 제공했다. 해충으로 인한 피해는 줄어들었지만 살충제 사용량은 이에 비례해 증가하지 않았다. 이 결과를 이해하려면 이 사례에서 가장 눈에 띄는 특징만 봐서는 안 된다. 더 넓은 함의를 고려할 때 비로소 이 관찰이 더욱 의미 있게 된다.\n\n[주요 어휘]\norchard : 과수원\nhedgerow : 울타리 생울타리\nhabitat : 서식지\npredator : 포식자\npest : 해충\nproportional : 비례하는\npesticide : 살충제\nimplication : 함축된 의미, 영향\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: 생태계의 관계가 실질적인 이점을 제공한다는 의미로, 지문에서 울타리 식물이 해충 포식자의 서식지를 제공하여 살충제 없이도 해충 피해를 줄인 사례와 정확히 일치한다. 따라서 정답이다.\n\n②번: 지문은 살충제 사용의 비례적 증가 없이 해충 피해가 줄었다고 언급하지만, 이는 생태적 관계(울타리 식물→천적 서식→해충 감소)의 결과이지 살충제 감소 자체가 과수원 건강을 회복시켰다는 내용이 아니므로, 살충제 감소를 핵심 원인으로 단정한 이 선택지는 지문의 핵심 논지를 왜곡하고 있다.\n\n③번: 지문에서 울타리 식물(hedgerows)은 해충의 천적에게 서식지를 제공하여 해충 피해를 줄이는 긍정적 역할을 하고 있으므로, 이를 작물 성장의 장애물로 묘사한 이 선택지는 지문의 내용과 정반대이다.\n\n④번: 지문에서 울타리 속 천적들은 해충을 억제하여 농업 생산에 도움을 주고 있으므로, 천적이 농업 수확량을 위협한다는 이 선택지의 주장은 지문의 사실관계와 완전히 반대된다.\n\n⑤번: 지문은 경계부 식물이 천적 서식지를 제공해 해충 피해를 줄이는 긍정적 결과를 보여주고 있으므로, 경계부 식물이 해충 방제의 쇠퇴를 나타낸다는 이 선택지는 지문의 결론과 정면으로 배치된다.",
@@ -4667,11 +4667,11 @@ const QUESTION_BANK = [
     "passage": "A small theater offered audio descriptions for visually impaired guests. The service required detailed attention to movement and setting. Descriptions also helped designers reconsider what was essential in each scene. Understanding this result requires looking beyond the most visible feature of the case.",
     "given_sentence": "",
     "choices": [
-      "① Audio Descriptions Serve Only the Visually Impaired",
-      "② Theater Design Should Prioritize Visual Spectacle Over All Else",
-      "③ Accessibility Features Distract Performers from Their Core Roles",
-      "④ Accessibility efforts can improve creative practice",
-      "⑤ Detailed Scene Descriptions Replace the Need for Stage Design"
+      "음성 해설은 시각 장애인만을 위한 서비스다",
+      "극장 디자인은 무엇보다 시각적 볼거리를 우선해야 한다",
+      "접근성 기능은 배우들이 핵심 역할에 집중하는 것을 방해한다",
+      "접근성 노력이 창의적 실천을 향상시킬 수 있다",
+      "자세한 장면 묘사가 무대 디자인의 필요성을 대체한다"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 소극장이 시각장애인 관객을 위한 음성 해설 서비스를 제공했다. 이 서비스는 무대 위의 움직임과 배경에 대한 세심한 주의를 요구했다. 또한 음성 해설은 무대 미술팀으로 하여금 각 장면에서 꼭 필요한 요소가 무엇인지 다시 생각해 보도록 했다. 이러한 결과를 이해하려면 이 사례의 가장 눈에 띄는 특징만 바라보는 것을 벗어나야 한다.\n\n[주요 어휘]\naudio description : 음성 설명\nvisually impaired : 시각 장애가 있는\ndetailed attention : 세밀한 주의\nmovement : 움직임, 동작\nsetting : 무대 배경, 장면 설정\nreconsider : 다시 생각하다\nessential : 필수적인, 본질적인\nbeyond : ~을 넘어서, ~을 초과하여\nvisible feature : 눈에 띄는 특징\ncase : 사례, 경우\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①은 오디오 해설이 '시각 장애인만을 위한 서비스'라고 한정하고 있지만, 지문에서는 오디오 해설이 디자이너들로 하여금 각 장면에서 무엇이 본질적인지 재고하게 만들었다고 언급하며 창작 과정 전반에 긍정적 영향을 미쳤음을 보여주므로, 그 효과가 시각 장애인에게만 국한된다는 설명은 지문의 핵심 내용과 어긋난다.\n\n②번: ②는 '극장 디자인이 시각적 스펙터클을 최우선시해야 한다'고 주장하지만, 지문은 오히려 오디오 해설을 통해 디자이너들이 각 장면의 본질적 요소를 재검토하게 되었다고 말하고 있어, 시각적 화려함을 강조하는 방향과는 정반대의 내용을 담고 있다.\n\n③번: ③은 '접근성 기능이 공연자들의 핵심 역할을 방해한다'고 주장하지만, 지문에는 오디오 해설이 공연자에게 부정적인 영향을 미쳤다는 내용이 전혀 없으며, 오히려 디자이너들의 창의적 사고를 돕는 긍정적 결과를 가져왔다고 서술하고 있다.\n\n⑤번: ⑤는 '상세한 장면 묘사가 무대 디자인의 필요성을 대체한다'고 주장하지만, 지문에서는 오디오 해설이 무대 디자인을 없애는 것이 아니라 오히려 디자이너들이 각 장면의 본질적 요소를 재고하도록 돕는 보완적 역할을 했다고 설명하고 있어 지문의 내용과 맞지 않는다.",
@@ -4684,11 +4684,11 @@ const QUESTION_BANK = [
     "passage": "A museum displayed replicas that visitors could touch. People who found glass cases frustrating explored shapes and textures directly. The experience complemented rather than replaced the original artifacts. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Replicas in Glass Cases Preserve Artifact Authenticity",
-      "② Multiple modes of access deepen understanding",
-      "③ Direct Touch Alone Renders Museum Displays Meaningful",
-      "④ Removing Physical Barriers Eliminates the Need for Original Artifacts",
-      "⑤ Tactile Exploration Replaces the Role of Traditional Museums"
+      "유리 진열장의 복제품이 유물의 진정성을 보존한다.",
+      "다양한 접근 방식이 이해를 심화시킨다.",
+      "직접 만지는 것만으로 박물관 전시가 의미 있어진다.",
+      "물리적 장벽을 없애면 원본 유물이 필요 없어진다.",
+      "촉각 탐색이 전통 박물관의 역할을 대체한다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 박물관에서 방문객들이 만져볼 수 있는 복제품들을 전시했다. 유리 케이스가 답답하다고 느낀 사람들은 직접 형태와 질감을 탐색했다. 이러한 경험은 원본 유물을 대체하기보다는 보완했다. 이 결과를 이해하려면 케이스의 가장 눈에 띄는 특징을 넘어 살펴봐야 한다. 더 넓은 의미와 함께 고려할 때 이 관찰은 더욱 의미 있어진다.\n\n[주요 어휘]\nreplica : 복제품\ntouch : 만지다\nfrustrating : 답답한, 불만스러운\nartifact : 유물, 예술품\ncomplement : 보완하다\nreplace : 대체하다\nvisible : 눈에 띄는, 보이는\nfeature : 특징\nimplication : 함의, 영향\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: 지문은 복제품을 직접 만질 수 있게 한 경험이 원본 유물을 보완했다고 설명하므로, 유리 케이스가 유물의 진정성을 보존한다는 내용은 지문의 핵심과 무관하며, 오히려 유리 케이스에 답답함을 느낀 방문객들이 복제품을 통해 더 풍부한 경험을 했다는 점에서 선택지의 방향이 지문과 다르다.\n\n②번: 지문에서 복제품 만지기(직접 접촉)와 원본 유물 관람(시각적 접근) 두 가지 방식이 함께 작용하여 더 나은 이해를 만들어낸다는 내용이 핵심이므로 정답이다.\n\n③번: 지문에서 직접 만지는 경험이 원본 유물을 대체하는 것이 아니라 보완했다(complemented rather than replaced)고 명시하고 있으므로, 직접 촉각 경험만으로 전시가 의미 있어진다는 주장은 지문의 내용과 상충한다.\n\n④번: 지문은 복제품을 만지는 경험이 원본 유물을 대체하는 것이 아니라 보완한다고 명확히 밝히고 있으므로, 물리적 장벽 제거가 원본 유물의 필요성을 없앤다는 주장은 지문의 핵심 내용과 정반대이다.\n\n⑤번: 지문은 촉각적 탐색이 기존 박물관의 역할을 대체하는 것이 아니라 원본 유물과 함께 보완적으로 작용한다고 설명하고 있으므로, 촉각 탐색이 전통 박물관의 역할을 대신한다는 선택지는 지문의 내용과 반대되는 주장이다.",
@@ -4701,11 +4701,11 @@ const QUESTION_BANK = [
     "passage": "A research station installed a camera overlooking a glacier. Individual pictures seemed almost identical, but annual comparisons showed steady retreat. The evidence became persuasive because observations were repeated consistently. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Cameras Capture What the Naked Eye Misses",
-      "② Visible Changes Matter More Than Hidden Patterns",
-      "③ Annual Comparisons Distort Glacial Research",
-      "④ One Striking Image Reveals a Glacier's Fate",
-      "⑤ Slow trends require sustained records"
+      "카메라는 육안으로 놓치는 것을 포착한다",
+      "눈에 보이는 변화가 숨겨진 패턴보다 더 중요하다",
+      "연간 비교가 빙하 연구를 왜곡한다",
+      "충격적인 사진 한 장이 빙하의 운명을 드러낸다",
+      "느린 변화는 지속적인 기록을 필요로 한다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 연구소가 빙하를 내려다보는 카메라를 설치했다. 개별 사진들은 거의 동일해 보였지만, 연 단위로 비교하면 꾸준한 후퇴가 드러났다. 관찰이 일관되게 반복되었기 때문에 그 증거는 설득력을 갖게 되었다. 이 결과를 이해하려면 이 사례에서 가장 눈에 띄는 특징만을 넘어서 살펴봐야 한다. 관찰의 더 넓은 함의를 고려할 때 그 관찰은 더욱 의미 있어진다.\n\n[주요 어휘]\nresearch station : 연구소\nglacier : 빙하\nindividual : 개별적인, 각각의\nidentical : 동일한, 똑같은\nannual : 연간의, 매년의\nretreat : 후퇴하다, 물러나다\npersuasive : 설득력 있는\nobservation : 관찰\nconsistently : 일관되게, 계속해서\nvisible : 눈에 띄는, 보이는\nbroader implications : 더 넓은 의미/함축\ntake into account : ~을 고려하다\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①은 카메라가 육안으로 포착하지 못하는 것을 잡아낸다는 내용으로, 지문에서 카메라가 도구로 사용된 것은 사실이나 지문의 핵심은 카메라 자체의 기능이 아니라 반복적이고 지속적인 관찰 기록을 통해 빙하의 후퇴라는 느린 추세를 파악할 수 있다는 점이므로 적절하지 않다.\n\n②번: ②는 숨겨진 패턴보다 눈에 보이는 변화가 더 중요하다는 주장인데, 지문에서는 오히려 개별 사진은 거의 동일해 보여 눈에 잘 띄지 않지만 연간 비교와 더 넓은 함의를 고려할 때 의미가 있다고 했으므로 지문의 내용과 정반대의 방향을 가리킨다.\n\n③번: ③은 연간 비교가 빙하 연구를 왜곡한다는 내용인데, 지문에서는 연간 비교(annual comparisons)를 통해 빙하의 꾸준한 후퇴가 설득력 있게 드러났다고 명시하고 있어 연간 비교를 부정적으로 평가한 지문의 근거가 전혀 없다.\n\n④번: ④는 하나의 인상적인 이미지가 빙하의 운명을 드러낸다는 내용이나, 지문에서는 개별 사진들은 거의 동일해 보여 단 하나의 이미지로는 변화를 알 수 없고 지속적이고 반복적인 관찰이 필요하다고 했으므로 지문의 주제와 반대된다.",
@@ -4718,11 +4718,11 @@ const QUESTION_BANK = [
     "passage": "A municipality offered compost pickup to apartment buildings. Participation grew when containers were placed close to residents’ daily routes. Convenience proved as important as environmental concern. Understanding this result requires looking beyond the most visible feature of the case. A conclusion drawn from only the most obvious measure would miss an important part of the explanation; the example therefore invites a distinction between appearances and underlying mechanisms.",
     "given_sentence": "",
     "choices": [
-      "① Environmental Awareness Alone Drives Community Participation",
-      "② Compost Programs Succeed Only in Wealthy Neighborhoods",
-      "③ Behavior is shaped by the design of routines",
-      "④ Apartment Buildings Reject Municipal Waste Initiatives",
-      "⑤ Proximity to Containers Fully Accounts for Recycling Habits"
+      "환경 인식만으로 지역 사회 참여를 이끌어낼 수 있다",
+      "퇴비 프로그램은 부유한 동네에서만 성공한다",
+      "행동은 일상적인 환경의 설계에 의해 형성된다",
+      "아파트 건물은 시의 쓰레기 처리 정책을 거부한다",
+      "용기의 근접성이 재활용 습관을 완전히 설명한다"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n어떤 자치단체가 아파트 건물들을 대상으로 퇴비 수거 서비스를 제공했다. 용기들이 주민들의 일상적인 동선 근처에 배치되자 참여율이 증가했다. 편의성이 환경 관심만큼 중요한 것으로 드러났다. 이 결과를 이해하려면 표면적으로 가장 눈에 띄는 특징을 넘어 살펴봐야 한다. 가장 명백한 측면만으로 내린 결론은 설명의 중요한 부분을 놓칠 것이다. 따라서 이 사례는 외적 모습과 그 이면의 메커니즘을 구분해야 함을 보여준다.\n\n[주요 어휘]\nmunicipality : 지방자치단체, 시정부\ncompost pickup : 음식물 쓰레기 수거\nparticipation : 참여\nconvenience : 편의성, 편리함\nenvironmental concern : 환경 관심, 환경에 대한 우려\nvisible feature : 눈에 띄는 특징\nobvious measure : 명백한 지표\nunderlying mechanism : 근본적인 원인, 내재된 메커니즘\nappearances : 겉으로 드러난 것, 표면적 현상\ndistinction : 구분, 차이\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①번은 '환경 인식만으로 지역사회 참여가 이루어진다'고 주장하지만, 지문에서는 편의성(Convenience)이 환경적 관심만큼이나 중요하다고 명시하고 있습니다. 환경 인식 하나만을 참여의 원인으로 보는 것은 지문이 경계하는 '가장 눈에 띄는 특징만으로 결론을 내리는' 오류에 해당합니다.\n\n②번: ②번은 '퇴비 프로그램은 부유한 지역에서만 성공한다'고 주장하지만, 지문에는 경제적 수준이나 부유층 거주 여부에 관한 내용이 전혀 등장하지 않습니다. 지문은 용기의 위치와 일상 동선의 관계를 중심으로 참여율을 설명하고 있으므로 이 선택지는 지문과 무관한 내용입니다.\n\n④번: ④번은 '아파트 건물이 지자체 폐기물 계획을 거부한다'고 주장하지만, 지문에서는 오히려 아파트 건물의 참여율이 증가했다고 명확히 서술하고 있습니다. 지문의 내용과 정반대되는 주장이므로 오답입니다.\n\n⑤번: ⑤번은 '용기와의 근접성이 재활용 습관을 완전히 설명한다'고 주장하지만, 지문은 외적으로 드러난 요인(근접성)만으로는 충분한 설명이 되지 않으며 외양과 내재적 메커니즘을 구별해야 한다고 강조합니다. 근접성을 유일하고 완전한 원인으로 보는 것은 지문의 핵심 논지를 왜곡한 것입니다.",
@@ -4735,11 +4735,11 @@ const QUESTION_BANK = [
     "passage": "A teacher began giving comments before assigning grades. Students revised weak arguments instead of focusing exclusively on the score. Feedback was more useful when learners still had time to act on it. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① The timing of evaluation influences learning",
-      "② Grades Alone Drive Students to Revise Their Work",
-      "③ Why Teachers Should Withhold Feedback Until Grading",
-      "④ The Score, Not the Comment, Shapes Learner Behavior",
-      "⑤ Broader Implications Distract from Core Observations"
+      "평가의 시기가 학습에 영향을 미친다",
+      "점수만으로도 학생들이 자신의 과제를 수정하게 된다",
+      "교사가 채점 전까지 피드백을 보류해야 하는 이유",
+      "점수가 아닌 점수가 학습자의 행동을 형성한다",
+      "광범위한 의미를 찾으려다 핵심 관찰을 놓치게 된다"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 교사가 성적을 부여하기 전에 피드백을 제공하기 시작했다. 학생들은 점수에만 집중하는 대신 약한 논리를 수정했다. 피드백은 학습자들이 여전히 그것을 실행할 시간이 남아 있을 때 더욱 유용했다. 이 결과를 이해하려면 사례의 가장 드러난 특징을 넘어서 살펴봐야 한다. 더 넓은 의미를 고려할 때 이 관찰은 더욱 의미 있어진다.\n\n[주요 어휘]\nassign grades : 성적을 부여하다\nrevise : 수정하다, 개정하다\nweak arguments : 약한 논리, 부실한 주장\nfeedback : 피드백, 반응\nlearners : 학습자\nact on : ~에 따라 행동하다, ~에 대응하다\nvisible feature : 눈에 띄는 특징\nimplications : 함축된 의미, 영향\ntake into account : 고려하다, 감안하다\nbroader : 더 넓은, 광범위한\nobservation : 관찰, 발견\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n②번: 이 선택지는 '성적만으로도 학생들이 스스로 수정에 나선다'고 주장하지만, 지문에서는 오히려 교사가 성적 부여 전에 피드백을 먼저 제공했을 때 학생들이 약한 논거를 수정했다고 설명하므로, 성적 자체가 수정을 이끈다는 내용과 정반대의 사례를 다루고 있습니다.\n\n③번: 이 선택지는 '교사가 채점 완료 후까지 피드백을 보류해야 한다'고 주장하지만, 지문은 학습자가 아직 행동할 시간이 있을 때 피드백이 더 유용하다고 명시하여 오히려 성적 부여 전 피드백의 필요성을 강조하고 있으므로 지문의 핵심 메시지와 정반대입니다.\n\n④번: 이 선택지는 '점수가 코멘트보다 학습자 행동을 형성한다'고 주장하지만, 지문에서는 성적이 아닌 코멘트(피드백)를 먼저 제공했을 때 학생들이 논거 수정에 집중했다고 서술하여, 점수보다 피드백이 행동 변화에 영향을 미친다는 내용을 담고 있습니다.\n\n⑤번: 이 선택지는 '더 넓은 함의가 핵심 관찰을 방해한다'고 주장하지만, 지문 마지막 문장에서는 오히려 더 넓은 함의를 고려할 때 관찰이 더욱 의미 있어진다고 서술하여, 광범위한 시사점이 이해를 방해한다는 이 선택지의 주장과 정반대입니다.",
@@ -4752,11 +4752,11 @@ const QUESTION_BANK = [
     "passage": "A hospital invited patients to review signs in its corridors. Several confusing directions were corrected using everyday language. Navigation improved without any change to the building’s physical layout. Understanding this result requires looking beyond the most visible feature of the case.",
     "given_sentence": "",
     "choices": [
-      "① Rebuilding Hospital Corridors Solves Navigation Problems",
-      "② Patients Lack the Ability to Evaluate Medical Facilities",
-      "③ Physical Redesign Remains the Core of Wayfinding Improvement",
-      "④ Expert systems benefit from outsider perspectives",
-      "⑤ Clearer Signage Transforms Hospital Corridor Design"
+      "병원 복도를 재건축하면 길 찾기 문제가 해결된다",
+      "환자들은 의료 시설을 평가할 능력이 없다",
+      "물리적 재설계가 길 찾기 개선의 핵심으로 남아 있다",
+      "전문가 체계는 외부인의 관점으로부터 혜택을 받는다",
+      "명확한 안내 표지판이 병원 복도 디자인을 혁신한다"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n어느 병원이 환자들에게 복도의 표지판을 검토해 줄 것을 요청했다. 여러 혼란스러운 안내문들이 일상적인 언어로 수정되었다. 건물의 물리적 구조에는 전혀 변화가 없었는데도 불구하고 길 찾기가 개선되었다. 이 결과를 이해하기 위해서는 이 사례에서 가장 눈에 띄는 특징 이상을 살펴봐야 한다.\n\n[주요 어휘]\ninvite : 초대하다, 요청하다\nreview : 검토하다, 평가하다\ncorridor : 복도\nconfusing : 혼란스러운, 헷갈리는\ndirection : 방향, 지시\ncorrect : 수정하다, 바로잡다\neveryday language : 일상적인 언어\nnavigation : 길찾기, 항해\nimprove : 개선하다, 향상되다\nphysical layout : 물리적 배치, 공간 구조\nrequire : 요구하다, 필요로 하다\nlook beyond : ~을 넘어서 살펴보다\nvisible feature : 눈에 띄는 특징\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①은 '병원 복도를 재건축하는 것이 길 찾기 문제를 해결한다'고 주장하지만, 지문에서는 건물의 물리적 구조에 아무런 변화 없이도 내비게이션이 개선되었다고 명시하고 있으므로, 재건축이 해결책이라는 내용은 지문과 정반대되는 진술이다.\n\n②번: ②는 '환자들은 의료 시설을 평가할 능력이 없다'고 주장하지만, 지문에서는 오히려 환자들이 복도의 혼란스러운 안내판을 검토하고 개선에 기여했음을 보여주므로, 환자의 평가 능력을 부정하는 이 선택지는 지문의 내용과 정면으로 배치된다.\n\n③번: ③은 '물리적 재설계가 길 찾기 개선의 핵심으로 남는다'고 주장하지만, 지문은 건물의 물리적 구조 변경 없이 안내 문구만 일상적인 언어로 수정함으로써 길 찾기가 향상되었다고 서술하므로, 물리적 재설계를 핵심으로 보는 이 선택지는 지문의 핵심 메시지와 반대된다.\n\n⑤번: ⑤는 '더 명확한 안내판이 병원 복도 디자인을 변화시킨다'고 주장하지만, 지문에서는 안내판의 언어를 개선한 것이 복도의 물리적 디자인 자체를 바꾼 것이 아니라 길 찾기 경험을 향상시킨 것임을 강조하므로, 이 선택지는 개선의 본질을 '디자인 변화'로 잘못 귀결시키고 있다.",
@@ -4769,11 +4769,11 @@ const QUESTION_BANK = [
     "passage": "A community repaired a neglected public clock. Residents began using the square as a meeting point again. The small restoration strengthened the place’s symbolic role beyond telling time. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Restoring Clocks Revives the Lost Art of Timekeeping",
-      "② Shared landmarks support collective identity",
-      "③ Why Public Squares Fade Without Regular Renovation",
-      "④ Physical Repair Alone Transforms Neglected Communities",
-      "⑤ Visible Symbols Matter More Than Community Participation"
+      "시계 복원이 사라진 시간 측정 기술을 되살린다.",
+      "공유된 랜드마크가 집단적 정체성을 지탱한다.",
+      "정기적인 보수 없이 공공 광장이 쇠퇴하는 이유",
+      "물리적 복원만으로 방치된 공동체가 변화한다.",
+      "눈에 보이는 상징이 지역 사회 참여보다 더 중요하다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 지역 공동체가 방치되어 있던 공공 시계를 복구했다. 주민들은 다시 그 광장을 만남의 장소로 이용하기 시작했다. 이 작은 복구 사업은 시간을 알려주는 것 이상의 역할로 그 장소의 상징성을 강화했다. 이러한 결과를 이해하려면 사건의 가장 눈에 띄는 특징만을 바라보는 것을 넘어설 필요가 있다. 이 관찰은 그 더 넓은 의미를 고려할 때 더욱 의미 있는 통찰이 된다.\n\n[주요 어휘]\n\nrepaired : 수리하다, 복구하다\nneglected : 방치된, 무시된\nrestoration : 복구, 회복\nsymbolic role : 상징적 역할\nbeyond : ~을 넘어서, ~을 초과하여\nobservation : 관찰, 관찰 결과\nimplications : 함축된 의미, 파급 효과\ntake into account : ~을 고려하다\nstrengthen : 강화하다, 강해지게 하다\nvisible feature : 눈에 띄는 특징\nbroader : 더 넓은, 보다 광범위한\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: 지문은 시계 수리가 단순히 시간을 알려주는 기능을 복원했다는 데 초점을 맞추지 않으며, 오히려 '시간을 알리는 것 이상의 상징적 역할'을 강조하므로 시계 수리와 시간 관리 기술의 부활을 연결짓는 이 선택지는 지문의 핵심 주제를 벗어난다.\n\n②번: 공동 랜드마크인 시계가 복구되자 주민들이 광장을 다시 모이는 장소로 사용하게 되었고, 이는 공유된 장소가 공동체 정체성을 강화한다는 지문의 핵심 메시지를 정확히 포착한다.\n\n③번: 지문은 광장이 쇠퇴한 원인으로 '정기적인 보수 부족'을 언급하지 않으며, 시계 수리 이후 주민들이 광장을 다시 모임 장소로 활용하게 된 상징적 의미에 집중하고 있어 광장 쇠퇴의 원인을 다루는 이 선택지는 지문의 방향과 다르다.\n\n④번: 지문은 물리적 수리 자체가 공동체를 변화시켰다고 단정하지 않고, 수리가 장소의 '상징적 역할'을 강화했다는 점을 강조하므로 물리적 수리만으로 공동체가 변화한다는 이 선택지는 지문이 말하는 상징적·심리적 측면을 간과한 과도한 일반화이다.\n\n⑤번: 지문은 가시적인 특징 너머를 바라봐야 한다고 명시하며 상징적 의미와 공동체적 함의를 중시하는데, 눈에 보이는 상징이 공동체 참여보다 더 중요하다는 이 선택지는 지문의 논지와 정반대되는 주장을 담고 있다.",
@@ -4786,11 +4786,11 @@ const QUESTION_BANK = [
     "passage": "A newspaper experimented with longer explanations of complicated policies. The articles drew fewer immediate clicks but generated more return visits and questions. Short-term popularity did not fully represent the value of careful reporting. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Click Volume Reflects the True Value of Journalism",
-      "② Longer Articles Always Drive Higher Return Visits",
-      "③ Policy Reporting Should Prioritize Immediate Audience Reactions",
-      "④ Detailed Explanations Undermine Readers' Interest Over Time",
-      "⑤ Engagement quality differs from raw traffic"
+      "클릭 수가 저널리즘의 진정한 가치를 반영한다",
+      "긴 기사는 항상 더 높은 재방문율을 이끌어 낸다",
+      "정책 보도는 즉각적인 독자 반응을 최우선으로 해야 한다",
+      "상세한 설명은 시간이 지남에 따라 독자의 흥미를 떨어뜨린다",
+      "참여의 질은 단순 조회수와 다르다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 신문사가 복잡한 정책에 대한 자세한 설명을 시도했다. 그 기사들은 즉각적인 클릭 수는 적었지만 재방문과 독자 질문을 더 많이 유도했다. 단기적 인기도는 신중한 보도의 가치를 완전히 나타내지 못했다. 이 결과를 이해하려면 사건의 가장 눈에 띄는 특징만 봐서는 안 된다. 더 광범위한 의미를 고려할 때 이 관찰은 더욱 의미 있게 된다.\n\n[주요 어휘]\n1. experiment with : ~을 시험해보다\n2. complicated : 복잡한\n3. generate : 만들어내다, 발생시키다\n4. return visits : 재방문\n5. short-term : 단기의\n6. popularity : 인기\n7. represent : 나타내다, 대표하다\n8. careful reporting : 신중한 보도\n9. beyond : ~을 넘어서\n10. visible feature : 눈에 띄는 특징\n11. observation : 관찰, 발견\n12. implication : 함의, 영향\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①번은 '클릭 수가 저널리즘의 진정한 가치를 반영한다'고 주장하지만, 지문에서는 '단기적 인기(클릭 수)가 신중한 보도의 가치를 완전히 대변하지 못한다'고 명시적으로 반박하고 있으므로 지문의 핵심 내용과 정반대되는 선택지입니다.\n\n②번: ②번은 '긴 기사가 항상 더 높은 재방문을 유도한다'고 단정하지만, 지문은 단순히 재방문이 증가했다는 사실을 언급할 뿐이며 이를 절대적·보편적 법칙으로 일반화하지 않으므로 지나치게 과장된 주장입니다.\n\n③번: ③번은 '정책 보도가 즉각적인 독자 반응을 우선시해야 한다'고 말하지만, 지문은 오히려 즉각적인 클릭(단기적 반응)보다 재방문과 질문 같은 깊이 있는 참여가 더 의미 있음을 강조하고 있어 지문의 방향과 반대됩니다.\n\n④번: ④번은 '상세한 설명이 시간이 지남에 따라 독자의 관심을 약화시킨다'고 주장하지만, 지문에서는 긴 설명 기사가 재방문과 질문을 더 많이 이끌어냈다고 서술하여 독자 관심이 오히려 유지·심화되었음을 보여주므로 사실과 정반대입니다.",
@@ -4803,11 +4803,11 @@ const QUESTION_BANK = [
     "passage": "An ecologist recorded insects in rooftop gardens. Some roofs attracted many species when planted with native flowers. Small habitats became more beneficial when connected to nearby green spaces. Understanding this result requires looking beyond the most visible feature of the case. A conclusion drawn from only the most obvious measure would miss an important part of the explanation; the example therefore invites a distinction between appearances and underlying mechanisms.",
     "given_sentence": "",
     "choices": [
-      "① Native Flowers Alone Determine Rooftop Biodiversity",
-      "② Why Rooftop Gardens Fail to Support Urban Wildlife",
-      "③ Habitat networks matter more than isolated patches",
-      "④ Visible Plant Diversity Reflects Hidden Ecological Health",
-      "⑤ Species Count Reveals the Full Picture of Green Spaces"
+      "자생 식물만이 옥상 생물다양성을 결정한다",
+      "옥상 정원이 도시 야생동물을 지원하지 못하는 이유",
+      "서식지 네트워크가 고립된 개별 공간보다 중요하다",
+      "눈에 보이는 식물 다양성이 숨겨진 생태적 건강을 반영한다",
+      "종의 수가 녹지 공간의 전체 모습을 드러낸다"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n어떤 생태학자가 옥상 정원에 서식하는 곤충들을 기록했다. 일부 옥상은 토종 꽃을 심었을 때 많은 종을 끌어들였다. 작은 서식지들은 인근 녹지와 연결되었을 때 더욱 유익해졌다. 이러한 결과를 이해하려면 사례의 가장 눈에 띄는 특징만으로는 부족하다. 가장 명백한 측면만을 바탕으로 내린 결론은 설명의 중요한 부분을 놓치게 될 것이다. 따라서 이 사례는 겉으로 드러난 현상과 그 기저에 있는 메커니즘을 구분해야 함을 시사한다.\n\n[주요 어휘]\necologist : 생태학자\nrooftop gardens : 옥상 정원\nnative flowers : 자생 꽃, 토종 꽃\nhabitats : 서식지\nbeneficial : 유익한, 도움이 되는\nconnected to : ~와 연결된\ngreen spaces : 녹지, 녹색 공간\nvisible feature : 눈에 띄는 특징\nconclusion : 결론\nobvious measure : 명백한 척도\nunderlying mechanisms : 근본적인 메커니즘, 기저 원리\ndistinction : 구별, 차이\nappearances : 외형, 겉모습\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①번은 '토종 꽃만으로 옥상 생물다양성이 결정된다'고 주장하지만, 지문은 토종 꽃 식재가 많은 종을 유인할 수 있음을 언급하면서도 핵심은 주변 녹지와의 연결성이라고 강조한다. 즉, 토종 꽃이라는 가장 눈에 띄는 요소만으로 결론을 내리는 것이 오히려 지문이 경계하는 오류이므로 제목으로 적절하지 않다.\n\n②번: ②번은 '옥상 정원이 도시 야생동물을 지원하는 데 실패한다'는 부정적 결론을 담고 있지만, 지문은 옥상 정원이 실패한다고 말하지 않으며 오히려 주변 녹지와 연결될 때 더 유익해진다는 긍정적 조건을 제시하고 있으므로 지문의 내용과 정반대 방향의 제목이다.\n\n④번: ④번은 '눈에 보이는 식물 다양성이 숨겨진 생태 건강을 반영한다'고 주장하지만, 지문은 오히려 가장 눈에 띄는 특징(외형적 요소)만으로 결론을 내리면 중요한 설명을 놓친다고 경고하며 외형과 내재적 메커니즘을 구별할 것을 촉구하므로 지문의 논지와 반대된다.\n\n⑤번: ⑤번은 '종의 수가 녹지 공간의 전체적인 그림을 보여준다'고 주장하지만, 지문은 가장 명백한 척도(종의 수 등 가시적 지표)만으로 내린 결론은 설명의 중요한 부분을 놓친다고 명시하고 있으므로, 이 선택지는 지문이 직접적으로 반박하는 주장을 제목으로 삼고 있어 적절하지 않다.",
@@ -4820,11 +4820,11 @@ const QUESTION_BANK = [
     "passage": "A music school allowed beginners to choose songs they loved. Teachers still introduced demanding techniques through those pieces. Students practiced more willingly without avoiding difficult skills. Understanding this result requires looking beyond the most visible feature of the case. The observation becomes more meaningful when its broader implications are taken into account.",
     "given_sentence": "",
     "choices": [
-      "① Motivation and rigor can reinforce one another",
-      "② Letting Students Choose Songs Removes the Need for Technical Training",
-      "③ Difficult Techniques Should Be Taught Before Enjoyment Is Considered",
-      "④ Student Preference Alone Determines the Success of Music Education",
-      "⑤ Visible Features of a Case Reveal Its Full Educational Meaning"
+      "동기와 엄격함은 서로를 강화할 수 있다",
+      "학생들이 곡을 선택하게 하면 기술 훈련이 필요 없어진다",
+      "어려운 기술은 흥미를 고려하기 전에 먼저 가르쳐야 한다",
+      "학생의 선호도만으로 음악 교육의 성공이 결정된다",
+      "사례의 외적 특징이 그것의 완전한 교육적 의미를 드러낸다"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 음악 학교에서는 초보자들이 자신이 좋아하는 곡을 선택하도록 허용했다. 교사들은 여전히 그 곡들을 통해 까다로운 기법을 가르쳤다. 학생들은 어려운 기술을 피하지 않으면서 더욱 적극적으로 연습했다. 이 결과를 이해하려면 이 사례에서 가장 눈에 띄는 특징만 봐서는 안 된다. 이 관찰은 더 넓은 의미를 고려했을 때 비로소 더욱 의미 있는 결과가 된다.\n\n[주요 어휘]\nbeginner : 초보자\ndemanding : 까다로운, 어려운\ntechnique : 기법, 기술\nwillingly : 기꺼이, 자발적으로\navoid : 피하다, 회피하다\nvisible : 눈에 띄는, 명백한\nfeature : 특징, 특성\nobservation : 관찰, 관찰 결과\nmeaningful : 의미 있는, 중요한\nbroader implications : 더 넓은 의미/함축\ntake into account : 고려하다, 감안하다\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n②번: 이 선택지는 학생이 곡을 선택하면 기술 훈련이 필요 없어진다고 주장하지만, 지문에서는 교사들이 학생이 선택한 곡을 통해 오히려 까다로운 기술을 계속 가르쳤다고 명시하고 있어 지문의 내용과 정반대입니다.\n\n③번: 이 선택지는 즐거움보다 어려운 기술을 먼저 가르쳐야 한다고 주장하지만, 지문은 학생이 좋아하는 곡을 선택하게 한 뒤 그 안에서 어려운 기술을 도입했을 때 학생들이 더 적극적으로 연습했다고 서술하므로, 순서와 방향이 지문과 맞지 않습니다.\n\n④번: 이 선택지는 학생의 선호만으로 음악 교육의 성공이 결정된다고 하지만, 지문은 학생의 선택과 함께 교사의 기술 지도가 병행되었음을 강조하고 있어, '선호만으로' 결정된다는 주장은 지문의 핵심을 지나치게 단순화한 것입니다.\n\n⑤번: 이 선택지는 사례의 겉으로 드러나는 특징이 교육적 의미를 충분히 보여 준다고 주장하지만, 지문은 오히려 가장 눈에 띄는 특징 너머를 바라보아야 한다고 명시적으로 언급하고 있어 지문의 내용과 정반대입니다.",
@@ -4837,11 +4837,11 @@ const QUESTION_BANK = [
     "passage": "A harbor installed sensors for tidal currents. Captains used the readings to choose safer departure windows. The technology did not remove natural hazards but improved timing decisions. Understanding this result requires looking beyond the most visible feature of the case.",
     "given_sentence": "",
     "choices": [
-      "① Sensor Technology Eliminates Tidal Hazards Entirely",
-      "② Captains Prioritize Speed Over Safety in Departure Decisions",
-      "③ Harbor Modernization Depends on Replacing Natural Conditions",
-      "④ Better prediction enables safer adaptation",
-      "⑤ Tidal Data Shifts Authority from Nature to Captains"
+      "센서 기술이 조류 위험을 완전히 제거한다",
+      "선장들은 출항 결정에서 안전보다 속도를 우선한다",
+      "항구 현대화는 자연 조건을 대체하는 것에 달려 있다",
+      "더 나은 예측이 더 안전한 적응을 가능하게 한다",
+      "조류 데이터가 자연에서 선장들에게 권한을 이전시킨다"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n항구에 조수 흐름을 감지하는 센서를 설치했다. 선장들은 그 수치를 이용해 더 안전한 출항 시간대를 선택했다. 이 기술이 자연재해를 완전히 없애지는 못했지만 시간 결정을 개선했다. 이러한 결과를 이해하려면 이 사례의 가장 눈에 띄는 특징을 넘어 살펴봐야 한다.\n\n[주요 어휘]\nharbor : 항구\ninstalled : 설치했다\nsensors : 센서\ntidal currents : 조류\nreadings : 수치, 측정값\ndeparture windows : 출항 시간대\nremove : 제거하다\nnatural hazards : 자연 재해\nimproved : 개선했다\ntiming decisions : 시간 결정\nvisible feature : 눈에 띄는 특징\nlook beyond : ~을 넘어서다\n\n[해설]\n글의 전체 과정을 포괄하면서 지나치게 단정하지 않는 제목을 선택해야 합니다.\n\n[오답 해설]\n①번: ①은 센서 기술이 조류 위험을 '완전히 제거(Eliminates Entirely)'했다고 주장하지만, 지문에서는 'The technology did not remove natural hazards'라고 명시하여 위험 자체는 그대로 존재함을 분명히 하고 있으므로 지문의 핵심 내용과 정면으로 배치된다.\n\n②번: ②는 선장들이 출항 결정에서 '안전보다 속도를 우선시(Prioritize Speed Over Safety)'한다고 서술하지만, 지문에서는 선장들이 센서 정보를 활용해 더 안전한 출항 시간대를 선택했다고 하여 오히려 안전을 추구하는 방향으로 행동했음을 보여주므로 지문의 내용과 반대된다.\n\n③번: ③은 항구 현대화가 '자연 조건을 대체하는 것(Replacing Natural Conditions)'에 달려 있다고 주장하지만, 지문은 기술이 자연적 위험을 없애지 않고 타이밍 결정을 개선하는 데 기여했다고 설명하므로 자연 조건을 대체한다는 내용은 지문에 근거가 없다.\n\n⑤번: ⑤는 조류 데이터가 '자연에서 선장으로 권한을 이전(Shifts Authority from Nature to Captains)'시켰다고 주장하지만, 지문은 단지 선장들이 더 나은 타이밍 결정을 내릴 수 있게 되었다고 할 뿐 권한의 이동이나 통제권 변화를 언급하지 않으므로 지문에서 근거를 찾을 수 없는 과도한 해석이다.",
@@ -5415,11 +5415,11 @@ const QUESTION_BANK = [
     "passage": "A language teacher compared handwritten and spoken student explanations. Some teachers interpreted slow speech as weak understanding. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, learners who hesitated aloud often produced precise written arguments. Two observers could accept the same facts yet reach different judgments because they attached different importance to the underlying assumptions. Fluency in one mode should not stand in for competence in another. An adequate account must make those assumptions explicit before treating its conclusion as general. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Fluency in one mode should not stand in for competence in another",
-      "② hidden assumptions in an account should remain implicit to avoid overcomplicating the conclusion",
-      "③ the earlier interpretation of slow speech should be abandoned once written evidence appears",
-      "④ Some teachers interpreted slow speech as weak understanding",
-      "⑤ why hesitation in spoken explanation reliably signals the same weakness across all language modes"
+      "한 가지 방식에서의 유창성이 다른 방식에서의 능력을 대신해서는 안 된다.",
+      "결론을 과도하게 복잡하게 만들지 않으려면 설명의 숨겨진 가정을 명시하지 않는 것이 좋다.",
+      "서면 증거가 나타나면 느린 말하기에 대한 이전 해석은 버려야 한다.",
+      "일부 교사들은 느린 말하기를 이해력이 부족한 것으로 해석했다.",
+      "말하기에서의 머뭇거림이 모든 언어 방식에 걸쳐 동일한 약점을 나타내는 이유"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 언어 교사가 학생들의 필기 설명과 구두 설명을 비교했다. 일부 교사들은 느린 말을 약한 이해로 해석했다. 처음에는 이러한 설명이 매력적으로 보였다. 추가 설명 없이 전달할 수 있는 간단한 설명을 제시했기 때문이다. 실제로 말할 때 머뭇거리는 학습자들은 종종 정확한 필기 논거를 제시했다. 두 관찰자가 동일한 사실을 받아들이더라도 기본 가정에 다른 중요도를 부여하면 서로 다른 판단에 도달할 수 있다. 한 가지 표현 방식의 유창함이 다른 방식의 능력을 대신할 수 없다. 적절한 설명은 그 결론을 일반적인 것으로 취급하기 전에 먼저 그러한 가정들을 명시해야 한다. 이러한 결론은 처음 가정과 동일하지 않으며, 나중의 관찰과 원래 측정의 한계를 설명해야 한다. 특히 새로운 증거는 이전의 설명이 모든 가능한 상황에서 잘못되었음을 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 더 나은 해석은 초기 예상과 이를 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 확립한다고 가장해서는 안 된다.\n\n[주요 어휘]\nhesitate : 주저하다, 망설이다\nprecise : 정확한, 엄밀한\nunderlying assumptions : 기본 가정, 근본적인 전제\nfluency : 유창성, 자연스러움\ncompetence : 능력, 역량\nstand in for : ~을 대신하다, ~으로 대체되다\nqualification : 한정, 조건\nexplicit : 명시적인, 분명한\ncomplicates : 복잡하게 하다, 어렵게 하다\nuniversal rule : 보편적 규칙, 일반적 법칙\ninterpretation : 해석, 이해\njustify : 정당화하다, 근거를 제시하다\n\n[해설]\n초기 기대와 다른 관찰을 통해 얻은 제한적인 결론이 요지입니다. 다른 선택지는 단정적 일반화 또는 근거 없는 판단입니다.\n\n[오답 해설]\n①번: 지문의 핵심 주장으로, 말하기의 유창함이 쓰기 능력을 대표할 수 없다는 점을 직접 명시하고 있습니다. 학생들이 말할 때는 느리지만 글로 쓸 때는 정확한 주장을 제시하는 증거가 이를 뒷받침합니다.\n\n②번: 숨겨진 가정을 암묵적으로 유지해야 한다는 내용은 지문과 정반대이다. 지문은 'An adequate account must make those assumptions explicit'라고 명시하며, 결론을 일반화하기 전에 가정을 명시적으로 드러내야 한다고 강조한다.\n\n③번: 느린 말하기에 대한 초기 해석을 완전히 버려야 한다는 주장은 지문의 입장과 다르다. 지문은 'the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting'이라고 하여, 새로운 증거가 해석 변경을 정당화할 수는 있지만 이전 해석이 모든 상황에서 틀렸음을 증명하는 것은 아니라고 밝힌다.\n\n④번: 지문의 결론은 \"느린 말하기가 약한 이해를 의미한다는 해석이 모든 상황에서 틀렸다\"가 아니라, 단일 사례가 보편적 규칙을 수립하지 못한다는 점입니다.\n\n⑤번: 말할 때의 망설임이 모든 언어 모드에서 동일한 약점을 나타낸다는 내용은 지문이 반박하는 견해이다. 지문은 'Fluency in one mode should not stand in for competence in another'라고 하며, 한 가지 양식에서의 유창성이 다른 양식의 능력을 대변할 수 없다고 명확히 설명한다.",
@@ -5449,11 +5449,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA scientist studied how honeybees responded to artificial flowers. A colleague treated the first preference as a permanent instinct. In fact, bees initially favored brightly colored flowers but learned to follow consistent rewards. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To inform the committee that honeybee behavior research should be abandoned in favor of other species",
-      "② To suggest that the colleague's instinct-based interpretation be adopted as the project's official conclusion",
-      "③ To request a reassessment that accounts for conflicting evidence",
-      "④ To argue that the funding decision should be postponed until a completely new experiment is conducted",
-      "⑤ To confirm that the bees' initial preference for brightly colored flowers was the only finding worth reporting"
+      "꿀벌 행동 연구를 중단하고 다른 종 연구로 전환할 것을 위원회에 알리려고",
+      "동료 연구자의 본능 기반 해석을 프로젝트의 공식 결론으로 채택할 것을 제안하려고",
+      "상충하는 증거를 고려한 재평가를 요청하려고",
+      "완전히 새로운 실험이 진행될 때까지 지원 결정을 보류할 것을 주장하려고",
+      "꿀벌이 처음에 밝은색 꽃을 선호했다는 것이 보고할 가치가 있는 유일한 발견이었다고 확인하려고"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 과학자가 꿀벌이 인공 꽃에 어떻게 반응하는지 연구했습니다. 동료는 처음의 선호도를 영구적인 본능으로 취급했습니다. 실제로 꿀벌은 처음에는 밝은 색의 꽃을 선호했지만 일관된 보상을 따르도록 학습했습니다. 저는 원래 프로젝트를 기각해 달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시해 달라고 요청합니다. 이 변경이 없으면 다음 자금 지원 결정은 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n경의를 표하며,\n프로젝트 참여자 일동\n\n[주요 어휘]\nrespond to : ~에 반응하다\nartificial : 인공의\ncolleague : 동료\ntreat A as B : A를 B로 취급하다\npermanent : 영구적인, 항구적인\ninstinct : 본능\ninitially : 처음에, 초기에\nfavor : 선호하다\nconsistent : 일관된, 꾸준한\ndismiss : 기각하다, 무시하다\nevaluation : 평가\nexplicitly : 명시적으로, 분명하게\nstate : 명시하다\nincomplete : 불완전한\nindicator : 지표\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 꿀벌 행동 연구를 포기하고 다른 종 연구로 전환해야 한다고 주장하는 내용이지만, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시하며 기존 연구 자체를 폐기하자는 것이 아님을 분명히 밝히고 있으므로 글의 목적과 정반대된다.\n\n②번: ②는 동료의 본능 기반 해석을 프로젝트의 공식 결론으로 채택하자고 제안하는 내용이지만, 지문에서 필자는 오히려 동료가 첫 번째 선호를 영구적 본능으로 단정한 것이 불완전한 해석임을 지적하며 추가 증거를 반영해야 한다고 주장하고 있으므로 글의 목적과 정반대된다.\n\n④번: ④는 완전히 새로운 실험이 진행될 때까지 펀딩 결정을 연기해야 한다고 주장하는 내용이지만, 지문에서 필자는 새로운 실험을 요구하는 것이 아니라 기존 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시해 달라고 요청하고 있으므로 글의 목적과 다르다.\n\n⑤번: ⑤는 꿀벌의 밝은 색 꽃에 대한 초기 선호가 보고할 가치 있는 유일한 발견이라고 확인하는 내용이지만, 지문에서 필자는 그 초기 선호만으로는 불완전하며 꿀벌이 일관된 보상을 따르도록 학습했다는 추가 증거도 평가에 반영되어야 한다고 주장하고 있으므로 글의 목적과 정반대된다.",
@@ -5466,11 +5466,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Curators expected the photographs to speak for themselves. A village museum asked residents to annotate photographs of a former market. When I learned that individual memories disagreed about dates but revealed overlooked personal routines, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from reassurance to frustration at residents' conflicting memories",
-      "② from confidence to reflective curiosity",
-      "③ from doubt about curators' methods to trust in annotated photographs alone",
-      "④ from openness to personal routines to dismissal of overlooked details",
-      "⑤ from initial confidence to rejection of the museum's annotation project"
+      "안도감에서 주민들의 상충되는 기억에 대한 답답함으로",
+      "자신감에서 성찰적 호기심으로",
+      "큐레이터의 방법에 대한 의구심에서 주석이 달린 사진에 대한 신뢰로",
+      "일상적인 일과에 대한 개방적 태도에서 간과된 세부 사항에 대한 무시로",
+      "초기의 자신감에서 박물관 주석 프로젝트에 대한 거부로"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n처음에는 겉보기에 명확한 설명에 안심했다. 큐레이터들은 사진들이 그 자체로 말해주기를 기대했다. 한 지역 박물관이 주민들에게 옛 시장의 사진에 주석을 달도록 요청했다. 개인의 기억들이 날짜에 대해 서로 다르지만 간과되었던 개인적인 일상들을 드러낸다는 것을 알게 되자 나의 확신이 흔들렸다. 내 기대를 뒷받침하는 결과에만 주목함으로써 내가 얼마나 많은 것을 놓쳤는지 궁금해졌다. 나는 내 판단을 다시 생각해보았다. 결국 모든 세부 사항에 대해 여전히 확신할 수 없었지만, 나는 첫인상을 방어하기보다는 더 자세히 알아보려는 태도로 변했다.\n\n[주요 어휘]\nreassured : 안심시킨, 안도감을 준\nstraightforward : 간단한, 명확한\ncurator : 큐레이터, (박물관의) 관리자\nannotate : 주석을 달다, 설명을 추가하다\nconfidence weakened : 확신이 약해지다\noverlook : 간과하다, 놓치다\nroutine : 일상적인 일, 관례\nreconsidered : 다시 고려했다, 재검토했다\nuncertain : 불확실한, 확신할 수 없는\nwilling to : ~할 의향이 있는, ~하려고 하는\ndefend : 옹호하다, 정당화하다\nimpression : 인상, 첫 느낌\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 주민들의 상충하는 기억에 대한 '좌절감(frustration)'으로 심경이 변화했다고 설명하지만, 지문에서 화자는 개인적 기억들이 날짜에 대해 서로 달랐다는 사실을 접하고 좌절한 것이 아니라 오히려 자신이 놓친 것이 무엇인지 되돌아보는 성찰적 태도를 보였으므로 적절하지 않다.\n\n③번: ③은 큐레이터의 방법에 대한 의심에서 주석이 달린 사진에 대한 신뢰로 변화했다고 설명하지만, 지문에서 화자는 큐레이터의 방법을 의심한 것이 아니라 처음에는 오히려 큐레이터의 설명에 안도감을 느꼈으며, 마지막에도 모든 세부 사항에 대해 여전히 불확실하다고 했으므로 주석 사진에 대한 전적인 신뢰로 귀결되었다고 볼 수 없다.\n\n④번: ④는 개인적 일상에 대한 개방성에서 간과된 세부 사항에 대한 무시로 변화했다고 설명하지만, 지문에서 화자는 오히려 간과된 개인적 일상들이 중요함을 깨닫고 자신의 첫인상을 재고하면서 더 탐구하려는 의지를 갖게 되었으므로 방향이 정반대이다.\n\n⑤번: ⑤는 초기 자신감에서 박물관의 주석 프로젝트 자체를 거부하는 것으로 변화했다고 설명하지만, 지문에서 화자는 주석 프로젝트를 거부한 것이 아니라 오히려 개인적 기억들이 드러낸 가치를 인정하며 첫인상을 방어하기보다 더 조사하려는 태도로 변화했으므로 적절하지 않다.",
@@ -5483,11 +5483,11 @@ const QUESTION_BANK = [
     "passage": "An engineer designed reusable crates for transporting delicate fruit. The team had evaluated impact resistance as an isolated target. The first interpretation was plausible because it focused on an easily visible feature. But the strongest model weighed so much that fuel use increased. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. A successful design must balance protection with costs across the whole journey.",
     "given_sentence": "",
     "choices": [
-      "① Engineers should prioritize impact resistance above fuel efficiency, since protecting delicate fruit is the core purpose of the crate design.",
-      "② Decisions should retain the original assumption because the team had evaluated impact resistance as an isolated target.",
-      "③ Decisions should reflect this insight: a successful design must balance protection with costs across the whole journey.",
-      "④ When a heavier model increases fuel costs, designers should return to the lightest crate and treat the original weight as a fixed constraint.",
-      "⑤ Because the first interpretation focused on an easily visible feature, it should be dismissed entirely once a more comprehensive model is developed."
+      "엔지니어는 연약한 과일 보호가 상자 설계의 핵심 목적이므로 연비보다 충격 저항성을 우선시해야 한다.",
+      "팀이 충격 저항성을 독립적인 목표로 평가했으므로 결정은 원래 가정을 유지해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 성공적인 설계는 전체 운송 과정에서 보호와 비용의 균형을 맞춰야 한다.",
+      "더 무거운 모델이 연료 비용을 높일 경우, 설계자는 가장 가벼운 상자로 돌아가 원래 무게를 고정 조건으로 삼아야 한다.",
+      "첫 번째 해석이 쉽게 눈에 띄는 특징에 집중했으므로, 더 포괄적인 모델이 개발되면 완전히 폐기되어야 한다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 엔지니어가 섬세한 과일을 운송하기 위한 재사용 가능한 상자를 설계했다. 팀은 충격 저항성을 독립적인 목표로만 평가했다. 처음의 해석은 쉽게 눈에 띄는 특징에 초점을 맞췄기 때문에 그럴듯해 보였다. 하지만 가장 튼튼한 모델은 무게가 너무 많이 나가서 연료 소비가 증가했다. 이것이 앞의 관찰을 쓸모없게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤다는 것을 드러냈다. 성공적인 설계는 전체 운송 과정에서 보호와 비용 사이의 균형을 맞춰야 한다.\n\n[주요 어휘]\nreusable : 재사용 가능한\ndelicate : 섬세한, 다루기 까다로운\nevaluate : 평가하다, 검토하다\nimpact resistance : 충격 저항성\nisolated : 고립된, 따로 떨어진\nplausible : 타당한, 그럴듯한\nreveal : 드러내다, 밝혀내다\ncondition : 조건, 상태\nbalance : 균형을 맞추다\nacross : ~을 통해, ~에 걸쳐\nmiss : 놓치다, 간과하다\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 충격 저항만을 고립된 목표로 평가한 것이 문제였음을 지적하며, 보호와 비용을 전체 여정에 걸쳐 균형 있게 고려해야 한다고 주장하므로, 충격 저항을 연료 효율보다 우선시해야 한다는 주장은 지문의 핵심 논지와 정반대된다.\n\n②번: 지문은 \"원래 설명이 중요한 조건을 놓쳤다\"는 깨달음을 제시하므로, 기존 가정을 그대로 유지하자는 주장은 지문의 핵심과 배치된다.\n\n③번: 지문의 마지막 문장 \"성공적인 설계는 전체 여정에 걸쳐 보호와 비용의 균형을 맞춰야 한다\"와 정확히 일치한다. 이는 단편적 평가의 한계를 극복하기 위한 필자의 최종 주장이다.\n\n④번: 지문은 더 무거운 모델이 연료 비용을 증가시킨다는 사실이 새로운 통찰을 제공했다고 말하며, 이를 토대로 보호와 비용의 균형을 추구해야 한다고 주장하므로, 단순히 가장 가벼운 상자로 돌아가 원래 무게를 고정 제약으로 삼으라는 주장은 지문이 강조하는 종합적 균형의 관점을 무시한 것이다.\n\n⑤번: 지문은 첫 번째 해석이 중요한 조건을 놓쳤음을 드러냈을 뿐 무용하지 않았다고 명시하므로, 더 포괄적인 모델이 개발되면 첫 번째 해석을 완전히 폐기해야 한다는 주장은 지문의 내용과 직접적으로 모순된다.",
@@ -5500,11 +5500,11 @@ const QUESTION_BANK = [
     "passage": "A historian used shipping invoices to reconstruct nineteenth-century diets. A student equated goods appearing in a port with universal consumption. However, lists of imported spices suggested access but not who actually consumed them. Records of supply cannot by themselves establish patterns of everyday use.",
     "given_sentence": "",
     "choices": [
-      "① Shipping Invoices as a Mirror: What Port Records Reveal About Daily Consumption",
-      "② Beyond the First Explanation: Records of supply cannot by themselves establish patterns of everyday use",
-      "③ From Spices to Tables: How Imported Goods Shaped the Diets of Nineteenth-Century People",
-      "④ The Historian's Advantage: Why Supply Records Offer the Most Reliable Dietary Evidence",
-      "⑤ Tracing Everyday Meals: How Shipping Invoices Capture Who Consumed What"
+      "거울로서의 선하증권: 항구 기록이 일상적 소비에 대해 드러내는 것",
+      "첫 번째 설명을 넘어서: 공급 기록만으로는 일상적 사용 패턴을 확립할 수 없다",
+      "향신료에서 식탁으로: 수입 물품이 19세기 사람들의 식단을 어떻게 형성했는가",
+      "역사가의 이점: 공급 기록이 가장 신뢰할 만한 식단 증거를 제공하는 이유",
+      "일상적 식사 추적: 선하증권이 누가 무엇을 소비했는지를 어떻게 포착하는가"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 역사가가 19세기의 식단을 재구성하기 위해 해운 송장을 이용했다. 한 학생은 항구에 나타나는 물품을 보편적인 소비와 동일시했다. 그러나 수입 향신료 목록은 접근 가능성은 보여주지만 실제로 누가 그것들을 소비했는지는 나타내지 않았다. 공급 기록만으로는 일상적 사용의 패턴을 확립할 수 없다.\n\n[주요 어휘]\nshipping invoice : 해운 송장, 배송 영수증\nreconstruct : 재구성하다, 복원하다\nequate : 동일시하다, 같다고 보다\nimported : 수입된\nspice : 향신료\naccess : 접근, 이용 가능\nconsumption : 소비\nestablish : 확립하다, 입증하다\npattern : 패턴, 양식\neveryday use : 일상적 사용\nsupply : 공급, 물자\nby themselves : 그 자체로는, 혼자서는\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 'port records'가 'daily consumption'을 드러낸다고 주장하지만, 지문은 오히려 항구 기록(shipping invoices)이 실제 일상적 소비 패턴을 확립할 수 없다고 말하므로 지문의 핵심 주장과 정반대의 내용을 제목으로 삼고 있어 오답이다.\n\n③번: ③은 수입된 향신료가 19세기 사람들의 식단을 형성했다고 긍정적으로 서술하지만, 지문은 향신료 수입 기록이 접근 가능성만 보여줄 뿐 실제로 누가 소비했는지는 알 수 없다고 명시하므로 지문의 논지를 왜곡한 오답이다.\n\n④번: ④는 공급 기록이 가장 신뢰할 만한 식이 증거를 제공한다고 주장하지만, 지문은 공급 기록만으로는 일상적 소비 패턴을 확립할 수 없다고 명확히 반박하므로 지문 내용과 정면으로 배치되는 오답이다.\n\n⑤번: ⑤는 shipping invoices가 누가 무엇을 소비했는지 포착한다고 주장하지만, 지문은 학생의 오류를 통해 항구 기록이 소비자를 특정할 수 없음을 지적하고 있으므로 지문의 주요 논점을 간과한 오답이다.",
@@ -5585,11 +5585,11 @@ const QUESTION_BANK = [
     "passage": "A painter compared sketches made from memory with those made on site. She had expected memory to preserve a neutral copy of the scene. The first interpretation was plausible because it focused on an easily visible feature. But memory drawings exaggerated the shapes that had attracted her attention. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. Remembering is a selective reconstruction rather than passive storage.",
     "given_sentence": "",
     "choices": [
-      "① memory drawings preserve the original scene more accurately than on-site sketches",
-      "② the first interpretation of the sketch was ultimately proven correct by further observation",
-      "③ Remembering is a selective reconstruction rather than passive storage",
-      "④ She had expected memory to preserve a neutral copy of the scene",
-      "⑤ earlier observations should be discarded when memory distorts the shapes of a scene"
+      "기억으로 그린 그림이 현장 스케치보다 원래 장면을 더 정확하게 보존한다.",
+      "스케치에 대한 첫 번째 해석이 추가 관찰을 통해 결국 옳은 것으로 증명되었다.",
+      "기억은 수동적인 저장이 아니라 선택적인 재구성이다.",
+      "그녀는 기억이 장면의 중립적인 복사본을 보존할 것이라고 기대했다.",
+      "기억이 장면의 형태를 왜곡할 때는 이전 관찰을 버려야 한다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 화가가 기억으로 그린 스케치와 현장에서 그린 스케치를 비교했다. 그녀는 기억이 그 장면을 중립적으로 보존할 것이라고 예상했다. 첫 번째 해석은 쉽게 눈에 띄는 특징에 초점을 맞췄기 때문에 타당해 보였다. 그러나 기억으로 그린 그림들은 그녀의 주의를 끌었던 형태들을 과장했다. 이것이 이전의 관찰을 쓸모없게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤음을 보여주었다. 기억하기는 수동적 저장이 아니라 선택적 재구성인 것이다.\n\n[주요 어휘]\ncompare : 비교하다\npreserve : 보존하다, 유지하다\nneutral : 중립적인, 객관적인\nplausible : 그럴듯한, 타당한\nexaggerate : 과장하다\nattract : 끌다, 주목하게 하다\nreveal : 드러내다, 밝히다\ncondition : 조건, 상황\nselective : 선별적인, 골라서 하는\nreconstruction : 재구성\npassive : 수동적인\nstorage : 저장, 보관\n\n[해설]\n초기 기대와 다른 관찰을 통해 얻은 제한적인 결론이 요지입니다. 다른 선택지는 단정적 일반화 또는 근거 없는 판단입니다.\n\n[오답 해설]\n①번: ①은 기억으로 그린 스케치가 현장 스케치보다 원래 장면을 더 정확하게 보존한다고 주장하지만, 지문에서는 오히려 기억 드로잉이 화가의 주의를 끌었던 형태를 과장했다(exaggerated the shapes that had attracted her attention)고 명시하므로 지문의 내용과 정반대이다.\n\n②번: ②는 첫 번째 해석이 추가 관찰을 통해 궁극적으로 옳다고 증명되었다고 하지만, 지문에서는 원래의 설명이 중요한 조건을 놓쳤음(the original explanation had missed an important condition)이 드러났다고 했으므로 첫 번째 해석이 옳다는 것은 지문의 내용과 다르다.\n\n④번: ④는 기억이 중립적인 복사본을 보존할 것이라는 화가의 기대가 모든 상황에서 정당하다고 주장하지만, 지문에서는 그 기대가 충족되지 않았으며 기억은 선택적 재구성임이 밝혀졌으므로 이 선택지는 지문의 결론과 반대되는 내용이다.\n\n⑤번: ⑤는 기억이 형태를 왜곡할 때 이전 관찰을 폐기해야 한다고 하지만, 지문에서는 이전 관찰이 쓸모없어진 것이 아니라(did not make the earlier observation useless) 오히려 원래 설명이 놓친 중요한 조건을 드러냈다고 했으므로 지문의 내용과 다르다.",
@@ -5602,11 +5602,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA municipal team experimented with permeable pavement in a small plaza. Promoters advertised the material as a stand-alone solution to flooding. In fact, the surface absorbed light rain but struggled when drains beneath it were blocked. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To urge the committee to replace permeable pavement with traditional drainage systems",
-      "② To request a reassessment that accounts for conflicting evidence",
-      "③ To argue that the flooding problem was caused solely by the blocked drains beneath the pavement",
-      "④ To propose expanding the permeable pavement project to additional plazas across the municipality",
-      "⑤ To warn that promoters of the pavement material should be held responsible for the flooding"
+      "투수성 포장재를 기존 배수 시스템으로 교체할 것을 위원회에 촉구하려고",
+      "상충하는 증거를 고려한 재평가를 요청하려고",
+      "침수 문제가 오로지 포장재 아래의 막힌 배수관 때문이라고 주장하려고",
+      "투수성 포장재 사업을 시 전역의 추가 광장으로 확대할 것을 제안하려고",
+      "포장재 제조사가 침수 사태에 대한 책임을 져야 한다고 경고하려고"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n지방 정부 팀이 작은 광장에서 투수성 포장재를 실험했습니다. 홍보담당자들은 이 재료를 홍수 문제의 단독 해결책으로 광고했습니다. 실제로는 이 표면이 약한 빗물은 흡수했지만 그 아래 배수로가 막혔을 때는 제 역할을 하지 못했습니다. 저는 원래 사업 자체를 폐기하도록 요청하는 것이 아닙니다. 다만 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 언급해 줄 것을 요청합니다. 이러한 재검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n사업 참여자 일동\n\n[주요 어휘]\n# 주요 어휘/표현\n\npermeable pavement : 투수성 포장재\n\nmunicipal : 지방 자치단체의, 시립의\n\npromoter : 선전자, 주창자\n\nstand-alone solution : 독립적인 해결책\n\nabsorb : 흡수하다\n\ndrain : 배수로, 하수도\n\ndismiss : 기각하다, 무시하다\n\nrequest : 요청하다\n\nexplicitly : 명시적으로, 분명하게\n\nlimit : 한계, 제한\n\nassessment : 평가, 사정\n\nfairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 위원회에 투수성 포장재를 전통적인 배수 시스템으로 교체하도록 촉구한다는 내용이지만, 글쓴이는 'I am not asking you to dismiss the original project'라고 명시하며 기존 프로젝트 자체를 폐기하거나 대체하자는 주장을 하지 않으므로 글의 목적과 다르다.\n\n③번: ③번은 홍수 문제가 오직 포장재 아래 막힌 배수관 때문에 발생했다고 주장한다는 내용이지만, 글쓴이는 배수관 차단을 하나의 추가 증거로 언급할 뿐 홍수의 단독 원인으로 단정 짓지 않으며, 글의 핵심은 평가에 추가 증거를 반영해 달라는 요청이므로 글의 목적과 다르다.\n\n④번: ④번은 투수성 포장재 프로젝트를 시 전역의 추가 광장으로 확대하자고 제안한다는 내용이지만, 지문 어디에도 프로젝트 확장에 관한 내용은 없으며 글쓴이는 오히려 초기 결론의 한계를 명시해 달라고 요청하고 있으므로 글의 목적과 다르다.\n\n⑤번: ⑤번은 포장재 홍보자들이 홍수에 대한 책임을 져야 한다고 경고한다는 내용이지만, 글쓴이는 홍보자들의 책임 추궁을 요구하는 것이 아니라 평가 보고서에 추가 증거와 초기 결론의 한계를 포함시켜 달라고 요청하고 있으므로 글의 목적과 다르다.",
@@ -5619,11 +5619,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. The restaurant expected information alone to determine taste. A chef added detailed origin stories to a seasonal menu. When I learned that diners became curious about unfamiliar vegetables but still rejected some flavors, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from distrust of the chef's menu to acceptance of all flavor choices",
-      "② from confidence to reflective curiosity",
-      "③ from initial confusion to certainty that diners' preferences are predictable",
-      "④ from curiosity about unfamiliar vegetables to indifference toward the chef's explanations",
-      "⑤ from reassurance to a determination to defend the original impression"
+      "셰프의 메뉴에 대한 불신에서 모든 맛의 선택에 대한 수용으로",
+      "자신감에서 성찰적 호기심으로",
+      "초기의 혼란에서 식객의 선호도가 예측 가능하다는 확신으로",
+      "낯선 채소에 대한 호기심에서 셰프의 설명에 대한 무관심으로",
+      "안도감에서 최초의 인상을 고수하려는 결심으로"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n처음에는 얼핏 단순해 보이는 설명에 안심이 되었다. 그 레스토랑은 정보만으로 맛이 결정된다고 생각했던 것이다. 한 셰프가 계절 메뉴에 상세한 유래담을 덧붙였다. 그런데 손님들이 낯선 채소에는 호기심을 보이면서도 여전히 어떤 맛은 거부한다는 것을 알게 되자, 나의 확신이 흔들렸다. 내 기대를 뒷받침하는 결과만 바라보면서 얼마나 많은 것을 놓쳤을까 하는 의문이 들었다. 나는 내 판단을 다시 생각해보기 시작했다. 결국 나는 모든 세부 사항에 대해 여전히 확신할 수 없었지만, 처음 인상을 고집하기보다는 더 깊이 탐구하고 싶은 마음이 생겼다.\n\n[주요 어휘]\nreassured : 안심한, 확신감을 갖게 된\nstraightforward : 간단한, 명확한\norigin stories : 유래, 내력담\nseasonal menu : 계절 메뉴\ndiners : 식사하는 사람들, 손님들\nreject : 거절하다, 거부하다\nconfidence weakened : 확신이 약해지다\nreconsidered : 다시 생각해보다, 재검토하다\nsupport my expectation : 내 기대를 뒷받침하다\nuncertain : 확실하지 않은, 불확실한\nwilling to investigate : 조사하려는 의향이 있는\ndefend my first impression : 첫인상을 옹호하다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: 지문에서 화자가 셰프의 메뉴에 불신을 품었다는 내용은 전혀 나타나지 않으며, 모든 맛 선택을 수용하게 되었다는 결론도 없다. 오히려 화자는 지문 말미에도 여전히 불확실함을 느끼고 있으므로 완전한 수용으로의 변화는 지문과 일치하지 않는다.\n\n②번: 초반의 \"felt reassured\"라는 확신 있는 태도에서 마지막의 \"more willing to investigate than to defend my first impression\"이라는 성찰적 호기심으로 변화한다. 이는 지문의 심경 변화를 정확히 포착한다.\n\n③번: 지문에서 화자는 처음에 확신이 약해지고 자신의 판단을 재고하면서 불확실성이 커졌다고 했으므로, 확실성(certainty)에 도달했다는 묘사는 지문과 정반대이다. 또한 식객들의 선호가 예측 가능하다는 결론 역시 지문 어디에도 언급되지 않는다.\n\n④번: 지문에서 낯선 채소에 대한 호기심은 화자가 아닌 식객들의 반응으로 언급된 것이며, 화자가 셰프의 설명에 무관심해졌다는 내용도 나타나지 않는다. 오히려 화자는 지문 말미에 더 적극적으로 탐구하려는 의지를 보이고 있다.\n\n⑤번: 지문 말미에서 화자는 자신의 첫인상을 방어하기보다 탐구하려는 의지를 느꼈다고 명시하고 있으므로, 원래 인상을 고수하려는 결심으로 변화했다는 설명은 지문의 내용과 정반대이다.",
@@ -5636,11 +5636,11 @@ const QUESTION_BANK = [
     "passage": "A sociologist compared how neighbors interpreted silence in shared courtyards. A housing committee had imposed a single definition of friendliness. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, some saw quiet as respect while others understood it as social exclusion. Two observers could accept the same facts yet reach different judgments because they attached different importance to the underlying assumptions. The meaning of behavior can depend on different cultural expectations. An adequate account must make those assumptions explicit before treating its conclusion as general. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should prioritize the housing committee's initial definition of friendliness, since it offered a clear and communicable explanation.",
-      "② An adequate account should treat the two observers' differing judgments as errors to be corrected rather than as evidence that assumptions need to be made explicit.",
-      "③ Decisions should reflect this insight: the meaning of behavior can depend on different cultural expectations.",
-      "④ If new evidence complicates the original interpretation, decision-makers should discard the earlier account entirely rather than revising its underlying assumptions.",
-      "⑤ Decisions should retain the original assumption because a housing committee had imposed a single definition of friendliness."
+      "명확하고 전달 가능한 설명을 제공했으므로 결정은 주거 위원회의 초기 친밀함 정의를 우선시해야 한다.",
+      "적절한 설명은 두 관찰자의 서로 다른 판단을 가정을 명확히 해야 한다는 증거가 아닌 수정되어야 할 오류로 다루어야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 행동의 의미는 서로 다른 문화적 기대에 따라 달라질 수 있다.",
+      "새로운 증거가 초기 해석을 복잡하게 만든다면, 의사 결정자는 기본 가정을 수정하기보다 초기 설명을 완전히 폐기해야 한다.",
+      "주거 위원회가 단일한 친밀함의 정의를 부과했으므로 결정은 원래 가정을 유지해야 한다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 사회학자가 공용 중정에서 이웃들이 침묵을 어떻게 해석하는지 비교 연구했다. 주택 관리위원회는 친근함에 대한 하나의 정의를 강제했다. 처음에는 그 설명이 매력적으로 보였는데, 추가 설명 없이도 전달할 수 있는 단순한 해석을 제시했기 때문이다. 실제로 어떤 사람들은 조용함을 존중의 표시로 본 반면, 다른 사람들은 이를 사회적 배제로 이해했다. 두 명의 관찰자가 동일한 사실을 받아들이면서도 기저에 깔린 가정에 다른 중요성을 부여하기 때문에 서로 다른 판단에 도달할 수 있다. 행동의 의미는 문화적 기대의 차이에 따라 달라질 수 있다. 적절한 설명은 결론을 일반적인 것으로 취급하기 전에 먼저 그러한 가정들을 명시해야 한다. 이 결론은 처음의 가정과 동일하지 않으며, 이후의 관찰과 원래 측정의 한계를 설명해야 한다. 특히 새로운 증거는 초기의 설명이 모든 상황에서 오류였음을 증명하지 않으면서도 해석을 바꿀 정당한 이유가 될 수 있다. 따라서 더 타당한 해석은 단 하나의 사례가 보편적인 규칙을 입증한다고 주장하지 않으면서, 초기의 기대와 이를 복잡하게 만드는 증거를 모두 설명할 수 있어야 한다.\n\n[주요 어휘]\n1. sociologist : 사회학자\n2. impose : 강요하다, 부과하다\n3. qualification : 한정, 제한\n4. social exclusion : 사회적 배제\n5. underlying assumptions : 기본적인 가정\n6. adequate : 적절한, 충분한\n7. explicit : 명시적인, 분명한\n8. complicates : 복잡하게 만들다\n9. conceivable : 상상할 수 있는, 생각할 수 있는\n10. preferred interpretation : 선호되는 해석\n11. establish : 확립하다, 증명하다\n12. universal rule : 보편적 규칙\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①번은 주거 위원회의 초기 '친근함' 정의를 우선시해야 한다고 주장하지만, 지문에서는 그 단일한 정의가 처음에는 매력적으로 보였을 뿐이며 실제로는 침묵을 존중으로 보는 사람과 사회적 배제로 보는 사람이 공존한다는 사실이 드러났다고 설명하므로, 단일 정의를 고수하는 것은 필자의 주장과 정반대이다.\n\n②번: ②번은 두 관찰자의 서로 다른 판단을 교정해야 할 오류로 봐야 한다고 주장하지만, 지문에서는 두 관찰자가 동일한 사실을 받아들이면서도 다른 판단에 도달하는 것은 각자가 기저 가정에 다른 중요성을 부여하기 때문이라고 설명하며, 이 가정들을 명시적으로 드러내는 것이 적절한 설명의 조건이라고 강조하므로 틀렸다.\n\n④번: ④번은 새로운 증거가 기존 해석을 복잡하게 만들 경우 기존 설명을 완전히 폐기해야 한다고 주장하지만, 지문에서는 새로운 증거가 해석을 바꾸는 것을 정당화할 수 있으나 그것이 기존 설명이 모든 상황에서 틀렸음을 증명하지는 않는다고 명시하며, 오히려 초기 기대와 그것을 복잡하게 만드는 증거를 모두 설명하는 해석을 선호해야 한다고 주장하므로 틀렸다.\n\n⑤번: ⑤번은 주거 위원회가 친근함에 대한 단일 정의를 부과했다는 이유로 원래의 가정을 유지해야 한다고 주장하지만, 지문에서는 그 단일 정의가 불충분함이 드러났으며 적절한 설명은 나중의 관찰과 원래 측정의 한계를 반드시 반영해야 한다고 강조하므로, 단순히 위원회의 권위를 근거로 기존 가정을 고수하는 것은 필자의 주장에 어긋난다.",
@@ -5653,11 +5653,11 @@ const QUESTION_BANK = [
     "passage": "An economist examined a free public transit trial. Officials had treated every extra passenger as an emissions saving. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, ridership rose but many new journeys replaced walking rather than driving. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. The environmental effect of a policy depends on what behavior it displaces. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Beyond the First Explanation: The environmental effect of a policy depends on what behavior it displaces",
-      "② Free Transit Trials: How Ridership Growth Directly Translates to Emissions Reduction",
-      "③ When Initial Assumptions About Public Transit Prove Correct Across All Conditions",
-      "④ Why Replacing Walking with Transit Riding Counts as an Environmental Victory",
-      "⑤ Revising the Transit Policy: One Clear Example Settles the Emissions Debate"
+      "첫 번째 설명을 넘어서: 정책의 환경적 효과는 그것이 대체하는 행동에 달려 있다",
+      "무료 대중교통 시범사업: 승객 증가가 어떻게 직접적으로 탄소 배출 감소로 이어지는가",
+      "대중교통에 대한 초기 가정이 모든 조건에서 옳은 것으로 증명될 때",
+      "걷기를 대중교통 이용으로 대체하는 것이 환경적 승리로 간주되는 이유",
+      "대중교통 정책 수정: 한 가지 명확한 사례로 배출량 논쟁이 해결된다"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 경제학자가 무료 대중교통 시범 운영을 조사했다. 관계자들은 모든 추가 승객을 배출량 감소로 간주했다. 처음에는 이러한 설명이 매력적으로 보였다. 추가 설명 없이도 전달할 수 있는 단순한 근거를 제시했기 때문이다. 그런데 실제로는 승객 수는 증가했지만, 많은 새로운 이용객들이 자동차 대신 걷기를 포기한 경우였다. 이 결과는 유용한 단서를 제공하지만, 동일한 메커니즘이 모든 상황에서 작동할 것임을 증명하지는 못한다. 정책의 환경 영향은 그것이 대체하는 행동이 무엇인지에 달려 있다. 더 강력한 추론은 의도적으로 제한적이다. 불확실성이 완전히 사라졌다고 가정하지 않으면서도 관찰된 차이를 설명한다. 이 결론은 초기 가정과 동일하지 않다. 이후의 관찰과 원래 측정 방법의 한계를 고려해야 한다. 특히 새로운 증거는 초기 설명이 모든 상황에서 틀렸음을 증명하지 않으면서도 해석을 바꿀 근거가 될 수 있다. 따라서 선호되는 해석은 초기 기대와 이를 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 입증한다고 가정해서는 안 된다.\n\n[주요 어휘]\n1. economist : 경제학자\n2. transit trial : 대중교통 시범 운영\n3. emissions saving : 배출량 감소\n4. ridership : 승객 수\n5. displace : 대체하다, 밀어내다\n6. inference : 추론, 결론\n7. mechanism : 작동 방식, 메커니즘\n8. environmental effect : 환경적 영향\n9. account for : ~을 설명하다\n10. preferred interpretation : 선호되는 해석\n11. universal rule : 보편적 규칙\n12. complicates : 복잡하게 하다, 문제를 일으키다\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n②번: 이 선택지는 '승객 증가가 곧 배출량 감소로 직결된다'고 주장하지만, 지문은 오히려 새로운 승객 중 상당수가 자동차 대신 도보를 대체한 것임을 밝히며 그 단순한 등식을 반박한다. 지문의 핵심은 정책의 환경적 효과가 어떤 행동을 대체하느냐에 달려 있다는 것이므로, 승객 증가와 배출량 감소를 직접적으로 연결하는 이 선택지는 지문의 논지와 정반대된다.\n\n③번: 이 선택지는 대중교통에 관한 초기 가정이 모든 조건에서 옳다고 암시하지만, 지문은 '동일한 메커니즘이 모든 조건에서 작동할 것이라고 확립하지 못한다'고 명시하며 초기 가정의 한계를 강조한다. 지문 전체가 단일 사례로 보편적 규칙을 세울 수 없다는 점을 경고하고 있으므로, 초기 가정의 보편적 정확성을 주장하는 이 선택지는 지문의 결론과 정면으로 충돌한다.\n\n④번: 이 선택지는 도보를 대중교통으로 대체하는 것이 환경적 승리라고 주장하지만, 지문은 새로운 승객 중 많은 수가 운전 대신 도보를 대체했기 때문에 기대했던 환경적 편익이 실현되지 않았다는 점을 문제로 제기한다. 즉 지문은 도보 대체를 환경적 성과로 볼 수 없다는 근거로 활용하고 있으므로, 이를 환경적 승리로 규정하는 이 선택지는 지문의 논거를 완전히 왜곡한다.\n\n⑤번: 이 선택지는 하나의 명확한 사례가 배출량 논쟁을 해결한다고 주장하지만, 지문은 '단일 사례가 보편적 규칙을 확립하는 척해서는 안 된다'고 명시적으로 경고한다. 지문의 결론은 오히려 하나의 사례가 가진 한계를 인정하면서 불확실성을 유지해야 한다는 것이므로, 단일 사례로 논쟁이 종결된다는 이 선택지는 지문의 핵심 주장과 정반대된다.",
@@ -5738,11 +5738,11 @@ const QUESTION_BANK = [
     "passage": "A museum restored an antique clock but left one visible repair. Some collectors wanted all traces of repair erased. However, visitors understood how later generations had kept the mechanism working. The history of maintenance can itself be part of an object's significance.",
     "given_sentence": "",
     "choices": [
-      "① The history of maintenance can itself be part of an object's significance",
-      "② the importance of erasing all repair traces to preserve an object's original form",
-      "③ Some collectors wanted all traces of repair erased",
-      "④ the reason antique clocks should be restored only by professional collectors",
-      "⑤ the view that visible repairs reduce the historical value of a museum artifact"
+      "유지 보수의 역사 자체가 사물의 중요성의 일부가 될 수 있다.",
+      "원래 형태를 보존하기 위해 모든 수리 흔적을 없애는 것의 중요성",
+      "일부 수집가들은 모든 수리 흔적이 지워지기를 원했다.",
+      "골동품 시계는 전문 수집가만이 복원해야 하는 이유",
+      "눈에 보이는 수리가 박물관 유물의 역사적 가치를 떨어뜨린다는 견해"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n어느 박물관이 골동품 시계를 복원하면서 수리 흔적을 하나 의도적으로 남겨두었다. 일부 수집가들은 수리의 모든 자취를 지우기를 원했다. 그러나 방문객들은 후대 세대가 어떻게 그 장치를 작동하게 유지했는지 이해했다. 유지·보수의 역사 자체가 물건의 가치 있는 부분이 될 수 있는 것이다.\n\n[주요 어휘]\nrestore : 복원하다\nantique : 골동품의, 오래된\nvisible : 눈에 띄는, 보이는\nrepair : 수리, 복구\nerase : 지우다, 없애다\ntrace : 흔적, 자취\nmechanism : 장치, 구조\nmaintenance : 유지, 보수\ngeneration : 세대\nsignificance : 중요성, 의미\n\n[해설]\n초기 기대와 다른 관찰을 통해 얻은 제한적인 결론이 요지입니다. 다른 선택지는 단정적 일반화 또는 근거 없는 판단입니다.\n\n[오답 해설]\n①번: 지문의 마지막 문장이 바로 이 선지와 동일하며, 박물관이 수리 흔적을 남긴 이유와 방문객들의 긍정적 반응을 통해 주장하는 핵심 요지이다.\n\n②번: 지문은 수리 흔적을 모두 지우길 원했던 일부 수집가들의 의견을 단순히 소개할 뿐이며, 박물관은 오히려 수리 흔적을 의도적으로 남겨두었으므로 '원래 형태 보존을 위해 수리 흔적을 모두 지워야 한다'는 주장은 지문의 핵심 메시지와 정반대된다.\n\n③번: 지문은 수리 흔적을 지우려는 수집가들의 입장을 제시하지만 이를 정당화하지 않으며, 오히려 박물관과 방문객들이 그 반대의 가치를 인정했으므로 틀렸다.\n\n④번: 지문에는 골동품 시계의 복원을 전문 수집가에게만 맡겨야 한다는 내용이 전혀 언급되지 않으며, 오히려 수리의 역사 자체가 유물의 의미를 구성한다는 것이 핵심이므로 복원 주체에 관한 내용은 지문과 무관하다.\n\n⑤번: 지문은 눈에 보이는 수리 흔적이 후대가 유물을 어떻게 유지해 왔는지를 보여준다고 긍정적으로 평가하고 있으므로, '가시적 수리가 역사적 가치를 떨어뜨린다'는 선택지는 지문의 주장과 정면으로 배치된다.",
@@ -5772,11 +5772,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA psychologist compared two ways of giving performance feedback. Managers believed positive labels alone would motivate improvement. In fact, specific descriptions of actions helped workers improve more than general praise. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To request a reassessment that accounts for conflicting evidence",
-      "② To propose replacing positive feedback labels with detailed action descriptions entirely",
-      "③ To urge the committee to delay the funding decision until a new psychologist is appointed",
-      "④ To suggest that the original project's evaluation criteria be shared with all future funding applicants",
-      "⑤ To confirm that the initial conclusion about motivational feedback has been sufficiently validated"
+      "상충하는 증거를 고려한 재평가를 요청하려고",
+      "긍정적인 피드백 표현을 세부 행동 설명으로 완전히 대체할 것을 제안하려고",
+      "새로운 심리학자가 임명될 때까지 지원 결정을 연기할 것을 위원회에 촉구하려고",
+      "원래 프로젝트의 평가 기준을 향후 모든 지원 신청자와 공유할 것을 제안하려고",
+      "동기 부여 피드백에 관한 초기 결론이 충분히 검증되었다고 확인하려고"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n검토 위원회께,\n\n한 심리학자가 업무 피드백을 제공하는 두 가지 방식을 비교했습니다. 관리자들은 긍정적인 평가만으로도 직원들의 개선 의욕을 불러일으킬 수 있다고 생각했습니다. 그러나 실제로는 구체적인 행동 설명이 일반적인 칭찬보다 직원들의 개선에 더 효과적이었습니다. 저는 원래 프로젝트를 폐기하도록 요청하는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명확히 명시해 줄 것을 요청하는 것입니다. 이러한 변경이 없다면, 다음 자금 지원 결정에서 프로젝트의 실제 성과가 아닌 불완전한 지표에 보상을 주는 결과를 초래할 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nperformance feedback : 업무 성과에 대한 피드백\npositive labels : 긍정적인 평가/표현\nmotivate : 동기를 부여하다\nspecific descriptions : 구체적인 설명\ngeneral praise : 일반적인 칭찬\ndismiss : 기각하다, 무시하다\nevaluation : 평가\nexplicitly state : 명시적으로 드러내다\nlimits : 한계, 제한점\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 지문에서 필자는 긍정적 피드백 방식을 완전히 대체하자고 주장하는 것이 아니라, 기존 프로젝트 평가에 추가적인 증거를 포함시켜 달라고 요청하고 있습니다. 'I am not asking you to dismiss the original project'라는 표현에서 알 수 있듯이, 기존 방식의 완전한 교체가 아닌 평가의 보완을 요구하는 것이 글의 핵심 목적입니다.\n\n③번: 지문 어디에도 새로운 심리학자 임명을 요구하거나 그것을 조건으로 자금 지원 결정을 연기해 달라는 내용은 등장하지 않습니다. 필자의 요청은 심리학자 교체가 아니라 기존 평가에 추가 증거를 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n④번: 필자는 평가 기준을 미래의 자금 신청자들과 공유하자는 제안을 한 적이 없으며, 이는 지문에서 전혀 언급되지 않는 내용입니다. 글의 목적은 현재 진행 중인 프로젝트 평가가 불완전한 근거에 기반한 자금 결정으로 이어지지 않도록 평가 내용을 보완해 달라는 것입니다.\n\n⑤번: 지문에서 필자는 초기 결론이 충분히 검증되었다고 확인하는 것이 아니라, 오히려 그 결론에 한계가 있음을 명시해야 한다고 주장하고 있습니다. 'explicitly state the limits of the initial conclusion'이라는 표현은 초기 결론의 불완전성을 지적하는 것으로, 선택지 ⑤의 내용과 정반대의 입장을 나타냅니다.",
@@ -5789,11 +5789,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. A brochure treated every green roof as equally sustainable. A neighborhood built a small rooftop garden above a shopping arcade. When I learned that the garden cooled nearby rooms but required substantial watering in dry months, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from confidence to reflective curiosity",
-      "② from initial reassurance to regret over defending the green roof publicly",
-      "③ from doubt about the rooftop garden to trust in the brochure's original claim",
-      "④ from weakened confidence to a firm rejection of any need for revision",
-      "⑤ from uncertainty about watering costs to satisfaction with the first explanation"
+      "자신감에서 성찰적 호기심으로",
+      "초기의 안도감에서 옥상 정원을 공개적으로 옹호한 것에 대한 후회로",
+      "옥상 정원에 대한 의구심에서 소책자의 최초 주장에 대한 신뢰로",
+      "약해진 자신감에서 수정의 필요성에 대한 단호한 거부로",
+      "물 주기 비용에 대한 불확실성에서 최초 설명에 대한 만족으로"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n처음에는 겉으로 단순해 보이는 설명에 안심했다. 한 홍보 자료는 모든 녹색 지붕을 똑같이 지속 가능한 것으로 취급했다. 한 지역사회가 쇼핑 아케이드 위에 작은 옥상 정원을 조성했다. 그 정원이 인근 방들을 식혀주지만 건조한 달에는 상당한 양의 물이 필요하다는 것을 알게 되자 내 확신이 흔들렸다. 내 기대를 뒷받침하는 결과에만 집중해서 얼마나 많은 것을 놓쳤을지 궁금해졌다. 나는 일찍이 그 설명을 공개적으로 옹호했기 때문에 그 한계를 인정하기 싫었다. 그러나 관찰 결과를 더욱 신중하게 비교할수록 수정의 필요성이 더욱 명확해졌다. 결국 모든 세부 사항에 대해 여전히 확실하지 않았지만, 처음 인상을 옹호하기보다는 더 깊이 조사하려는 마음이 생겼다.\n\n[주요 어휘]\nreassured : 안심한, 확신을 가진\nstraightforward : 간단한, 명확한\nsustainable : 지속 가능한\nconfidence weakened : 확신이 약해졌다\nmissed : 놓친, 간과한\nexpectation : 기대, 예상\nresist : 저항하다, 거부하다\nlimitation : 한계, 제약\ndefend : 옹호하다, 변호하다\nrevision : 수정, 재검토\nimpression : 인상, 느낌\nwilling to investigate : 조사하려는 의지가 있는\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n②번: 이 선택지는 '공개적으로 녹색 지붕을 옹호한 것에 대한 후회'를 심경 변화의 종착점으로 제시하지만, 지문에서 화자는 공개적으로 옹호했던 것을 후회하는 감정으로 끝나지 않고 오히려 더 탐구하려는 의지('more willing to investigate')로 마무리된다. 즉, 후회가 아닌 반성적 호기심이 결말 감정이므로 오답이다.\n\n③번: 이 선택지는 '옥상 정원에 대한 의심에서 브로셔의 원래 주장에 대한 신뢰로'의 변화를 제시하지만, 지문에서 화자는 단순한 브로셔의 설명을 처음에 신뢰했다가 그 한계를 인식하게 되는 방향으로 흘러가며, 결말에서 브로셔의 주장으로 되돌아가는 내용은 전혀 없다.\n\n④번: 이 선택지는 심경의 종착점을 '수정의 필요성을 단호히 거부하는 것'으로 보지만, 지문에서 화자는 오히려 관찰을 비교할수록 수정의 필요성이 더 분명해졌다('the clearer the need for revision became')고 서술하므로 지문의 내용과 정반대이다.\n\n⑤번: 이 선택지는 '물 공급 비용에 대한 불확실성에서 첫 번째 설명에 대한 만족'으로의 변화를 제시하지만, 지문의 화자는 끝까지 모든 세부 사항에 대해 불확실했으며('still uncertain about every detail') 첫인상을 옹호하기보다 탐구하려는 태도로 마무리되므로 만족과는 거리가 멀다.",
@@ -5806,11 +5806,11 @@ const QUESTION_BANK = [
     "passage": "An engineer examined why a repaired bridge vibrated under certain loads. The first team had inspected each component separately. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, replacing a damaged component solved one problem but shifted stress elsewhere. The initial explanation appealed to a familiar measure of success, yet that measure ignored who or what was excluded from the observation. Connections between components can create unexpected system-level effects. A better judgment requires distinguishing what the evidence directly establishes from the larger claim someone hopes to make. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① An engineer should replace each damaged component separately before examining how the parts interact as a whole.",
-      "② If new evidence complicates the initial account, decision-makers should discard the original explanation entirely rather than refine it.",
-      "③ Decisions should reflect this insight: connections between components can create unexpected system-level effects.",
-      "④ Decisions should retain the original assumption because the first team had inspected each component separately.",
-      "⑤ Decision-makers should judge an intervention by whether it eliminates the stress transferred to other components after the repair."
+      "엔지니어는 부품들이 전체로서 어떻게 상호작용하는지 살피기 전에 손상된 각 부품을 개별적으로 교체해야 한다.",
+      "새로운 증거가 초기 설명을 복잡하게 만든다면, 의사 결정자는 원래 설명을 다듬기보다 완전히 폐기해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 부품 간 연결이 예상치 못한 시스템 수준의 영향을 만들어낼 수 있다.",
+      "첫 번째 팀이 각 부품을 개별적으로 점검했으므로 결정은 원래 가정을 유지해야 한다.",
+      "의사 결정자는 수리 후 다른 부품에 전달되는 응력을 없애는지 여부로 개입을 판단해야 한다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 엔지니어가 수리된 교량이 특정 하중을 받을 때 왜 진동하는지를 조사했다. 첫 번째 팀은 각 부품을 따로따로 검사했다. 처음에는 그 설명이 매력적으로 보였다. 더 이상의 설명 없이 전달될 수 있는 단순한 설명을 제시했기 때문이다. 실제로 손상된 부품을 교체하면 한 가지 문제는 해결되지만 스트레스가 다른 곳으로 이동했다. 초기 설명은 익숙한 성공의 척도에 호소했지만, 그 척도는 누가 또는 무엇이 관찰에서 제외되었는지를 무시했다. 부품들 사이의 연결은 예상치 못한 시스템 수준의 효과를 만들 수 있다. 더 나은 판단을 하려면 증거가 직접 입증하는 것과 누군가가 하기를 바라는 더 큰 주장 사이를 구분해야 한다. 이 결론은 처음 가정과 동일하지 않다. 나중의 관찰과 원래 척도의 한계를 고려해야 한다. 특히, 새로운 증거는 이전 설명이 모든 가능한 상황에서 틀렸다는 것을 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 초기 기대와 이를 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 입증한다고 주장해서는 안 된다.\n\n[주요 어휘]\nrepaired : 수리된, 복구된\nvibrated : 진동했다\ncomponent : 구성 요소, 부품\nshifted stress : 스트레스를 다른 곳으로 옮기다\nmeasure of success : 성공의 기준\nexcluded : 제외된\nsystem-level effects : 체계 수준의 영향\ndistinguish : 구별하다\nevidence : 증거\ninterpretation : 해석, 설명\njustify : 정당화하다\nuniversal rule : 보편적 규칙\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①은 '각 부품을 개별적으로 교체한 후 전체 상호작용을 살펴야 한다'고 주장하지만, 지문은 오히려 첫 번째 팀이 각 부품을 개별적으로 점검한 방식이 시스템 전체의 연결 효과를 놓치게 만든 한계로 제시되어 있으므로, 이는 지문의 핵심 주장과 정반대되는 내용이다.\n\n②번: ②는 '새로운 증거가 초기 설명을 복잡하게 만들면 원래 설명을 완전히 버려야 한다'고 주장하지만, 지문 마지막 부분에서 새로운 증거가 해석을 바꾸는 것을 정당화할 수 있으나 이전 설명이 모든 상황에서 틀렸음을 증명하는 것은 아니라고 명시하므로, 기존 설명을 전면 폐기하라는 주장은 지문과 어긋난다.\n\n④번: ④는 '첫 번째 팀이 각 부품을 개별적으로 점검했기 때문에 원래 가정을 유지해야 한다'고 주장하지만, 지문은 부품 개별 점검이 시스템 수준의 예상치 못한 효과를 무시한 불완전한 접근법임을 비판하고 있으므로, 이를 근거로 원래 가정을 고수하라는 주장은 지문의 논지에 반한다.\n\n⑤번: ⑤는 '수리 후 다른 부품으로 이전된 스트레스를 제거했는지 여부로 개입을 판단해야 한다'고 주장하지만, 지문은 단일 사례나 특정 지표만으로 보편적 규칙을 세워서는 안 된다고 경고하며, 하나의 측정 기준에만 의존하는 판단 방식의 한계를 지적하고 있어 이 선택지는 지문의 주장을 지나치게 협소하게 한정한다.",
@@ -5823,11 +5823,11 @@ const QUESTION_BANK = [
     "passage": "A journalist asked readers to mark uncertainty in a developing story. Editors feared that admitting uncertainty would look unprofessional. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, corrections became easier to understand when early claims had been qualified. The striking feature of the result was not its size but the mismatch between the expected mechanism and the one actually observed. Credibility may increase when evidence and confidence are distinguished. The conclusion therefore depends on comparing two interpretations, rather than merely repeating the most visible outcome. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Admitting Uncertainty: Why Editors Were Right to Fear Unprofessional Reporting",
-      "② Beyond the First Explanation: Credibility may increase when evidence and confidence are distinguished",
-      "③ How Early Corrections Confirm That the First Account Was Mistaken in Every Setting",
-      "④ When Qualifying Initial Claims Makes Later Evidence Harder to Interpret",
-      "⑤ Why Distinguishing Evidence from Confidence Undermines Journalistic Credibility"
+      "불확실성 인정: 비전문적 보도를 우려한 편집자들이 옳았던 이유",
+      "첫 번째 설명을 넘어서: 증거와 확신을 구분할 때 신뢰도가 높아질 수 있다",
+      "초기 수정이 모든 상황에서 첫 번째 설명이 틀렸음을 어떻게 확인하는가",
+      "초기 주장을 한정할 때 나중에 나오는 증거를 해석하기 더 어려워지는 경우",
+      "증거와 확신을 구분하는 것이 언론의 신뢰도를 떨어뜨리는 이유"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 기자가 독자들에게 진행 중인 기사에서 불확실성을 표시해 달라고 요청했다. 편집자들은 불확실성을 인정하는 것이 비전문적으로 보일까 봐 우려했다. 처음에는 그런 접근 방식이 매력적으로 보였다. 추가 설명 없이 전달할 수 있는 간단한 설명을 제공했기 때문이다. 사실 초기 주장에 한정 조건이 붙어 있으면 정정 사항을 더 쉽게 이해할 수 있었다. 결과의 두드러진 특징은 그 규모가 아니라 예상된 메커니즘과 실제로 관찰된 메커니즘 사이의 불일치였다. 증거와 확신을 구분할 때 신뢰성이 증가할 수 있다. 따라서 결론은 단순히 가장 눈에 띄는 결과를 반복하기보다는 두 가지 해석을 비교하는 것에 달려 있다. 이 결론은 처음 가정과 동일하지 않다. 이후의 관찰 내용과 원래 측정의 한계를 고려해야 한다. 특히 새로운 증거는 초기의 주장이 모든 상황에서 잘못되었음을 증명하지 않으면서도 해석을 바꿀 정당한 이유가 될 수 있다. 그러므로 선호되는 해석은 초기 예상과 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적인 규칙을 확립한다고 주장해서는 안 된다.\n\n[주요 어휘]\n1. mark uncertainty : 불확실성을 표시하다\n2. admit : 인정하다\n3. unprofessional : 비전문적인\n4. qualification : 한정, 조건\n5. mismatch : 불일치, 어긋남\n6. credibility : 신뢰성\n7. distinguish : 구별하다\n8. account for : ~을 설명하다\n9. complicate : 복잡하게 하다\n10. conceivable : 상상할 수 있는, 가능한\n11. preferred interpretation : 더 나은 해석\n12. universal rule : 보편적 규칙\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: 지문은 편집자들이 불확실성을 인정하는 것을 비전문적으로 보일까 두려워했다고 언급하지만, 실제 결과는 초기 주장에 단서를 붙였을 때 정정이 더 이해하기 쉬워졌다고 서술하므로 편집자들의 우려가 옳았다는 주장은 지문의 결론과 정반대이다.\n\n②번: 지문은 초기 가정을 넘어서 증거와 확신을 구분할 때 신뢰도가 증가할 수 있다는 결론을 제시하며, 이는 제목으로서 지문의 핵심 주장을 정확히 포괄한다.\n\n③번: 지문은 새로운 증거가 이전 설명이 '모든 상황에서 틀렸음'을 증명하지 않고도 해석을 바꿀 수 있다고 명시적으로 언급하므로, 초기 수정이 첫 번째 설명이 모든 상황에서 틀렸음을 확인해 준다는 내용은 지문의 핵심 주장과 직접적으로 모순된다.\n\n④번: 지문은 초기 주장에 단서를 붙이는 것이 나중의 정정을 오히려 더 이해하기 쉽게 만들었다고 밝히고 있으므로, 초기 주장을 한정하는 것이 나중 증거를 해석하기 어렵게 만든다는 내용은 지문의 내용과 반대이다.\n\n⑤번: 지문은 증거와 확신을 구별하면 신뢰도가 높아질 수 있다고 명시하고 있으므로, 증거와 확신을 구별하는 것이 저널리즘의 신뢰도를 떨어뜨린다는 주장은 지문의 결론과 정면으로 배치된다.",
@@ -5908,11 +5908,11 @@ const QUESTION_BANK = [
     "passage": "An educational app shortened lessons and added optional challenges. Developers had believed one standardized sequence would suit everyone. The first interpretation was plausible because it focused on an easily visible feature. But beginners completed more lessons while advanced learners chose deeper tasks. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. Personalization can serve different learners without lowering expectations.",
     "given_sentence": "",
     "choices": [
-      "① Developers had believed one standardized sequence would suit everyone",
-      "② advanced learners benefit more when beginner-level tasks are completely removed",
-      "③ Personalization can serve different learners without lowering expectations",
-      "④ the importance of discarding the first interpretation once learner differences are observed",
-      "⑤ how optional challenges caused beginners to avoid completing their assigned lessons"
+      "개발자들은 하나의 표준화된 순서가 모든 사람에게 적합할 것이라고 믿었다.",
+      "고급 학습자는 초급 수준의 과제가 완전히 제거될 때 더 많은 혜택을 받는다.",
+      "개인화는 기대 수준을 낮추지 않고도 다양한 학습자를 지원할 수 있다.",
+      "학습자 차이가 관찰되면 첫 번째 해석을 버리는 것의 중요성",
+      "선택적 도전 과제로 인해 초급 학습자들이 주어진 수업을 완료하지 않게 된 방식"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n어떤 교육 앱이 수업을 단축하고 선택적 과제를 추가했다. 개발자들은 하나의 표준화된 순서가 모든 학습자에게 적합할 것이라고 믿었다. 처음 해석은 눈에 띄는 특징에 초점을 맞췄기 때문에 타당해 보였다. 그러나 초급자들은 더 많은 수업을 완료했고 고급 학습자들은 더 깊이 있는 과제를 선택했다. 이것이 이전의 관찰을 쓸모없게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤다는 것을 드러냈다. 개인화는 기대 수준을 낮추지 않으면서도 서로 다른 학습자들을 도울 수 있다.\n\n[주요 어휘]\neducational app : 교육용 애플리케이션\nstandardized sequence : 표준화된 순서/체계\nplausible : 그럴듯한, 믿을 만한\npersonalization : 개인화, 맞춤형 제공\nadvanced learners : 고급 학습자\nlowering expectations : 기준/기대를 낮추다\nrevealed : 드러내다, 밝히다\nmissed an important condition : 중요한 조건을 놓치다\ndeeper tasks : 더 심화된 과제\noriginal explanation : 원래의 설명\nsuit : ~에 적합하다\nobservation : 관찰, 관찰 결과\n\n[해설]\n초기 기대와 다른 관찰을 통해 얻은 제한적인 결론이 요지입니다. 다른 선택지는 단정적 일반화 또는 근거 없는 판단입니다.\n\n[오답 해설]\n①번: 지문에서 \"원래 설명이 중요한 조건을 놓쳤다\"고 명시했으므로, 표준화된 수열이 모든 상황에 적합하다는 주장은 거짓이다. 따라서 정당화될 수 없다.\n\n②번: advanced learners가 더 깊은 과제를 선택했다는 내용은 지문에 있으나, 초급 수준의 과제를 완전히 제거해야 한다는 내용은 없으며, 오히려 지문은 초급자와 심화 학습자 모두를 각자의 수준에서 지원하는 개인화의 가치를 강조하고 있으므로 지문의 내용과 상반된다.\n\n③번: 지문의 결론 문장에서 \"개인화는 기대치를 낮추지 않으면서도 다양한 학습자를 지원할 수 있다\"고 명시하고 있으며, 이는 초보자와 고급 학습자가 다른 과제를 선택하면서도 학습 목표를 달성한 사례로 뒷받침된다.\n\n④번: 지문은 첫 번째 해석이 중요한 조건을 놓쳤음을 밝혔을 뿐 쓸모없어진 것이 아니라고 명시적으로 서술하고 있으므로, 학습자 차이가 관찰되면 첫 번째 해석을 폐기해야 한다는 이 선택지는 지문의 핵심 내용과 정반대이다.\n\n⑤번: 지문에서 선택적 도전 과제는 심화 학습자가 활용하는 요소로 제시되어 있으며, 초급자들은 오히려 더 많은 수업을 완료했다고 나와 있으므로, 선택적 도전 과제가 초급자의 수업 완료를 방해했다는 이 선택지는 지문의 내용과 정반대이다.",
@@ -5942,11 +5942,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA marine biologist compared fish abundance near old and new artificial reefs. A report counted every visiting fish as evidence of habitat restoration. In fact, young reefs attracted fish quickly but did not immediately support breeding. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To request a reassessment that accounts for conflicting evidence",
-      "② To propose replacing fish abundance counts with breeding rate as the sole evaluation metric",
-      "③ To confirm that young artificial reefs have already demonstrated sufficient breeding support",
-      "④ To advocate for halting reef construction until a marine biologist completes a full habitat study",
-      "⑤ To suggest that funding decisions rely exclusively on the number of fish visiting artificial reefs"
+      "상충하는 증거를 고려한 재평가를 요청하려고",
+      "어류 개체수 계산을 번식률이라는 단일 평가 지표로 대체할 것을 제안하려고",
+      "신규 인공 어초가 이미 충분한 번식 지원을 입증했다고 확인하려고",
+      "해양 생물학자가 완전한 서식지 연구를 마칠 때까지 어초 건설을 중단할 것을 촉구하려고",
+      "지원 결정이 인공 어초를 방문하는 어류 수에만 의존할 것을 제안하려고"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 해양 생물학자가 오래된 인공 암초와 새로운 인공 암초 근처의 어류 개체수를 비교했습니다. 한 보고서는 서식지 복원의 증거로 방문하는 모든 물고기를 계산했습니다. 실제로 새로운 암초는 물고기를 빠르게 유인했지만 번식을 즉시 뒷받침하지는 못했습니다. 저는 원래 프로젝트를 무시해 달라고 요청하는 것이 아닙니다. 그 평가가 추가 증거를 포함하고 초기 결론의 한계를 명시할 것을 요청하고 있습니다. 이 변경 없이는 다음 자금 결정이 프로젝트의 실제 성과가 아닌 불완전한 지표에 보상을 할 수 있습니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\nmarine biologist : 해양 생물학자\nabundance : 풍부함, 많은 양\nartificial reef : 인공 산호초\nhabitat restoration : 서식지 복원\nbreeding : 번식\ndismiss : 배제하다, 무시하다\nevaluation : 평가\nexplicitly : 명확히, 분명히\nincomplete indicator : 불완전한 지표\nfunding decision : 자금 지원 결정\nactual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 필자는 번식률을 '유일한' 평가 지표로 대체하자고 제안하지 않았으며, 오히려 'I am not asking you to dismiss the original project'라고 밝히며 기존 평가를 완전히 바꾸려는 것이 아님을 명시하고 있다. 필자의 요청은 추가적인 증거를 포함하고 초기 결론의 한계를 명시하는 것이지, 특정 지표로의 전면 교체가 아니다.\n\n③번: 지문에서는 'young reefs attracted fish quickly but did not immediately support breeding'이라고 명시하여 어린 인공 암초가 번식을 충분히 지원하지 못했음을 분명히 밝히고 있다. 따라서 어린 인공 암초가 이미 충분한 번식 지원을 보여주었다는 선택지 ③의 내용은 지문의 내용과 정반대이다.\n\n④번: 필자는 'I am not asking you to dismiss the original project'라고 하며 기존 프로젝트 자체를 중단시키려는 의도가 없음을 분명히 밝혔다. 암초 건설을 중단하거나 해양 생물학자의 완전한 연구가 완료될 때까지 기다리자는 주장은 지문 어디에도 등장하지 않는다.\n\n⑤번: 필자는 오히려 물고기 방문 수만을 근거로 삼은 보고서의 한계를 지적하며, 그것이 불완전한 지표라고 비판하고 있다. 'the next funding decision could reward an incomplete indicator'라는 표현이 이를 뒷받침하므로, 물고기 방문 수에만 의존하자는 선택지 ⑤의 내용은 필자의 주장과 정반대이다.",
@@ -5959,11 +5959,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. A popular account assumed that technology simply eliminated domestic work. A historian examined advertisements for household appliances. When I learned that manufacturers described labor saving but often shifted work to different family members, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from reliance on advertisements to trust in manufacturers' claims",
-      "② from initial reassurance to regret over abandoning the original account",
-      "③ from skepticism about household appliances to acceptance of the popular account",
-      "④ from confidence to conviction that the historian's findings were misleading",
-      "⑤ from confidence to reflective curiosity"
+      "광고에 대한 의존에서 제조업체 주장에 대한 신뢰로",
+      "초기의 안도감에서 원래의 설명을 포기한 것에 대한 후회로",
+      "가전제품에 대한 회의론에서 대중적 설명의 수용으로",
+      "자신감에서 역사학자의 연구 결과가 오해를 불러일으킨다는 확신으로",
+      "자신감에서 성찰적 호기심으로"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n처음에 나는 겉으로 명확해 보이는 설명에 안심했다. 한 통설에 따르면 기술이 단순히 가사 노동을 없애버렸다고 가정했다. 한 역사학자가 가정용 전자제품 광고를 살펴보았다. 제조업체들이 노동을 절약한다고 설명했지만 실제로는 그 일을 다른 가족 구성원에게 옮겨놓았을 뿐이라는 것을 알게 되자, 내 확신이 흔들렸다. 나는 내 예상을 뒷받침하는 결과만 봤을 때 내가 얼마나 놓쳤는지 궁금해졌다. 내 판단을 다시 생각해 보았다. 결국 모든 세부 사항에 대해 여전히 확신할 수 없었지만, 처음 인상을 지키려기보다는 조사해 보려는 마음이 더 생겼다.\n\n[주요 어휘]\nreassured : 안심하게 된, 확신을 갖게 된\nstraightforward : 간단한, 명확한\neliminate : 제거하다, 없애다\nmanufacturers : 제조업자, 제조사\nlabor saving : 노동력 절감의, 일을 줄여주는\nshifted : 옮겨지다, 이동하다\nconfidence weakened : 확신이 약해지다\nmissed : 놓치다, 간과하다\nsupported my expectation : 내 기대를 뒷받침하다\nreconsidered : 다시 생각해보다\nuncertain : 확실하지 않은, 불확실한\nwilling to investigate : 조사하려는 의지가 있는\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 '광고에 대한 의존에서 제조사 주장에 대한 신뢰로'의 변화를 나타내지만, 지문에서 화자는 제조사가 노동 절감을 묘사했으나 실제로는 일을 다른 가족 구성원에게 전가했다는 사실을 알고 오히려 자신감이 약해졌으므로, 제조사 주장에 대한 신뢰가 증가했다는 설명은 지문의 내용과 정반대이다.\n\n②번: ②는 '초기 안도감에서 원래 설명을 포기한 것에 대한 후회로'의 변화를 제시하지만, 지문 마지막에서 화자는 후회를 느끼는 것이 아니라 첫인상을 방어하기보다 더 탐구하려는 의지를 갖게 되었다고 했으므로, 후회라는 감정은 지문에 근거가 없다.\n\n③번: ③은 '가전제품에 대한 회의론에서 대중적 설명의 수용으로'의 변화를 나타내지만, 지문에서 화자는 처음에 대중적 설명에 안도했다가 오히려 그것에 의문을 품게 된 것이므로, 회의론에서 출발하여 대중적 설명을 수용하게 된다는 방향은 지문의 흐름과 반대이다.\n\n④번: ④는 '자신감에서 역사학자의 연구 결과가 오해를 불러일으킨다는 확신으로'의 변화를 제시하지만, 지문에서 화자는 역사학자의 연구를 오히려 자신의 판단을 재고하게 만든 계기로 받아들이고 있으며, 그 연구 결과가 잘못됐다는 확신을 갖게 되었다는 근거는 지문 어디에도 없다.",
@@ -5976,11 +5976,11 @@ const QUESTION_BANK = [
     "passage": "A transportation planner studied late-night bus riders. Budget meetings judged every route only by passengers per hour. However, a small number of reliable services mattered greatly to shift workers. Public value may depend on who relies on a service, not merely its volume.",
     "given_sentence": "",
     "choices": [
-      "① Transportation planners should expand late-night bus routes to increase the total number of passengers per hour across the system.",
-      "② Decision-makers should prioritize bus routes that serve the highest volume of riders, since budget efficiency reflects overall public demand.",
-      "③ Decisions should retain the original assumption because budget meetings judged every route only by passengers per hour.",
-      "④ Decisions should reflect this insight: public value may depend on who relies on a service, not merely its volume.",
-      "⑤ If shift workers represent only a small share of total riders, planners should gradually phase out low-volume late-night routes to meet budget targets."
+      "교통 계획자는 시스템 전반의 시간당 승객 수를 늘리기 위해 심야 버스 노선을 확대해야 한다.",
+      "예산 효율성이 전반적인 공공 수요를 반영하므로 의사 결정자는 가장 많은 이용객을 수용하는 버스 노선을 우선시해야 한다.",
+      "예산 회의에서 모든 노선을 시간당 승객 수만으로 평가했으므로 결정은 원래 가정을 유지해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 공공 가치는 단순한 이용 규모가 아닌 누가 서비스에 의존하는지에 따라 달라질 수 있다.",
+      "교대 근무자가 전체 이용객 중 소수에 불과하다면, 계획자는 예산 목표를 달성하기 위해 이용률이 낮은 심야 노선을 단계적으로 폐지해야 한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 교통 계획가가 심야 버스 이용객들을 조사했다. 예산 회의에서는 모든 노선을 시간당 승객 수로만 평가했다. 그러나 소수의 신뢰할 수 있는 서비스는 교대 근무자들에게 매우 중요했다. 공공의 가치는 서비스를 이용하는 사람이 누구인지에 따라 결정될 수 있으며, 단순히 이용 규모에만 좌우되는 것이 아니다.\n\n[주요 어휘]\ntransportation planner : 교통 계획가\nbudget meeting : 예산 회의\nroute : 노선\npassenger per hour : 시간당 승객 수\nreliable : 신뢰할 수 있는\nshift worker : 교대 근무자\npublic value : 공공 가치\nvolume : 양, 규모\ndepend on : ~에 달려 있다\nmerely : 단지, 오직\nmatter greatly : 매우 중요하다\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①번은 '심야 버스 노선을 확대하여 시간당 승객 수를 늘려야 한다'고 주장하지만, 지문은 시간당 승객 수라는 양적 기준이 오히려 문제임을 지적하고 있으므로 필자의 주장과 정반대 방향이다. 지문의 핵심은 승객 수의 많고 적음이 아니라 누가 그 서비스에 의존하는지가 공공 가치를 결정한다는 것이다.\n\n②번: ②번은 '승객 수가 가장 많은 노선을 우선시해야 한다'고 주장하며 예산 효율이 전체 공공 수요를 반영한다고 보지만, 지문은 바로 이 '시간당 승객 수' 중심의 예산 회의 방식이 교대 근무자들에게 꼭 필요한 소규모 서비스의 가치를 간과한다는 문제를 제기하고 있다. 따라서 ②번은 지문이 비판하는 기준을 그대로 옹호하는 오답이다.\n\n③번: ③번은 '예산 회의가 시간당 승객 수만으로 노선을 평가했기 때문에 그 기존 가정을 유지해야 한다'고 주장하지만, 지문은 그 가정이 교대 근무자에게 중요한 소규모 서비스의 공공 가치를 놓친다는 점을 근거로 기존 가정에 의문을 제기하고 있다. 지문의 사례는 기존 평가 방식의 한계를 드러내기 위해 제시된 것이므로, 그것을 유지하자는 주장은 필자의 의도와 완전히 상반된다.\n\n⑤번: ⑤번은 '교대 근무자가 전체 이용객의 소수라면 저이용 심야 노선을 단계적으로 폐지해야 한다'고 주장하지만, 지문은 이용량이 적더라도 특정 집단이 해당 서비스에 크게 의존한다면 그 공공 가치는 충분히 크다고 강조한다. 즉, ⑤번은 지문이 극복하고자 하는 '이용량 중심 사고'를 그대로 적용하여 필자의 주장을 정면으로 거스르는 오답이다.",
@@ -5993,11 +5993,11 @@ const QUESTION_BANK = [
     "passage": "A researcher collected rainwater from rooftops of different materials. A neighborhood campaign equated collected volume with safe drinking water. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, some roofs released contaminants despite collecting large quantities. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. Quantity and safety are separate dimensions of a resource. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Rooftop Collection as a Reliable Measure of Neighborhood Water Safety",
-      "② Beyond the First Explanation: Quantity and safety are separate dimensions of a resource",
-      "③ How Contaminants from Rooftop Materials Invalidate All Volume-Based Claims",
-      "④ When Larger Collection Volume Confirms the Safety of Rainwater Sources",
-      "⑤ Why Revising One Interpretation Proves the Original Account Entirely Wrong"
+      "지붕 집수는 동네 물 안전성의 신뢰할 만한 척도이다",
+      "첫 번째 설명을 넘어서: 양과 안전성은 자원의 별개 차원이다",
+      "지붕 재료의 오염물질이 모든 양적 주장을 무효화하는 방법",
+      "더 많은 집수량이 빗물 수원의 안전성을 확인하는 경우",
+      "한 가지 해석을 수정하는 것이 원래 설명이 완전히 틀렸음을 증명하는 이유"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 연구자가 서로 다른 재질의 지붕에서 모은 빗물을 수집했다. 한 지역사회 캠페인은 수집된 양을 안전한 식수와 동일시했다. 처음에는 그러한 주장이 매력적으로 보였다. 추가적인 한정 없이 전달할 수 있는 단순한 설명을 제시했기 때문이다. 실제로 일부 지붕은 많은 양을 수집했음에도 불구하고 오염 물질을 방출했다. 그 결과는 유용한 단서를 제공하지만, 모든 조건에서 동일한 메커니즘이 작동할 것임을 입증하지는 못한다. 수량과 안전성은 자원의 분리된 측면이다. 더 강한 추론은 의도적으로 제한적이다. 관찰된 대비를 설명하면서도 모든 불확실성이 사라졌다고 가정하지 않는다. 이 결론은 처음 가정과 동일하지 않다. 이후의 관찰과 원래 측정의 한계를 고려해야 한다. 특히 새로운 증거는 초기 주장이 모든 상상 가능한 상황에서 잘못되었음을 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 초기 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하면서도, 단일 사례가 보편적 규칙을 수립한다고 가정해서는 안 된다.\n\n[주요 어휘]\ncontaminant : 오염 물질\ndimension : 측면, 차원\ninference : 추론, 결론\nmechanism : 작용 원리, 메커니즘\nqualification : 한정, 조건\naccount : 설명, 해석\ncomplicates : 복잡하게 만들다\nconceivable : 상상할 수 있는, 가능한\nuniversal rule : 보편적인 규칙\npreferred interpretation : 선호되는 해석\nestablished : 확립된, 입증된\njustify : 정당화하다, 근거를 제시하다\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 옥상 집수를 '신뢰할 수 있는 안전 측정 지표'로 제시하지만, 지문은 일부 지붕이 많은 양을 수집하면서도 오염물질을 방출했다고 명시하며 집수량과 안전성은 별개의 차원임을 강조하므로, 집수를 신뢰 가능한 안전 척도로 간주하는 것은 지문이 비판하는 초기 오류와 동일하다.\n\n③번: ③은 옥상 재질의 오염물질이 '모든 집수량 기반 주장을 무효화한다'고 단정하지만, 지문은 단일 사례가 보편적 규칙을 확립하지 못한다고 경고하며 원래 해석이 모든 상황에서 틀렸음을 증명할 수 없다고 밝히고 있어, 오염 사례를 근거로 집수량 측정 전체를 전면 부정하는 것은 지문의 핵심 논지와 상반된다.\n\n④번: ④는 '더 많은 집수량이 빗물 안전성을 확인해 준다'고 주장하지만, 지문은 집수량과 안전성이 별개의 차원이며 대량 수집에도 오염물질이 방출될 수 있음을 실험 결과로 제시하므로, 집수량 증가가 안전성을 보증한다는 내용은 지문이 반박하는 캠페인의 잘못된 가정과 일치한다.\n\n⑤번: ⑤는 '하나의 해석을 수정하면 원래 설명이 완전히 틀렸음을 증명한다'고 주장하지만, 지문은 새로운 증거가 해석 변경을 정당화할 수 있으나 이전 설명이 모든 가능한 상황에서 틀렸음을 증명하는 것은 아니라고 명시하므로, 수정이 곧 원래 해석의 전면적 오류 입증이라는 주장은 지문의 결론과 직접 배치된다.",
@@ -6078,11 +6078,11 @@ const QUESTION_BANK = [
     "passage": "A city painted safe routes to school on the pavement. The original project focused only on paint and signs. However, children used them more when crossings were supervised and parents understood the map. Infrastructure works when physical design and social practices reinforce each other.",
     "given_sentence": "",
     "choices": [
-      "① The original project focused only on paint and signs",
-      "② children's use of safe routes increases when crossing signs are made more visible",
-      "③ painted pavements alone are sufficient to change children's school commute behavior",
-      "④ Infrastructure works when physical design and social practices reinforce each other",
-      "⑤ supervised crossings matter more than physical infrastructure in keeping children safe"
+      "원래 프로젝트는 도료와 표지판에만 집중했다.",
+      "횡단 표지판이 더 눈에 잘 띄게 만들어지면 아이들의 안전한 통학로 이용이 증가한다.",
+      "도로에 칠한 색만으로도 아이들의 등교 행동을 바꾸기에 충분하다.",
+      "물리적 설계와 사회적 관행이 서로를 강화할 때 인프라가 제 기능을 한다.",
+      "아이들의 안전을 지키는 데에는 물리적 인프라보다 감독받는 횡단이 더 중요하다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n어떤 도시가 학교로 가는 안전한 경로를 포장도로에 그려 표시했다. 처음 프로젝트는 페인트칠과 표지판에만 초점을 맞췄다. 하지만 횡단보도에 감시자가 있고 부모들이 지도를 이해했을 때 아이들이 더 많이 이용했다. 인프라는 물리적 설계와 사회적 관행이 서로를 강화할 때 제대로 작동한다.\n\n[주요 어휘]\nsafe routes : 안전한 경로\npavement : 보도, 포장도로\ninfrastructure : 기반시설\nreinforce : 강화하다, 보강하다\nsupervise : 감시하다, 감독하다\nphysical design : 물리적 설계\nsocial practices : 사회적 관행\nreinforce each other : 서로를 강화하다\noriginal project : 원래의 프로젝트\ncrossing : 횡단보도, 건널목\n\n[해설]\n초기 기대와 다른 관찰을 통해 얻은 제한적인 결론이 요지입니다. 다른 선택지는 단정적 일반화 또는 근거 없는 판단입니다.\n\n[오답 해설]\n①번: 원래 프로젝트가 페인트와 표지판만으로는 충분하지 않았다는 것을 지문이 명시하고 있으므로, 이를 \"모든 상황에서 정당하다\"고 주장하는 것은 거짓이다.\n\n②번: 횡단보도 표지판의 가시성을 높이면 아이들의 이용이 증가한다고 주장하지만, 지문에서는 아이들이 안전 경로를 더 많이 이용한 이유가 표지판의 시인성 개선이 아니라 감독된 횡단 환경과 부모의 지도 덕분이었다고 설명하므로 지문의 내용과 다르다.\n\n③번: 페인트칠된 보도만으로도 아이들의 등교 행동을 바꾸기에 충분하다고 주장하지만, 지문은 물리적 설계인 페인트와 표지판만으로는 부족했으며 감독과 부모의 이해 같은 사회적 실천이 함께 작용해야 효과가 있었다고 명시하므로 지문의 핵심 내용에 정면으로 위배된다.\n\n④번: 지문의 마지막 문장이 정확히 이를 주장하고 있으며, 물리적 설계(페인트와 표지판)와 사회적 실천(감시와 부모 교육)이 서로 강화될 때 인프라가 효과적임을 명시한다.\n\n⑤번: 감독된 횡단이 물리적 인프라보다 더 중요하다고 주장하지만, 지문은 어느 한쪽이 더 우월하다고 비교하지 않으며 오히려 물리적 설계와 사회적 실천이 서로를 강화할 때 인프라가 작동한다고 말하므로 둘 중 하나를 우선시하는 이 선택지는 지문의 요지를 왜곡한다.",
@@ -6112,11 +6112,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA chemist studied why a biodegradable cup decomposed slowly in households. Marketing presented biodegradability as an unconditional property. In fact, the material broke down rapidly only under controlled industrial conditions. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To praise the committee for recognizing the limits of biodegradable materials",
-      "② To argue that industrial composting conditions should replace household use entirely",
-      "③ To urge the committee to withdraw the biodegradability claim from all marketing materials",
-      "④ To demand that the project be cancelled without another evaluation",
-      "⑤ To request a reassessment that accounts for conflicting evidence"
+      "생분해성 소재의 한계를 인식한 위원회를 칭찬하려고",
+      "산업용 퇴비화 조건이 가정용 사용을 완전히 대체해야 한다고 주장하려고",
+      "생분해성 표시를 모든 마케팅 자료에서 삭제할 것을 위원회에 촉구하려고",
+      "추가 평가 없이 프로젝트를 취소할 것을 요구하려고",
+      "상충하는 증거를 고려한 재평가를 요청하려고"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 화학자가 생분해성 컵이 가정에서 느리게 분해되는 이유를 연구했습니다. 마케팅팀은 생분해성을 무조건적인 특성으로 홍보했습니다. 사실 이 재료는 통제된 산업 환경에서만 빠르게 분해되었습니다. 저는 원래 프로젝트를 배제해 달라고 요청하는 것이 아닙니다. 다만 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 명시해 줄 것을 요청합니다. 이러한 재검토는 평가를 더욱 공정하게 만들 것입니다.\n\n감사합니다,\n프로젝트 참여자 일동\n\n[주요 어휘]\n1. biodegradable : 생분해 가능한\n2. decompose : 분해되다\n3. slowly : 천천히\n4. marketing : 마케팅, 판매 전략\n5. unconditional : 무조건적인, 조건 없는\n6. break down : 분해되다\n7. controlled conditions : 통제된 조건\n8. dismiss : 무시하다, 기각하다\n9. evaluation : 평가\n10. explicitly : 명시적으로, 분명하게\n11. assessment : 평가, 사정\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 위원회가 생분해성 소재의 한계를 인식한 것을 칭찬한다는 내용이지만, 지문에서 필자는 위원회를 칭찬하는 것이 아니라 추가 증거를 반영한 재평가를 요청하고 있으므로 글의 목적과 전혀 다르다.\n\n②번: ②는 산업용 퇴비화 조건이 가정용 사용을 완전히 대체해야 한다고 주장한다는 내용이지만, 지문에서 필자는 조건의 대체를 촉구하는 것이 아니라 초기 결론의 한계를 명시하는 공정한 재평가를 요청하고 있으므로 글의 목적과 다르다.\n\n③번: ③은 모든 마케팅 자료에서 생분해성 주장을 철회하도록 촉구한다는 내용이지만, 지문에서 필자는 마케팅 주장의 완전한 철회를 요구하는 것이 아니라 추가 증거를 포함한 평가 수정을 요청하고 있으므로 글의 목적과 다르다.\n\n④번: ④는 추가 평가 없이 프로젝트를 취소할 것을 요구한다는 내용이지만, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시하며 프로젝트 취소가 아닌 재평가를 원하고 있으므로 지문의 내용과 정반대이다.",
@@ -6129,11 +6129,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. The original photograph was assumed to show everything equally. A photographer removed distracting advertisements from a street scene. When I learned that viewers suddenly noticed the repetitive architecture and neglected storefronts, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from distrust of the photographer to acceptance of the edited image",
-      "② from confidence to reflective curiosity",
-      "③ from initial reassurance to frustration with the altered photograph",
-      "④ from curiosity about the removed advertisements to indifference toward the architecture",
-      "⑤ from uncertainty about the street scene to firm confidence in the original judgment"
+      "사진작가에 대한 불신에서 편집된 이미지의 수용으로",
+      "자신감에서 성찰적 호기심으로",
+      "초기의 안도감에서 변경된 사진에 대한 답답함으로",
+      "제거된 광고에 대한 호기심에서 건축물에 대한 무관심으로",
+      "거리 풍경에 대한 불확실성에서 최초 판단에 대한 확고한 자신감으로"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n처음에는 그럴듯해 보이는 설명에 안심했다. 원본 사진은 모든 것을 동등하게 보여준다고 가정되었다. 어떤 사진작가가 거리 풍경에서 방해가 되는 광고들을 제거했다. 시청자들이 갑자기 반복되는 건축물과 방치된 상점들을 주목하게 되었다는 것을 알게 되자, 나의 확신은 흔들렸다. 내 예상을 뒷받침하는 결과에만 집중함으로써 내가 얼마나 많은 것을 놓쳤을지 궁금해졌다. 나는 내 판단을 다시 생각해보았다. 결국 모든 세부 사항에 대해 여전히 확실하지 않았지만, 내 첫인상을 옹호하기보다는 더 깊이 살펴보고 싶은 마음이 생겼다.\n\n[주요 어휘]\nreassured : 안심한, 안심시킨\nstraightforward : 간단한, 명확한\ndistracting : 주의를 산만하게 하는\nconfidence weakened : 확신이 약해졌다\nmiss : 놓치다, 간과하다\nattend to : ~에 주의를 기울이다\nexpectation : 기대, 예상\nreconsidered : 다시 생각해보다\nuncertain : 확실하지 않은, 불확실한\nwilling to : ~할 의향이 있는\ndefend : 옹호하다, 정당화하다\nfirst impression : 첫인상, 처음 인상\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: 지문에서 화자가 사진작가를 불신했다는 내용은 나타나지 않으며, 편집된 이미지를 수용하는 것으로 심경이 변했다는 근거도 없다. 오히려 화자는 처음에 설명에 안도감을 느꼈고, 이후 자신의 판단을 반성하는 방향으로 변화했다.\n\n②번: \"At first, I felt reassured\"에서 확신이 있었고, \"my confidence weakened\"를 거쳐 \"more willing to investigate than to defend\"로 변화하는 과정이 명확히 드러나므로 정답이다. 이는 자신의 생각을 재검토하려는 성찰적 호기심으로의 변화를 잘 보여준다.\n\n③번: 지문에서 화자가 변경된 사진에 좌절감(frustration)을 느꼈다는 내용은 나타나지 않는다. 화자는 처음의 안도감이 약해진 후 방어적 태도 대신 탐구하려는 의지를 갖게 되었으므로, 좌절이 아닌 성찰적 호기심으로 이어진 것이 적절하다.\n\n④번: 지문에서 화자가 제거된 광고에 대해 호기심을 가졌다는 내용은 없으며, 건축물에 무관심해졌다는 내용도 나타나지 않는다. 오히려 화자는 자신이 놓친 것들을 인식하며 더 깊이 탐구하려는 의지를 갖게 되었다.\n\n⑤번: 지문 마지막에서 화자는 여전히 불확실하다고 했으므로 첫 판단에 대한 확고한 자신감을 회복했다는 내용과 정반대이다. 화자는 첫인상을 방어하기보다 탐구하려는 열린 태도로 변화하였다.",
@@ -6146,11 +6146,11 @@ const QUESTION_BANK = [
     "passage": "A geologist mapped tiny tremors near a volcano. One station's readings appeared to be unrelated noise. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, a pattern emerged only after several sensors were synchronized. The initial explanation appealed to a familiar measure of success, yet that measure ignored who or what was excluded from the observation. Coordination can reveal structure hidden within isolated measurements. A better judgment requires distinguishing what the evidence directly establishes from the larger claim someone hopes to make. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should prioritize the initial explanation when it offers a simple account that can be communicated without further qualification.",
-      "② Decisions should retain the original assumption because one station's readings appeared to be unrelated noise.",
-      "③ An interpretation should be revised only when the earlier account is proven mistaken in every conceivable setting.",
-      "④ If later sensor data complicates the original reading, decision-makers should discard the initial observation entirely rather than reconcile both.",
-      "⑤ Decisions should reflect this insight: coordination can reveal structure hidden within isolated measurements."
+      "단순한 설명을 추가 조건 없이 전달할 수 있을 때 결정은 초기 설명을 우선시해야 한다.",
+      "한 관측소의 수치가 무관한 잡음으로 보였으므로 결정은 원래 가정을 유지해야 한다.",
+      "해석은 이전 설명이 모든 가능한 상황에서 틀린 것으로 증명될 때만 수정되어야 한다.",
+      "이후 센서 데이터가 초기 판독값을 복잡하게 만든다면, 의사 결정자는 두 데이터를 조화시키기보다 초기 관측을 완전히 폐기해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 조율을 통해 개별 측정값 안에 숨겨진 구조를 드러낼 수 있다."
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 지질학자가 화산 근처의 미세한 진동을 지도화했다. 한 관측소의 데이터는 무관한 노이즈처럼 보였다. 처음에는 이러한 설명이 매력적으로 보였다. 추가 검토 없이 전달할 수 있는 단순한 설명을 제시했기 때문이다. 실제로는 여러 센서를 동기화한 후에야 패턴이 드러났다. 초기 설명은 익숙한 성공의 척도에 호소했지만, 그 척도는 누가 또는 무엇이 관찰에서 제외되었는지 무시했다. 조율을 통해 고립된 측정치 속에 숨겨진 구조를 드러낼 수 있다. 더 나은 판단을 위해서는 증거가 직접적으로 입증하는 것과 누군가가 주장하길 원하는 더 큰 주장을 구분해야 한다. 이 결론은 초기 가정과 동일하지 않으며, 나중의 관찰과 원래 척도의 한계를 고려해야 한다. 특히 새로운 증거는 이전의 설명이 모든 상황에서 틀렸음을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 따라서 선호하는 해석은 초기의 예상과 이를 복잡하게 하는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적인 규칙을 입증한다고 가정해서는 안 된다.\n\n[주요 어휘]\ngeologist : 지질학자\ntremor : 지진, 미세한 흔들림\nunrelated : 관련 없는\nqualification : 한정, 조건\nsynchronize : 동기화하다, 맞추다\ncoordination : 조정, 협력\nreveal : 드러내다, 밝히다\nisolated : 고립된, 따로 떨어진\ndistinguish : 구별하다, 분간하다\naccount : 설명, 기술\ninterpretation : 해석, 해명\ncomplicate : 복잡하게 하다, 어렵게 만들다\nuniversal rule : 보편적 규칙\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①은 '더 이상의 설명 없이 전달될 수 있는 단순한 설명을 제공할 때 초기 설명을 우선시해야 한다'고 주장하지만, 지문은 초기 설명이 단순하고 매력적으로 보였더라도 여러 센서를 동기화한 후에야 패턴이 드러났다고 명시하며, 단순성에 호소하는 초기 설명의 한계를 비판하고 있으므로 지문의 주장과 정반대이다.\n\n②번: ②는 '한 관측소의 수치가 무관한 잡음처럼 보였기 때문에 원래의 가정을 유지해야 한다'고 주장하지만, 지문은 바로 그 초기 판단이 관측에서 무엇이 배제되었는지를 무시한 익숙한 성공 척도에 의존한 것이었다고 지적하며, 이후 관측을 반영하여 해석을 수정할 것을 촉구하고 있으므로 지문의 핵심 주장에 어긋난다.\n\n③번: ③은 '이전 설명이 모든 가능한 상황에서 틀렸다고 증명될 때만 해석을 수정해야 한다'고 주장하지만, 지문은 새로운 증거가 이전 설명이 모든 상황에서 틀렸음을 증명하지 않더라도 해석을 바꾸는 것을 정당화할 수 있다고 명확히 밝히고 있으므로 지문의 내용과 직접적으로 모순된다.\n\n④번: ④는 '이후 센서 데이터가 원래 판독값을 복잡하게 만들면 초기 관측을 완전히 버려야 한다'고 주장하지만, 지문은 선호되는 해석이 초기 기대와 그것을 복잡하게 만드는 증거 모두를 설명해야 한다고 강조하며, 어느 한쪽을 완전히 폐기하는 것이 아니라 두 관측을 조화시킬 것을 요구하고 있으므로 지문의 주장에 반한다.",
@@ -6163,11 +6163,11 @@ const QUESTION_BANK = [
     "passage": "A social worker tested reminder messages for community appointments. The agency reported a rise in average attendance. The first interpretation was plausible because it focused on an easily visible feature. But messages helped participants who had reliable phones but missed those sharing devices. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. Practical interventions can improve averages while leaving access gaps.",
     "given_sentence": "",
     "choices": [
-      "① How Reminder Messages Eliminated Attendance Gaps Among Device-Sharing Participants",
-      "② Rising Attendance Rates: Proof That Community Interventions Address Every Participant Equally",
-      "③ When Sharing Phones, Not Missing Reminders, Became the Root Cause of Low Attendance",
-      "④ Average Attendance as the Most Reliable Measure of a Community Program's True Reach",
-      "⑤ Beyond the First Explanation: Practical interventions can improve averages while leaving access gaps"
+      "알림 메시지가 기기를 공유하는 참가자들 사이의 참석률 격차를 어떻게 없앴는가",
+      "증가하는 참석률: 지역 사회 개입이 모든 참가자에게 동등하게 적용된다는 증거",
+      "알림 누락이 아닌 전화기 공유가 낮은 참석률의 근본 원인이 된 경우",
+      "지역 사회 프로그램의 실제 도달 범위를 측정하는 가장 신뢰할 만한 척도로서의 평균 참석률",
+      "첫 번째 설명을 넘어서: 실용적 개입이 평균을 높이면서도 접근성 격차를 남길 수 있다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 사회복지사가 지역사회 약속에 대한 알림 메시지를 테스트했다. 그 기관은 평균 참석률의 증가를 보고했다. 처음 해석은 쉽게 눈에 띄는 특징에 초점을 맞췄기 때문에 그럴듯해 보였다. 하지만 메시지는 신뢰할 수 있는 휴대폰을 소유한 참석자들을 도왔으나 기기를 함께 사용하는 사람들은 놓쳤다. 이것이 이전의 관찰을 무의미하게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 간과했음을 드러냈다. 실질적인 개입은 접근성 격차를 남겨두면서도 평균을 개선할 수 있다.\n\n[주요 어휘]\nsocial worker : 사회복지사\nreminder message : 알림 메시지\nattendance : 출석, 참석\ninterpretation : 해석, 설명\nplausible : 그럴듯한, 타당한\nintervention : 개입, 중재\nreveal : 드러내다, 밝혀내다\naccess gap : 접근 격차\nreliable : 신뢰할 수 있는, 안정적인\nmiss : 놓치다, 갖지 못하다\nobservation : 관찰, 관찰 결과\ncondition : 조건, 상황\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 리마인더 메시지가 기기를 공유하는 참여자들의 출석 격차를 '완전히 해소했다(Eliminated)'고 주장하지만, 지문은 오히려 메시지가 기기를 공유하는 참여자들에게는 도달하지 못했다고 명시하고 있으므로 지문의 내용과 정반대이다.\n\n②번: ②는 출석률 상승이 모든 참여자에게 동등하게 개입이 이루어졌다는 증거라고 주장하지만, 지문은 평균 출석률은 올라갔어도 기기를 공유하는 참여자들은 여전히 혜택을 받지 못한 접근 격차가 남아 있다고 설명하므로 핵심 논지와 정면으로 배치된다.\n\n③번: ③은 '전화기를 공유하는 것'이 낮은 출석률의 근본 원인이 되었다고 단정하지만, 지문은 기기 공유가 리마인더 메시지의 효과를 제한하는 조건임을 밝힌 것이지 그 자체를 출석 저하의 단일 근본 원인으로 규정하지 않으므로 지문의 논지를 지나치게 단순화하고 있다.\n\n④번: ④는 평균 출석률이 프로그램의 실질적 도달 범위를 측정하는 '가장 신뢰할 수 있는 지표'라고 주장하지만, 지문은 평균이 올라가더라도 접근 격차가 남을 수 있음을 보여주며 평균만으로는 전체 상황을 파악하기 어렵다는 점을 강조하므로 지문의 주제와 반대되는 내용이다.",
@@ -6248,11 +6248,11 @@ const QUESTION_BANK = [
     "passage": "A city piloted a shared cargo bicycle program. Sponsors cited overall rental growth as complete success. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, families used the bikes for errands, but users living on steep hills participated less. The initial explanation appealed to a familiar measure of success, yet that measure ignored who or what was excluded from the observation. Program evaluation should consider geographic barriers hidden by aggregate totals. A better judgment requires distinguishing what the evidence directly establishes from the larger claim someone hopes to make. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① the importance of replacing initial rental data with feedback from hill-area residents",
-      "② Program evaluation should consider geographic barriers hidden by aggregate totals",
-      "③ Sponsors cited overall rental growth as complete success",
-      "④ why aggregate rental growth figures alone can confirm equitable access across all neighborhoods",
-      "⑤ the view that revised interpretations must disprove the original cargo bicycle account entirely"
+      "언덕 지역 주민들의 피드백으로 초기 대여 데이터를 교체하는 것의 중요성",
+      "프로그램 평가는 집계 수치에 가려진 지리적 장벽을 고려해야 한다.",
+      "후원자들은 전체 대여 증가를 완전한 성공으로 꼽았다.",
+      "집계 대여 증가 수치만으로 모든 지역의 공평한 접근성을 확인할 수 있는 이유",
+      "수정된 해석이 원래의 화물자전거 설명을 완전히 반증해야 한다는 견해"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 도시가 공유 화물 자전거 프로그램을 시범적으로 운영했다. 스폰서들은 전체 대여 증가를 완전한 성공으로 제시했다. 처음에는 그러한 설명이 매력적으로 보였다. 왜냐하면 더 이상의 한정 없이 전달할 수 있는 단순한 설명을 제공했기 때문이다. 실제로 가족들은 자전거를 심부름에 사용했지만, 가파른 언덕에 사는 사용자들은 참여도가 낮았다. 초기 설명은 친숙한 성공 척도에 호소했지만, 그러한 척도는 관찰에서 누가 또는 무엇이 제외되었는지를 무시했다. 프로그램 평가는 집계 합계로 숨겨진 지리적 장벽을 고려해야 한다. 더 나은 판단을 위해서는 증거가 직접 입증하는 것과 누군가 주장하길 원하는 더 큰 주장을 구분해야 한다. 이 결론은 처음 가정과 동일하지 않다. 나중의 관찰과 원래 척도의 한계를 고려해야 한다. 특히 새로운 증거는 이전 설명이 모든 상황에서 틀렸다는 것을 증명하지 않으면서도 해석을 바꿀 정당한 이유를 제공할 수 있다. 따라서 선호되는 해석은 초기 기대와 이를 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 원칙을 확립한다고 주장해서는 안 된다.\n\n[주요 어휘]\npilot : 시범 운영하다\naggregate : 합계, 전체\nexclude : 제외하다\ngeographic barrier : 지리적 장애물\nqualification : 한정, 조건\nevaluation : 평가\ndistinguish : 구분하다\nestablish : 입증하다\njustify : 정당화하다\ninterpretation : 해석\ncomplication : 복잡하게 하다\nconceivable : 생각할 수 있는, 가능한\n\n[해설]\n초기 기대와 다른 관찰을 통해 얻은 제한적인 결론이 요지입니다. 다른 선택지는 단정적 일반화 또는 근거 없는 판단입니다.\n\n[오답 해설]\n①번: 지문은 집계 수치가 놓친 지리적 장벽을 고려해야 한다고 강조할 뿐, 초기 대여 데이터를 언덕 지역 주민의 피드백으로 '대체'해야 한다고는 주장하지 않으며, 오히려 초기 설명과 새로운 증거를 함께 설명하는 해석을 선호한다고 밝히고 있다.\n\n②번: 지문의 핵심 주장으로, \"프로그램 평가는 집계 통계로 숨겨진 지리적 장벽을 고려해야 한다\"는 문장이 직접 제시되며, 전체 논의가 이를 중심으로 전개되므로 정답이다.\n\n③번: 지문은 \"초기 설명이 모든 상황에서 틀렸다고 증명하지 않을 수 있다\"며 상황에 따른 제한된 적용 가능성을 인정하므로, \"모든 설정에서 정당화된다\"는 절대적 주장은 거짓이다.\n\n④번: 지문은 전체 대여 성장 수치만으로는 누가 제외되었는지를 무시하게 된다고 비판하므로, 집계 수치만으로 모든 지역의 공평한 접근을 확인할 수 있다는 내용은 지문의 핵심 주장과 정반대된다.\n\n⑤번: 지문은 수정된 해석이 반드시 원래 설명이 모든 상황에서 틀렸음을 증명할 필요는 없다고 명시하므로, 새로운 해석이 반드시 원래 설명을 완전히 반증해야 한다는 주장은 지문의 내용에 직접적으로 어긋난다.",
@@ -6282,11 +6282,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA wildlife team built tunnels beneath a new road. Engineers initially measured success by the number of tunnels installed. In fact, many animals used the tunnels only after vegetation grew around the entrances. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To request a reassessment that accounts for conflicting evidence",
-      "② To propose that tunnel installation be expanded to other road construction sites",
-      "③ To argue that vegetation growth alone determined the tunnels' structural effectiveness",
-      "④ To suggest replacing the engineering team responsible for the initial measurement criteria",
-      "⑤ To report that animals have completely stopped using the tunnels near the road"
+      "상충하는 증거를 고려한 재평가를 요청하려고",
+      "다른 도로 건설 현장으로 터널 설치를 확대할 것을 제안하려고",
+      "식생 성장만이 터널의 구조적 효과성을 결정한다고 주장하려고",
+      "초기 측정 기준에 책임이 있는 엔지니어링 팀을 교체할 것을 제안하려고",
+      "도로 주변의 동물들이 터널 이용을 완전히 중단했다고 보고하려고"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n야생동물 팀이 새 도로 아래에 터널을 건설했습니다. 엔지니어들은 처음에 설치된 터널의 개수로 성공 여부를 판단했습니다. 그런데 실제로 많은 동물들은 터널 입구 주변에 식생이 자란 후에야 터널을 이용했습니다. 저는 원래 프로젝트를 폐기할 것을 요청하는 것이 아닙니다. 다만 그 평가에 추가적인 증거를 포함시키고 초기 결론의 한계를 명확히 명시해 줄 것을 요청합니다. 이러한 재검토가 이루어진다면 평가가 더욱 공정할 것입니다.\n\n감사합니다,\n프로젝트 참여자 일동\n\n[주요 어휘]\nwildlife team : 야생동물 연구팀\ntunnel : 터널, 통로\ninitially : 처음에, 초기에\nmeasure success : 성공을 측정하다\nvegetation : 식생, 초목\nentrance : 입구\ndismiss : 무시하다, 버리다\nevaluation : 평가, 평정\nadditional evidence : 추가 증거\nexplicitly : 명시적으로, 분명하게\nlimit : 한계, 제한\nassessment : 평가, 사정\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 지문에서 필자는 터널 설치를 다른 도로 건설 현장으로 확대할 것을 제안한 적이 없으며, 오히려 기존 프로젝트 자체를 폐기하거나 확장하는 것이 아니라 평가 방식을 재검토해 달라고 요청하고 있습니다.\n\n③번: 필자는 식생 성장이 동물들의 터널 이용에 영향을 미쳤다는 추가 증거를 평가에 포함시켜 달라고 요청한 것이지, 식생 성장만이 터널의 구조적 효과를 결정했다고 주장한 것은 아닙니다.\n\n④번: 지문에서 필자는 초기 측정 기준을 담당한 엔지니어링 팀을 교체하자고 제안한 적이 없으며, 오히려 'I am not asking you to dismiss the original project'라고 명시하며 기존 팀이나 프로젝트를 부정하지 않겠다는 입장을 밝히고 있습니다.\n\n⑤번: 지문에서는 많은 동물들이 입구 주변에 식생이 자란 후에야 터널을 이용했다고 서술하고 있으므로, 동물들이 터널 이용을 완전히 중단했다는 내용은 지문과 정반대의 내용입니다.",
@@ -6299,11 +6299,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. The clinic wanted all information displayed as simple icons. A physician explained test results using pictures rather than percentages alone. When I learned that patients understood relative changes better but sometimes overlooked uncertainty ranges, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from confidence to reflective curiosity",
-      "② from initial reassurance to full trust in icon-based test displays",
-      "③ from doubt about visual icons to acceptance of percentage-only results",
-      "④ from confidence to dismissal of patients' misreading of uncertainty ranges",
-      "⑤ from confusion about test results to reliance on the physician's first explanation"
+      "자신감에서 성찰적 호기심으로",
+      "초기의 안도감에서 아이콘 기반 검사 표시에 대한 완전한 신뢰로",
+      "시각적 아이콘에 대한 의구심에서 백분율로만 된 결과의 수용으로",
+      "자신감에서 환자들의 불확실성 범위 오독에 대한 무시로",
+      "검사 결과에 대한 혼란에서 의사의 최초 설명에 대한 의존으로"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n처음에는 겉으로 보기에 단순명료한 설명에 안심했다. 그 클리닉은 모든 정보를 간단한 아이콘으로 표시하길 원했다. 한 의사가 백분율만 사용하는 것이 아니라 그림으로 검사 결과를 설명했다. 환자들이 상대적 변화는 더 잘 이해하지만 때로는 불확실성 범위를 간과한다는 것을 알게 되면서 내 확신이 흔들렸다. 내 예상을 뒷받침하는 결과에만 집중함으로써 얼마나 많은 것을 놓쳤을까 하는 생각이 들었다. 나는 내 판단을 다시 생각해 보았다. 결국 모든 세부사항에 대해 여전히 확실하지 않았지만, 내 첫인상을 지키려 하기보다는 더 깊이 있게 살펴보려는 의향이 생겼다.\n\n[주요 어휘]\nreassured : 안심시키다, 안심이 되다\nstraightforward : 명확한, 단순한\ndisplay : 표시하다, 드러내다\nphysician : 의사\nrelative changes : 상대적 변화\noverlook : 간과하다, 놓치다\nuncertainty ranges : 불확실성 범위\nweakened : 약해지다, 흔들리다\nreconsidered : 다시 생각하다, 재검토하다\nimpression : 인상, 첫인상\ninvestigate : 조사하다, 살펴보다\ndefend : 옹호하다, 지키다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n②번: 이 선택지는 '아이콘 기반 검사 표시에 대한 완전한 신뢰'로 끝난다고 보지만, 지문에서 화자는 환자들이 불확실성 범위를 간과하는 문제를 인식하며 오히려 아이콘 방식에 대한 확신이 약해졌고, 마지막에도 모든 세부 사항에 여전히 불확실하다고 서술하므로 '완전한 신뢰'에 도달했다는 묘사와 일치하지 않는다.\n\n③번: 이 선택지는 화자가 시각적 아이콘에 의구심을 품다가 퍼센트만 사용한 결과를 수용하게 되었다고 설명하지만, 지문에서 화자는 아이콘 방식 자체를 부정하거나 퍼센트 단독 표시로 돌아가야 한다는 결론을 내린 적이 없으며, 오히려 첫인상을 방어하기보다 더 탐구하려는 태도를 보인다.\n\n④번: 이 선택지는 화자가 환자들의 불확실성 범위 오독을 무시(dismissal)하는 방향으로 심경이 변했다고 보지만, 지문에서 화자는 환자들이 불확실성 범위를 간과한다는 사실을 발견하고 오히려 자신의 판단을 재고하며 반성적 태도를 취하므로, 그 사실을 묵살했다는 내용과 정반대이다.\n\n⑤번: 이 선택지는 화자가 검사 결과에 대한 혼란에서 출발해 의사의 첫 번째 설명에 의존하게 되었다고 보지만, 지문에서 화자는 처음에 명확해 보이는 설명에 안도감을 느꼈고 혼란이 출발점이 아니었으며, 결말에서도 의사의 첫 설명을 신뢰하기보다 스스로 더 탐구하려는 의지를 보인다.",
@@ -6316,11 +6316,11 @@ const QUESTION_BANK = [
     "passage": "A town digitized its paper maps of underground water pipes. Managers assumed digitization would automatically improve accuracy. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, the maps became searchable but many old locations remained approximate. Two observers could accept the same facts yet reach different judgments because they attached different importance to the underlying assumptions. Changing the format of information does not correct its underlying limitations. An adequate account must make those assumptions explicit before treating its conclusion as general. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should prioritize making information digitally searchable, since accurate location data can be retrieved more efficiently in that format.",
-      "② Decisions should reflect this insight: changing the format of information does not correct its underlying limitations.",
-      "③ An observed discrepancy between digitized maps and actual pipe locations should prompt managers to replace the entire original dataset without reviewing underlying assumptions.",
-      "④ Decisions should retain the original assumption because managers assumed digitization would automatically improve accuracy.",
-      "⑤ If the digitized maps and the original paper maps yield conflicting results, decision-makers should suspend judgment until one account is proven correct in every comparable case."
+      "디지털 형식에서 정확한 위치 데이터를 더 효율적으로 검색할 수 있으므로 결정은 정보를 디지털로 검색 가능하게 만드는 것을 우선시해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 정보의 형식을 바꾸는 것이 그것의 근본적인 한계를 수정하지는 않는다.",
+      "디지털화된 지도와 실제 파이프 위치 간의 불일치가 발견되면, 관리자는 기본 가정을 검토하지 않고 전체 원본 데이터셋을 교체해야 한다.",
+      "관리자들이 디지털화가 자동으로 정확도를 향상시킬 것으로 가정했으므로 결정은 원래 가정을 유지해야 한다.",
+      "디지털화된 지도와 원본 종이 지도가 상충하는 결과를 낳는다면, 의사 결정자는 하나의 설명이 모든 유사 사례에서 옳다고 증명될 때까지 판단을 유보해야 한다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 도시가 지하 수도관의 종이 지도를 디지털화했다. 관리자들은 디지털화가 자동으로 정확성을 향상시킬 것이라고 가정했다. 처음에는 그 설명이 매력적으로 보였다. 추가 설명 없이 전달할 수 있는 간단한 설명을 제시했기 때문이다. 실제로 지도는 검색 가능하게 되었지만 많은 오래된 위치 정보는 여전히 대략적인 상태로 남아 있었다. 두 관찰자가 동일한 사실을 받아들였더라도 근본이 되는 가정에 다른 중요도를 부여했기 때문에 서로 다른 판단에 도달할 수 있다. 정보의 형식을 바꾼다고 해서 그 정보의 근본적인 한계가 해결되지는 않는다. 적절한 설명은 결론을 보편적인 것으로 다루기 전에 먼저 그 가정들을 명시해야 한다. 이러한 결론은 처음의 가정과 동일하지 않다. 이후의 관찰과 원래 측정의 한계를 설명해야 한다. 특히, 새로운 증거는 이전의 설명이 모든 상황에서 잘못되었다는 것을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 따라서 더 나은 해석은 하나의 사례가 보편적인 규칙을 확립한다고 주장하지 않으면서도, 초기의 기대와 이를 복잡하게 만드는 증거 모두를 설명해야 한다.\n\n[주요 어휘]\ndigitize : 디지털화하다\naccuracy : 정확성\nassume : 가정하다\nautomatically : 자동으로\napproximate : 대략적인, 근사한\nunderlying assumptions : 기본 가정\ncorrect : 바로잡다, 수정하다\nexplicit : 명시적인, 분명한\nadequate account : 적절한 설명\njustify : 정당화하다\ncomplicates : 복잡하게 만들다\nuniversal rule : 보편적인 규칙\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①번은 '정보를 디지털로 검색 가능하게 만드는 것을 우선시해야 한다'고 주장하지만, 지문은 디지털화로 지도가 검색 가능해졌음에도 많은 위치 정보가 여전히 부정확한 상태로 남아 있었다고 명시하며, 형식 변환이 근본적 한계를 교정하지 못한다고 강조하므로 디지털 검색 가능성을 해결책으로 보는 이 선택지는 지문의 핵심 주장과 정반대이다.\n\n③번: ③번은 '디지털 지도와 실제 위치 간의 불일치가 발견되면 원본 데이터셋 전체를 교체해야 한다'고 주장하지만, 지문은 기존 설명이 모든 상황에서 틀렸음을 증명하지 않고도 해석을 수정할 수 있다고 하며 근본적 가정을 명시적으로 검토하는 것이 먼저라고 강조하므로, 가정 검토 없이 전체 데이터를 교체하라는 주장은 지문의 논지에 부합하지 않는다.\n\n④번: ④번은 '관리자들이 디지털화가 자동으로 정확도를 높여 줄 것이라고 가정했으므로 원래 가정을 유지해야 한다'고 주장하지만, 지문은 바로 그 가정이 실제로 충족되지 않았음을 사례로 보여 주며 가정을 명시적으로 드러내고 재검토해야 한다고 주장하므로, 원래 가정을 그대로 고수하라는 이 선택지는 지문의 주장과 정면으로 배치된다.\n\n⑤번: ⑤번은 '두 결과가 충돌하면 어느 한쪽이 모든 비교 가능한 사례에서 옳다고 증명될 때까지 판단을 보류해야 한다'고 주장하지만, 지문은 단일 사례가 보편적 규칙을 확립하지 못하더라도 초기 기대와 그것을 복잡하게 만드는 증거를 함께 설명하는 해석을 선호해야 한다고 명시하므로, 완전한 증명을 기다려 판단을 무기한 보류하라는 주장은 지문의 결론과 다르다.",
@@ -6333,11 +6333,11 @@ const QUESTION_BANK = [
     "passage": "A dancer rehearsed a routine facing a mirror and then without one. She had relied on the mirror as constant feedback. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, movement remained precise only after she learned to feel balance internally. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. Training can gradually shift from external cues to embodied understanding. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Beyond the First Explanation: Training can gradually shift from external cues to embodied understanding",
-      "② Mirror Feedback as the Essential Foundation of Precise Movement",
-      "③ How Initial Assumptions About Balance Prove Correct Across All Conditions",
-      "④ The Dancer's Routine: Why External Cues Always Outperform Internal Feeling",
-      "⑤ Replacing the Mirror: One Clear Example Settles the Debate on Embodied Training"
+      "첫 번째 설명을 넘어서: 훈련은 외부 단서에서 체화된 이해로 점차 전환될 수 있다",
+      "거울 피드백은 정밀한 움직임의 필수적인 토대이다",
+      "균형에 대한 초기 가정이 모든 조건에서 옳은 것으로 증명되는 방법",
+      "무용수의 루틴: 외부 단서가 항상 내적 감각보다 우수한 이유",
+      "거울 대체하기: 한 가지 명확한 사례로 체화된 훈련 논쟁이 해결된다"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 무용수가 거울을 바라보며 루틴을 연습한 후 거울 없이 연습했다. 그녀는 거울을 지속적인 피드백으로 의존했다. 처음에는 그 설명이 매력적으로 보였다. 더 이상의 수식 없이 전달할 수 있는 단순한 설명을 제공했기 때문이다. 실제로 움직임은 그녀가 내적으로 균형을 느끼는 방법을 배운 후에야 정밀했다. 그 결과는 유용한 단서를 제공하지만, 같은 메커니즘이 모든 조건 하에서 작동할 것이라고 입증하지는 못한다. 훈련은 외부 신호에서 신체화된 이해로 점진적으로 전환될 수 있다. 더 강력한 추론은 의도적으로 제한된다. 그것은 모든 불확실성이 사라졌다고 가장하지 않으면서 관찰된 대비를 설명한다. 이 결론은 첫 번째 가정과 동일하지 않다. 이후 관찰과 원래 측정의 한계를 설명해야 한다. 특히, 새로운 증거는 초기 설명이 상상할 수 있는 모든 상황에서 잘못되었다는 것을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 따라서 선호되는 해석은 단일 사례가 보편적인 규칙을 입증한다고 가장하지 않으면서, 초기 기대와 그것을 복잡하게 만드는 증거 모두를 설명해야 한다.\n\n[주요 어휘]\nrehearse : 연습하다, 리허설하다\nrely on : ~에 의존하다\nfeedback : 피드백, 반응\nprecise : 정확한\nembody : 구체화하다, 내재화하다\nshift : 옮기다, 변하다\ninference : 추론\nmechanism : 메커니즘, 작동 원리\naccount : 설명, 해석\ncomplication : 복잡함, 난제\nuniversal rule : 보편적 규칙\njustify : 정당화하다\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n②번: ② '거울 피드백이 정확한 움직임의 필수적 토대'라는 설명은 지문의 핵심 내용과 반대된다. 지문은 댄서가 거울 없이도 내적 균형 감각을 익힘으로써 정확한 동작을 유지할 수 있었다고 서술하며, 거울에 대한 의존에서 벗어나는 것이 오히려 진정한 발전임을 강조하고 있다.\n\n③번: ③ '균형에 대한 초기 가정이 모든 조건에서 옳다고 증명된다'는 내용은 지문과 정면으로 배치된다. 지문은 초기 설명이 단순하고 매력적으로 보였지만, 이후 관찰된 증거가 그 해석을 수정할 필요성을 보여 주었으며 모든 불확실성이 사라진 것처럼 가장해서는 안 된다고 명시하고 있다.\n\n④번: ④ '외부 단서가 항상 내적 감각보다 우월하다'는 주장은 지문의 결론과 완전히 상반된다. 지문은 훈련이 외부 단서에서 체화된 이해로 점진적으로 전환될 수 있음을 설명하며, 외부 단서의 절대적 우위를 지지하는 내용은 어디에도 나타나지 않는다.\n\n⑤번: ⑤ '하나의 명확한 사례가 체화된 훈련에 관한 논쟁을 완전히 해결한다'는 주장은 지문이 명시적으로 경계하는 태도이다. 지문은 단 하나의 사례가 보편적 규칙을 확립하지 못한다고 반복적으로 강조하며, 선호되는 해석은 단일 사례로 모든 것을 단정짓지 않아야 한다고 결론짓고 있다.",
@@ -6418,11 +6418,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA scientist compared the performance of two weather models. An agency selected models using only average error. In fact, one predicted average temperatures well but missed rare severe events. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To suggest replacing average error with a new metric as the sole evaluation standard",
-      "② To praise the committee for selecting the weather model that accurately predicted severe events",
-      "③ To argue that the original project's funding should be suspended pending a full audit",
-      "④ To request a reassessment that accounts for conflicting evidence",
-      "⑤ To announce that the first interpretation has already been fully confirmed"
+      "평균 오차를 유일한 평가 기준인 새로운 지표로 대체할 것을 제안하기 위해",
+      "심각한 기상 현상을 정확하게 예측한 기상 모델을 선택한 위원회를 칭찬하기 위해",
+      "원래 프로젝트의 지원금을 전면 감사가 완료될 때까지 중단해야 한다고 주장하기 위해",
+      "상충하는 증거를 고려한 재평가를 요청하기 위해",
+      "첫 번째 해석이 이미 완전히 확인되었음을 알리기 위해"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n검토 위원회 여러분께,\n\n한 과학자가 두 가지 날씨 예측 모델의 성능을 비교했습니다. 한 기관은 평균 오차만을 기준으로 모델을 선택했습니다. 실제로 한 모델은 평균 기온은 잘 예측했지만 드문 극단적 기후 현상은 놓쳤습니다. 저는 원래 프로젝트를 폐기해 달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시해 달라고 요청하는 것입니다. 이러한 변화가 없다면, 다음 펀딩 결정은 프로젝트의 실제 성능이 아닌 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심을 담아,\n프로젝트 참여자 일동\n\n[주요 어휘]\nReview Committee : 심사위원회\nperformance : 성능, 실적\naverage error : 평균 오차\npredict : 예측하다\nsevere : 심각한, 극심한\ndismiss : 무시하다, 기각하다\nevaluation : 평가, 평가\nadditional evidence : 추가 증거\nexplicitly : 명시적으로, 분명히\nlimit : 한계, 제한\nfunding decision : 자금 지원 결정\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성능\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 '평균 오차를 새로운 지표로 대체하자'고 제안하는 것이 목적이라고 했으나, 지문에서 필자는 평균 오차를 완전히 폐기하자는 것이 아니라 추가적인 증거를 평가에 포함시키고 초기 결론의 한계를 명시해 달라고 요청하고 있으므로, 기존 지표를 단일 기준으로 교체하자는 내용은 지문의 의도와 다르다.\n\n②번: ②번은 '위원회가 심각한 기상 현상을 정확히 예측한 모델을 선정한 것을 칭찬하는 것'이 목적이라고 했으나, 지문에서는 오히려 기관이 평균 오차만으로 모델을 선정한 결과 드문 극단적 기상 현상을 놓쳤다는 문제점을 지적하고 있으므로, 위원회의 결정을 칭찬하는 내용은 지문과 정반대이다.\n\n③번: ③번은 '전면 감사가 이루어질 때까지 원래 프로젝트의 자금 지원을 중단해야 한다고 주장하는 것'이 목적이라고 했으나, 지문에서 필자는 명시적으로 'I am not asking you to dismiss the original project'라고 밝히며 프로젝트 자체를 중단하거나 기각하는 것을 원하지 않는다고 했으므로, 자금 중단 요청은 지문의 의도와 반대된다.\n\n⑤번: ⑤번은 '첫 번째 해석이 이미 완전히 확인되었다고 발표하는 것'이 목적이라고 했으나, 지문에서 필자는 초기 결론에 한계가 있음을 지적하며 추가 증거를 반영한 재평가를 요청하고 있으므로, 기존 해석이 이미 확정되었다는 내용은 지문의 주장과 정면으로 배치된다.",
@@ -6435,11 +6435,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Critics assumed student choice meant abandoning curriculum. A school organized lessons around questions proposed by pupils. When I learned that engagement improved, but teachers still had to ensure core concepts were covered, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from initial skepticism to full acceptance of student-led curriculum",
-      "② from reassurance to regret over abandoning core curriculum coverage",
-      "③ from doubt about engagement to certainty that pupil-proposed lessons are flawed",
-      "④ from confidence to disappointment that teachers failed to cover core concepts",
-      "⑤ from confidence to reflective curiosity"
+      "학생 주도 교육과정에 대한 초기 회의감에서 완전한 수용으로",
+      "핵심 교육과정 내용을 포기한 것에 대한 안도감에서 후회로",
+      "참여에 대한 의구심에서 학생 제안 수업이 결함이 있다는 확신으로",
+      "자신감에서 교사들이 핵심 개념을 다루지 못했다는 실망으로",
+      "자신감에서 성찰적 호기심으로"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n처음에는 겉으로 보기에 단순명백한 설명에 안도감을 느꼈다. 비평가들은 학생의 선택권이 교육과정을 포기하는 것을 의미한다고 가정했다. 한 학교는 학생들이 제안한 질문들을 중심으로 수업을 구성했다. 참여도는 향상되었지만 교사들은 여전히 핵심 개념이 다루어지도록 보장해야 한다는 것을 알게 되자, 나의 확신이 흔들렸다. 내 기대를 뒷받침하는 결과만 주목함으로써 내가 얼마나 많은 것을 놓쳤을지 모른다는 생각이 들었다. 내 판단을 다시 생각해 보았다. 결국 모든 세부사항에 대해 여전히 확실하지 않았지만, 처음 인상을 옹호하기보다는 더 자세히 살펴보려는 마음이 더 커졌다.\n\n[주요 어휘]\nreassured : 안심시켜진, 안도감을 느낀\nstraightforward : 단순한, 명확한\nabandon : 포기하다, 버리다\nengagement : 참여, 몰입\nweaken : 약해지다, 흔들리다\nmissed : 놓치다, 간과하다\nreconsidered : 다시 생각해보다\ndefend : 옹호하다, 변호하다\nimpression : 인상, 생각\ninvestigate : 조사하다, 살펴보다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 '초기 회의감에서 학생 주도 교육과정의 완전한 수용으로'의 심경 변화를 나타내지만, 지문에서 화자는 마지막까지 모든 세부 사항에 대해 여전히 불확실하다(still uncertain about every detail)고 밝히고 있으므로 완전한 수용(full acceptance)에 이르렀다는 것은 지문의 내용과 다르다. 또한 지문의 초반 심경은 회의감이 아니라 안도감(reassured)이었으므로 출발 심경도 틀렸다.\n\n②번: ②는 '안도에서 핵심 교육과정 포기에 대한 후회로'의 심경 변화를 제시하지만, 지문에서 화자가 후회(regret)를 느꼈다는 내용은 나타나지 않는다. 오히려 화자는 자신의 첫인상을 방어하기보다 더 탐구하려는 의지를 느꼈다고 했으므로, 핵심 교육과정 포기에 대한 후회라는 감정은 지문에 근거가 없다.\n\n③번: ③은 '참여도에 대한 의심에서 학생 제안 수업이 결함이 있다는 확신으로'의 심경 변화를 나타내지만, 지문에서 화자는 참여도가 향상되었다는 사실(engagement improved)을 긍정적으로 받아들이고 있으며, 학생 제안 수업에 결함이 있다는 확신에 도달했다는 내용은 전혀 없다. 오히려 화자는 자신의 판단을 재고하고 탐구 의지를 갖게 되었다.\n\n④번: ④는 '교사들이 핵심 개념을 다루는 데 실패했다는 실망으로'의 심경 변화를 제시하지만, 지문에서는 교사들이 여전히 핵심 개념이 다루어지도록 보장해야 했다(teachers still had to ensure core concepts were covered)고 하여 교사들이 실패했다는 내용이 없다. 화자의 자신감이 약해진 것은 교사의 실패 때문이 아니라 자신이 기대에 부합하는 결과만 주목했음을 깨달았기 때문이다.",
@@ -6452,11 +6452,11 @@ const QUESTION_BANK = [
     "passage": "A researcher studied the spread of seeds carried by city birds. A map assumed dispersal would be random. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, seeds accumulated near sheltering trees rather than evenly across open ground. The initial explanation appealed to a familiar measure of success, yet that measure ignored who or what was excluded from the observation. Animal behavior can shape the spatial distribution of plants. A better judgment requires distinguishing what the evidence directly establishes from the larger claim someone hopes to make. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① If new seed distribution data conflicts with the map, researchers should discard the original dispersal assumption entirely.",
-      "② Decisions should retain the original assumption because a map assumed dispersal would be random.",
-      "③ Decisions should reflect this insight: animal behavior can shape the spatial distribution of plants.",
-      "④ Decision-makers should evaluate seed dispersal patterns by measuring how evenly seeds spread across open ground.",
-      "⑤ An interpretation of seed dispersal should prioritize the initial map over later observations that complicate it."
+      "새로운 씨앗 분포 데이터가 지도와 충돌할 경우, 연구자들은 원래의 분산 가정을 완전히 버려야 한다.",
+      "지도가 분산이 무작위적일 것이라고 가정했으므로, 결정은 원래의 가정을 유지해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 동물의 행동이 식물의 공간적 분포를 형성할 수 있다.",
+      "의사결정자들은 씨앗이 열린 땅에 얼마나 고르게 퍼지는지를 측정하여 씨앗 분산 패턴을 평가해야 한다.",
+      "씨앗 분산에 대한 해석은 나중에 등장한 복잡한 관찰보다 최초 지도를 우선시해야 한다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 연구자가 도시 새들이 운반하는 씨앗의 확산을 연구했다. 지도는 확산이 무작위적일 것이라고 가정했다. 처음에는 그 설명이 매력적으로 보였다. 추가 설명 없이 전달할 수 있는 단순한 설명을 제시했기 때문이다. 실제로 씨앗들은 열린 땅 전체에 골고루 퍼지기보다는 나무 근처에 집중되어 있었다. 초기 설명은 익숙한 성공의 척도에 호소력이 있었지만, 그 척도는 관찰에서 누가 또는 무엇이 제외되었는지를 무시했다. 동물의 행동은 식물의 공간 분포를 형성할 수 있다. 더 나은 판단을 위해서는 증거가 직접적으로 입증하는 것과 누군가가 주장하고자 하는 더 큰 주장을 구별해야 한다. 이 결론은 처음 가정과 동일하지 않다. 나중의 관찰과 원래 척도의 한계를 고려해야 한다. 특히 새로운 증거는 이전의 설명이 모든 상황에서 틀렸음을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 따라서 선호되는 해석은 초기 기대와 이를 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 입증한다고 가장해서는 안 된다.\n\n[주요 어휘]\ndispersal : 분산, 확산\nrandom : 무작위의, 임의의\naccumulate : 축적되다, 모이다\nspatial distribution : 공간적 분포\nshape : 형성하다, 결정하다\ndistinguish : 구별하다, 차별화하다\nevidence : 증거, 근거\nexclude : 제외하다, 배제하다\ninterpretation : 해석, 설명\ncomplication : 복잡함, 문제점\nconceivable : 상상할 수 있는, 가능한\nuniversal rule : 보편적 규칙, 일반적 법칙\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 새로운 증거가 기존 해석을 '모든 상황에서 틀렸음'을 증명하지 않고도 해석 변경을 정당화할 수 있다고 명시하므로, 원래의 분산 가정을 완전히 폐기해야 한다는 주장은 지문의 취지와 어긋난다.\n\n②번: 지문의 핵심은 초기 가정(무작위 분산)이 증거(나무 근처 집중)와 맞지 않으므로 더 나은 판단을 위해 이를 수정해야 한다는 것인데, 선지는 원래 가정을 유지하라고 제시하여 지문의 주장에 모순된다.\n\n③번: 지문에서 \"Animal behavior can shape the spatial distribution of plants\"는 초기 설명의 한계를 드러내고 더 나은 판단의 근거가 되는 핵심 통찰이며, 의사결정이 이러한 통찰을 반영해야 한다는 것이 지문의 결론이다.\n\n④번: 지문은 씨앗이 열린 땅에 고르게 퍼지지 않고 나무 근처에 집중되었다는 관찰을 근거로, 균등한 분산 여부를 측정 기준으로 삼는 것이 오히려 무엇이 관찰에서 배제되었는지를 무시한 잘못된 척도임을 지적하고 있다.\n\n⑤번: 지문은 선호되는 해석이 초기 기대와 그것을 복잡하게 만드는 나중 증거 모두를 설명해야 한다고 강조하므로, 나중 관찰보다 초기 지도를 우선시해야 한다는 주장은 지문의 결론과 정반대이다.",
@@ -6469,11 +6469,11 @@ const QUESTION_BANK = [
     "passage": "A civil engineer examined repeated repairs to a harbor wall. The maintenance team focused on the newest visible crack. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, every repair held briefly until wave patterns shifted stress to neighboring sections. The striking feature of the result was not its size but the mismatch between the expected mechanism and the one actually observed. Treating symptoms in isolation can move a problem rather than solve it. The conclusion therefore depends on comparing two interpretations, rather than merely repeating the most visible outcome. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Visible Cracks as the Most Reliable Guide to Structural Failure",
-      "② Why Repeating the Same Repair Confirms the Original Diagnosis",
-      "③ How Wave Patterns Alone Determine the Fate of Harbor Walls",
-      "④ Beyond the First Explanation: Treating symptoms in isolation can move a problem rather than solve it",
-      "⑤ When Earlier Accounts Must Be Entirely Discarded After New Evidence"
+      "구조적 붕괴의 가장 신뢰할 수 있는 지표로서의 가시적 균열",
+      "동일한 수리를 반복하는 것이 최초 진단을 확인하는 이유",
+      "파도 패턴만으로 항구 벽의 운명이 결정되는 방법",
+      "첫 번째 설명을 넘어서: 증상을 개별적으로 치료하면 문제가 해결되지 않고 이동할 수 있다",
+      "새로운 증거가 나온 후 초기 설명을 완전히 폐기해야 하는 경우"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 토목 공학자가 방파제의 반복되는 수리를 검토했다. 유지보수팀은 가장 최근에 보이는 균열에 집중했다. 처음에는 그 설명이 매력적으로 보였다. 추가적인 설명 없이 전달할 수 있는 단순한 해석을 제시했기 때문이다. 실제로는 매번 수리가 일시적으로만 유지되다가 파도 패턴이 변하면서 응력이 인접한 부분으로 이동했다. 흥미로운 점은 그 결과의 규모가 아니라 예상된 메커니즘과 실제로 관찰된 메커니즘 사이의 불일치였다. 증상만 따로 치료하는 것은 문제를 해결하는 것이 아니라 단지 옮기는 것일 뿐이다. 따라서 결론은 가장 눈에 띄는 결과를 단순히 반복하기보다는 두 가지 해석을 비교하는 것에 달려 있다. 이러한 결론은 처음 가정과 동일하지 않다. 나중의 관찰과 원래 조치의 한계를 고려해야 한다. 특히 새로운 증거는 이전의 설명이 모든 가능한 상황에서 틀렸다는 것을 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 초기 예상과 이를 복잡하게 하는 증거를 모두 설명할 수 있어야 하며, 단 하나의 사례가 보편적인 규칙을 입증한다고 주장하지 않아야 한다.\n\n[주요 어휘]\n1. civil engineer : 토목 기술자\n2. maintenance : 유지, 유지보수\n3. crack : 균열, 금\n4. mechanism : 원인, 작동 원리\n5. mismatch : 불일치, 맞지 않음\n6. symptom : 증상\n7. in isolation : 고립되어, 따로\n8. interpretation : 해석, 설명\n9. qualify : 수정하다, 한정하다\n10. justify : 정당화하다, 근거를 제시하다\n11. universal rule : 보편적 법칙\n12. account : 설명, 이야기\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 '눈에 보이는 균열이 구조적 결함을 파악하는 가장 신뢰할 수 있는 지표'라고 주장하지만, 지문에서는 유지보수 팀이 가장 최근에 보이는 균열에만 집중한 결과 문제가 해결되지 않고 이웃한 구간으로 이동했다고 서술하며, 표면적으로 보이는 증상에만 의존하는 접근법의 한계를 비판하고 있으므로 지문의 핵심 주장과 정반대된다.\n\n②번: ②는 '동일한 수리를 반복하는 것이 최초 진단을 확인해준다'고 주장하지만, 지문에서는 매번 수리가 잠깐 효과를 보였을 뿐 파도 패턴이 응력을 인접 구간으로 이동시키며 문제가 재발했다고 설명하며, 반복적인 수리가 오히려 최초 진단의 한계를 드러낸다고 강조하고 있으므로 지문 내용과 정반대의 의미를 담고 있다.\n\n③번: ③은 '파도 패턴만으로 항구 벽의 운명이 결정된다'고 주장하지만, 지문에서 파도 패턴은 응력 이동의 한 요인으로 언급될 뿐이며, 글의 핵심은 단일 요인이나 단일 사례로 보편적 규칙을 세워서는 안 된다는 것이므로 파도 패턴을 유일한 결정 요인으로 단정하는 이 선택지는 지문의 주제를 지나치게 단순화하고 있다.\n\n⑤번: ⑤는 '새로운 증거가 나오면 이전의 설명을 완전히 폐기해야 한다'고 주장하지만, 지문에서는 새로운 증거가 해석을 바꾸는 것을 정당화할 수 있으나 이전 설명이 모든 상황에서 틀렸음을 증명하는 것은 아니라고 명시적으로 서술하고 있으므로, 이전 설명의 완전한 폐기를 주장하는 이 선택지는 지문의 결론과 직접적으로 상충된다.",
@@ -6571,11 +6571,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA teacher assigned students to defend a view they initially rejected. Critics feared the exercise would force students to change their beliefs. In fact, many became better at identifying assumptions without adopting the opposing position. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To argue that students should not be assigned to defend positions they initially opposed",
-      "② To propose that the committee extend the project deadline before conducting any evaluation",
-      "③ To request a reassessment that accounts for conflicting evidence",
-      "④ To acknowledge that the original project conclusion was correct despite the new findings",
-      "⑤ To suggest replacing the current evaluation committee with external funding reviewers"
+      "학생들이 처음에 반대했던 입장을 옹호하도록 과제를 받아서는 안 된다고 주장하기 위해",
+      "위원회가 평가를 실시하기 전에 프로젝트 기한을 연장할 것을 제안하기 위해",
+      "상충되는 증거를 반영한 재평가를 요청하기 위해",
+      "새로운 발견에도 불구하고 원래 프로젝트 결론이 옳았음을 인정하기 위해",
+      "현재 평가 위원회를 외부 자금 심사자로 교체할 것을 제안하기 위해"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n검토 위원회께,\n\n한 교사가 학생들에게 처음에 거부했던 관점을 옹호하도록 과제를 부여했습니다. 비평가들은 이 과제가 학생들에게 신념을 바꾸도록 강요할 것을 우려했습니다. 실제로 많은 학생들이 상반된 입장을 수용하지 않으면서도 가정들을 파악하는 능력을 향상시켰습니다. 저는 원래 프로젝트를 무시해달라고 요청하는 것이 아닙니다. 대신 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시해달라고 요청합니다. 이러한 변화 없이는 다음 자금 지원 결정이 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nassign : 부과하다, 할당하다\ndefend : 옹호하다, 방어하다\ninitially : 처음에, 초기에\nreject : 거절하다, 반대하다\ncritic : 비평가, 비판자\nidentify : 파악하다, 식별하다\nassumption : 가정, 전제\nadopt : 채택하다, 수용하다\ndismiss : 무시하다, 각하하다\nevaluation : 평가, 검토\nexplicitly : 명시적으로, 분명히\nincomplete : 불완전한, 미완의\nindicator : 지표, 지시자\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 학생들이 처음에 반대했던 입장을 옹호하도록 과제를 부여해서는 안 된다고 주장한다고 설명하지만, 지문에서 필자는 오히려 그 과제의 긍정적 효과(가정 식별 능력 향상)를 인정하며 'I am not asking you to dismiss the original project'라고 명시적으로 밝히고 있어 이는 필자의 의도와 정반대이다.\n\n②번: ②는 위원회가 평가를 실시하기 전에 프로젝트 기한을 연장할 것을 제안한다고 설명하지만, 지문에서 필자는 기한 연장에 대해 전혀 언급하지 않으며, 오히려 기존 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시해 달라고 요청하고 있다.\n\n④번: ④는 새로운 발견에도 불구하고 원래 프로젝트 결론이 옳았음을 인정한다고 설명하지만, 지문에서 필자는 초기 결론에 한계가 있음을 지적하며 추가 증거를 반영해 달라고 요청하고 있으므로, 원래 결론을 그대로 인정하는 것은 필자의 주장과 정반대이다.\n\n⑤번: ⑤는 현재 평가 위원회를 외부 펀딩 심사자로 교체할 것을 제안한다고 설명하지만, 지문에서 필자는 위원회 교체를 요구한 적이 없으며, 기존 Review Committee에 평가 방식의 수정을 요청하고 있을 뿐이다.",
@@ -6588,11 +6588,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. A student assumed every omitted variable made the model worthless. A mathematician explained why a complex model required simplification. When I learned that some details were removed to make its central mechanisms testable, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from curiosity about the model to acceptance of its original form",
-      "② from initial confidence to a reluctance to revise the public defense",
-      "③ from confidence to reflective curiosity",
-      "④ from distrust of simplification to full acceptance of the omitted variables",
-      "⑤ from uncertainty about the model to conviction that the first explanation was correct"
+      "모델에 대한 호기심에서 원래 형태의 수용으로",
+      "초기 확신에서 공개 발표를 수정하려는 거부감으로",
+      "확신에서 성찰적 호기심으로",
+      "단순화에 대한 불신에서 생략된 변수의 완전한 수용으로",
+      "모델에 대한 불확실성에서 첫 번째 설명이 옳다는 확신으로"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n처음에는 겉으로 단순해 보이는 설명에 안심했다. 한 학생은 생략된 모든 변수가 모델을 무용지물로 만든다고 가정했고, 한 수학자는 복잡한 모델이 왜 단순화를 필요로 하는지 설명했다. 핵심 메커니즘을 검증 가능하게 하기 위해 일부 세부 사항들이 제거되었다는 것을 알게 되자, 내 확신은 흔들렸다. 내 기대를 뒷받침하는 결과에만 주목함으로써 얼마나 많은 것을 놓쳤을 수 있을까 하는 의문이 들었다. 앞의 설명을 공개적으로 옹호했기 때문에 이러한 한계를 인정하기 싫었다. 그럼에도 불구하고 관찰 결과를 더 자세히 비교할수록 수정의 필요성이 더욱 명확해졌다. 결국 나는 모든 세부 사항에 대해 여전히 확신할 수 없었지만, 처음 인상을 방어하려는 마음보다 이를 조사하려는 마음이 더 커졌다.\n\n[주요 어휘]\nreassured : 안심시킨, 안도감을 준\nomitted variable : 생략된 변수\nworthless : 가치 없는, 쓸모없는\nsimplification : 단순화\ntestable : 검증 가능한\nconfidence weakened : 확신이 약해졌다\nmissed : 놓쳤다, 간과했다\nresisted : 저항했다, 거부했다\nlimitation : 한계, 제한\ndefended : 옹호했다, 변호했다\nrevision : 수정, 재검토\nwilling to investigate : 조사할 의향이 있는\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 처음에 호기심(curiosity)으로 시작해 모델의 원래 형태를 수용(acceptance of its original form)하는 것으로 끝난다고 설명하지만, 지문에서 화자는 처음에 호기심이 아닌 확신(reassured, confidence)을 느꼈고, 결말에서도 원래 설명을 받아들이기보다 오히려 수정의 필요성을 인정하고 탐구 의지를 갖게 되었으므로 흐름이 완전히 반대 방향이다.\n\n②번: ②는 처음의 자신감에서 공개적 변론을 수정하기를 꺼리는(reluctance to revise) 상태로 끝난다고 설명하지만, 지문 마지막에서 화자는 오히려 첫인상을 고집하지 않고 더 기꺼이 탐구하려는(more willing to investigate than to defend) 태도로 변화하였으므로, 결말 부분의 심경이 정반대로 서술되어 있다.\n\n④번: ④는 단순화에 대한 불신(distrust of simplification)에서 시작해 생략된 변수들을 완전히 수용(full acceptance of the omitted variables)하는 것으로 끝난다고 설명하지만, 지문에서 화자는 처음에 단순화에 불신을 가진 것이 아니라 오히려 설명에 안도감을 느꼈고, 결말에서도 모든 세부 사항에 대해 여전히 불확실하다(uncertain about every detail)고 하였으므로 시작과 끝 모두 지문과 일치하지 않는다.\n\n⑤번: ⑤는 모델에 대한 불확실성에서 시작해 첫 번째 설명이 옳다는 확신(conviction that the first explanation was correct)으로 끝난다고 설명하지만, 지문에서 화자는 처음에 불확실성이 아닌 안도감과 자신감을 느꼈고, 결말에서도 첫 설명을 옳다고 확신하는 것이 아니라 수정의 필요성을 받아들이고 탐구 의지를 갖게 되었으므로 흐름이 지문과 정반대이다.",
@@ -6605,11 +6605,11 @@ const QUESTION_BANK = [
     "passage": "A museum recorded visitor routes using anonymous sensors. Curators had organized rooms according to scholarly importance. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, many bypassed the central exhibit but paused at a small display near the exit. Two observers could accept the same facts yet reach different judgments because they attached different importance to the underlying assumptions. Actual use can reveal priorities that designers did not anticipate. An adequate account must make those assumptions explicit before treating its conclusion as general. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should retain the original assumption because curators had organized rooms according to scholarly importance.",
-      "② An interpretation that conflicts with the curator's original design should be dismissed before its underlying assumptions are examined.",
-      "③ Decision-makers should finalize their interpretation once the initial exhibit layout has been validated by scholarly importance.",
-      "④ Decisions should reflect this insight: actual use can reveal priorities that designers did not anticipate.",
-      "⑤ If the new evidence complicates the earlier account, decision-makers should discard the original expectation entirely rather than reconciling both."
+      "의사 결정자는 큐레이터가 학문적 중요도에 따라 전시실을 구성했으므로 원래의 가정을 유지해야 한다.",
+      "큐레이터의 원래 설계와 상충하는 해석은 그 기저의 가정을 검토하기 전에 기각되어야 한다.",
+      "의사 결정자는 초기 전시 배치가 학문적 중요도에 의해 검증되면 해석을 확정해야 한다.",
+      "의사 결정자는 실제 이용 양상이 설계자가 예상하지 못한 우선순위를 드러낼 수 있다는 통찰을 반영해야 한다.",
+      "새로운 증거가 기존 설명을 복잡하게 만든다면, 의사 결정자는 두 관점을 조화시키기보다 원래의 기대를 완전히 버려야 한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 박물관이 익명의 센서를 이용해 방문객들의 동선을 기록했다. 큐레이터들은 학문적 중요성에 따라 전시실을 구성했었다. 처음에는 이 설명이 매력적으로 보였다. 추가 설명 없이도 전달할 수 있는 단순한 해석을 제시했기 때문이다. 그런데 실제로는 많은 방문객들이 중앙 전시를 지나쳤으나 출구 근처의 작은 전시에서는 멈춰 있었다. 두 명의 관찰자가 같은 사실을 받아들이면서도 그 바탕에 깔린 가정들에 서로 다른 중요성을 부여하기 때문에 다른 판단에 도달할 수 있다. 실제 이용 양상은 설계자들이 예상하지 못한 우선순위들을 드러낼 수 있다. 충분한 설명은 그 결론을 보편적인 것으로 취급하기 전에 먼저 이러한 가정들을 명시해야 한다. 이 결론은 처음의 가정과 동일하지 않으며, 나중의 관찰과 원래 측정 방식의 한계를 모두 고려해야 한다. 특히 새로운 증거는 이전의 설명이 모든 상황에서 틀렸다는 것을 증명하지 않으면서도 해석을 바꿀 정당한 이유가 될 수 있다. 따라서 더 타당한 해석은 초기의 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적인 법칙을 입증한다고 주장해서는 안 된다.\n\n[주요 어휘]\n# 수능 영어 지문 주요 단어/표현\n\n1. curator : 박물관 관장, 전시 담당자\n2. scholarly importance : 학문적 중요성\n3. qualify : 한정하다, 수식하다\n4. bypass : 우회하다, 건너뛰다\n5. paused at : ~에서 멈추다, 머물다\n6. attach importance to : ~에 중요성을 부여하다\n7. anticipate : 예상하다, 미리 알다\n8. adequate account : 충분한 설명, 타당한 해석\n9. make explicit : 명확히 드러내다\n10. justify : 정당화하다, 근거를 제시하다\n11. complicates : 복잡하게 하다, 어렵게 하다\n12. pretend : 가장하다, ~인 척하다\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①은 '큐레이터가 학문적 중요도에 따라 전시실을 구성했으므로 원래의 가정을 유지해야 한다'고 주장하지만, 지문은 실제 관람객 동선이 설계자의 예상과 달랐음을 보여주며 'Actual use can reveal priorities that designers did not anticipate'라고 명시하므로, 원래 가정을 그대로 고수해야 한다는 주장은 지문의 핵심 논지와 정면으로 배치된다.\n\n②번: ②는 '큐레이터의 원래 설계와 충돌하는 해석은 근본 가정을 검토하기 전에 기각해야 한다'고 하지만, 지문은 오히려 'An adequate account must make those assumptions explicit before treating its conclusion as general'이라며 가정을 명시적으로 검토할 것을 요구하므로, 새로운 해석을 사전에 배제하라는 주장은 지문의 논지와 반대된다.\n\n③번: ③은 '초기 전시 배치가 학문적 중요도로 검증되면 해석을 확정해야 한다'고 하지만, 지문은 초기 설계가 검증되었더라도 이후의 실제 관람 데이터처럼 해석을 복잡하게 만드는 증거가 나타나면 이를 함께 설명해야 한다고 강조하므로, 초기 검증만으로 해석을 최종 확정하라는 주장은 지문의 결론과 어긋난다.\n\n⑤번: ⑤는 '새로운 증거가 기존 설명을 복잡하게 만들면 원래의 기대를 완전히 버려야 한다'고 하지만, 지문은 'the preferred interpretation should explain both the initial expectation and the evidence that complicates it'라고 하여 초기 기대와 새로운 증거를 모두 설명하는 해석을 추구해야 한다고 명시하므로, 원래 기대를 전면 폐기하라는 주장은 지문의 결론과 직접적으로 모순된다.",
@@ -6622,11 +6622,11 @@ const QUESTION_BANK = [
     "passage": "A researcher observed bats hunting above city canals. A planning report proposed adding lights to every waterway. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, insect abundance mattered, but bright lights interrupted some feeding routes. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. Changes that help human visibility can alter wildlife behavior. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① How Lighting Plans for Urban Canals Ultimately Improved Bat Feeding Routes",
-      "② Why Insect Abundance Alone Determines Bat Behavior Near City Waterways",
-      "③ Bright Lights Over Canals: A Confirmed Solution to Wildlife Observation Gaps",
-      "④ The Original Canal Lighting Proposal: A Model Worth Applying to All Waterways",
-      "⑤ Beyond the First Explanation: Changes that help human visibility can alter wildlife behavior"
+      "도시 운하의 조명 계획이 궁극적으로 박쥐의 먹이 활동 경로를 개선한 방법",
+      "도시 수로 근처에서 박쥐의 행동을 결정하는 것은 오직 곤충의 풍부함뿐인 이유",
+      "운하 위의 밝은 조명: 야생동물 관찰 공백에 대한 확인된 해결책",
+      "원래의 운하 조명 제안: 모든 수로에 적용할 가치 있는 모델",
+      "첫 번째 설명을 넘어서: 인간의 가시성을 돕는 변화가 야생동물의 행동을 바꿀 수 있다"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 연구자가 도시 운하 위에서 사냥하는 박쥐들을 관찰했다. 한 계획 보고서는 모든 수로에 조명을 추가할 것을 제안했다. 처음에는 그 설명이 매력적으로 보였다. 더 이상의 설명 없이도 전달할 수 있는 단순한 설명을 제시했기 때문이다. 실제로 곤충의 풍부함이 중요했지만, 밝은 조명이 일부 섭이 경로를 방해했다. 그 결과는 유용한 단서를 제공하지만, 모든 조건에서 동일한 메커니즘이 작동할 것임을 입증하지는 못한다. 인간의 가시성을 높이는 변화는 야생동물의 행동을 바꿀 수 있다. 더 타당한 추론은 의도적으로 제한된다. 즉, 모든 불확실성이 사라졌다고 가장하지 않으면서 관찰된 대조를 설명한다. 이 결론은 처음의 가정과 동일하지 않다. 이후의 관찰과 원래 측정의 한계를 고려해야 한다. 특히, 새로운 증거는 이전의 설명이 상상할 수 있는 모든 상황에서 잘못되었음을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 따라서 선호되는 해석은 단일한 사례가 보편적 규칙을 확립한다고 가장하지 않으면서, 초기의 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 한다.\n\n[주요 어휘]\n1. insect abundance : 곤충의 풍부함\n2. interrupt : 방해하다, 중단하다\n3. feeding routes : 먹이를 먹는 경로\n4. mechanism : 작용 원리, 메커니즘\n5. alter : 변화시키다, 바꾸다\n6. wildlife behavior : 야생동물의 행동\n7. inference : 추론, 결론\n8. account for : ~을 설명하다, 고려하다\n9. complicates : 복잡하게 만들다\n10. universal rule : 보편적 규칙\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①번은 도시 운하의 조명 계획이 궁극적으로 박쥐의 먹이 활동 경로를 개선했다고 주장하지만, 지문에서는 오히려 밝은 조명이 일부 먹이 활동 경로를 방해했다(bright lights interrupted some feeding routes)고 명시하고 있으므로 지문의 내용과 정반대의 결론을 제목으로 제시한 오답이다.\n\n②번: ②번은 곤충의 풍부함만이 도시 수로 근처 박쥐의 행동을 결정한다고 주장하지만, 지문에서는 곤충의 풍부함이 중요하긴 하나(insect abundance mattered) 밝은 조명 역시 먹이 경로를 방해하는 요인으로 작용한다고 설명하며, 단일 요인으로 모든 것을 설명할 수 없다는 점을 강조하고 있으므로 지문의 핵심 논지와 어긋나는 오답이다.\n\n③번: ③번은 운하 위의 밝은 조명이 야생동물 관찰 공백에 대한 확인된 해결책이라고 주장하지만, 지문에서는 하나의 사례가 보편적 규칙을 확립하지 못한다(a single example does not establish a universal rule)고 강조하며 불확실성이 사라졌다고 가장해서는 안 된다고 명시하고 있으므로 지문의 주장과 정면으로 배치되는 오답이다.\n\n④번: ④번은 원래의 운하 조명 제안이 모든 수로에 적용할 만한 모델이라고 주장하지만, 지문에서는 동일한 메커니즘이 모든 조건에서 작동하지는 않는다(the same mechanism would not operate under every set of conditions)고 명시하며 초기 설명의 한계를 인정해야 한다고 강조하고 있으므로 지문의 논지와 반대되는 오답이다.",
@@ -6741,11 +6741,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA conservator analyzed the faded blue pigment in an old mural. A museum had blamed all discoloration on bright gallery lighting. In fact, the pigment changed color when exposed to humid air rather than sunlight alone. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To request that the museum replace its gallery lighting to prevent further pigment discoloration",
-      "② To request a reassessment that accounts for conflicting evidence",
-      "③ To argue that humidity alone should be accepted as the definitive cause of the mural's fading",
-      "④ To praise the conservator's analysis and urge the committee to publicize the findings widely",
-      "⑤ To propose that the original evaluation be discarded and replaced with an entirely new assessment"
+      "추가적인 색소 변색을 막기 위해 박물관의 갤러리 조명을 교체해 달라고 요청하기 위해",
+      "상충하는 증거를 고려한 재평가를 요청하기 위해",
+      "습도만을 벽화 퇴색의 결정적 원인으로 받아들여야 한다고 주장하기 위해",
+      "보존가의 분석을 칭찬하고 위원회가 연구 결과를 널리 알릴 것을 촉구하기 위해",
+      "원래 평가를 폐기하고 완전히 새로운 평가로 대체할 것을 제안하기 위해"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n검토위원회 귀중,\n\n한 보존처리 전문가가 오래된 벽화의 바래진 파란색 안료를 분석했습니다. 박물관은 모든 변색을 밝은 갤러리 조명 탓으로 돌렸습니다. 실제로 그 안료는 햇빛 단독이 아닌 습한 공기에 노출되었을 때 색이 변했습니다. 저는 원래 프로젝트를 무시해 달라고 요청하는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 밝혀 줄 것을 요청합니다. 이러한 재검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nconservator : 보존 전문가\nfaded : 바랜, 색이 바진\npigment : 안료, 색소\nmural : 벽화\ndiscoloration : 변색, 색 변함\nhumid : 습한, 습도가 높은\ndismiss : 기각하다, 무시하다\nexplicitly : 명시적으로, 분명히\ninitial : 처음의, 초기의\nassessment : 평가, 사정\nfairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 미술관이 갤러리 조명을 교체하도록 요청하는 것이 목적이라고 했으나, 지문에서 필자는 조명 교체에 대해 전혀 언급하지 않는다. 오히려 지문은 조명만이 변색의 원인이라는 기존 결론이 불완전하다는 점을 지적하며 평가 재검토를 요청하는 데 초점을 맞추고 있다.\n\n③번: ③번은 습기만을 벽화 퇴색의 결정적 원인으로 받아들여야 한다고 주장하는 것이 목적이라고 했으나, 지문에서 필자는 습기를 유일한 원인으로 단정짓지 않는다. 필자는 단지 초기 결론의 한계를 명시하고 추가 증거를 평가에 포함시켜 달라고 요청할 뿐이다.\n\n④번: ④번은 보존 전문가의 분석을 칭찬하고 연구 결과를 널리 알리도록 촉구하는 것이 목적이라고 했으나, 지문에서 필자는 보존 전문가를 칭찬하거나 연구 결과의 홍보를 요청하는 내용을 전혀 언급하지 않는다. 지문의 핵심은 기존 평가에 추가 증거를 반영한 재검토를 요청하는 것이다.\n\n⑤번: ⑤번은 기존 평가를 완전히 폐기하고 새로운 평가로 대체할 것을 제안하는 것이 목적이라고 했으나, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명확히 밝히며 원래 평가의 폐기를 원하지 않는다고 직접 부정하고 있다.",
@@ -6758,11 +6758,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Local officials wanted to judge success after the first summer. An ecologist monitored insects around a newly restored pond. When I learned that species returned unevenly, with predators arriving after their prey, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from reliance on officials' judgment to trust in the ecologist's data",
-      "② from uncertainty about the pond's recovery to confidence in predator-prey balance",
-      "③ from confidence to reflective curiosity",
-      "④ from skepticism about the restored pond to acceptance of the initial observation",
-      "⑤ from public defense of the account to rejection of further field monitoring"
+      "공무원의 판단에 대한 의존에서 생태학자의 데이터에 대한 신뢰로",
+      "연못 회복에 대한 불확실성에서 포식자-피식자 균형에 대한 확신으로",
+      "확신에서 성찰적 호기심으로",
+      "복원된 연못에 대한 회의론에서 초기 관찰의 수용으로",
+      "설명에 대한 공개적 옹호에서 추가적인 현장 모니터링 거부로"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n처음에는 겉보기에 단순한 설명에 안심이 되었다. 지역 관리들은 첫 여름 이후의 성과를 판단하고 싶어 했다. 한 생태학자가 새로 복원된 연못 주변의 곤충들을 모니터링했다. 종들이 불균등하게 돌아왔으며, 포식자가 먹이보다 나중에 나타났다는 사실을 알게 되었을 때, 내 확신은 흔들렸다. 나는 내 기대를 뒷받침하는 결과에만 집중함으로써 얼마나 많은 것을 놓쳤을지 궁금했다. 나는 그 전의 설명을 대중 앞에서 옹호했기 때문에 이러한 한계를 인정하기를 거부했다. 그러나 관찰 결과들을 더 자세히 비교할수록 수정의 필요성이 더욱 분명해졌다. 결국 나는 모든 세부 사항에 대해 여전히 확실하지 않았지만, 처음 인상을 옹호하기보다는 조사하려는 태도가 더 강해졌다.\n\n[주요 어휘]\nreassured : 안심한, 확신을 갖게 된\nstraightforward : 단순한, 명확한\nrestored : 복원된, 회복된\nunevenly : 불균등하게, 고르지 않게\npredators : 포식자\nprey : 피식자, 먹이\nconfidence weakened : 확신이 약해지다\nmissed : 놓치다, 간과하다\nresisted : 저항하다, 거부하다\nlimitation : 한계, 제한\ndefended : 옹호하다, 변호하다\nrevision : 수정, 개정\nuncertain : 불확실한, 확신이 없는\nimpression : 인상, 첫인상\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 '관리들의 판단에 대한 의존'에서 '생태학자의 데이터에 대한 신뢰'로의 변화를 제시하지만, 지문에서 화자의 심경 변화는 특정 정보 출처에 대한 신뢰도 전환이 아니라 자신의 첫인상을 고집하려는 태도에서 벗어나 더 열린 자세로 탐구하려는 내면적 변화에 초점이 맞춰져 있으므로 적절하지 않다.\n\n②번: ②는 '연못 회복에 대한 불확실성'에서 '포식자-피식자 균형에 대한 확신'으로의 변화를 제시하지만, 지문 마지막에서 화자는 여전히 모든 세부 사항에 대해 불확실하다고 명시하고 있으며 균형에 대한 확신이 생겼다는 내용은 전혀 언급되지 않는다.\n\n④번: ④는 '복원된 연못에 대한 회의'에서 '초기 관찰의 수용'으로의 변화를 제시하지만, 지문에서 화자는 오히려 처음에 초기 설명을 안심하며 받아들였다가 점차 그 한계를 인식하게 되는 반대 방향의 흐름을 보이므로 지문의 흐름과 정반대이다.\n\n⑤번: ⑤는 '설명의 공개적 옹호'에서 '추가 현장 모니터링의 거부'로의 변화를 제시하지만, 지문 마지막에서 화자는 자신의 첫인상을 방어하기보다 더 적극적으로 탐구하고자 하는 의지를 보이므로 현장 모니터링을 거부한다는 내용은 지문과 정반대이다.",
@@ -6775,11 +6775,11 @@ const QUESTION_BANK = [
     "passage": "A language teacher compared handwritten and spoken student explanations. Some teachers interpreted slow speech as weak understanding. The first interpretation was plausible because it focused on an easily visible feature. But learners who hesitated aloud often produced precise written arguments. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. Fluency in one mode should not stand in for competence in another.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should reflect this insight: fluency in one mode should not stand in for competence in another.",
-      "② If a student's spoken explanation is hesitant, teachers should prioritize written assessment over oral performance entirely.",
-      "③ Decisions should retain the original assumption because some teachers interpreted slow speech as weak understanding.",
-      "④ Teachers should treat a learner's oral fluency as sufficient evidence of their overall linguistic competence.",
-      "⑤ An initial observation about speech rate should be discarded once a contradicting written sample is found."
+      "결정은 이 통찰을 반영해야 한다: 한 가지 방식에서의 유창성이 다른 방식에서의 능력을 대신해서는 안 된다.",
+      "학생의 말하기 설명이 머뭇거린다면 교사는 구술 수행보다 서면 평가를 전적으로 우선시해야 한다.",
+      "일부 교사들이 느린 말하기를 이해력 부족으로 해석했으므로 결정은 원래의 가정을 유지해야 한다.",
+      "교사들은 학습자의 구술 유창성을 전반적인 언어 능력의 충분한 증거로 취급해야 한다.",
+      "말하기 속도에 관한 초기 관찰은 반박하는 서면 사례가 발견되는 즉시 버려야 한다."
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 언어 교사가 손으로 쓴 학생 설명과 말로 한 학생 설명을 비교했다. 일부 교사들은 느린 말을 약한 이해력으로 해석했다. 첫 번째 해석은 쉽게 눈에 띄는 특징에 초점을 맞췄기 때문에 타당해 보였다. 하지만 말을 더듬는 학습자들은 종종 정확한 글쓰기 논증을 만들어냈다. 이것이 이전의 관찰을 무용지물로 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤다는 것을 드러냈을 뿐이다. 한 가지 표현 방식에서의 능숙함이 다른 표현 방식의 능력을 대신할 수 없다.\n\n[주요 어휘]\ncompare : 비교하다\ninterpret : 해석하다, 판단하다\nplausible : 타당해 보이는, 그럴듯한\nhesitate : 주저하다, 망설이다\nprecise : 정확한, 엄밀한\nargument : 주장, 논거\nreveal : 드러내다, 밝히다\ncompetence : 능력, 역량\nfluency : 유창함, 유창성\nmode : 방식, 양식\nstand in for : ~을 대신하다, ~을 대체하다\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문의 마지막 문장 \"Fluency in one mode should not stand in for competence in another.\"가 필자의 핵심 주장이므로 이를 그대로 반영한 선지가 정답입니다.\n\n②번: 이 선택지는 말하기가 주저될 경우 구술 평가를 완전히 배제하고 쓰기 평가만을 우선시해야 한다고 주장하지만, 지문은 한 가지 양식의 유창성이 다른 양식의 능력을 대신할 수 없다고 말할 뿐, 어느 한 평가 방식을 완전히 포기하라고 주장하지 않는다.\n\n③번: 지문은 \"원래의 관찰이 쓸모없지는 않지만 중요한 조건을 놓쳤다\"고 했으므로 원래 가정을 그대로 유지하면 안 되며, 수정되어야 합니다.\n\n④번: 이 선택지는 구술의 유창성을 전반적인 언어 능력의 충분한 증거로 삼아야 한다고 주장하지만, 지문은 말하기의 유창성이 다른 양식의 능력을 대신할 수 없다('Fluency in one mode should not stand in for competence in another')고 명확히 반박하고 있다.\n\n⑤번: 이 선택지는 초기 관찰이 반례에 의해 발견되면 즉시 폐기해야 한다고 주장하지만, 지문은 초기 관찰이 쓸모없어진 것이 아니라('did not make the earlier observation useless') 중요한 조건을 놓쳤음을 드러낸 것이라고 설명하며 완전한 폐기를 반대한다.",
@@ -6792,11 +6792,11 @@ const QUESTION_BANK = [
     "passage": "A ferry operator tested a schedule with fewer but more reliable departures. Marketing staff had assumed that the largest number of departures was always best. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, passengers missed fewer appointments despite the lower advertised frequency. The striking feature of the result was not its size but the mismatch between the expected mechanism and the one actually observed. Predictability can matter more than nominal capacity. The conclusion therefore depends on comparing two interpretations, rather than merely repeating the most visible outcome. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① More Departures, More Passengers: Frequency as the Key to Ferry Success",
-      "② How Marketing Staff Correctly Identified the Root Cause of Missed Appointments",
-      "③ When Lower Advertised Frequency Signals the Need to Abandon a Schedule Entirely",
-      "④ Beyond the First Explanation: Predictability can matter more than nominal capacity",
-      "⑤ The Original Assumption Confirmed: Maximizing Departures Reduces Missed Appointments"
+      "더 많은 출발편, 더 많은 승객: 빈도가 페리 성공의 열쇠",
+      "마케팅 직원이 예약 불이행의 근본 원인을 정확히 파악한 방법",
+      "광고된 운항 빈도가 낮아지면 일정을 완전히 포기해야 한다는 신호가 될 때",
+      "첫 번째 설명을 넘어서: 예측 가능성이 명목상의 운항 횟수보다 더 중요할 수 있다",
+      "원래의 가정이 확인됨: 출발편 최대화가 예약 불이행을 줄인다"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n어느 페리 운영사가 출발 횟수는 적지만 더 신뢰할 수 있는 시간표를 테스트했다. 마케팅 담당자들은 출발 횟수가 많을수록 항상 최선이라고 가정했다. 처음에는 그 가정이 매력적으로 보였다. 추가 설명 없이 전달할 수 있는 단순한 설명을 제공했기 때문이다. 실제로는 광고된 운행 빈도가 낮음에도 불구하고 승객들이 약속 시간을 놓치는 경우가 더 적었다. 결과의 놀라운 점은 그 규모가 아니라 예상된 메커니즘과 실제로 관찰된 메커니즘 사이의 불일치였다. 예측 가능성이 명목상의 수용 능력보다 더 중요할 수 있다는 것이다. 따라서 결론은 단순히 가장 눈에 띄는 결과를 반복하기보다는 두 가지 해석을 비교함으로써 도출된다. 이 결론은 최초의 가정과 동일하지 않다. 나중의 관찰과 원래 측정의 한계를 고려해야 한다. 특히 새로운 증거는 초기 설명이 모든 상황에서 잘못되었음을 증명하지 않으면서도 그 해석을 바꿀 정당성을 제공할 수 있다. 결과적으로, 선호되는 해석은 초기의 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 입증한다고 주장해서는 안 된다.\n\n[주요 어휘]\nferry operator : 페리 운영 회사\nreliable : 신뢰할 수 있는, 믿을 수 있는\ndeparture : 출발\nnominal capacity : 공칭 용량, 명목상의 수용력\npredictability : 예측 가능성\nmismatch : 불일치, 맞지 않음\nmechanism : 메커니즘, 작동 원리\nqualification : 한정, 조건\naccount : 설명, 해석\njustify : 정당화하다, 타당성을 입증하다\ninterpretation : 해석, 설명\ncomplicates : 복잡하게 만들다\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 '출발 횟수가 많을수록 승객이 많다'며 출발 빈도를 성공의 핵심으로 제시하지만, 지문은 오히려 출발 횟수를 줄였음에도 승객들이 약속을 더 적게 놓쳤다고 밝히며 빈도보다 예측 가능성이 더 중요할 수 있다는 결론을 내리므로 지문의 핵심 주장과 정반대된다.\n\n②번: ②는 마케팅 직원들이 결항 약속 누락의 근본 원인을 '올바르게' 파악했다고 주장하지만, 지문에서는 마케팅 직원들이 '출발 횟수가 많을수록 항상 최선'이라고 잘못 가정했으며 실제 관찰 결과가 예상된 메커니즘과 불일치했다고 명시하므로 사실과 반대된다.\n\n③번: ③은 낮은 출발 빈도가 일정 전체를 폐기해야 한다는 신호라고 주장하지만, 지문은 출발 횟수를 줄인 일정이 오히려 더 나은 결과를 낳았음을 보여주며 하나의 사례가 보편적 규칙을 확립하지 않는다고 경고할 뿐 일정 폐기를 권고하지 않는다.\n\n⑤번: ⑤는 '출발 횟수 극대화가 약속 누락을 줄인다'는 원래 가정이 확인되었다고 주장하지만, 지문은 출발 빈도를 낮췄음에도 승객들이 약속을 더 적게 놓쳤다는 결과가 초기 가정과 불일치했음을 강조하므로 원래 가정은 확인된 것이 아니라 오히려 반박된 것이다.",
@@ -6928,11 +6928,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA researcher watched children invent rules for an unfamiliar board game. Adults had assumed the printed instructions would be sufficient. In fact, rules became stable only after players explained disputes to one another. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To argue that the printed instructions should be rewritten by the committee",
-      "② To suggest that the board game experiment be excluded from the project entirely",
-      "③ To request a reassessment that accounts for conflicting evidence",
-      "④ To propose that the committee personally observe children playing the board game",
-      "⑤ To complain that the researcher's findings were dismissed without proper documentation"
+      "위원회가 인쇄된 지침을 다시 작성해야 한다고 주장하기 위해",
+      "보드게임 실험을 프로젝트에서 완전히 제외할 것을 제안하기 위해",
+      "상충되는 증거를 고려한 재평가를 요청하기 위해",
+      "위원회가 직접 아이들의 보드게임 플레이를 관찰할 것을 제안하기 위해",
+      "연구자의 연구 결과가 적절한 문서화 없이 묵살되었다고 항의하기 위해"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n검토위원회에 드립니다,\n\n한 연구자가 아이들이 낯선 보드게임의 규칙을 만드는 과정을 관찰했습니다. 성인들은 인쇄된 지시사항만으로도 충분할 것이라고 가정했습니다. 그러나 실제로 규칙은 참가자들이 서로 분쟁에 대해 설명한 후에야 안정화되었습니다. 저는 원래 프로젝트를 무시해 달라는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시적으로 기술해 달을 요청하는 것입니다. 이러한 검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\n1. Review Committee : 검토위원회\n2. researcher : 연구자\n3. invent : 만들어내다, 창안하다\n4. unfamiliar : 낯선, 익숙하지 않은\n5. assume : 가정하다, 추정하다\n6. sufficient : 충분한\n7. stable : 안정적인, 확고한\n8. dispute : 분쟁, 논쟁\n9. dismiss : 무시하다, 배척하다\n10. evaluation : 평가, 검토\n11. additional evidence : 추가 증거\n12. explicitly state : 명시적으로 명시하다\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 인쇄된 설명서(printed instructions)를 위원회가 다시 작성해야 한다고 주장하는 것이 목적이라고 보았으나, 지문에서 필자는 설명서의 수정을 요청한 것이 아니라 'I am not asking you to dismiss the original project'라고 밝히며 기존 프로젝트의 평가에 추가 증거를 포함시켜 달라고 요청하고 있으므로 적절하지 않다.\n\n②번: ②는 보드게임 실험을 프로젝트에서 완전히 제외(excluded from the project entirely)할 것을 제안하는 것이 목적이라고 보았으나, 필자는 오히려 'I am not asking you to dismiss the original project'라고 명시하며 기존 프로젝트 자체를 배제하려는 의도가 없음을 분명히 밝히고 있으므로 적절하지 않다.\n\n④번: ④는 위원회가 직접 아이들의 보드게임 하는 장면을 관찰(personally observe children playing the board game)할 것을 제안하는 것이 목적이라고 보았으나, 지문에서 필자는 위원회의 직접 관찰을 요청한 것이 아니라 평가 과정에 추가적인 증거를 포함하고 초기 결론의 한계를 명시해 달라고 요청하고 있으므로 적절하지 않다.\n\n⑤번: ⑤는 연구자의 연구 결과가 적절한 문서 없이 묵살(dismissed without proper documentation)된 것에 대해 불만을 제기하는 것이 목적이라고 보았으나, 지문에서 필자는 연구 결과가 묵살되었다는 불만을 토로하는 것이 아니라 평가에 추가 증거를 반영하고 초기 결론의 한계를 명시함으로써 평가를 더 공정하게 해달라고 요청하고 있으므로 적절하지 않다.",
@@ -6945,11 +6945,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Administrators celebrated the overall rise in participation. A remote clinic introduced video consultations for routine follow-ups. When I learned that attendance improved for patients living far away but declined among those with unstable internet, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from initial reassurance to frustration with the clinic's decision",
-      "② from confidence to reflective curiosity",
-      "③ from confidence to relief that participation data confirmed the original plan",
-      "④ from disappointment at remote patients' low attendance to certainty about video consultation's failure",
-      "⑤ from curiosity about internet access issues to acceptance of the administrator's conclusion"
+      "처음의 안도감에서 클리닉의 결정에 대한 불만으로",
+      "확신에서 성찰적 호기심으로",
+      "확신에서 참여 데이터가 원래 계획을 확인했다는 안도감으로",
+      "원격 환자의 낮은 출석률에 대한 실망에서 화상 상담 실패에 대한 확신으로",
+      "인터넷 접속 문제에 대한 호기심에서 관리자의 결론에 대한 수용으로"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n처음에는 겉보기에 간단한 설명이 있어서 안심했다. 관리자들은 전반적인 참여 증가를 축하했다. 한 원격 진료소는 정기 진료를 위해 화상 상담을 도입했다. 먼 곳에 사는 환자들의 출석은 개선되었지만 불안정한 인터넷을 가진 사람들 중에서는 감소했다는 것을 알게 되자, 나의 확신이 흔들렸다. 내 기대를 뒷받침하는 결과만 살펴봄으로써 얼마나 많은 것을 놓쳤는지 궁금해했다. 나는 내 판단을 다시 생각해 보았다. 결국 모든 세부 사항에 대해 여전히 확실하지 않았지만, 처음 인상을 방어하기보다는 조사하려는 의지가 더 생겼다.\n\n[주요 어휘]\nreassured : 안심시킨, 안도감을 준\nstraightforward : 단순한, 명확한\nparticipation : 참여, 참가\nremote clinic : 원격 진료소\nattendance : 출석, 참석\nunstable internet : 불안정한 인터넷\nconfidence weakened : 확신이 약해지다\nmissed : 놓치다, 간과하다\nexpectation : 기대, 예상\nreconsidered : 다시 생각해보다\nuncertain : 확실하지 않은, 불확실한\ndefend : 옹호하다, 지키다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①번은 '클리닉의 결정에 대한 좌절감'으로 심경이 변화한다고 설명하지만, 지문에서 화자는 클리닉의 결정 자체에 불만을 표출하거나 좌절하는 모습을 보이지 않는다. 오히려 화자는 자신의 판단을 재고하며 더 탐구하려는 의지를 갖게 되므로, 감정의 종착점이 '좌절'이라는 것은 지문의 흐름과 맞지 않는다.\n\n③번: ③번은 '참여 데이터가 원래 계획을 확인해 주었다는 안도감'으로 끝난다고 설명하지만, 지문에서 화자는 인터넷이 불안정한 환자들의 참여율이 오히려 감소했다는 사실을 알고 자신의 확신이 약해졌다고 명시적으로 서술하고 있다. 따라서 데이터가 기존 계획을 긍정적으로 뒷받침했다는 안도감은 지문의 내용과 정반대이다.\n\n④번: ④번은 '원거리 환자들의 낮은 참여율에 대한 실망'에서 시작한다고 하지만, 지문에 따르면 원거리 환자들의 참여율은 오히려 개선되었고 인터넷이 불안정한 환자들의 참여율이 감소한 것이다. 또한 화자의 최종 심경은 화상 진료의 실패에 대한 확신이 아니라 여전히 불확실하지만 더 탐구하려는 열린 태도이므로, 선택지의 감정 흐름은 지문과 사실 관계 모두에서 어긋난다.\n\n⑤번: ⑤번은 '인터넷 접근 문제에 대한 호기심'에서 시작한다고 설명하지만, 지문에서 화자의 초기 감정은 명확하고 단순해 보이는 설명에 대한 '안도감(reassurance)'이었다. 또한 화자는 결말에서 관리자의 결론을 수용하는 것이 아니라 오히려 자신의 첫인상을 방어하기보다 더 조사하겠다는 성찰적 자세를 취하므로, 감정의 시작과 끝 모두 지문과 일치하지 않는다.",
@@ -6962,11 +6962,11 @@ const QUESTION_BANK = [
     "passage": "A painter compared sketches made from memory with those made on site. She had expected memory to preserve a neutral copy of the scene. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, memory drawings exaggerated the shapes that had attracted her attention. Two observers could accept the same facts yet reach different judgments because they attached different importance to the underlying assumptions. Remembering is a selective reconstruction rather than passive storage. An adequate account must make those assumptions explicit before treating its conclusion as general. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① An account of memory should prioritize the observer's initial expectation over any later evidence that complicates it.",
-      "② Two observers who attach different importance to the same facts should settle their disagreement by returning to the original sketch made on site.",
-      "③ Decisions should retain the original assumption because she had expected memory to preserve a neutral copy of the scene.",
-      "④ Decisions should reflect this insight: remembering is a selective reconstruction rather than passive storage.",
-      "⑤ If new evidence conflicts with the earlier account, the preferred interpretation should prove the original assumption was mistaken in every conceivable setting."
+      "기억에 관한 설명은 그것을 복잡하게 만드는 나중의 증거보다 관찰자의 초기 기대를 우선시해야 한다.",
+      "동일한 사실에 다른 중요성을 부여하는 두 관찰자는 현장에서 그린 원본 스케치로 돌아감으로써 의견 불일치를 해결해야 한다.",
+      "결정은 그녀가 기억이 장면의 중립적인 복사본을 보존할 것으로 기대했기 때문에 원래의 가정을 유지해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 기억한다는 것은 수동적인 저장이 아니라 선택적 재구성이다.",
+      "새로운 증거가 이전 설명과 충돌하면, 선호하는 해석은 원래의 가정이 모든 상황에서 틀렸음을 증명해야 한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 화가가 기억을 바탕으로 그린 스케치와 현장에서 그린 스케치를 비교했다. 그녀는 기억이 장면을 중립적으로 그대로 보존할 것이라고 예상했다. 처음에는 그 설명이 그럴듯해 보였다. 더 이상의 설명 없이도 전달할 수 있는 간단한 설명을 제시했기 때문이다. 그러나 실제로 기억에서 그린 그림들은 그녀의 관심을 끈 형태들을 과장했다. 두 관찰자가 동일한 사실을 받아들이면서도 근저의 가정에 다른 중요성을 부여함으로써 서로 다른 판단에 이를 수 있다. 기억하기란 수동적 저장이 아니라 선택적 재구성이다. 타당한 설명이 결론을 일반적인 것으로 취급하기 전에 그러한 가정들을 명시적으로 드러내야 한다. 이 결론은 처음 가정과 동일하지 않으며, 나중의 관찰과 원래 측정의 한계를 설명해야 한다. 특히 새로운 증거는 초기의 설명이 모든 가능한 상황에서 잘못되었음을 증명하지 않으면서도 해석을 바꿀 타당성을 제공할 수 있다. 따라서 선호되는 해석은 초기의 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 확립한다고 가정해서는 안 된다.\n\n[주요 어휘]\n1. preserve : 보존하다, 유지하다\n2. neutral : 중립적인, 객관적인\n3. exaggerate : 과장하다\n4. selective reconstruction : 선택적 재구성\n5. passive storage : 수동적 저장\n6. adequate : 충분한, 적절한\n7. explicit : 명시적인, 분명한\n8. justify : 정당화하다, 근거를 제시하다\n9. interpretation : 해석, 이해\n10. complicates : 복잡하게 만들다\n11. conceivable : 생각할 수 있는, 상상 가능한\n12. universal rule : 보편적 규칙\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①은 초기 기대를 나중 증거보다 우선시해야 한다고 주장하지만, 지문은 '선호되는 해석은 초기 기대와 그것을 복잡하게 만드는 증거 모두를 설명해야 한다'고 명시하여 어느 한쪽을 일방적으로 우선시하는 것을 반대한다.\n\n②번: ②는 두 관찰자의 의견 불일치를 현장 스케치로 돌아가 해결해야 한다고 주장하지만, 지문은 두 관찰자가 같은 사실을 받아들이면서도 다른 판단에 도달할 수 있는 이유가 '근본적 가정에 부여하는 중요도의 차이' 때문이라고 설명하므로, 현장 스케치로의 복귀가 해결책이라는 근거는 지문 어디에도 없다.\n\n③번: ③은 기억이 중립적 복사본을 보존할 것이라는 원래 가정을 유지해야 한다고 주장하지만, 지문은 실제로 기억 드로잉이 형태를 과장했다는 관찰을 통해 그 초기 가정이 불충분함을 보여주며, '적절한 설명은 가정을 명시적으로 드러내야 한다'고 강조하므로 원래 가정을 그대로 고수하라는 주장과 정면으로 배치된다.\n\n⑤번: ⑤는 새로운 증거가 기존 설명과 충돌하면 원래 가정이 모든 상황에서 틀렸음을 증명해야 한다고 주장하지만, 지문은 '새로운 증거가 해석을 바꾸는 것을 정당화할 수 있지만, 그것이 이전 설명이 모든 상상 가능한 상황에서 틀렸음을 증명하는 것은 아니다'라고 명확히 반박한다.",
@@ -6979,11 +6979,11 @@ const QUESTION_BANK = [
     "passage": "An astronomer combined observations from several modest telescopes. A sponsor had equated expensive equipment with complete coverage. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, different viewing times filled gaps that a single large telescope could not cover. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. Coordination among limited instruments can produce valuable evidence. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Beyond the First Explanation: Coordination among limited instruments can produce valuable evidence",
-      "② How Expensive Telescopes Confirm Every Initial Assumption",
-      "③ The Sponsor's Expectation: When Costly Equipment Settles All Disputes",
-      "④ One Large Telescope as the Only Path to Astronomical Discovery",
-      "⑤ Why the First Account Must Be Abandoned Once New Evidence Appears"
+      "첫 번째 설명을 넘어서: 제한적인 도구들의 협력이 가치 있는 증거를 만들어낼 수 있다.",
+      "고가의 망원경이 모든 초기 가정을 확인하는 방법",
+      "후원자의 기대: 고비용 장비가 모든 논쟁을 해결할 때",
+      "천문학적 발견으로 가는 유일한 길인 대형 망원경",
+      "새로운 증거가 나타나면 첫 번째 설명을 버려야 하는 이유"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 천문학자가 여러 대의 소형 망원경으로부터 얻은 관측 자료를 결합했다. 한 후원자는 고가의 장비를 완벽한 관측 범위와 동일시했다. 처음에 그 설명은 매력적으로 보였다. 추가적인 설명 없이 전달될 수 있는 단순한 해석을 제시했기 때문이다. 실제로는 서로 다른 관측 시간대가 단일한 대형 망원경으로는 채울 수 없는 공백을 메워주었다. 그 결과는 유용한 단서를 제공하지만, 동일한 메커니즘이 모든 조건에서 작동할 것임을 증명하지는 못한다. 제한된 기기들 간의 협력은 귀중한 증거를 생산할 수 있다. 더욱 타당한 추론은 의도적으로 제한적이다. 즉, 모든 불확실성이 사라졌다고 주장하지 않으면서도 관찰된 대조를 설명한다. 이 결론은 처음의 가정과 동일하지 않다. 이후의 관찰과 원래 측정의 한계를 고려해야 한다. 특히 새로운 증거는 이전의 설명이 상상할 수 있는 모든 상황에서 잘못되었음을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 따라서 선호하는 해석은 초기의 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 원칙을 수립한다고 주장해서는 안 된다.\n\n[주요 어휘]\n1. equate : ~을 같다고 보다, 동일시하다\n2. equipment : 장비, 기구\n3. coverage : 범위, 커버 범위\n4. qualify : 한정하다, 제한을 두다\n5. gap : 공백, 빈틈\n6. mechanism : 메커니즘, 작동 방식\n7. inference : 추론, 결론\n8. deliberately : 의도적으로, 신중하게\n9. account : 설명, 해석\n10. justify : 정당화하다, 근거를 제시하다\n11. universal rule : 보편적 규칙\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n②번: 이 선택지는 '비싼 망원경이 모든 초기 가정을 확인해 준다'고 주장하지만, 지문에서는 오히려 후원자가 비싼 장비와 완전한 관측 범위를 동일시한 것이 단순하고 불완전한 가정이었음을 지적하며, 여러 소형 망원경의 협력이 더 유용한 증거를 제공했다고 설명하므로 지문의 핵심 내용과 정반대이다.\n\n③번: 이 선택지는 '후원자의 기대, 즉 비용이 많이 드는 장비가 모든 논쟁을 해결한다'는 내용을 제목으로 제시하지만, 지문은 그러한 후원자의 가정이 불충분했음을 보여주고 협력적 관측과 제한적 추론의 가치를 강조하므로, 지문 전체가 반박하는 전제를 제목으로 삼은 오답이다.\n\n④번: 이 선택지는 '하나의 대형 망원경만이 천문학적 발견의 유일한 경로'라고 주장하지만, 지문에서는 단일 대형 망원경이 채울 수 없는 관측 공백을 여러 소형 망원경의 협력이 메웠다고 명시하며 단일 장비 의존의 한계를 직접적으로 반박하고 있다.\n\n⑤번: 이 선택지는 '새로운 증거가 나타나면 첫 번째 설명을 반드시 폐기해야 한다'고 주장하지만, 지문은 새로운 증거가 초기 설명이 모든 상황에서 틀렸음을 증명하지는 않으며 오히려 초기 기대와 새 증거 모두를 아우르는 해석을 선호해야 한다고 강조하므로 지문의 결론과 어긋난다.",
@@ -7115,11 +7115,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA botanist observed roots growing around a buried stone. A textbook diagram had represented growth as a fixed straight line. In fact, the roots altered direction while continuing toward moisture. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To suggest replacing the textbook diagram with the botanist's field observations",
-      "② To argue that the root growth data should override all prior botanical findings",
-      "③ To propose extending the project timeline to gather more moisture-related measurements",
-      "④ To confirm that the committee has already acknowledged the root direction findings",
-      "⑤ To request a reassessment that accounts for conflicting evidence"
+      "교과서 삽화를 식물학자의 현장 관찰로 대체할 것을 제안하려고",
+      "뿌리 성장 데이터가 기존의 모든 식물학 연구 결과를 대체해야 한다고 주장하려고",
+      "수분 관련 측정값을 더 수집하기 위해 프로젝트 기간을 연장할 것을 제안하려고",
+      "위원회가 이미 뿌리 방향 연구 결과를 인정했다고 확인하려고",
+      "상충하는 증거를 고려한 재평가를 요청하려고"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n검토위원회께,\n\n한 식물학자가 묻힌 돌 주변에서 뿌리가 자라는 모습을 관찰했습니다. 교과서의 도표는 뿌리의 성장을 고정된 직선으로 표현했었습니다. 그러나 실제로 뿌리는 수분을 향해 계속 나아가면서도 방향을 바꾸었습니다. 저는 원래 프로젝트를 배척해 달라는 것이 아닙니다. 다만 그 평가에 이 추가 증거를 포함하고 초기 결론의 한계를 명확히 명시해 주기를 요청합니다. 이러한 변경이 없다면, 다음 펀딩 결정은 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 할 수 있습니다.\n\n감사합니다,\n프로젝트 참여자 일동\n\n[주요 어휘]\nbotanist : 식물학자\nobserved : 관찰했다\ntextbook diagram : 교과서 그림/도표\nrepresented : 나타내다, 표현하다\naltered direction : 방향을 바꾸다\nmoisture : 수분, 습기\ndismiss : 무시하다, 거절하다\nevaluation : 평가\nexplicitly state : 명시적으로 드러내다\nlimits : 한계, 제한\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 교과서 도표를 식물학자의 현장 관찰로 대체할 것을 제안한다고 했지만, 필자는 'I am not asking you to dismiss the original project'라고 명시하며 기존 결과물을 폐기하거나 대체하자는 주장을 하지 않았으므로 틀렸습니다.\n\n②번: ②는 뿌리 성장 데이터가 기존의 모든 식물학적 발견을 무효화해야 한다고 주장한다는 내용이지만, 필자는 추가 증거를 평가에 포함하고 초기 결론의 한계를 명시해 달라고 요청할 뿐, 기존 연구 전체를 부정하자는 주장은 전혀 하지 않았으므로 틀렸습니다.\n\n③번: ③은 수분 관련 측정치를 더 수집하기 위해 프로젝트 기간을 연장하자고 제안한다는 내용이지만, 지문에서 필자는 기간 연장이나 추가 실험에 대해 언급하지 않고 기존 평가 보고서에 추가 증거를 반영해 달라고 요청하고 있으므로 틀렸습니다.\n\n④번: ④는 위원회가 이미 뿌리 방향 연구 결과를 인정했다는 사실을 확인하려 한다는 내용이지만, 필자는 오히려 그 증거가 아직 평가에 포함되지 않았기 때문에 반영해 달라고 요청하는 것이므로 사실 관계가 지문과 정반대여서 틀렸습니다.",
@@ -7132,11 +7132,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Advocates described the project as having benefits without costs. A city replaced a noisy intersection with a small public square. When I learned that street vendors gained customers, but delivery drivers needed a new route, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from confidence to a firm defense of the original account",
-      "② from reassurance to relief that the project had no real drawbacks",
-      "③ from initial doubt to full acceptance of the advocates' description",
-      "④ from confidence to reflective curiosity",
-      "⑤ from weakened confidence to abandonment of the investigation"
+      "자신감에서 원래의 주장에 대한 단호한 옹호로",
+      "안도감에서 프로젝트에 실질적인 단점이 없다는 안도로",
+      "초기의 의구심에서 지지자들의 설명에 대한 완전한 수용으로",
+      "자신감에서 성찰적 호기심으로",
+      "약해진 자신감에서 조사 포기로"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n처음에는 겉보기에 단순명백한 설명에 안심했다. 그 사업 옹호자들은 비용 없이 이득만 있다고 설명했다. 어느 도시가 시끄러운 교차로를 작은 공공광장으로 바꿨다. 거리 노점상들은 고객이 늘었지만 배달 기사들은 새로운 경로가 필요하다는 사실을 알게 되자 내 확신이 흔들렸다. 내 예상을 뒷받침하는 결과에만 관심을 기울임으로써 얼마나 많은 것을 놓쳤을지 의문이 들었다. 그 설명을 공개적으로 옹호했기 때문에 이러한 한계를 인정하기 싫었다. 그러나 관찰 결과들을 더 주의 깊게 비교할수록 수정의 필요성이 더욱 명확해졌다. 결국 모든 세부 사항에 대해 여전히 불확실했지만, 처음 인상을 옹호하기보다는 더 깊이 조사하려는 마음이 생겼다.\n\n[주요 어휘]\nreassured : 안심시킨, 안도감을 준\nstraightforward : 단순한, 명확한\nadvocates : 옹호자들, 주장하는 사람들\nbenefits without costs : 비용 없는 이익, 순이익\nconfidence weakened : 확신이 약해졌다\nmissed : 놓쳤다, 간과했다\nresisted admitting : 인정하기를 거부했다\nlimitation : 한계, 제한\ndefended : 옹호했다, 변호했다\nrevision : 수정, 재검토\nimpression : 인상, 첫인상\nwillingness : 기꺼이 하려는 마음\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①번은 화자의 심경이 '자신감에서 원래 설명에 대한 확고한 옹호'로 변했다고 보지만, 지문에서 화자는 공개적으로 기존 견해를 옹호했던 것에 저항감을 느끼며 결국 수정의 필요성을 인정하게 된다. 오히려 지문 마지막에서 화자는 첫인상을 방어하기보다 탐구하려는 의지를 갖게 되므로, '확고한 옹호'라는 결말은 지문의 흐름과 정반대이다.\n\n②번: ②번은 심경 변화를 '안도감에서 프로젝트에 실질적 단점이 없다는 안도'로 보지만, 지문에서 화자는 배달 기사가 새 경로를 찾아야 한다는 비용이 존재함을 알게 되어 오히려 자신감이 약해진다. 프로젝트에 아무런 단점이 없다는 결론은 지문 내용과 직접적으로 모순된다.\n\n③번: ③번은 심경이 '초기 의심에서 옹호자들의 설명에 대한 완전한 수용'으로 변했다고 주장하지만, 지문의 화자는 처음에 의심이 아닌 안도감과 자신감으로 시작한다. 또한 지문 말미에서 화자는 모든 세부 사항에 여전히 불확실함을 느끼며 완전한 수용이 아닌 추가 탐구 의지를 갖게 되므로 양쪽 모두 사실과 다르다.\n\n⑤번: ⑤번은 심경 변화를 '약해진 자신감에서 조사 포기'로 보지만, 지문 마지막 문장에서 화자는 첫인상을 방어하기보다 오히려 더 탐구하고자 하는 의지를 갖게 된다고 명시되어 있다. 조사를 포기한다는 결말은 지문의 결론과 정반대의 방향이다.",
@@ -7149,11 +7149,11 @@ const QUESTION_BANK = [
     "passage": "A museum restored an antique clock but left one visible repair. Some collectors wanted all traces of repair erased. The first interpretation was plausible because it focused on an easily visible feature. But visitors understood how later generations had kept the mechanism working. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. The history of maintenance can itself be part of an object's significance.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should reflect this insight: the history of maintenance can itself be part of an object's significance.",
-      "② Decisions should retain the original assumption because some collectors wanted all traces of repair erased.",
-      "③ Decisions should prioritize erasing visible repairs so that an object's restored state reflects only its original condition.",
-      "④ If an earlier explanation proves incomplete, decision-makers should discard it entirely rather than refine it with additional conditions.",
-      "⑤ When a repair leaves a visible trace on an antique, the significance of that object should be measured by the extent of damage it originally sustained."
+      "결정은 이 통찰을 반영해야 한다: 보수의 역사 자체가 유물의 중요성의 일부가 될 수 있다.",
+      "일부 수집가들이 수리의 모든 흔적을 지우길 원했으므로 결정은 원래 가정을 유지해야 한다.",
+      "복원된 상태가 원래 상태만을 반영하도록 가시적인 수리 흔적을 지우는 것을 우선시해야 한다.",
+      "초기 설명이 불완전하다고 판명되면, 의사 결정자는 추가 조건으로 다듬기보다 완전히 폐기해야 한다.",
+      "수리가 고미술품에 가시적인 흔적을 남긴다면, 그 유물의 중요성은 원래 입은 손상의 정도로 측정되어야 한다."
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 박물관이 골동품 시계를 복원했지만 수리 흔적 하나를 의도적으로 남겨두었다. 일부 수집가들은 수리의 모든 흔적을 없애기를 원했다. 첫 번째 해석은 쉽게 눈에 띄는 특징에 초점을 맞췄기 때문에 그럴듯해 보였다. 그러나 방문객들은 후대 세대들이 어떻게 그 시계의 메커니즘을 작동하게 유지했는지를 이해했다. 이것이 앞서의 관찰을 쓸모없게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤다는 것을 드러냈다. 유지 보수의 역사 자체가 물건의 가치의 일부가 될 수 있다.\n\n[주요 어휘]\nrestore : 복원하다\nantique : 골동품의, 오래된\nvisible : 눈에 띄는, 보이는\nrepair : 수리, 복구\nerase : 지우다, 제거하다\nplausible : 그럴듯한, 타당한\nmechanism : 장치, 구조\nmaintenance : 유지, 보수\nsignificance : 중요성, 의미\ngeneration : 세대\nobservation : 관찰, 의견\nmiss : 놓치다, 간과하다\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문의 마지막 문장 \"The history of maintenance can itself be part of an object's significance\"를 직접 인용하며, 박물관의 수리 흔적 보존 결정이 이러한 통찰에 기반해야 한다는 필자의 핵심 주장을 정확히 반영한다. 정답.\n\n②번: 수집가들이 모든 수리 흔적을 지우길 원했다는 것은 지문에서 비판적으로 제시된 입장일 뿐, 필자가 지지하는 관점이 아니다. 오히려 필자는 방문객들의 이해(유지보수의 역사 인식)가 더 타당함을 보여준다.\n\n③번: 지문은 박물관이 수리 흔적을 의도적으로 남겨 유지보수의 역사를 보존했다고 서술하며, 수리 흔적을 지워야 한다는 일부 수집가들의 주장을 필자의 견해로 채택하지 않는다. 따라서 눈에 보이는 수리 흔적을 지워 원래 상태만 반영해야 한다는 ③번의 주장은 지문의 핵심 메시지와 정반대된다.\n\n④번: 지문은 앞선 설명이 불완전하더라도 그것이 '쓸모없는 것'이 아니라 중요한 조건을 추가하여 보완할 수 있다고 명시적으로 밝히고 있으므로, 불완전한 설명을 완전히 버려야 한다는 ④번의 주장은 지문의 논지에 어긋난다.\n\n⑤번: 지문은 유지보수의 역사 자체가 유물의 중요성을 이루는 일부가 될 수 있다고 주장하며, 유물의 의미를 원래 입은 손상의 정도로 측정해야 한다는 내용은 지문 어디에도 언급되지 않는다.",
@@ -7166,11 +7166,11 @@ const QUESTION_BANK = [
     "passage": "A researcher tracked bird migration using tags and local observations. A supervisor wanted to choose only the more accurate source. The first interpretation was plausible because it focused on an easily visible feature. But tagged birds provided precise paths while volunteer sightings covered a wider area. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. Combining precision with coverage may improve a picture that neither source provides alone.",
     "given_sentence": "",
     "choices": [
-      "① Tag Data Alone: How Precise Migration Paths Eliminate the Need for Volunteer Sightings",
-      "② Beyond the First Explanation: Combining precision with coverage may improve a picture that neither source provides alone",
-      "③ The Inevitable Conflict Between Tagged Records and Field Observations in Bird Studies",
-      "④ When Wider Coverage Proves That Precise Tracking Data Is Fundamentally Misleading",
-      "⑤ Why the First Plausible Explanation of Migration Routes Requires No Revision"
+      "태그 데이터만으로: 정밀한 이동 경로가 자원봉사자 관찰의 필요성을 없애는 방법",
+      "첫 번째 설명을 넘어서: 정밀성과 범위를 결합하면 어느 단일 출처만으로는 제공할 수 없는 그림이 개선될 수 있다",
+      "조류 연구에서 태그 기록과 현장 관찰 간의 불가피한 갈등",
+      "더 넓은 범위가 정밀 추적 데이터가 근본적으로 오해를 불러일으킨다는 것을 증명하는 경우",
+      "이동 경로에 대한 첫 번째 그럴듯한 설명이 수정이 필요 없는 이유"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 연구자가 태그와 현지 관찰을 이용해 조류 이동을 추적했다. 감독자는 더 정확한 출처만 선택하고 싶어 했다. 첫 번째 해석은 쉽게 관찰할 수 있는 특징에 초점을 맞췄기 때문에 그럴듯했다. 하지만 태그가 붙은 새들은 정확한 이동 경로를 제공한 반면, 자원봉사자들의 목격담은 더 넓은 지역을 포함했다. 이것이 초기 관찰을 쓸모없게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤음을 드러냈다. 정밀함과 광범위함을 결합하면 어느 한 출처도 단독으로는 제공할 수 없는 더 나은 그림을 얻을 수 있다.\n\n[주요 어휘]\nmigration : 이동, 이주\ntag : (추적용) 태그, 표지\nplausible : 그럴듯한, 타당해 보이는\nprecisely : 정확하게\ncoverage : 범위, 커버 범위\nsighting : 목격, 관찰\nuseless : 쓸모없는, 무용지물인\nreveal : 드러내다, 밝혀내다\nmiss : 놓치다, 간과하다\ncondition : 조건, 상황\ncombining : 결합하다, 함께 사용하다\nprecision : 정확성, 정밀도\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 태그 데이터만으로 정확한 이동 경로를 파악할 수 있으므로 자원봉사자 관찰이 불필요하다고 주장하지만, 지문에서는 태그 데이터의 정밀성과 자원봉사자 관찰의 넓은 범위를 결합하는 것이 더 나은 결과를 가져온다고 명시하고 있으므로 두 자료 중 하나를 제거해야 한다는 내용과 정반대이다.\n\n③번: ③은 태그 기록과 현장 관찰 사이에 불가피한 갈등이 존재한다고 주장하지만, 지문에서는 두 자료가 서로 충돌하는 것이 아니라 각각의 장점을 살려 함께 활용할 때 더 완전한 그림을 제공한다고 설명하고 있어 갈등 관계를 강조하는 것은 지문의 핵심 메시지와 다르다.\n\n④번: ④는 넓은 범위의 관찰이 정밀 추적 데이터가 근본적으로 오해를 불러일으킨다는 것을 증명한다고 주장하지만, 지문에서는 태그 데이터가 오류라거나 오해의 소지가 있다고 말하지 않으며 오히려 정밀성과 범위를 함께 활용해야 한다고 강조하고 있다.\n\n⑤번: ⑤는 이동 경로에 대한 첫 번째 그럴듯한 설명이 수정이 필요 없다고 주장하지만, 지문에서는 최초의 설명이 중요한 조건을 놓쳤음을 밝히고 있으며 두 자료를 결합함으로써 기존 설명을 보완해야 한다고 서술하고 있어 수정 불필요라는 주장은 지문과 정면으로 배치된다.",
@@ -7285,11 +7285,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA researcher studied how mushrooms responded to fallen branches. An observer classified the dead wood as having no further ecological value. In fact, fungi accelerated decomposition where moisture remained trapped. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To propose that the observer's classification of dead wood be adopted as the final conclusion",
-      "② To argue that fungi's role in decomposition has already been acknowledged in the original project",
-      "③ To suggest that the researcher conduct a separate study on moisture retention in fallen branches",
-      "④ To recommend replacing the original researcher with a more qualified mycologist",
-      "⑤ To request a reassessment that accounts for conflicting evidence"
+      "죽은 나무에 대한 관찰자의 분류를 최종 결론으로 채택할 것을 제안하기 위해",
+      "분해 과정에서 균류의 역할이 원래 프로젝트에서 이미 인정되었음을 주장하기 위해",
+      "연구자가 쓰러진 나뭇가지의 수분 보유에 관한 별도 연구를 수행할 것을 제안하기 위해",
+      "원래 연구자를 더 자격 있는 균류학자로 교체할 것을 권고하기 위해",
+      "상충하는 증거를 고려한 재평가를 요청하기 위해"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 연구자가 버려진 가지에 대한 버섯의 반응을 연구했습니다. 한 관찰자는 죽은 나무를 더 이상의 생태학적 가치가 없는 것으로 분류했습니다. 실제로 곰팡이는 수분이 갇혀 있는 곳에서 분해를 가속화했습니다. 저는 원래의 프로젝트를 무시해 달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 언급해 주실 것을 요청합니다. 그러한 검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\n# 수능 영어 지문 핵심 어휘\n\n1. Review Committee : 검토 위원회\n2. researcher : 연구자\n3. classify : 분류하다\n4. ecological value : 생태학적 가치\n5. fungi : 곰팡이, 균류\n6. accelerate : 촉진하다, 가속화하다\n7. decomposition : 분해\n8. dismiss : 무시하다, 기각하다\n9. explicitly : 명시적으로, 명확하게\n10. assessment : 평가, 사정\n11. fairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 관찰자의 죽은 나무 분류를 최종 결론으로 채택하자고 제안한다고 했지만, 지문에서 필자는 오히려 그 관찰자의 분류('더 이상 생태적 가치가 없다')가 불완전하다는 점을 지적하며 추가 증거를 평가에 포함시킬 것을 요청하고 있으므로 지문의 내용과 정반대이다.\n\n②번: ②는 균류의 분해 역할이 원래 프로젝트에서 이미 인정되었다고 주장한다고 했지만, 지문에서 필자는 균류의 역할이 기존 평가에서 반영되지 않았기 때문에 추가 증거를 포함한 재검토를 요청하고 있으므로 사실과 다르다.\n\n③번: ③은 연구자에게 낙엽 가지의 수분 보유에 관한 별도의 연구를 수행하도록 제안한다고 했지만, 지문에서 필자는 새로운 연구 수행을 요청하는 것이 아니라 기존 프로젝트 평가에 이미 존재하는 추가 증거를 반영해 달라고 요청하고 있다.\n\n④번: ④는 원래 연구자를 더 자격 있는 균류학자로 교체할 것을 권고한다고 했지만, 지문에서 필자는 원래 프로젝트를 무시하거나 연구자를 교체하자는 것이 아니라('I am not asking you to dismiss the original project') 평가의 공정성을 높이기 위한 재검토를 요청하고 있을 뿐이다.",
@@ -7302,11 +7302,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. A critic claimed that a performance had one objectively identical sound for all. An orchestra invited audience members to move between seating zones. When I learned that listeners noticed different instrument lines from different positions, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from initial reassurance to full acceptance of the revised account",
-      "② from trust in the critic's claim to rejection of all audience observations",
-      "③ from openness to audience feedback to insistence on a single seating position",
-      "④ from confidence to a refusal to reconsider any evidence",
-      "⑤ from confidence to reflective curiosity"
+      "초기 안도감에서 수정된 견해의 완전한 수용으로",
+      "비평가의 주장에 대한 신뢰에서 모든 청중 의견의 거부로",
+      "청중 피드백에 대한 개방성에서 단일 좌석 위치에 대한 고집으로",
+      "자신감에서 어떤 증거도 재고하기를 거부하는 태도로",
+      "자신감에서 성찰적 호기심으로"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n처음에는 겉으로 보기에 단순명백한 설명에 안심했다. 어떤 비평가가 공연의 음향이 모든 관객에게 객관적으로 동일하다고 주장했기 때문이다. 한 오케스트라가 관객들을 여러 좌석 구역 사이를 이동하도록 초대했다. 청취자들이 서로 다른 위치에서 악기의 서로 다른 성부를 인식한다는 것을 알게 되었을 때, 내 확신은 흔들렸다. 내 예상을 뒷받침하는 결과에만 집중함으로써 내가 얼마나 많은 것을 놓쳤을지 궁금해했다. 그 설명을 공개적으로 옹호했던 터라 내 한계를 인정하기가 꺼려졌다. 그러나 관찰 결과들을 더 세심하게 비교할수록 수정의 필요성이 더욱 명확해졌다. 결국 모든 세부 사항에 대해 여전히 확실하지 않았지만, 나는 처음 인상을 옹호하기보다는 탐구하려는 마음이 더 생겼다.\n\n[주요 어휘]\nreassured : 안심시킨, 확신을 주는\nobjectively : 객관적으로\nconfidence weakened : 확신이 약해졌다\nmissed : 놓치다, 빠뜨리다\nresisted : 저항하다, 거부하다\nlimitation : 한계, 제한\ndefended : 옹호하다, 변호하다\nrevision : 수정, 개정\nuncertain : 불확실한, 확신이 없는\nwilling to : ~하기를 꺼리지 않다, ~하려는 의향이 있다\nfirst impression : 첫인상, 처음의 인상\ncomparison : 비교, 대조\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 'full acceptance of the revised account(수정된 설명의 완전한 수용)'를 심경 변화의 끝점으로 제시하고 있으나, 지문 마지막에서 화자는 'still uncertain about every detail'이라고 밝히며 완전한 수용이 아닌 불확실함 속에서도 탐구하려는 의지를 갖게 되었다고 했으므로 적절하지 않다.\n\n②번: ②는 'rejection of all audience observations(모든 청중 관찰의 거부)'를 심경 변화의 끝점으로 제시하고 있으나, 지문에서 화자는 오히려 청중들이 서로 다른 위치에서 다른 악기 선율을 들었다는 관찰을 받아들이며 자신의 견해를 재검토하게 되었으므로 이는 지문의 내용과 정반대이다.\n\n③번: ③은 화자가 처음에 'openness to audience feedback(청중 피드백에 대한 개방성)'을 보였다고 전제하고 있으나, 지문에서 화자는 처음에 비평가의 설명에 안도하며 자신의 기존 견해를 공개적으로 옹호했고 청중 관찰을 받아들이기를 오히려 저항했으므로 초기 심경 묘사가 사실과 다르다.\n\n④번: ④는 'refusal to reconsider any evidence(어떤 증거도 재고하기를 거부함)'를 심경 변화의 끝점으로 제시하고 있으나, 지문에서 화자는 결말부에 'more willing to investigate than to defend my first impression'이라고 하며 증거를 재검토하려는 의지를 갖게 되었으므로 이는 지문의 내용과 정반대이다.",
@@ -7319,11 +7319,11 @@ const QUESTION_BANK = [
     "passage": "An educational app shortened lessons and added optional challenges. Developers had believed one standardized sequence would suit everyone. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, beginners completed more lessons while advanced learners chose deeper tasks. Two observers could accept the same facts yet reach different judgments because they attached different importance to the underlying assumptions. Personalization can serve different learners without lowering expectations. An adequate account must make those assumptions explicit before treating its conclusion as general. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should retain the original assumption because developers had believed one standardized sequence would suit everyone.",
-      "② Decision-makers should revise an educational sequence only when beginners and advanced learners show identical completion rates.",
-      "③ Decisions should reflect this insight: personalization can serve different learners without lowering expectations.",
-      "④ New evidence that complicates an earlier account should lead educators to discard the original assumption entirely rather than refine it.",
-      "⑤ If initial expectations and later observations conflict, the account that best explains the beginners' results should be accepted as the general conclusion."
+      "개발자들이 하나의 표준화된 순서가 모든 사람에게 적합할 것이라고 믿었으므로, 결정은 원래의 가정을 유지해야 한다.",
+      "의사결정자들은 초급자와 고급 학습자의 완료율이 동일할 때만 교육 순서를 수정해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 개인화는 기대 수준을 낮추지 않고도 다양한 학습자를 지원할 수 있다.",
+      "초기의 가정을 복잡하게 만드는 새로운 증거가 나타나면, 교육자들은 그것을 수정하기보다는 완전히 버려야 한다.",
+      "초기 기대와 이후의 관찰이 충돌할 경우, 초급자의 결과를 가장 잘 설명하는 주장이 일반적인 결론으로 채택되어야 한다."
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n한 교육용 앱이 수업을 단축하고 선택적 과제를 추가했다. 개발자들은 하나의 표준화된 순서가 모든 사람에게 적합할 것이라고 믿었다. 처음에는 이러한 설명이 매력적으로 보였다. 추가적인 설명 없이 전달할 수 있는 간단한 설명을 제시했기 때문이다. 실제로는 초급 학습자들이 더 많은 수업을 완료했고 고급 학습자들은 더 깊이 있는 과제를 선택했다. 두 관찰자가 동일한 사실을 인정하면서도 근본적인 가정에 다른 중요성을 부여하기 때문에 서로 다른 판단에 이를 수 있다. 개인화는 기대치를 낮추지 않으면서도 서로 다른 학습자들을 수용할 수 있다. 타당한 설명은 그 결론을 일반적인 것으로 취급하기 전에 먼저 그러한 가정들을 명확히 해야 한다. 이 결론은 처음의 가정과 동일하지 않으며, 나중의 관찰 결과와 원래 측정 방법의 한계를 고려해야 한다. 특히 새로운 증거는 이전의 설명이 생각할 수 있는 모든 상황에서 틀렸음을 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 초기의 기대와 이를 복잡하게 만드는 증거 모두를 설명해야 하며, 단순히 하나의 사례가 보편적 규칙을 입증한다고 가정해서는 안 된다.\n\n[주요 어휘]\n# 수능 영어 필수 단어/표현\n\n1. standardized sequence : 표준화된 순서\n2. account : 설명, 해석\n3. attractive : 매력적인\n4. qualification : 한정, 조건\n5. Personalization : 맞춤화, 개인화\n6. lower expectations : 기준을 낮추다\n7. explicit : 명시적인, 분명한\n8. underlying assumptions : 기저의 가정, 근본적인 가정\n9. complicates : 복잡하게 만들다\n10. universal rule : 보편적 규칙\n11. justify : 정당화하다\n12. conceivable : 생각할 수 있는, 상상 가능한\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 표준화된 단일 수열이 모두에게 적합하다는 초기 가정이 잘못되었음을 보여주므로, 이 가정을 유지해야 한다는 주장은 지문의 논지와 정반대이다.\n\n②번: 결정권자가 초보자와 상급 학습자의 완료율이 동일할 때만 교육 순서를 수정해야 한다는 주장은 지문과 어긋난다. 지문에서는 실제로 두 집단이 서로 다른 행동(초보자는 더 많은 수업 완료, 상급자는 심화 과제 선택)을 보였음에도 개인화가 효과적이었다고 설명하며, 완료율의 동일성을 조건으로 내세우지 않는다.\n\n③번: 지문에서 \"Personalization can serve different learners without lowering expectations\"는 핵심 주장이며, \"An adequate account must make those assumptions explicit\"라는 결론으로 이어지므로, 의사결정이 이 통찰을 반영해야 한다는 선지는 지문의 주장과 정확히 일치한다.\n\n④번: 새로운 증거가 기존 설명을 완전히 폐기해야 한다는 주장은 지문의 핵심과 반대된다. 지문은 새로운 증거가 이전 설명이 '모든 상황에서 틀렸음'을 증명하지 않으며, 오히려 초기 기대와 이를 복잡하게 만드는 증거를 모두 설명하는 해석을 선호해야 한다고 명시한다.\n\n⑤번: 초보자의 결과를 가장 잘 설명하는 설명을 일반적 결론으로 수용해야 한다는 주장은 지문의 취지에 어긋난다. 지문은 단일 사례가 보편적 규칙을 확립한다고 가정해서는 안 되며, 선호되는 해석은 초기 기대와 이후의 복잡한 증거를 모두 설명해야 한다고 강조한다.",
@@ -7336,11 +7336,11 @@ const QUESTION_BANK = [
     "passage": "A researcher measured urban temperatures across neighboring streets. Officials relied only on the average temperature from a distant station. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, tree shade produced sharp differences that a citywide average concealed. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. Local conditions may differ greatly from aggregate measurements. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Why Citywide Averages Capture Temperature Variation More Accurately Than Street-Level Data",
-      "② Tree Shade as the Universal Key to Resolving All Urban Temperature Disputes",
-      "③ How the Initial Station Reading Proved the Later Local Observation Entirely Wrong",
-      "④ Beyond the First Explanation: Local conditions may differ greatly from aggregate measurements",
-      "⑤ Replacing Distant Station Data with Tree Shade Measurements to Eliminate Urban Uncertainty"
+      "도시 전체 평균이 거리 수준 데이터보다 온도 변화를 더 정확하게 포착하는 이유",
+      "모든 도시 온도 분쟁을 해결하는 보편적 열쇠로서의 나무 그늘",
+      "초기 관측소 수치가 이후 현지 관측이 완전히 틀렸음을 증명한 방법",
+      "첫 번째 설명을 넘어서: 현지 조건은 집계된 측정값과 크게 다를 수 있다",
+      "도시의 불확실성을 없애기 위해 원거리 관측소 데이터를 나무 그늘 측정값으로 대체하기"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 연구자가 인접한 거리들의 도시 온도를 측정했다. 관계자들은 멀리 떨어진 관측소의 평균 온도에만 의존했다. 처음에는 그 자료가 매력적으로 보였다. 추가적인 설명 없이 전달할 수 있는 단순한 설명을 제시했기 때문이다. 실제로 나무 그늘은 도시 전체 평균이 숨기고 있던 뚜렷한 온도 차이를 만들어냈다. 이 결과는 유용한 단서를 제공하지만, 동일한 메커니즘이 모든 조건에서 작동할 것임을 입증하지는 못한다. 지역적 조건은 종합적 측정과 크게 다를 수 있다. 더욱 타당한 추론은 의도적으로 제한적이다. 관찰된 대조를 설명하면서도 모든 불확실성이 사라졌다고 주장하지 않는다. 이 결론은 처음의 가정과 동일하지 않다. 후속 관찰과 원래 측정의 한계를 고려해야 한다. 특히 새로운 증거는 초기의 설명이 모든 가능한 상황에서 오류였다고 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 단일 사례가 보편적 법칙을 입증한다고 주장하지 않으면서, 초기의 기대와 이를 복잡하게 만드는 증거를 모두 설명해야 한다.\n\n[주요 어휘]\naggregate measurements : 통합/전체 측정값\nconcealed : 숨긴, 감춘\ninference : 추론, 결론\nmechanism : 작용 원리, 메커니즘\nqualify : 한정하다, 조건을 붙이다\nsharp differences : 뚜렷한 차이\naccount : 설명, 보고\ncomplicates : 복잡하게 만들다\njustify : 정당화하다\nuniversal rule : 보편적 규칙\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 도시 전체 평균이 거리 수준의 데이터보다 온도 변화를 더 정확하게 포착한다고 주장하지만, 지문은 오히려 도시 전체 평균(citywide average)이 나무 그늘로 인한 급격한 차이를 숨겼다(concealed)고 명시하며 평균 측정치의 한계를 지적하고 있으므로 지문의 핵심 내용과 정반대이다.\n\n②번: ②는 나무 그늘이 모든 도시 온도 분쟁을 해결하는 보편적 열쇠라고 주장하지만, 지문은 '동일한 메커니즘이 모든 조건에서 작동한다고 단정할 수 없다(does not establish that the same mechanism would operate under every set of conditions)'고 명시하며 단일 사례로 보편적 규칙을 세울 수 없음을 강조하고 있으므로 오답이다.\n\n③번: ③은 초기 기상 관측소 수치가 이후의 지역 관찰을 완전히 틀렸음을 증명했다고 주장하지만, 지문은 새로운 증거가 해석을 바꿀 수 있을지언정 기존의 설명이 모든 상황에서 틀렸음을 증명하지는 않는다(without proving that the earlier account was mistaken in every conceivable setting)고 명시하고 있으므로 오답이다.\n\n⑤번: ⑤는 먼 기상 관측소 데이터를 나무 그늘 측정값으로 대체함으로써 도시의 불확실성을 완전히 제거할 수 있다고 주장하지만, 지문은 더 강한 추론도 의도적으로 제한적이며 모든 불확실성이 사라진 척해서는 안 된다(without pretending that all uncertainty has disappeared)고 강조하고 있으므로 지문의 결론과 상충한다.",
@@ -7438,11 +7438,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA school measured the effect of quiet spaces on learning. Administrators tried to impose one ideal study environment. In fact, some pupils worked better alone while others needed brief discussion to clarify ideas. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To request a reassessment that accounts for conflicting evidence",
-      "② To suggest that quiet spaces consistently benefit all students equally",
-      "③ To propose replacing individual study with group discussion as the sole learning method",
-      "④ To argue that the original project should be abandoned in favor of a new one",
-      "⑤ To praise the committee for designing an evaluation that covered every learning environment"
+      "상충되는 증거를 반영한 재평가를 요청하기 위해",
+      "조용한 공간이 모든 학생에게 일관되게 동등한 혜택을 준다고 제안하기 위해",
+      "개인 학습을 그룹 토론으로 대체하여 유일한 학습 방법으로 삼을 것을 제안하기 위해",
+      "원래 프로젝트를 포기하고 새로운 프로젝트로 대체해야 한다고 주장하기 위해",
+      "모든 학습 환경을 아우르는 평가를 설계한 위원회를 칭찬하기 위해"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n검토 위원회께,\n\n한 학교에서 조용한 공간이 학습에 미치는 영향을 측정했습니다. 행정 담당자들은 하나의 이상적인 학습 환경을 강제하려고 했습니다. 실제로 어떤 학생들은 혼자일 때 더 잘 공부했던 반면, 다른 학생들은 아이디어를 명확히 하기 위해 짧은 토론이 필요했습니다. 저는 원래의 프로젝트를 폐기하라고 요청하는 것이 아닙니다. 대신 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시적으로 서술할 것을 요청합니다. 이러한 검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\n# 수능 영어 지문 주요 단어/표현\n\n1. Review Committee : 심사 위원회\n2. measure : 측정하다\n3. effect : 영향, 효과\n4. impose : 강요하다, 부과하다\n5. ideal : 이상적인\n6. environment : 환경\n7. clarify : 명확히 하다, 분명히 하다\n8. dismiss : 기각하다, 무시하다\n9. explicitly : 명시적으로, 명확하게\n10. conclusion : 결론\n11. assessment : 평가, 사정\n12. fairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 이 선택지는 조용한 공간이 모든 학생에게 동등하게 효과적이라고 주장한다고 보지만, 지문에서는 오히려 '일부 학생은 혼자 공부할 때, 다른 학생은 간단한 토론이 필요하다'고 언급하며 단일 환경의 한계를 지적하고 있으므로 글의 목적과 정반대된다.\n\n③번: 이 선택지는 개인 학습을 집단 토론으로 완전히 대체하자고 제안한다고 보지만, 필자는 특정 방식을 유일한 학습법으로 강요하는 것 자체를 문제 삼고 있으며 두 방식 모두를 고려한 균형 잡힌 평가를 요청하고 있을 뿐이다.\n\n④번: 이 선택지는 원래 프로젝트를 폐기하고 새로운 것으로 대체해야 한다고 주장한다고 보지만, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시적으로 밝히며 원래 프로젝트의 폐기를 원하지 않는다고 직접 부정하고 있다.\n\n⑤번: 이 선택지는 위원회가 모든 학습 환경을 다룬 평가를 설계한 것에 대해 칭찬한다고 보지만, 지문에서 필자는 오히려 초기 결론의 한계가 명시되지 않았다고 지적하며 평가의 보완을 요청하고 있으므로 글의 태도와 반대된다.",
@@ -7455,11 +7455,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. A team assumed that physical activity could fully capture wellbeing. A clinical researcher compared self-reported fatigue with activity logs. When I learned that the measures diverged most on days with emotional stress, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from initial reassurance to full acceptance of the activity-based measure",
-      "② from skepticism about fatigue logs to confidence in self-reported data alone",
-      "③ from confidence to reluctance to revise the publicly defended account",
-      "④ from confidence to reflective curiosity",
-      "⑤ from distrust of the clinical researcher to reliance on activity logs only"
+      "초기 안도감에서 활동 기반 측정 방식의 완전한 수용으로",
+      "피로 기록에 대한 회의감에서 자가 보고 데이터에만 의존하는 확신으로",
+      "확신에서 공개적으로 옹호한 견해를 수정하려는 거부감으로",
+      "확신에서 성찰적 호기심으로",
+      "임상 연구자에 대한 불신에서 활동 기록에만 의존하는 태도로"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n처음에는 겉으로 단순해 보이는 설명에 안심했다. 어떤 팀은 신체활동이 웰빙을 완전히 포착할 수 있다고 가정했다. 임상 연구원은 자가 보고된 피로를 활동 기록과 비교했다. 감정적 스트레스가 있는 날에 측정값들이 가장 크게 벗어난다는 것을 알게 되자, 나의 확신이 흔들렸다. 내 기대를 뒷받침하는 결과에만 집중함으로써 얼마나 많은 것을 놓쳤을까 하는 의문이 들었다. 나는 그 전의 설명을 공개적으로 옹호했기 때문에 이러한 한계를 인정하기 싫었다. 그러나 관찰 결과들을 더 자세히 비교할수록 수정의 필요성이 더욱 명확해졌다. 결국 나는 모든 세부 사항에 대해 여전히 확실하지 않았지만, 처음 인상을 옹호하기보다는 이를 조사하려는 의지가 더욱 생겼다.\n\n[주요 어휘]\nreassured : 안심한, 확신을 얻은\nstraightforward : 간단한, 명확한\ndiverged : 달랐다, 벗어났다\nemotional stress : 정서적 스트레스\nconfidence weakened : 확신이 약해졌다\nmiss : 놓치다, 간과하다\nresisted : 저항했다, 거부했다\nadmit : 인정하다\nlimitation : 한계, 제한\nrevision : 수정, 재검토\nwilling to : ~하기를 기꺼이 하다\ndefend : 옹호하다, 방어하다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 '활동 기반 측정 방식에 대한 완전한 수용'으로 끝난다고 보지만, 지문 마지막에서 화자는 여전히 모든 세부 사항에 대해 불확실하다고 밝히며 첫 인상을 방어하기보다 탐구하려는 의지를 보일 뿐, 활동 기반 측정 방식을 완전히 받아들이는 결론에 도달하지 않는다.\n\n②번: ②는 '피로 기록에 대한 회의'에서 '자기 보고 데이터에 대한 확신'으로 변화한다고 보지만, 지문에서 화자는 자기 보고 피로도와 활동 기록 사이의 괴리를 발견하고 한쪽에만 확신을 갖게 되는 것이 아니라 오히려 두 측정치 모두를 비교하며 기존 설명의 한계를 인식하는 방향으로 나아간다.\n\n③번: ③은 '공개적으로 옹호한 견해를 수정하기를 꺼리는' 상태로 끝난다고 보지만, 지문에서 화자는 처음에는 한계를 인정하기를 저항했으나 결국 관찰을 꼼꼼히 비교할수록 수정의 필요성을 명확히 인식하고 탐구 의지를 갖게 되므로, 마지막 심경은 수정을 거부하는 것이 아니라 반성적 호기심 쪽에 가깝다.\n\n⑤번: ⑤는 '임상 연구자에 대한 불신'에서 '활동 기록에만 의존'하는 변화로 보지만, 지문에서 화자는 임상 연구자를 불신한다는 내용이 없으며, 활동 기록만을 신뢰하게 된다는 결론 역시 등장하지 않는다. 화자는 오히려 활동 기반 측정 방식의 한계를 인식하고 더 넓은 탐구 자세를 취하게 된다.",
@@ -7472,11 +7472,11 @@ const QUESTION_BANK = [
     "passage": "A city painted safe routes to school on the pavement. The original project focused only on paint and signs. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, children used them more when crossings were supervised and parents understood the map. The initial explanation appealed to a familiar measure of success, yet that measure ignored who or what was excluded from the observation. Infrastructure works when physical design and social practices reinforce each other. A better judgment requires distinguishing what the evidence directly establishes from the larger claim someone hopes to make. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Decision-makers should prioritize painted routes and visible signs, since physical infrastructure alone is sufficient to change children's behavior.",
-      "② Decisions should reflect this insight: infrastructure works when physical design and social practices reinforce each other.",
-      "③ If the initial account of a school route project is appealing, decision-makers should retain it even when supervision and parental awareness affect the outcome.",
-      "④ An interpretation of the school route project should focus on disproving the original assumption rather than accounting for both the initial expectation and the complicating evidence.",
-      "⑤ Decisions should retain the original assumption because the original project focused only on paint and signs."
+      "의사 결정자는 물리적 인프라만으로도 아이들의 행동을 바꾸는 데 충분하므로, 색칠된 경로와 눈에 보이는 표지판을 우선시해야 한다.",
+      "의사 결정자는 물리적 설계와 사회적 관행이 서로를 강화할 때 인프라가 효과를 발휘한다는 통찰을 반영해야 한다.",
+      "통학로 프로젝트에 대한 초기 설명이 매력적이라면, 의사 결정자는 감독과 학부모 인식이 결과에 영향을 미치더라도 그것을 유지해야 한다.",
+      "통학로 프로젝트의 해석은 초기 가정과 복잡해진 증거 양쪽을 고려하기보다 원래 가정을 반증하는 데 초점을 맞춰야 한다.",
+      "원래 프로젝트가 색칠과 표지판에만 집중했으므로 의사 결정자는 원래의 가정을 유지해야 한다."
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n어느 도시가 학교로 가는 안전한 경로를 포장도로에 그려 표시했다. 원래 프로젝트는 페인트와 표지판에만 초점을 맞추었다. 처음에는 이 설명이 매력적으로 보였다. 추가 설명 없이도 전달할 수 있는 단순한 해석을 제시했기 때문이다. 실제로 건널목이 감시를 받고 부모들이 지도를 이해했을 때 아이들이 더 많이 이용했다. 초기 설명은 친숙한 성공 기준에 호소했지만, 그 기준은 관찰에서 누가 혹은 무엇이 제외되었는지를 무시했다. 기반시설은 물리적 설계와 사회적 관행이 서로를 강화할 때 작동한다. 더 나은 판단을 위해서는 증거가 직접적으로 입증하는 것과 누군가가 주장하고자 하는 더 큰 주장을 구별해야 한다. 이 결론은 처음의 가정과 동일하지 않다. 나중의 관찰과 원래 기준의 한계를 고려해야 한다. 특히 새로운 증거는 초기 설명이 상상 가능한 모든 상황에서 잘못되었음을 증명하지 않고도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 초기의 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단일한 사례가 보편적 규칙을 입증한다고 주장해서는 안 된다.\n\n[주요 어휘]\ninfrastructure : 기반시설, 하부구조\nreinforce : 강화하다, 보강하다\njudgment : 판단, 판정\nestablish : 확립하다, 증명하다\nqualification : 한정, 제한\naccount : 설명, 보고\nmeasure of success : 성공의 척도\nexclude : 제외하다, 배제하다\ncomplicates : 복잡하게 하다\nconceivable : 상상할 수 있는, 가능한\ninterpretation : 해석, 이해\nuniversal rule : 보편적 규칙\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①은 '물리적 인프라만으로도 아이들의 행동을 바꾸기에 충분하다'고 주장하지만, 지문은 아이들이 횡단보도 감독과 부모의 지도가 있을 때 더 많이 활용했다고 명시하며 물리적 설계와 사회적 실천이 서로 강화될 때 인프라가 작동한다고 밝히고 있어, 페인트와 표지판만을 우선시하라는 주장은 지문의 핵심 결론과 정면으로 배치된다.\n\n③번: ③은 초기 설명이 매력적이면 감독이나 부모 인식이 결과에 영향을 미치더라도 그것을 유지해야 한다고 주장하지만, 지문은 나중의 관찰과 원래 측정의 한계를 반드시 고려해야 하며 새로운 증거가 해석을 바꾸는 것을 정당화할 수 있다고 명확히 서술하고 있어 이 선택지는 지문의 주장과 반대된다.\n\n④번: ④는 해석이 원래 가정을 반증하는 데 초점을 맞춰야 한다고 주장하지만, 지문은 새로운 증거가 이전 설명이 모든 상황에서 틀렸음을 증명하지 않고도 해석 변경을 정당화할 수 있다고 하며, 선호되는 해석은 초기 기대와 그것을 복잡하게 만드는 증거 모두를 설명해야 한다고 강조하므로 이 선택지는 지문의 결론과 어긋난다.\n\n⑤번: ⑤는 원래 프로젝트가 페인트와 표지판에만 집중했다는 이유로 원래 가정을 유지해야 한다고 주장하지만, 지문은 초기 설명이 관찰에서 배제된 것을 무시했다고 비판하며 더 나은 판단은 증거가 직접 입증하는 것과 더 큰 주장을 구별해야 한다고 서술하고 있어 원래 가정을 그대로 고수하라는 주장은 지문의 논지와 상충한다.",
@@ -7489,11 +7489,11 @@ const QUESTION_BANK = [
     "passage": "A historian reconstructed the story of a canceled expedition. A later memoir blamed one person for the failure. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, letters showed that practical delays, not a single dramatic dispute, caused the decision. The striking feature of the result was not its size but the mismatch between the expected mechanism and the one actually observed. Simple narratives can obscure the accumulation of ordinary causes. The conclusion therefore depends on comparing two interpretations, rather than merely repeating the most visible outcome. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① How a Single Dramatic Dispute Shapes the Final Outcome of an Expedition",
-      "② When the Most Visible Account Proves More Reliable Than Later Evidence",
-      "③ Practical Delays as the Only Factor Worth Examining in Historical Records",
-      "④ Beyond the First Explanation: Simple narratives can obscure the accumulation of ordinary causes",
-      "⑤ Replacing the Original Interpretation Once New Evidence Appears"
+      "단 하나의 극적인 갈등이 탐험의 최종 결과를 형성하는 방법",
+      "가장 눈에 띄는 설명이 나중의 증거보다 더 신뢰할 만한 경우",
+      "역사적 기록에서 검토할 가치 있는 유일한 요인으로서의 현실적인 지연",
+      "첫 번째 설명을 넘어서: 단순한 서사가 평범한 원인들의 축적을 가릴 수 있다",
+      "새로운 증거가 나타나면 원래의 해석을 대체하기"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 역사가가 취소된 원정의 이야기를 재구성했다. 나중에 나온 회고록은 그 실패의 원인을 한 사람에게 돌렸다. 처음에 이 설명은 매력적으로 보였다. 더 이상의 설명 없이도 전달할 수 있는 단순한 설명을 제시했기 때문이었다. 실제로 편지들은 한 건의 극적인 분쟁이 아니라 실질적인 지연들이 그 결정을 초래했음을 보여주었다. 이 결과의 놀라운 특징은 그 규모가 아니라 예상했던 원인과 실제로 관찰된 원인 사이의 불일치였다. 단순한 서사는 평범한 원인들의 축적을 가릴 수 있다. 따라서 결론은 가장 눈에 띄는 결과를 단순히 반복하기보다는 두 가지 해석을 비교하는 데 달려 있다. 이 결론은 처음 가정과 동일하지 않으며, 이후의 관찰과 원래 추정의 한계를 설명해야 한다. 특히 새로운 증거는 이전 설명이 모든 상황에서 잘못되었다는 것을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 결과적으로 선호되는 해석은 초기의 예상과 그것을 복잡하게 하는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 확립한다고 가정해서는 안 된다.\n\n[주요 어휘]\n# 수능 영어 지문 주요 단어/표현\n\n1. reconstruct : 재구성하다, 복원하다\n2. canceled expedition : 취소된 원정(탐험)\n3. memoir : 회고록, 자서전\n4. blame : ~의 책임을 지우다, 비난하다\n5. attractive : 매력적인, 설득력 있는\n6. practical delays : 실질적인 지연\n7. obscure : 가리다, 불명확하게 하다\n8. accumulation : 축적, 누적\n9. mismatch : 불일치, 맞지 않음\n10. account for : ~을 설명하다, 차지하다\n11. complicates : 복잡하게 만들다\n12. pretend : ~인 척하다, 가장하다\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 '단 하나의 극적인 분쟁이 탐험 실패의 최종 결과를 결정짓는다'고 주장하지만, 지문은 오히려 회고록이 한 사람에게 책임을 돌린 단순한 설명이 매력적으로 보였을 뿐 실제로는 편지들을 통해 단일한 극적 분쟁이 아닌 실질적인 지연들이 원인이었음이 밝혀졌다고 서술한다. 즉, 지문은 단일 분쟁 중심의 설명을 반례로 제시하며 비판하므로 이를 제목으로 삼는 것은 지문의 핵심 주장과 정반대이다.\n\n②번: ②는 '가장 눈에 띄는 설명이 나중 증거보다 더 신뢰할 만하다'고 주장하지만, 지문은 단순히 가장 눈에 잘 보이는 결과를 반복하는 것이 아니라 두 가지 해석을 비교해야 한다고 명시하며, 새로운 증거가 해석을 바꾸는 것을 정당화할 수 있다고 말한다. 따라서 초기의 가시적인 설명이 더 신뢰성 있다는 주장은 지문의 논지와 직접적으로 상충한다.\n\n③번: ③은 '실질적인 지연이 역사 기록에서 검토할 가치가 있는 유일한 요소'라고 단정하지만, 지문은 실질적 지연이 단일 원인 설명보다 더 정확하다는 점을 보여줄 뿐, 그것만이 유일한 고려 요소라고 주장하지 않는다. 오히려 지문은 초기 기대와 그것을 복잡하게 만드는 증거 모두를 설명해야 한다고 강조하며 단일 요인 환원을 경계한다.\n\n⑤번: ⑤는 '새로운 증거가 나타나면 기존 해석을 완전히 대체해야 한다'고 주장하지만, 지문은 새로운 증거가 해석 변경을 정당화할 수 있으나 그것이 기존 설명이 모든 상황에서 틀렸음을 증명하지는 않는다고 명시적으로 밝힌다. 또한 단 하나의 사례가 보편적 규칙을 확립한다고 가정해서는 안 된다고 경고하므로, 완전한 대체를 함의하는 ⑤는 지문의 결론과 다르다.",
@@ -7625,11 +7625,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA beekeeper recorded flowering times across several valleys. A farm report focused only on total yearly flower numbers. In fact, unusual warmth shifted blossoms earlier than the arrival of some pollinators. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To suggest replacing the beekeeper's field data with a standardized farm report",
-      "② To confirm that the total yearly flower count is a sufficient measure of pollinator activity",
-      "③ To propose excluding early-blooming valleys from the next funding evaluation entirely",
-      "④ To request a reassessment that accounts for conflicting evidence",
-      "⑤ To warn that warming temperatures will permanently disrupt all future pollinator studies"
+      "양봉가의 현장 데이터를 표준화된 농업 보고서로 대체할 것을 제안하기 위해",
+      "연간 총 꽃 수가 꽃가루 매개체 활동의 충분한 지표임을 확인하기 위해",
+      "다음 자금 평가에서 이른 개화 계곡을 완전히 제외할 것을 제안하기 위해",
+      "상충하는 증거를 고려한 재평가를 요청하기 위해",
+      "기온 상승이 향후 모든 꽃가루 매개체 연구를 영구적으로 방해할 것임을 경고하기 위해"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n평가위원회 귀중,\n\n한 양봉업자가 여러 계곡의 개화 시기를 기록했습니다. 농장 보고서는 연간 총 개화 수만 집중했습니다. 실제로 비정상적인 따뜻함으로 인해 꽃들이 일부 수분 매개자의 도래보다 먼저 피었습니다. 저는 원래 프로젝트를 기각하도록 요청하는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시적으로 밝혀줄 것을 요청합니다. 이러한 변경이 없으면, 다음 자금 지원 결정은 프로젝트의 실제 성과가 아닌 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nbeekeeper : 양봉가\nflowering times : 개화 시간/시기\npollinator : 수분 매개자\ndismiss : 무시하다, 배제하다\nevaluation : 평가\nadditional evidence : 추가 증거\nexplicitly : 명시적으로, 분명히\nlimits : 한계, 제한\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성과\nfunding decision : 자금 지원 결정\nreward : 보상하다\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 양봉가의 현장 데이터를 표준화된 농장 보고서로 대체하자고 제안하는 내용이지만, 글쓴이는 오히려 농장 보고서가 연간 꽃 수만을 집계한 불완전한 자료임을 지적하며 양봉가의 추가 증거를 평가에 포함시킬 것을 요청하고 있으므로 글의 목적과 정반대이다.\n\n②번: ②는 연간 꽃 개수 합계가 화분 매개자 활동을 측정하는 충분한 지표라고 확인하는 내용이지만, 글쓴이는 해당 수치가 화분 매개자의 도착 시기와 개화 시기의 불일치를 반영하지 못한다는 점에서 불완전한 지표라고 비판하고 있으므로 지문의 주장과 정반대이다.\n\n③번: ③은 조기 개화 계곡을 차기 자금 지원 평가에서 완전히 제외하자고 제안하는 내용이지만, 글쓴이는 기존 프로젝트를 기각하거나 특정 지역을 배제하자는 것이 아니라 추가 증거를 포함하여 초기 결론의 한계를 명시하는 재평가를 요청하고 있으므로 글의 목적과 다르다.\n\n⑤번: ⑤는 온난화가 앞으로의 모든 화분 매개자 연구를 영구적으로 방해할 것이라고 경고하는 내용이지만, 글쓴이는 기온 상승으로 인한 개화 시기 변화를 현재 평가의 한계를 보완하는 근거로 언급하는 데 그칠 뿐 미래 연구 전반에 대한 경고를 목적으로 삼고 있지 않다.",
@@ -7642,11 +7642,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Restorers debated whether polishing would erase evidence of public use. An art historian examined scratches on a public statue. When I learned that some marks came from centuries of visitors touching its surface, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from confidence to a firm rejection of the restorers' original judgment",
-      "② from confidence to reflective curiosity",
-      "③ from curiosity about the scratches to indifference toward the statue's history",
-      "④ from initial reassurance to regret over having examined the statue at all",
-      "⑤ from uncertainty about the marks to conviction that the visitors had damaged the statue"
+      "확신에서 복원가의 원래 판단에 대한 단호한 거부로",
+      "확신에서 성찰적 호기심으로",
+      "긁힌 자국에 대한 호기심에서 조각상의 역사에 대한 무관심으로",
+      "초기 안도감에서 조각상을 살펴본 것에 대한 후회로",
+      "흔적에 대한 불확실성에서 방문자들이 조각상을 훼손했다는 확신으로"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n처음에는 겉보기에 간단한 설명에 안심했다. 복원가들은 광택 처리가 공개 사용의 증거를 지워버릴 것인지에 대해 논쟁했다. 한 미술사학자는 공개 동상의 스크래치를 살펴봤다. 어떤 흔적들이 수백 년간 방문객들이 표면을 만져온 것에서 비롯되었다는 것을 알게 되자, 나의 확신이 흔들렸다. 내 기대를 뒷받침하는 결과에만 주목함으로써 내가 얼마나 많은 것을 놓쳤을지 의문이 들었다. 나는 내 판단을 다시 생각해 봤다. 결국 모든 세부 사항에 대해 여전히 확실하지 않았지만, 내 첫인상을 고수하기보다 조사하려는 의향이 더 생겼다.\n\n[주요 어휘]\nreassured : 안심한, 안도감을 느낀\nstraightforward : 명확한, 간단한\npolishing : 광내기, 연마\nerase : 지우다, 제거하다\nevidence : 증거, 흔적\nscratches : 긁힌 자국, 스크래치\nweakened : 약해졌다, 흔들렸다\nconfidence : 확신, 신뢰\nmissed : 놓치다, 놓쳤다\nexpectation : 예상, 기대\nreconsidered : 재검토하다, 다시 생각하다\ndefend : 옹호하다, 방어하다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: 지문 마지막 문장에서 화자는 복원가들의 판단을 단호히 거부한 것이 아니라 오히려 자신의 첫인상을 방어하기보다 더 탐구하려는 태도를 갖게 되었다고 했으므로, 'firm rejection(단호한 거부)'은 지문의 내용과 다르다.\n\n②번: 저자는 초반에 \"reassured\"(확신함)로 시작하여, 새로운 증거를 접한 후 \"wondered\"와 \"reconsidered\"를 거쳐 \"more willing to investigate\"(조사하려는 의욕)로 변화하므로 '확신에서 성찰적 호기심으로'의 변화를 정확히 포착한다.\n\n③번: 지문에서 화자는 흠집의 역사적 맥락을 알게 된 후 오히려 더 깊이 탐구하려는 의지를 보였으므로, 조각상의 역사에 무관심해졌다는 'indifference(무관심)'는 지문의 흐름과 정반대의 심경이다.\n\n④번: 지문에서 화자는 조각상을 살펴본 것 자체를 후회하는 감정을 전혀 드러내지 않았으며, 오히려 더 조사하려는 의지가 생겼다고 했으므로 'regret(후회)'은 지문에 근거가 없다.\n\n⑤번: 지문에서 화자는 방문객들이 조각상을 훼손했다는 확신에 이르지 않았으며, 끝까지 모든 세부사항에 대해 불확실하다고 명시했으므로 'conviction(확신)'은 지문의 결말과 일치하지 않는다.",
@@ -7659,11 +7659,11 @@ const QUESTION_BANK = [
     "passage": "A city piloted a shared cargo bicycle program. Sponsors cited overall rental growth as complete success. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, families used the bikes for errands, but users living on steep hills participated less. Two observers could accept the same facts yet reach different judgments because they attached different importance to the underlying assumptions. Program evaluation should consider geographic barriers hidden by aggregate totals. An adequate account must make those assumptions explicit before treating its conclusion as general. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should retain the original assumption because sponsors cited overall rental growth as complete success.",
-      "② If geographic barriers complicate the results, sponsors should withdraw aggregate rental data from the evaluation entirely.",
-      "③ Decision-makers should treat the sponsors' initial account as conclusive once overall rental growth has been confirmed.",
-      "④ Decisions should reflect this insight: program evaluation should consider geographic barriers hidden by aggregate totals.",
-      "⑤ A new observation about hill-dwelling users should prompt evaluators to dismiss the original rental data as mistaken in every respect."
+      "후원자들이 전체 대여 증가를 완전한 성공으로 꼽았으므로 결정은 원래의 가정을 유지해야 한다.",
+      "지리적 장벽이 결과를 복잡하게 만든다면 후원자들은 집계 대여 데이터를 평가에서 완전히 제외해야 한다.",
+      "전체 대여 증가가 확인된 이후에는 의사결정자들이 후원자의 초기 설명을 결정적인 것으로 취급해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 프로그램 평가는 집계 수치에 가려진 지리적 장벽을 고려해야 한다.",
+      "언덕 거주 사용자에 관한 새로운 관찰이 나타나면 평가자들은 원래 대여 데이터를 모든 면에서 잘못된 것으로 간주해야 한다."
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n어느 도시가 공유 화물 자전거 프로그램을 시범 운영했다. 스폰서들은 전체 대여 증가를 완전한 성공으로 언급했다. 처음에는 이러한 설명이 매력적으로 보였다. 왜냐하면 추가 설명 없이도 전달할 수 있는 단순한 설명을 제공했기 때문이다. 실제로 가족들은 이 자전거를 심부름에 사용했지만, 가파른 언덕에 사는 사용자들은 참여도가 낮았다. 두 명의 관찰자가 동일한 사실을 받아들이더라도 기저에 있는 가정에 다른 중요성을 부여했기 때문에 서로 다른 판단에 도달할 수 있다. 프로그램 평가는 총합 수치에 숨겨진 지리적 장벽을 고려해야 한다. 적절한 설명은 결론을 일반적인 것으로 취급하기 전에 그러한 가정을 명확히 해야 한다. 이 결론은 첫 번째 가정과 동일하지 않으며, 나중의 관찰과 원래 측정 방법의 한계를 고려해야 한다. 특히 새로운 증거는 초기 설명이 모든 상황에서 잘못되었음을 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 초기 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단일한 사례가 보편적 규칙을 입증한다고 가장해서는 안 된다.\n\n[주요 어휘]\n1. pilot : 시범 운영하다\n2. aggregate : 합계, 총합\n3. geographic barriers : 지리적 장애물\n4. underlying assumptions : 근본적인 가정\n5. qualification : 조건, 한정\n6. explicit : 명시적인, 분명한\n7. account : 설명, 보고\n8. complicates : 복잡하게 하다, 어렵게 만들다\n9. universal rule : 보편적인 규칙\n10. interpretation : 해석, 이해\n11. justify : 정당화하다\n12. conceivable : 생각할 수 있는, 상상 가능한\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: 지문은 원래 가정을 유지하라고 주장하지 않으며, 오히려 숨겨진 지리적 장벽을 고려하여 초기 해석을 수정해야 한다고 명시하고 있다.\n\n②번: 지리적 장벽이 결과를 복잡하게 만든다고 해서 집계 임대 데이터를 평가에서 완전히 제거해야 한다는 것은 지문의 주장과 다르다. 지문은 집계 총계에 숨겨진 지리적 장벽을 고려해야 한다고 말할 뿐, 집계 데이터 자체를 폐기하라고 주장하지 않는다.\n\n③번: 전체 임대 성장이 확인되었다고 해서 후원자의 초기 설명을 결정적인 것으로 받아들여야 한다는 주장은 지문과 반대된다. 지문은 초기 설명이 단순하고 추가적인 조건 없이 전달될 수 있어 매력적으로 보였지만, 나중의 관찰과 원래 측정치의 한계를 반드시 반영해야 한다고 강조한다.\n\n④번: 지문의 핵심은 집계된 통계에 숨겨진 지리적 장벽(가파른 언덕에 사는 사용자의 낮은 참여율)을 고려하여 프로그램을 평가해야 한다는 것으로, 이는 지문 전체의 주장을 정확히 반영한다.\n\n⑤번: 새로운 관찰이 원래의 임대 데이터를 모든 면에서 잘못된 것으로 폐기하게 해야 한다는 주장은 지문의 내용과 어긋난다. 지문은 새로운 증거가 초기 설명이 모든 가능한 상황에서 틀렸음을 증명하지 않고도 해석을 바꾸는 것을 정당화할 수 있다고 명시적으로 밝히고 있다.",
@@ -7676,11 +7676,11 @@ const QUESTION_BANK = [
     "passage": "A linguist studied how speakers use pauses while telling stories. An automatic transcription system removed every silence. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, long pauses often appeared before meaningful contrasts rather than memory failures. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. Features that look like noise may carry communicative information. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① How Automatic Transcription Systems Eliminate Communicative Pauses Entirely",
-      "② Silence as a Memory Failure: Why Pauses Reveal a Speaker's Cognitive Limits",
-      "③ Why Long Pauses Before Meaningful Contrasts Confirm the Original Assumption",
-      "④ Beyond the First Explanation: Features that look like noise may carry communicative information",
-      "⑤ Replacing Earlier Linguistic Accounts Once New Evidence Proves Them Wrong"
+      "자동 전사 시스템이 의사소통적 휴지를 완전히 제거하는 방법",
+      "기억 실패로서의 침묵: 휴지가 화자의 인지적 한계를 드러내는 이유",
+      "의미 있는 대조 앞의 긴 휴지가 원래의 가정을 확인하는 이유",
+      "첫 번째 설명을 넘어서: 잡음처럼 보이는 특성이 의사소통적 정보를 담을 수 있다",
+      "새로운 증거가 기존 언어학 이론이 틀렸음을 증명하면 그것을 대체하기"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n한 언어학자가 이야기를 할 때 화자들이 어떻게 침묵을 활용하는지 연구했다. 자동 필사 시스템은 모든 침묵을 제거해 버렸다. 처음에는 그 기록이 매력적으로 보였다. 추가 설명 없이 전달할 수 있는 단순한 설명을 제시했기 때문이다. 실제로 긴 침묵은 기억 실패보다는 의미 있는 대비 앞에 자주 나타났다. 그 결과는 유용한 단서를 제공하지만, 모든 조건 하에서 동일한 메커니즘이 작동할 것이라는 것을 증명하지는 못한다. 소음처럼 보이는 특징들이 의사소통 정보를 담고 있을 수 있다. 더 강력한 추론은 의도적으로 제한된다. 즉, 불확실성이 완전히 사라졌다고 가정하지 않으면서 관찰된 대비를 설명한다. 이 결론은 처음 가정과 동일하지 않으며, 이후의 관찰과 원래 측정의 한계를 고려해야 한다. 특히, 새로운 증거는 이전의 설명이 모든 가능한 상황에서 잘못되었다는 것을 증명하지 않으면서도 해석을 바꾸는 것을 정당화할 수 있다. 따라서 선호되는 해석은 초기의 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 입증한다고 가정해서는 안 된다.\n\n[주요 어휘]\n1. linguist : 언어학자\n2. automatic transcription system : 자동 전사 시스템\n3. silence : 침묵, 무음\n4. at first : 처음에는\n5. attractive : 매력적인, 끌리는\n6. meaningful contrasts : 의미 있는 대비\n7. memory failures : 기억 실패\n8. mechanism : 메커니즘, 작동 원리\n9. noise : 노이즈, 불필요한 것\n10. communicative information : 의사소통 정보\n11. inference : 추론, 결론\n12. justify : 정당화하다, 근거를 제시하다\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n①번: ①은 자동 전사 시스템이 의사소통적 휴지를 '완전히 제거한다'는 점을 제목으로 삼고 있으나, 지문에서 자동 전사 시스템이 침묵을 제거한 것은 연구의 출발점에 불과하며, 글의 핵심은 그로 인해 놓친 휴지의 의미를 재해석하는 과정에 있으므로 지문 전체의 주제를 포괄하지 못한다.\n\n②번: ②는 긴 휴지가 화자의 기억 실패를 드러낸다고 주장하지만, 지문은 오히려 긴 휴지가 기억 실패가 아니라 의미 있는 대조 앞에서 자주 나타난다고 명시하며 이 초기 가정을 반박하고 있으므로 지문의 내용과 정반대이다.\n\n③번: ③은 긴 휴지가 의미 있는 대조 앞에 나타난다는 새로운 증거가 '원래의 가정을 확인해 준다'고 표현하지만, 지문은 새로운 증거가 기존 해석을 수정할 근거가 되며 단일 사례로 보편적 규칙을 세울 수 없다고 강조하므로 지문의 논지와 어긋난다.\n\n⑤번: ⑤는 새로운 증거가 이전의 언어학적 설명이 '틀렸음을 증명'하면 그것을 대체해야 한다고 시사하지만, 지문은 새 증거가 이전 설명이 모든 상황에서 틀렸음을 입증하는 것은 아니며 해석을 수정하되 이전 설명의 한계를 인정하는 방식을 취해야 한다고 명확히 밝히고 있으므로 지문의 핵심 논지와 다르다.",
@@ -7812,11 +7812,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA gardener compared lawns cut at two different heights. The neighborhood argued over a single best height for every area. In fact, taller grass retained moisture longer yet offered less space for sports. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To suggest that the original project be replaced by a taller grass maintenance plan",
-      "② To propose that funding decisions be based solely on the initial lawn height evaluation",
-      "③ To request a reassessment that accounts for conflicting evidence",
-      "④ To argue that moisture retention should be the only criterion for judging lawn conditions",
-      "⑤ To recommend that the committee adopt a single grass height standard for all neighborhood areas"
+      "원래 프로젝트를 더 긴 잔디 관리 계획으로 대체할 것을 제안하기 위해",
+      "초기 잔디 높이 평가에만 근거하여 예산 결정을 내릴 것을 제안하기 위해",
+      "상충되는 증거를 고려한 재평가를 요청하기 위해",
+      "수분 보유가 잔디 상태를 판단하는 유일한 기준이 되어야 한다고 주장하기 위해",
+      "위원회가 모든 주거 구역에 단일 잔디 높이 기준을 채택할 것을 권고하기 위해"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 명의 정원사가 서로 다른 높이로 깎은 잔디를 비교했습니다. 그 지역사회는 모든 곳에 적용할 수 있는 단 하나의 최적 높이를 두고 논쟁했습니다. 사실 키 큰 풀은 수분을 더 오래 유지했지만 스포츠를 위한 공간은 더 적게 제공했습니다. 저는 원래 프로젝트를 무시하도록 요청하는 것이 아닙니다. 오히려 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 명시할 것을 요청합니다. 이러한 변화가 없다면, 다음 자금 지원 결정은 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\n# 수능 영어 중요 단어/표현\n\n1. retain : 보유하다, 유지하다\n2. moisture : 습기, 수분\n3. dismiss : 무시하다, 배제하다\n4. evaluation : 평가, 검토\n5. additional evidence : 추가 증거\n6. explicitly : 명확하게, 명시적으로\n7. limits of conclusion : 결론의 한계\n8. funding decision : 자금 지원 결정\n9. incomplete indicator : 불완전한 지표\n10. actual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 원래 프로젝트를 더 키 큰 잔디 관리 계획으로 대체하자고 제안한다는 내용이지만, 지문에서 필자는 'I am not asking you to dismiss the original project(원래 프로젝트를 기각해 달라는 것이 아니다)'라고 명확히 밝히고 있으므로, 프로젝트 자체를 대체하자는 주장은 지문의 내용과 정반대이다.\n\n②번: ②번은 초기 잔디 높이 평가만을 기반으로 자금 지원 결정을 내려야 한다고 제안한다는 내용이지만, 지문에서 필자는 오히려 초기 결론의 한계를 명시하고 추가 증거를 포함시켜야 한다고 요청하고 있으므로, 초기 평가만을 근거로 삼자는 주장은 필자의 의도와 완전히 반대된다.\n\n④번: ④번은 수분 보유력이 잔디 상태를 판단하는 유일한 기준이 되어야 한다고 주장한다는 내용이지만, 지문에서 수분 보유력(moisture retention)은 잔디 높이에 따른 여러 상충된 증거 중 하나의 예시로 언급된 것일 뿐이며, 필자는 다양한 증거를 종합적으로 평가에 반영할 것을 요청하고 있으므로 단일 기준을 강조하는 이 선택지는 적절하지 않다.\n\n⑤번: ⑤번은 위원회가 모든 동네 구역에 단일 잔디 높이 기준을 채택하도록 권고한다는 내용이지만, 지문에서는 오히려 동네 사람들이 단일 최적 높이를 두고 논쟁했다는 사실을 문제점으로 제시하고 있으며, 필자의 목적은 기준 통일이 아니라 평가 과정에 추가 증거와 한계를 명시해 달라는 것이므로 이 선택지는 지문의 요지와 맞지 않는다.",
@@ -7829,11 +7829,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Researchers had modeled distance alone. A scientist studied how urban foxes crossed busy roads. When I learned that the animals preferred crossings near continuous vegetation even when shorter routes existed, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I reconsidered my judgment. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from distrust of the researcher to acceptance of the fox crossing data",
-      "② from confidence to reflective curiosity",
-      "③ from initial reassurance to rejection of the vegetation-based findings",
-      "④ from doubt about urban fox behavior to certainty that distance alone explains crossings",
-      "⑤ from curiosity about fox routes to frustration with the researcher's methodology"
+      "연구자에 대한 불신에서 여우 도로 횡단 데이터 수용으로",
+      "확신에서 성찰적 호기심으로",
+      "처음의 안도감에서 식생 기반 연구 결과의 거부로",
+      "도시 여우 행동에 대한 의구심에서 거리만으로 도로 횡단이 설명된다는 확신으로",
+      "여우 이동 경로에 대한 호기심에서 연구자의 연구 방법에 대한 불만으로"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n처음에는 얼핏 단순해 보이는 설명에 안심했다. 연구원들이 거리만을 고려하여 모델을 만들었다. 한 과학자가 도시 여우들이 얼마나 바쁜 도로를 건너는지 연구했다. 더 짧은 경로가 있음에도 불구하고 동물들이 연속된 식생 근처의 횡단로를 선호한다는 것을 알게 되었을 때, 나의 확신은 흔들렸다. 내 기대를 뒷받침하는 결과에만 집중함으로써 얼마나 많은 것을 놓쳤을지 궁금했다. 내 판단을 다시 생각해 보았다. 결국 모든 세부 사항에 대해 여전히 확실하지 않았지만, 나는 처음 인상을 고수하기보다는 더 깊이 조사하려는 마음이 생겼다.\n\n[주요 어휘]\nreassured : 안심하게 된, 확신하게 된\nstraightforward : 명확한, 단순한\nmodel : 모형을 만들다, 시뮬레이션하다\nvegetation : 식생, 초목\nconfidence weakened : 확신이 약해지다\nmiss : 놓치다, 간과하다\nattend to : ~에 주의를 기울이다\nreconsider : 다시 생각해보다\njudgment : 판단\nuncertain : 확실하지 않은\nwilling to : ~할 의향이 있는\ndefend : 옹호하다, 고수하다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: 지문에서 화자가 연구자를 불신했다는 내용은 없으며, 오히려 화자는 연구자의 설명을 처음에 안심하며 받아들였다. 또한 단순히 여우 횡단 데이터를 수용하는 것으로 끝나지 않고, 자신의 판단을 재고하며 탐구적 태도로 변화하는 과정이 핵심이므로 적절하지 않다.\n\n②번: 처음에는 설명이 간단해 보여 안심했고(confidence), 결국 더 조사하려는 의지가 생겼으며(reflective curiosity) 불확실함을 인정하는 모습이 지문의 심경 변화와 정확히 일치한다.\n\n③번: 지문 후반부에서 화자는 식생 기반 연구 결과를 거부(rejection)한 것이 아니라, 오히려 그 결과를 통해 자신이 놓친 것이 있음을 깨닫고 판단을 재고하였으므로 지문의 내용과 정반대이다.\n\n④번: 지문에서 화자는 도시 여우 행동에 대한 의심에서 출발한 것이 아니라 처음에는 오히려 확신(reassured, confidence)을 가지고 있었으며, 결말에서도 거리만으로 설명된다는 확신이 아닌 불확실성과 탐구 의지를 보이므로 지문과 반대되는 내용이다.\n\n⑤번: 지문에서 화자는 연구자의 방법론에 좌절감을 느낀 것이 아니라 자신이 기대에 부합하는 결과만 주목했던 태도를 반성하고 있으며, 끝까지 탐구 의지를 보였으므로 지문의 흐름과 맞지 않다.",
@@ -7846,11 +7846,11 @@ const QUESTION_BANK = [
     "passage": "An economist studied households offered time-limited discounts. A retailer described the sales surge as new demand. However, some families bought supplies earlier but did not increase total consumption. A temporary increase in purchases may represent a shift in timing rather than quantity.",
     "given_sentence": "",
     "choices": [
-      "① Decisions should reflect this insight: a sales surge observed by a retailer is best interpreted as a sign of genuinely increased consumer demand.",
-      "② Decisions should reflect this insight: offering time-limited discounts to households is an effective way to raise total consumption over the long term.",
-      "③ Decisions should reflect this insight: when purchases temporarily rise during a discount period, decision-makers should focus on expanding supply to meet the new demand.",
-      "④ Decisions should retain the original assumption because a retailer described the sales surge as new demand.",
-      "⑤ Decisions should reflect this insight: a temporary increase in purchases may represent a shift in timing rather than quantity."
+      "결정은 이 통찰을 반영해야 한다: 소매업자가 관찰하는 판매 급증은 진정으로 증가한 소비자 수요의 신호로 가장 잘 해석된다.",
+      "결정은 이 통찰을 반영해야 한다: 기간 한정 할인을 가구에 제공하는 것은 장기적으로 총 소비를 늘리는 효과적인 방법이다.",
+      "결정은 이 통찰을 반영해야 한다: 할인 기간 중 구매가 일시적으로 증가할 때, 의사결정자는 새로운 수요를 충족하기 위해 공급을 확대하는 데 집중해야 한다.",
+      "결정은 소매업자가 판매 급증을 신규 수요로 설명했기 때문에 원래의 가정을 유지해야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 구매의 일시적 증가는 수량이 아닌 구매 시점의 변화를 나타낼 수 있다."
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n한 경제학자가 기간 제한 할인을 받은 가정들을 조사했다. 소매업체는 판매량 급증을 새로운 수요로 설명했다. 그러나 일부 가정은 물품을 더 일찍 구매했을 뿐 전체 소비량은 늘리지 않았다. 구매량의 일시적 증가는 양의 증가보다는 구매 시점의 이동을 의미할 수 있다.\n\n[주요 어휘]\neconomist : 경제학자\ntime-limited : 시간 제한이 있는\ndiscount : 할인\nsales surge : 판매량 급증\nretailer : 소매업자\ndemand : 수요\nsupplies : 생활용품, 물품\nincrease total consumption : 총 소비량을 늘리다\ntemporary : 일시적인\nshift in timing : 구매 시기의 변화\nquantity : 수량\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①번은 판매 급증을 '진정한 소비자 수요 증가의 신호'로 해석해야 한다고 주장하지만, 지문에서는 일부 가정이 단순히 구매 시점을 앞당겼을 뿐 총 소비량은 늘지 않았다고 설명하므로, 판매 급증을 실질적 수요 증가로 보는 것은 지문의 핵심 주장과 정반대이다.\n\n②번: ②번은 시간 제한 할인이 장기적으로 총 소비를 늘리는 효과적인 방법이라고 주장하지만, 지문은 할인 기간 중 구매 증가가 소비량 자체의 증가가 아닌 타이밍의 이동일 수 있다고 경고하므로, 총 소비 증대 효과를 긍정하는 이 선택지는 지문의 논지와 어긋난다.\n\n③번: ③번은 할인 기간 중 구매가 일시적으로 증가할 때 공급을 확대해야 한다고 주장하지만, 지문은 그 증가가 실제 새로운 수요가 아니라 구매 시점의 이동에 불과할 수 있다고 강조하므로, 공급 확대를 촉구하는 이 선택지는 지문이 경계하는 오류를 그대로 반복한다.\n\n④번: ④번은 소매업자가 판매 급증을 새로운 수요로 묘사했다는 이유로 기존 가정을 유지해야 한다고 주장하지만, 지문은 경제학자의 연구를 통해 그 소매업자의 해석이 잘못된 것임을 보여 주므로, 소매업자의 단순 묘사를 근거로 기존 가정을 고수하는 것은 지문의 결론에 위배된다.",
@@ -7863,11 +7863,11 @@ const QUESTION_BANK = [
     "passage": "A local historian interviewed former shipbuilders about a closed dockyard. The official archive contained only job titles and wages. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, their stories revealed informal skills never listed in employment documents. The striking feature of the result was not its size but the mismatch between the expected mechanism and the one actually observed. Oral testimony can reveal practices absent from administrative records. The conclusion therefore depends on comparing two interpretations, rather than merely repeating the most visible outcome. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Beyond the First Explanation: Oral testimony can reveal practices absent from administrative records",
-      "② When Administrative Records Prove More Reliable Than Oral Accounts",
-      "③ How Dockyard Wages Reflect the Full Scope of Shipbuilders' Skills",
-      "④ Revisiting the Archive: Official Job Titles as the True Measure of Labor History",
-      "⑤ Why the Initial Assumption About Shipyard Employment Remains Unchallenged"
+      "첫 번째 설명을 넘어서: 구술 증언이 행정 기록에 없는 관행을 드러낼 수 있다.",
+      "행정 기록이 구술 증언보다 더 신뢰할 수 있음이 증명될 때",
+      "조선소 임금이 조선공들의 기술 전반을 반영하는 방법",
+      "기록 재검토: 공식 직함이 노동 역사의 진정한 척도로서",
+      "조선소 고용에 관한 초기 가정이 여전히 도전받지 않는 이유"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 지역 역사가가 폐쇄된 조선소에 대해 전직 조선공들을 인터뷰했다. 공식 기록에는 직책과 임금만 기재되어 있었다. 처음에는 그 기록이 매력적으로 보였다. 추가적인 설명 없이도 전달할 수 있는 단순한 설명을 제시했기 때문이다. 그러나 인터뷰 대상자들의 이야기는 고용 문서에 절대 기록되지 않았던 비공식적 기술들을 드러냈다. 그 결과의 놀라운 점은 그 규모가 아니라, 예상되던 메커니즘과 실제로 관찰된 메커니즘 사이의 괴리였다. 구술 증언은 행정 기록에 없는 관행들을 드러낼 수 있다. 따라서 결론은 가장 눈에 띄는 결과를 단순히 반복하기보다는 두 가지 해석을 비교하는 데 달려 있다. 이 결론은 처음의 가정과 동일하지 않으며, 나중의 관찰과 원래 측정의 한계를 고려해야 한다. 특히 새로운 증거는 이전의 설명이 모든 가능한 상황에서 틀렸다는 것을 증명하지 않으면서도 해석을 바꾸도록 정당화할 수 있다. 따라서 선호되는 해석은 초기의 예상과 이를 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적 규칙을 확립한다고 주장해서는 안 된다.\n\n[주요 어휘]\n1. shipbuilder : 조선공, 배 건조 노동자\n2. dockyard : 조선소, 건조장\n3. archive : 기록 보관소, 문서 보관실\n4. qualification : 한정, 단서, 조건\n5. informal : 공식적이지 않은, 비공식적인\n6. mismatch : 불일치, 맞지 않음\n7. mechanism : 방식, 메커니즘, 기제\n8. oral testimony : 구술 증언\n9. administrative records : 행정 기록\n10. complicates : 복잡하게 만들다, 복잡하게 하다\n11. conceivable : 생각할 수 있는, 상상 가능한\n12. universal rule : 보편적 규칙\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n②번: 이 선택지는 공식 기록이 구술 증언보다 더 신뢰할 수 있다고 주장하지만, 지문은 오히려 공식 문서에는 없는 비공식 기술들이 구술 증언을 통해 드러났다고 설명하며 구술 증언의 가치를 강조하고 있으므로 지문의 핵심 주장과 정반대된다.\n\n③번: 이 선택지는 조선소 임금이 조선공의 기술 전체를 반영한다고 주장하지만, 지문은 공식 고용 문서에는 비공식 기술이 전혀 기재되지 않았으며 임금과 직책만으로는 실제 노동 실태를 온전히 파악할 수 없다고 명시하고 있으므로 지문의 내용과 정면으로 배치된다.\n\n④번: 이 선택지는 공식 직함이 노동 역사의 진정한 척도라고 제안하지만, 지문은 공식 기록만을 따르는 최초의 설명이 불완전하며 구술 증언이 행정 기록에 없는 관행을 드러낼 수 있다고 강조하므로, 공식 기록의 한계를 지적하는 지문의 논지와 반대되는 내용이다.\n\n⑤번: 이 선택지는 조선소 고용에 관한 초기 가정이 여전히 도전받지 않는다고 암시하지만, 지문은 새로운 증거가 초기 해석을 수정할 수 있으며 두 가지 해석을 비교하는 결론이 필요하다고 명확히 서술하고 있어 지문의 중심 논지와 완전히 어긋난다.",
@@ -7999,11 +7999,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA historian traced how a borrowed musical instrument circulated. A catalog assigned it to a single famous musician. In fact, repair marks showed that several owners adapted the instrument for different performers. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To argue that the catalog's attribution to the famous musician should be permanently retained",
-      "② To suggest that the repair marks alone are sufficient to identify all previous owners of the instrument",
-      "③ To propose that the committee invite additional historians to take over the original project entirely",
-      "④ To request a reassessment that accounts for conflicting evidence",
-      "⑤ To ask the committee to publish the instrument's full ownership history without further evaluation"
+      "유명 음악가에 대한 목록의 귀속을 영구적으로 유지해야 한다고 주장하려고",
+      "수리 흔적만으로도 악기의 모든 이전 소유자를 확인하기에 충분하다고 제안하려고",
+      "위원회가 추가 역사학자들을 초청하여 원래 프로젝트를 완전히 맡도록 할 것을 제안하려고",
+      "상충하는 증거를 고려한 재평가를 요청하려고",
+      "위원회에 추가 평가 없이 악기의 전체 소유 이력을 출판할 것을 요청하려고"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n친애하는 심사위원회,\n\n한 역사학자가 빌려진 악기가 어떻게 유통되었는지를 추적했습니다. 한 카탈로그는 그 악기를 한 명의 유명한 음악가에게만 귀속시켰습니다. 그런데 실제로는 수리 흔적들이 여러 소유자가 서로 다른 연주자들을 위해 그 악기를 개조했음을 보여주었습니다. 저는 원래의 프로젝트를 무시해달라고 요청하는 것이 아닙니다. 오히려 그 평가에 이러한 추가 증거를 포함시키고 초기 결론의 한계를 명시해달라고 요청하는 것입니다. 이러한 재검토가 이루어진다면 더욱 공정한 평가가 될 것입니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\ntrace : 추적하다\nborrowed : 빌린, 차용한\ncirculate : 유통되다, 돌아다니다\ncatalog : 목록에 올리다, 분류하다\nrepair marks : 수리 자국\nadapt : 개조하다, 적응시키다\ndismiss : 무시하다, 기각하다\nrequest : 요청하다\nevaluation : 평가\nadditional evidence : 추가 증거\nexplicitly : 명확하게, 분명하게\nstate : 진술하다, 명시하다\nlimits : 한계, 제한\nassessment : 평가, 사정\nfairer : 더 공평한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 카탈로그가 유명 음악가에게 귀속시킨 결론을 영구적으로 유지해야 한다고 주장하는 내용인데, 지문에서 필자는 오히려 수리 흔적이 보여주는 추가 증거를 평가에 포함시켜야 한다고 요청하며 기존 결론의 한계를 명시해야 한다고 주장하므로 정반대의 내용이다.\n\n②번: ②는 수리 흔적만으로도 이전 소유자 전체를 파악하기에 충분하다고 제안하는 내용인데, 지문에서 필자는 수리 흔적을 추가 증거로서 평가에 포함시켜 달라고 요청할 뿐, 수리 흔적이 단독으로 모든 소유자를 특정할 수 있다는 주장은 전혀 하지 않는다.\n\n③번: ③은 위원회가 추가 역사학자들을 초청해 원래 프로젝트를 전면적으로 인계받도록 제안하는 내용인데, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시하며 프로젝트 자체의 대체나 교체를 원하는 것이 아니라 기존 평가에 추가 증거를 반영해 달라고 요청하고 있다.\n\n⑤번: ⑤는 위원회에 추가 평가 없이 악기의 전체 소유 이력을 출판해 달라고 요청하는 내용인데, 지문에서 필자는 출판을 요구하는 것이 아니라 기존 프로젝트의 평가(evaluation)에 추가 증거를 포함하고 초기 결론의 한계를 명시해 줄 것을 요청하고 있으므로 목적이 다르다.",
@@ -8016,11 +8016,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. An environmental report praised the overall population increase. A marine ecologist counted shellfish near a restored shoreline. When I learned that numbers increased, but most individuals belonged to a single age group, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from reassurance to regret over sharing the environmental report publicly",
-      "② from confidence to firm insistence on defending the initial population data",
-      "③ from confidence to reflective curiosity",
-      "④ from skepticism about the shoreline survey to trust in the marine ecologist's count",
-      "⑤ from uncertainty about the age group data to relief that the population numbers increased"
+      "안도감에서 환경 보고서를 공개적으로 공유한 것에 대한 후회로",
+      "자신감에서 초기 개체 수 데이터를 옹호하겠다는 확고한 주장으로",
+      "자신감에서 성찰적 호기심으로",
+      "해안선 조사에 대한 회의론에서 해양 생태학자의 계산에 대한 신뢰로",
+      "연령대 데이터에 대한 불확실성에서 개체 수 증가에 대한 안도로"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n처음에는 겉으로 명확해 보이는 설명에 안심했다. 환경 보고서는 전체 개체군 증가를 긍정적으로 평가했다. 해양 생태학자는 복원된 해안선 근처의 조개류를 조사했다. 개체수는 증가했지만 대부분이 하나의 연령대에 속한다는 사실을 알게 되자 내 확신은 흔들렸다. 내 기대를 지지하는 결과에만 집중함으로써 얼마나 많은 것을 놓쳤을 수 있을지 생각해 보게 되었다. 이러한 한계를 인정하기를 거부했는데, 그것은 내가 공개적으로 앞의 설명을 옹호했기 때문이었다. 그러나 관찰 결과들을 더 자세히 비교해 보면 볼수록 수정의 필요성이 점점 명확해졌다. 결국 모든 세부 사항에 대해 여전히 확신하지 못했지만, 처음 인상을 방어하기보다는 더 깊이 조사하고 싶은 마음이 생겼다.\n\n[주요 어휘]\nreassured : 안심시킨, 확신을 주는\nstraightforward : 간단한, 명백한\nenvironmental report : 환경 보고서\nmarine ecologist : 해양 생태학자\nshellfish : 조개류, 패류\nrestored shoreline : 복원된 해안선\nconfidence weakened : 확신이 약해졌다\nmiss : 놓치다, 간과하다\nresist : 저항하다, 거부하다\nlimitation : 한계, 제한\ndefend : 옹호하다, 주장하다\ncarefully compared : 신중하게 비교하다\nrevision : 수정, 개정\nuncertain : 불확실한, 확신할 수 없는\ndefend my first impression : 첫 인상을 고수하다\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 화자의 심경 변화를 '환경 보고서를 공개적으로 공유한 것에 대한 후회'로 설명하지만, 지문에서 화자가 느낀 것은 공개적으로 초기 설명을 옹호했다는 사실 때문에 한계를 인정하기 꺼려했다는 것이지, 보고서를 공유한 행위 자체를 후회하는 감정은 나타나지 않는다.\n\n②번: ②는 심경 변화의 끝을 '초기 개체 수 데이터를 방어하려는 확고한 고집'으로 설명하지만, 지문 마지막에서 화자는 오히려 첫인상을 방어하기보다 더 탐구하려는 의지를 갖게 되었다고 명시하고 있으므로 지문의 결말과 정반대된다.\n\n④번: ④는 심경 변화의 출발점을 '해안선 조사에 대한 회의감'으로 설명하지만, 지문에서 화자는 처음에 설명을 듣고 안심했으며 해안선 조사나 해양 생태학자의 개체 수 계산 자체에 의심을 품었다는 내용은 전혀 등장하지 않는다.\n\n⑤번: ⑤는 심경 변화를 '연령 집단 데이터에 대한 불확실성에서 개체 수 증가에 대한 안도감으로'라고 설명하지만, 지문에서 화자는 단일 연령 집단 편중 문제를 인식한 후 오히려 자신감이 약해졌으며 마지막까지 모든 세부 사항에 확신을 갖지 못했다고 하므로 안도감으로 끝난다는 해석은 지문과 맞지 않는다.",
@@ -8033,11 +8033,11 @@ const QUESTION_BANK = [
     "passage": "A public health team redesigned appointment letters. Managers had focused on adding more appointment slots. The first interpretation was plausible because it focused on an easily visible feature. But plain-language directions reduced missed visits without changing medical services. This did not make the earlier observation useless; it revealed that the original explanation had missed an important condition. Removing comprehension barriers can improve access to existing resources.",
     "given_sentence": "",
     "choices": [
-      "① An initial explanation should be discarded entirely once a comprehension barrier is identified in appointment letters.",
-      "② Decision-makers should prioritize expanding appointment slots before addressing how patients understand the letters.",
-      "③ Decisions should retain the original assumption because managers had focused on adding more appointment slots.",
-      "④ If missed visits decline after rewording letters, the original focus on scheduling capacity should be credited for the improvement.",
-      "⑤ Decisions should reflect this insight: removing comprehension barriers can improve access to existing resources."
+      "예약 안내문에서 이해를 가로막는 장벽이 확인되면 초기 설명은 완전히 폐기되어야 한다.",
+      "의사 결정자는 환자들이 안내문을 이해하는 방식을 개선하기 전에 예약 가능 시간을 늘리는 것을 우선시해야 한다.",
+      "관리자들이 예약 가능 시간을 늘리는 데 집중했으므로 결정은 원래 가정을 유지해야 한다.",
+      "안내문 표현을 바꾼 후 예약 미이행이 감소한다면, 원래 일정 수용 역량에 대한 집중이 개선의 공을 인정받아야 한다.",
+      "결정은 이 통찰을 반영해야 한다: 이해를 가로막는 장벽을 제거하면 기존 자원의 접근성을 높일 수 있다."
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n보건 팀이 진료 예약 안내문을 다시 설계했다. 관리자들은 예약 시간을 더 추가하는 데 초점을 맞춰왔다. 처음 해석은 쉽게 눈에 띄는 특징에 집중했기 때문에 그럴듯해 보였다. 그러나 쉬운 언어로 작성한 안내문은 의료 서비스를 변경하지 않으면서도 진료 미방문을 줄였다. 이것이 앞의 관찰을 쓸모없게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤다는 것을 드러냈다. 이해의 장애물을 제거하면 기존 자원에 대한 접근성을 개선할 수 있다.\n\n[주요 어휘]\nredesign : 다시 설계하다\nplausible : 그럴듯한, 믿을 만한\ninterpretation : 해석, 설명\nfocus on : ~에 집중하다\nplain-language : 평이한 언어의, 쉬운 표현의\nreduce : 줄이다, 감소시키다\nmissed visits : 예약 불참\nreveal : 드러내다, 밝히다\ncomprehension barrier : 이해 장벽\nimprove access to : ~에 대한 접근성을 높이다\nexisting resources : 기존 자원\n\n[해설]\n필자는 초기 판단을 그대로 유지하기보다 관찰의 조건과 반례를 반영해 결론을 조정해야 한다고 주장합니다.\n\n[오답 해설]\n①번: ①은 '이해 장벽이 확인되면 초기 설명을 완전히 폐기해야 한다'고 주장하지만, 지문은 '이전 관찰이 쓸모없어진 것은 아니었다(This did not make the earlier observation useless)'고 명시하며 기존 설명도 여전히 가치가 있음을 강조하므로 틀렸다.\n\n②번: ②는 '환자의 이해 방식을 다루기 전에 예약 슬롯 확대를 우선시해야 한다'고 주장하지만, 지문은 의료 서비스를 변경하지 않고 쉬운 언어 안내만으로도 미방문율이 감소했다고 설명하므로, 슬롯 확대보다 이해 장벽 제거가 효과적임을 보여주어 틀렸다.\n\n③번: ③은 '관리자들이 예약 슬롯 추가에 집중했으므로 원래 가정을 유지해야 한다'고 주장하지만, 지문은 단순 명료한 안내문 개선만으로도 미방문율이 줄었다는 사실이 원래 설명이 중요한 조건을 놓쳤음을 드러냈다고 밝히고 있으므로 틀렸다.\n\n④번: ④는 '편지 문구 수정 후 미방문율이 감소하면 그 공을 원래의 일정 용량 확대 방향에 돌려야 한다'고 주장하지만, 지문은 의료 서비스 변경 없이 이해 장벽 제거만으로 개선이 이루어졌다고 명확히 서술하므로 그 성과를 슬롯 확대에 귀속시키는 것은 지문에 반하여 틀렸다.",
@@ -8050,11 +8050,11 @@ const QUESTION_BANK = [
     "passage": "A researcher compared the travel times of delivery robots and bicycle couriers. A proposal treated average speed as the only measure of usefulness. At first, that account seemed attractive: it offered a simple explanation that could be communicated without further qualification. In fact, robots were reliable on clear sidewalks but delayed by temporary street obstacles. The outcome provides a useful clue, but it does not establish that the same mechanism would operate under every set of conditions. Operational performance depends on reliability under changing conditions. The stronger inference is deliberately limited: it explains the observed contrast without pretending that all uncertainty has disappeared. This conclusion is not identical to the first assumption; it must account for the later observation and for the limits of the original measure. In particular, the new evidence may justify changing the interpretation without proving that the earlier account was mistaken in every conceivable setting. Consequently, the preferred interpretation should explain both the initial expectation and the evidence that complicates it, without pretending that a single example establishes a universal rule.",
     "given_sentence": "",
     "choices": [
-      "① Beyond the First Explanation: Operational performance depends on reliability under changing conditions",
-      "② Why Average Speed Alone Determines the True Value of Delivery Methods",
-      "③ How Robots Outperformed Bicycle Couriers in Every Measured Condition",
-      "④ Street Obstacles: The Decisive Factor That Overrides All Other Variables",
-      "⑤ Replacing Bicycle Couriers with Robots as the Universal Delivery Solution"
+      "첫 번째 설명을 넘어서: 운영 성과는 변화하는 조건에서의 신뢰성에 달려 있다",
+      "평균 속도만이 배달 방식의 진정한 가치를 결정하는 이유",
+      "로봇이 모든 측정 조건에서 자전거 택배원보다 우수한 성과를 보인 방법",
+      "도로 장애물: 다른 모든 변수를 압도하는 결정적 요인",
+      "자전거 택배원을 로봇으로 대체하는 것이 보편적 배달 솔루션으로 자리 잡기"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n한 연구자가 배달 로봇과 자전거 배송원의 이동 시간을 비교했다. 한 제안은 평균 속도를 유일한 유용성의 척도로 취급했다. 처음에 이 설명은 매력적으로 보였다. 추가 설명 없이도 간단하게 전달할 수 있는 설명을 제공했기 때문이다. 그러나 실제로는 로봇이 깨끗한 인도에서는 안정적이었지만 일시적인 도로 장애물로 인해 지연되었다. 그 결과는 유용한 단서를 제공하지만, 동일한 메커니즘이 모든 조건에서 작동할 것이라는 것을 입증하지는 못한다. 운영 성능은 변화하는 조건에서의 신뢰성에 달려 있다. 더 강력한 추론은 의도적으로 제한된다. 그것은 모든 불확실성이 사라졌다고 가장하지 않으면서 관찰된 대비를 설명한다. 이 결론은 처음 가정과 동일하지 않다. 나중의 관찰과 원래 척도의 한계를 설명해야 한다. 특히 새로운 증거는 초기의 설명이 생각할 수 있는 모든 상황에서 틀렸다는 것을 증명하지 않으면서도 해석을 바꿀 정당성을 제공할 수 있다. 따라서 선호되는 해석은 초기 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며, 단 하나의 사례가 보편적인 규칙을 입증한다고 가장해서는 안 된다.\n\n[주요 어휘]\n1. delivery robot : 배송 로봇\n2. bicycle courier : 자전거 배송원\n3. proposal : 제안, 주장\n4. measure of usefulness : 유용성의 척도\n5. attractive : 매력적인, 끌리는\n6. qualification : 한정, 조건\n7. obstacle : 장애물\n8. operational performance : 운영 성능\n9. reliability : 신뢰성, 안정성\n10. inference : 추론, 결론\n11. complicates : 복잡하게 만들다\n12. universal rule : 보편적 규칙\n\n[해설]\n초기 설명과 후속 관찰의 불일치를 통해 더 정교한 판단으로 옮겨가는 글 전체를 포괄합니다.\n\n[오답 해설]\n②번: 이 선택지는 '평균 속도만이 배송 수단의 진정한 가치를 결정한다'고 주장하지만, 지문은 평균 속도만을 유용성의 척도로 삼는 제안이 처음에는 매력적으로 보였으나 결국 불충분함이 드러났다고 명시하며, 운용 성능은 변화하는 조건 아래의 신뢰성에 달려 있다고 강조한다.\n\n③번: 이 선택지는 '로봇이 모든 측정 조건에서 자전거 택배보다 우수했다'고 주장하지만, 지문은 로봇이 보행로가 깨끗할 때는 신뢰할 수 있었으나 일시적인 장애물로 인해 지연되었다고 밝히며, 단일 사례가 보편적 규칙을 확립하지 못한다고 명확히 경고한다.\n\n④번: 이 선택지는 '도로 장애물이 다른 모든 변수를 압도하는 결정적 요인'이라고 주장하지만, 지문은 도로 장애물을 하나의 사례로 언급할 뿐이며 오히려 단일 사례로 보편적 규칙을 세울 수 없다는 점을 강조하여 어느 한 변수가 절대적 결정 요인이라는 해석을 명시적으로 경계한다.\n\n⑤번: 이 선택지는 '자전거 택배를 로봇으로 보편적으로 대체하라'는 결론을 암시하지만, 지문은 선호되는 해석이 초기 기대와 그것을 복잡하게 만드는 증거를 모두 설명해야 하며 단일 사례로 보편적 규칙을 확립하는 것처럼 가장해서는 안 된다고 명확히 반론한다.",
@@ -8169,11 +8169,11 @@ const QUESTION_BANK = [
     "passage": "Dear Review Committee,\n\nA biographer compared private letters and public speeches by a reformer. Readers treated the difference as proof that one source must be dishonest. In fact, both defended the same aims but used strikingly different language. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
     "given_sentence": "",
     "choices": [
-      "① To argue that the biographer's comparison of letters and speeches should be entirely discarded",
-      "② To propose that future projects rely solely on public speeches rather than private letters",
-      "③ To confirm that the reformer's private letters are more reliable than the public speeches",
-      "④ To suggest that the committee postpone all funding decisions until a new biographer is appointed",
-      "⑤ To request a reassessment that accounts for conflicting evidence"
+      "전기 작가의 편지와 연설 비교가 완전히 폐기되어야 한다고 주장하기 위해",
+      "향후 프로젝트가 사적인 편지보다 공개 연설에만 의존할 것을 제안하기 위해",
+      "개혁가의 사적 편지가 공개 연설보다 더 신뢰할 수 있음을 확인하기 위해",
+      "새로운 전기 작가가 임명될 때까지 위원회가 모든 지원 결정을 연기할 것을 제안하기 위해",
+      "상충하는 증거를 고려한 재평가를 요청하기 위해"
     ],
     "answer": 5,
     "explanation": "[지문 해석]\n검토위원회 귀중,\n\n한 전기 작가가 개혁가의 사적 편지와 공개 연설을 비교했습니다. 독자들은 이 차이를 한 자료가 반드시 거짓이어야 한다는 증거로 받아들였습니다. 사실상 둘 다 같은 목표를 옹호했지만 현저히 다른 표현을 사용했을 뿐입니다. 저는 원래의 프로젝트를 무시해달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 밝혀달라고 요청하는 것입니다. 이러한 변경 없이는 다음 기금 지원 결정이 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n경의를 표하며,\n프로젝트 참여자 일동\n\n[주요 어휘]\nbiographer : 전기 작가\nprivate letters : 개인 편지\npublic speeches : 공개 연설\nproof : 증거\ndishonest : 부정직한\ndefend : 옹호하다, 지지하다\ndismiss : 일축하다, 무시하다\nevaluation : 평가\nexplicitly : 명시적으로\nlimits : 한계\nincomplete : 불완전한\nindicator : 지표\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 전기 작가의 편지와 연설 비교 작업을 완전히 폐기해야 한다고 주장하는 내용이지만, 필자는 지문에서 'I am not asking you to dismiss the original project'라고 명시적으로 밝히며 기존 프로젝트를 버리라는 것이 아님을 분명히 하고 있으므로 글의 목적과 정반대된다.\n\n②번: ②는 향후 프로젝트가 사적 편지 대신 공개 연설에만 의존해야 한다고 제안하는 내용이지만, 필자는 두 자료 중 하나를 배제하자는 것이 아니라 오히려 추가적 증거를 평가에 포함시켜야 한다('include the additional evidence')고 요청하고 있으므로 지문의 내용과 다르다.\n\n③번: ③은 개혁가의 사적 편지가 공개 연설보다 더 신뢰할 수 있다고 확인하는 내용이지만, 필자는 두 자료 모두 같은 목적을 옹호했다('both defended the same aims')고 설명하며 어느 한쪽이 더 신뢰할 수 있다고 주장하지 않으므로 글의 목적에 부합하지 않는다.\n\n④번: ④는 새로운 전기 작가가 임명될 때까지 모든 자금 지원 결정을 연기할 것을 제안하는 내용이지만, 필자는 새 전기 작가 선임을 요구한 적이 없으며 현재 평가에 추가 증거를 반영하고 초기 결론의 한계를 명시해 달라고 요청하는 것이므로 지문에 근거가 없다.",
@@ -8186,11 +8186,11 @@ const QUESTION_BANK = [
     "passage": "At first, I felt reassured by the seemingly straightforward explanation. Promoters cited recovery percentages alone. A scientist evaluated a new battery recycling method. When I learned that metal recovery was high, but the process required energy-intensive heating, my confidence weakened. I wondered how much I had missed by attending only to the result that supported my expectation. I resisted admitting the limitation because I had defended the earlier account in public. Yet the more carefully I compared the observations, the clearer the need for revision became. By the end, I was still uncertain about every detail, but I felt more willing to investigate than to defend my first impression.",
     "given_sentence": "",
     "choices": [
-      "① from initial reassurance to regret over publicly defending the method",
-      "② from confidence to firm rejection of the energy-intensive process",
-      "③ from disappointment at low recovery rates to acceptance of the recycling method",
-      "④ from confidence to reflective curiosity",
-      "⑤ from distrust of the team to unconditional hostility"
+      "초기 안도감에서 해당 방법을 공개적으로 옹호한 것에 대한 후회로",
+      "자신감에서 에너지 집약적 공정에 대한 단호한 거부로",
+      "낮은 회수율에 대한 실망에서 재활용 방법에 대한 수용으로",
+      "자신감에서 성찰적 호기심으로",
+      "팀에 대한 불신에서 무조건적인 적대감으로"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n처음에는 겉으로 보기에 간단한 설명에 안심했다. 홍보 담당자들은 회수율만을 내세웠다. 한 과학자가 새로운 배터리 재활용 방법을 평가했다. 금속 회수율은 높지만 그 과정이 에너지를 많이 소비하는 가열을 필요로 한다는 것을 알게 되면서 내 확신이 흔들렸다. 내 기대를 뒷받침하는 결과에만 주목함으로써 얼마나 많은 것을 놓쳤는지 궁금했다. 나는 그 설명을 공개적으로 옹호했기에 그 한계를 인정하기를 거부했다. 하지만 관찰 결과들을 더 꼼꼼히 비교할수록 수정의 필요성이 더욱 명확해졌다. 결국 모든 세부 사항에 대해 여전히 확실하지 않았지만, 내 첫인상을 방어하기보다는 조사하려는 마음이 더 커졌다.\n\n[주요 어휘]\nreassured : 안심한, 확신을 얻은\nstraightforward : 간단한, 명확한\nrecovery percentage : 회수율, 회복률\nenergy-intensive : 에너지 소비가 많은\nconfidence weakened : 확신이 약해지다\nmiss : 놓치다, 간과하다\nresist : 저항하다, 거부하다\nadmit : 인정하다\nlimitation : 제한, 한계\nrevision : 수정, 재검토\ndefend : 옹호하다, 방어하다\nfirst impression : 첫인상, 초기 인상\n\n[해설]\n초기의 confident/reassured와 후반의 reconsider, willing to investigate가 대비되므로 확신에서 성찰적 탐구로의 변화입니다.\n\n[오답 해설]\n①번: ①은 '공개적으로 방법을 옹호한 것에 대한 후회'로 심경이 마무리된다고 보지만, 지문 마지막에서 화자는 후회에 머무르지 않고 '첫인상을 방어하기보다 조사할 의지'를 느꼈다고 서술하므로, 결말 심경이 후회가 아닌 탐구 의지임을 간과한 오답이다.\n\n②번: ②는 화자가 에너지 집약적 공정을 '단호히 거부(firm rejection)'하는 것으로 심경이 끝난다고 보지만, 지문에서 화자는 세부 사항에 여전히 불확실성을 느끼면서도 조사 의지를 갖는 열린 태도로 마무리되므로, 단호한 거부라는 결론은 지문에 근거가 없다.\n\n③번: ③은 '낮은 회수율에 대한 실망'에서 출발한다고 서술하지만, 지문에서 화자는 오히려 금속 회수율이 높다는 사실에 처음에 안도감과 자신감을 느꼈으므로, 초기 심경을 정반대로 서술한 오답이다.\n\n⑤번: ⑤는 '팀에 대한 불신'에서 '무조건적인 적대감'으로 심경이 변한다고 서술하지만, 지문 어디에도 특정 팀이나 사람에 대한 불신 또는 적대감이 언급되지 않으며, 화자의 감정 변화는 외부 대상이 아닌 자신의 판단 과정에 대한 성찰에 초점이 맞춰져 있다.",
