@@ -4392,68 +4392,68 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0428",
     "type": "글의 목적",
-    "passage": "Dear Residents, the riverside trail will be closed on Tuesday while engineers repair loose railings. Please use the upper path until the safety inspection is complete. We appreciate your patience.",
+    "passage": "Dear Residents of Greenwood Apartments,\n\nThis is to inform you that the riverside walking trail behind our complex will be temporarily closed starting this Tuesday, November 5th. City engineers have identified several loose railings along the southern section of the trail that require immediate repair for safety reasons. The maintenance work is expected to take approximately five business days, weather permitting. During this period, please use the upper hillside path, which connects the parking area to the main street, as an alternative route. We have installed additional lighting along the upper path to ensure it is safe for evening use. Temporary directional signs have also been placed at both entrances to guide you. If you notice any other safety concerns along either path, please report them to the management office at extension 204. We sincerely appreciate your patience and cooperation during this necessary maintenance period.",
     "given_sentence": "",
     "choices": [
-      "강변 산책로의 임시 폐쇄를 주민들에게 알리기 위해",
-      "주민들에게 파손된 난간을 시청에 신고해 달라고 요청하기 위해",
-      "재건축을 위한 강변 산책로의 영구 폐쇄를 공지하기 위해",
-      "주민들에게 상단 경로의 정기 유지보수 일정을 상기시키기 위해",
-      "난간 수리 완료 지연에 대해 사과하기 위해"
+      "① 강변 산책로의 임시 폐쇄를 주민들에게 안내하려고",
+      "② 주민들에게 파손된 난간을 시청에 신고해 달라고 요청하려고",
+      "③ 강변 산책로의 영구 폐쇄 계획을 공지하려고",
+      "④ 위쪽 산책로의 정기 유지보수 일정을 안내하려고",
+      "⑤ 난간 수리 완료 지연에 대해 사과하려고"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n주민 여러분께, 화요일에 강변 산책로가 안전 난간 수리를 위해 폐쇄됩니다. 안전 점검이 완료될 때까지 위쪽 산책로를 이용해 주시기 바랍니다. 양해해 주셔서 감사합니다.\n\n[주요 어휘]\nriverside trail : 강변 산책로\nclosed : 폐쇄된\nengineer : 엔지니어, 기술자\nrepair : 수리하다\nloose : 느슨한\nrailing : 난간, 울타리\nupper path : 위쪽 경로\nsafety inspection : 안전 점검\nappreciate : 감사하다\npatience : 인내심, 참을성\ntemporary : 임시의\nuntil : ~까지\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to inform residents of a temporary trail closure”입니다.\n\n[오답 해설]\n②번: 지문에서는 주민들에게 난간 수리를 위해 산책로가 폐쇄된다는 사실을 알리고 있을 뿐, 파손된 난간을 시청에 신고하도록 요청하는 내용은 전혀 언급되어 있지 않습니다. 신고 요청이 아니라 공사 일정과 우회로 안내가 글의 핵심입니다.\n\n③번: 지문에서는 'safety inspection is complete'라고 명시하여 안전 점검이 완료되면 재개방됨을 암시하고 있으므로, 재건축을 위한 영구 폐쇄(permanent closure)라는 내용은 사실과 정반대입니다. 이 글은 임시 폐쇄를 안내하는 것이지 영구 폐쇄를 공지하는 것이 아닙니다.\n\n④번: 지문에서 upper path(위쪽 길)는 riverside trail이 폐쇄되는 동안 이용할 우회로로 단순히 언급된 것이며, 상단 경로의 정기 유지보수 일정을 상기시키는 내용은 지문 어디에도 등장하지 않습니다.\n\n⑤번: 지문에서 'We appreciate your patience'라는 표현이 있지만 이는 협조에 대한 감사를 나타낼 뿐이며, 난간 수리 완료가 지연된 것에 대해 사과하는 내용은 전혀 없습니다. 글의 목적은 사과가 아니라 폐쇄 일정 안내에 있습니다.",
+    "explanation": "[지문 해석]\n그린우드 아파트 주민 여러분께,\n\n이번 화요일 11월 5일부터 단지 뒤편 강변 산책로가 임시 폐쇄됨을 알려드립니다. 시 엔지니어들이 산책로 남쪽 구간을 따라 여러 개의 느슨해진 난간을 확인하였으며, 안전상의 이유로 즉각적인 수리가 필요합니다. 보수 작업은 날씨가 허락하는 한 약 5영업일이 소요될 것으로 예상됩니다. 이 기간 동안 주차장과 대로를 연결하는 위쪽 언덕길을 대체 경로로 이용해 주시기 바랍니다. 저녁 시간대에도 안전하게 이용할 수 있도록 위쪽 길에 추가 조명을 설치했습니다. 또한 양쪽 입구에 임시 방향 안내 표지판도 설치했습니다. 다른 경로에서 안전 문제를 발견하시면 관리 사무소 내선 204번으로 알려주시기 바랍니다. 이 필수적인 보수 기간 동안 주민 여러분의 인내와 협조에 진심으로 감사드립니다.\n\n[주요 어휘]\ntemporarily : 일시적으로\nloose railing : 느슨해진 난간\nimmediate repair : 즉각적인 수리\napproximately : 대략\nweather permitting : 날씨가 허락하면\nalternative route : 대체 경로\nadditional lighting : 추가 조명\ndirectional sign : 방향 안내 표지판\nsafety concern : 안전 우려\nmanagement office : 관리 사무소\ncooperation : 협조\nmaintenance period : 보수 기간\n\n[해설]\n이 글은 아파트 관리 측에서 주민들에게 보내는 공지문으로, 강변 산책로가 난간 수리를 위해 임시 폐쇄되며 대체 경로를 이용해 달라는 내용이다. 'temporarily closed', 'please use the upper hillside path'라는 표현에서 임시 폐쇄 안내가 글의 목적임을 알 수 있다.\n\n[오답 해설]\n② 지문에서는 시 엔지니어들이 이미 느슨한 난간을 확인하고 수리에 착수한다고 밝히고 있으므로, 주민들에게 파손된 난간을 시청에 신고해 달라고 요청하는 내용이 아니다. 다른 안전 문제를 관리사무소에 알려달라는 부분이 있지만, 이는 부수적인 요청에 불과하다.\n③ 지문에서 'temporarily closed'라고 명시하고 수리 기간도 약 5영업일로 한정하고 있으므로, 영구 폐쇄라는 내용과는 정반대이다.\n④ 위쪽 산책로는 강변 산책로 폐쇄 기간 동안의 대체 경로로 안내된 것일 뿐, 위쪽 산책로 자체의 정기 유지보수 일정을 안내하는 내용은 지문에 없다.\n⑤ 지문에서 'appreciate your patience'라는 표현은 협조에 대한 감사의 뜻이며, 수리 완료가 지연되었다는 언급이나 그에 대한 사과는 어디에도 나타나지 않는다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
   {
     "_qid": "R-0429",
     "type": "글의 목적",
-    "passage": "Dear Festival Committee, I am writing to request a stall at next month’s local food fair. Our cooperative grows herbs within the town, and we would like to demonstrate how they can be used in cooking.",
+    "passage": "Dear Festival Committee,\n\nMy name is Sarah Mitchell, and I am the coordinator of the Riverside Herb Cooperative, a community group that has been growing organic herbs within the town for the past three years. I am writing to formally request a stall at the upcoming Greenfield Local Food Fair scheduled for Saturday, March 15th. Our cooperative currently cultivates over twenty varieties of herbs, including basil, rosemary, thyme, and lavender, all grown without pesticides in our community garden on Elm Street. At our stall, we would like to sell fresh herb bundles and dried herb collections at affordable prices. In addition, we plan to offer a live cooking demonstration showing visitors how to incorporate fresh herbs into everyday meals such as pasta sauces and salad dressings. We would need a standard outdoor stall space of approximately three meters by three meters, along with access to an electrical outlet for our portable cooking station. If possible, we would prefer a location near the main entrance to maximize foot traffic. Please let me know the application deadline and any fees associated with stall registration. I look forward to hearing from you soon.\n\nSincerely,\nSarah Mitchell\nRiverside Herb Cooperative",
     "given_sentence": "",
     "choices": [
-      "지역에서 재배된 허브의 건강상 이점을 홍보하기 위해",
-      "위원회를 협동조합의 허브 정원에 초대하기 위해",
-      "식품 박람회에 요리 시연 무대 추가를 제안하기 위해",
-      "식품 박람회 판매 부스 신청을 하기 위해",
-      "협동조합의 허브 생산 확대를 위한 자금을 구하기 위해"
+      "① 지역에서 재배한 허브의 건강 효능을 홍보하려고",
+      "② 위원회를 협동조합의 허브 농장에 초대하려고",
+      "③ 식품 박람회에 요리 시연 무대 추가를 제안하려고",
+      "④ 식품 박람회 판매 부스 배정을 신청하려고",
+      "⑤ 협동조합의 허브 재배 확대를 위한 후원금을 요청하려고"
     ],
     "answer": 4,
-    "explanation": "[지문 해석]\n축제 위원회 귀중,\n\n저는 다음 달 지역 음식 박람회에서 부스를 운영할 수 있게 해 달라는 요청 편지를 보냅니다. 저희 협동조합은 마을 내에서 허브를 재배하고 있으며, 이러한 허브들이 요리에서 어떻게 활용될 수 있는지 보여드리고 싶습니다.\n\n[주요 어휘]\n# 주요 단어/표현\n\nrequest : 요청하다\nstall : (박람회의) 판매 부스\ncooperative : 협동조합\ndemonstrate : 시연하다, 보여주다\nlocal food fair : 지역 식품 박람회\nherb : 허브, 향신료 식물\nconduct : 진행하다\ninteractive : 상호작용적인\nengage : 참여시키다, 관심을 끌다\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to apply for a stall at a food fair”입니다.\n\n[오답 해설]\n①번: 지문에서 허브의 건강상 이점(health benefits)을 홍보하려는 내용은 전혀 언급되지 않는다. 필자는 단지 허브를 요리에 활용하는 방법을 시연하고 싶다고 밝혔을 뿐, 건강 효능을 알리는 것이 목적이 아니다.\n\n②번: 지문에는 위원회를 허브 정원에 초대한다는 내용이 없다. 필자는 푸드 페어에서 판매 부스를 요청하고 있을 뿐, 협동조합의 허브 정원 방문을 권유하는 내용은 찾아볼 수 없다.\n\n③번: 필자는 푸드 페어에 요리 시연 무대를 추가하자고 제안하는 것이 아니라, 이미 열릴 예정인 푸드 페어에서 부스를 배정받아 허브 요리 시연을 직접 하겠다고 신청하는 것이다.\n\n⑤번: 지문에는 허브 생산 확대를 위한 자금 지원 요청과 관련된 내용이 전혀 없다. 필자의 목적은 푸드 페어 부스 신청에 있으며, 협동조합의 운영 자금이나 생산 확장에 대한 언급은 나타나지 않는다.",
+    "explanation": "[지문 해석]\n축제 위원회 귀중,\n\n저는 사라 미첼이며, 지난 3년간 마을 내에서 유기농 허브를 재배해 온 지역사회 단체인 리버사이드 허브 협동조합의 운영자입니다. 3월 15일 토요일에 예정된 그린필드 지역 식품 박람회에서 부스를 운영할 수 있도록 공식적으로 요청드리고자 이 글을 씁니다. 저희 협동조합은 현재 엘름 스트리트의 공동체 텃밭에서 농약 없이 바질, 로즈마리, 타임, 라벤더를 포함한 20가지 이상의 허브를 재배하고 있습니다. 부스에서는 신선한 허브 묶음과 건조 허브 모음을 합리적인 가격에 판매하고자 합니다. 또한 방문객들에게 파스타 소스나 샐러드 드레싱 같은 일상 요리에 신선한 허브를 활용하는 방법을 보여주는 현장 요리 시연도 제공할 계획입니다. 약 3미터 x 3미터의 표준 야외 부스 공간과 휴대용 조리대를 위한 전기 콘센트 접근이 필요합니다. 가능하다면 유동 인구를 최대화하기 위해 정문 근처 위치를 선호합니다. 부스 등록 마감일과 관련 비용을 알려주시기 바랍니다. 빠른 회신을 기다리겠습니다.\n\n사라 미첼 드림\n리버사이드 허브 협동조합\n\n[주요 어휘]\ncoordinator : 운영자, 조정자\ncooperative : 협동조합\nformally request : 공식적으로 요청하다\nstall : (박람회의) 판매 부스\ncultivate : 재배하다\nvariety : 품종, 종류\npesticide : 농약, 살충제\ndemonstration : 시연\nincorporate : 포함시키다, 활용하다\nelectrical outlet : 전기 콘센트\nfoot traffic : 유동 인구, 보행자 통행\napplication deadline : 신청 마감일\nregistration : 등록\n\n[해설]\n이 글은 협동조합 운영자가 축제 위원회에 보내는 편지로, 다가오는 식품 박람회에서 판매 부스를 배정받기를 공식 요청하는 것이 핵심이다. 'I am writing to formally request a stall'이라는 표현에서 글의 목적이 부스 신청임을 명확히 알 수 있다.\n\n[오답 해설]\n① 지문에서 허브의 건강상 이점이나 효능을 홍보하려는 내용은 전혀 언급되지 않는다. 필자는 허브를 요리에 활용하는 방법을 시연하겠다고 했을 뿐, 건강 효능을 알리는 것이 목적이 아니다.\n② 위원회를 협동조합의 허브 농장에 초대한다는 내용은 지문 어디에도 없다. 필자는 박람회에서 부스를 요청하고 있을 뿐, 텃밭 방문을 권유하는 것이 아니다.\n③ 필자는 박람회에 요리 시연 무대를 추가해 달라고 제안하는 것이 아니라, 자신의 부스 내에서 직접 요리 시연을 하겠다고 계획을 밝힌 것이다. 박람회 프로그램의 변경을 요청하는 내용이 아니다.\n⑤ 허브 재배 확대를 위한 자금 지원이나 후원금 요청과 관련된 내용은 지문에 전혀 없다. 필자의 목적은 오직 박람회 부스 신청에 있다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
   {
     "_qid": "R-0431",
     "type": "글의 목적",
-    "passage": "To all volunteers: the beach survey begins at 8 a.m. on Saturday. Please bring gloves and record the location of each collected sample. An orientation will be held at the entrance.",
+    "passage": "Dear Residents of Maple Grove Apartments,\n\nThis notice is to inform you that the building management has scheduled essential maintenance work on the central heating system. The work will take place from Monday, December 9th through Wednesday, December 11th, between the hours of 9 a.m. and 5 p.m. During this period, the heating in all units will be temporarily shut off. We understand this may cause inconvenience, especially given the cold weather forecast for next week. Portable electric heaters will be available for loan at the front desk on a first-come, first-served basis starting this Friday. Please bring a valid resident ID to borrow one. Additionally, hot water supply will not be affected, as it operates on a separate system. We strongly recommend that residents close all windows and use extra blankets during the maintenance hours to retain warmth. If you have any medical conditions that require a consistently heated environment, please contact the management office by Thursday so that alternative arrangements can be made. We appreciate your patience and cooperation as we work to improve the building's heating efficiency for the winter season.\n\nBuilding Management Office",
     "given_sentence": "",
     "choices": [
-      "해변 조사에 참여할 새 자원봉사자를 모집하기 위해",
-      "예정된 해변 행사의 취소를 알리기 위해",
-      "해안 연구를 위한 장비 기증을 요청하기 위해",
-      "이전에 실시된 해변 조사 결과를 보고하기 위해",
-      "자원봉사 조사에 대한 안내를 제공하기 위해"
+      "① 난방 시스템 교체를 위한 특별 분담금 납부를 요청하려고",
+      "② 건물 내 전기 히터 사용을 전면 금지한다고 공지하려고",
+      "③ 난방비 인상에 대한 입주민 투표 일정을 알리려고",
+      "④ 신규 입주민을 대상으로 난방 시설 사용법을 설명하려고",
+      "⑤ 중앙난방 점검으로 인한 일시 중단 및 관련 안내를 하려고"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n모든 자원봉사자 여러분께: 해변 조사는 토요일 오전 8시에 시작됩니다. 장갑을 꼭 챙겨오시고 수집한 샘플 각각의 위치를 기록해 주시기 바랍니다. 입구에서 오리엔테이션이 진행될 예정입니다.\n\n[주요 어휘]\nvolunteer : 자원봉사자\nsurvey : 조사, 측량\norientation : 오리엔테이션, 안내\nlocation : 위치, 장소\nsample : 샘플, 표본\ncollect : 수집하다, 모으다\nentrance : 입구\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to give instructions for a volunteer survey”입니다.\n\n[오답 해설]\n①번: 이 선택지는 해변 조사에 참여할 새로운 자원봉사자를 모집하는 것이 목적이라고 보지만, 지문은 'To all volunteers'라고 명시하여 이미 자원봉사자로 확정된 사람들을 대상으로 하고 있으므로, 신규 모집과는 거리가 멀다.\n\n②번: 이 선택지는 다가오는 해변 행사의 취소를 알리는 것이 목적이라고 보지만, 지문에서는 오히려 토요일 오전 8시에 해변 조사가 시작된다고 명확히 일정을 안내하고 있어 취소와 관련된 내용은 전혀 찾아볼 수 없다.\n\n③번: 이 선택지는 해안 연구를 위한 장비 기부를 요청하는 것이 목적이라고 보지만, 지문에서는 장갑을 직접 가져오라고 안내할 뿐 장비 기부나 후원을 요청하는 내용은 전혀 언급되지 않는다.\n\n④번: 이 선택지는 이전에 실시된 해변 조사의 결과를 보고하는 것이 목적이라고 보지만, 지문은 토요일에 시작될 조사에 앞서 준비 사항과 오리엔테이션 일정을 안내하고 있어 과거 조사 결과와는 무관하다.",
+    "explanation": "[지문 해석]\nMaple Grove 아파트 입주민 여러분께,\n\n이 공지는 건물 관리팀이 중앙난방 시스템에 대한 필수 유지보수 작업 일정을 잡았음을 알려드리기 위한 것입니다. 작업은 12월 9일 월요일부터 12월 11일 수요일까지 오전 9시에서 오후 5시 사이에 진행됩니다. 이 기간 동안 모든 세대의 난방이 일시적으로 중단됩니다. 다음 주 한파 예보를 고려하면 불편을 끼칠 수 있다는 점을 잘 알고 있습니다. 이동식 전기 히터는 이번 금요일부터 프런트 데스크에서 선착순으로 대여 가능합니다. 대여 시 유효한 입주민 신분증을 지참해 주십시오. 또한 온수 공급은 별도 시스템으로 운영되므로 영향을 받지 않습니다. 유지보수 시간 동안 보온을 유지하기 위해 모든 창문을 닫고 여분의 담요를 사용하실 것을 강력히 권장합니다. 지속적으로 따뜻한 환경이 필요한 의료 상태가 있으신 분은 목요일까지 관리 사무소에 연락하시어 대안을 마련할 수 있도록 해 주십시오. 겨울철 건물 난방 효율 개선을 위해 작업하는 동안 여러분의 인내와 협조에 감사드립니다.\n\n건물 관리 사무소\n\n[주요 어휘]\nmaintenance : 유지보수, 정비\ncentral heating : 중앙난방\ntemporarily : 일시적으로\nshut off : 차단하다, 중단하다\ninconvenience : 불편\nportable : 이동 가능한\nfirst-come, first-served : 선착순\nresident ID : 입주민 신분증\nretain : 유지하다, 보유하다\nalternative arrangements : 대안 마련\ncooperation : 협조\n\n[해설]\n건물 관리 사무소가 입주민들에게 중앙난방 점검 일정, 난방 중단 기간, 임시 히터 대여, 주의사항 등을 종합적으로 안내하는 공지문이다.\n\n[오답 해설]\n①번: ①은 난방 시스템 교체를 위한 특별 분담금 납부를 요청하는 것이 목적이라고 보지만, 지문에서는 비용 납부에 대한 언급이 전혀 없으며 유지보수 일정과 대비 방법을 안내하고 있을 뿐이므로 글의 목적과 다르다.\n\n②번: ②는 건물 내 전기 히터 사용을 전면 금지한다는 공지라고 보지만, 오히려 지문에서는 이동식 전기 히터를 프런트 데스크에서 대여해 준다고 안내하고 있으므로 글의 내용과 정반대이다.\n\n③번: ③은 난방비 인상에 대한 입주민 투표 일정을 알리는 것이 목적이라고 보지만, 지문에서는 난방비 인상이나 투표에 대한 내용이 전혀 언급되지 않으며 유지보수 작업 안내가 핵심이므로 글의 목적과 다르다.\n\n④번: ④는 신규 입주민을 대상으로 난방 시설 사용법을 설명하는 것이 목적이라고 보지만, 지문은 'Dear Residents'로 모든 기존 입주민을 대상으로 하며 사용법이 아닌 점검 일정 및 임시 조치를 안내하고 있으므로 글의 목적과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
   {
     "_qid": "R-0436",
     "type": "글의 목적",
-    "passage": "Dear Neighbors, we are gathering signatures to preserve the old market hall. The building can be renovated for community use rather than demolished. Please attend the public meeting on Thursday.",
+    "passage": "Dear Residents of Maple Ridge,\n\nAs your city council representative for District 7, I am writing to inform you about a proposed change that could significantly affect our neighborhood. The city planning department has submitted a proposal to rezone the vacant lot on the corner of Elm Street and Third Avenue from residential to commercial use. If approved, a large retail complex would be constructed on the site. While commercial development can bring economic benefits, many of you have expressed concerns about increased traffic, noise pollution, and the loss of green space that our children currently use as a playground. A public hearing has been scheduled for December 15th at 7 p.m. in the community center auditorium. I strongly encourage every household to send at least one representative to voice your opinion. Written comments can also be submitted to the planning department by December 10th. Your participation is essential to ensure that the final decision reflects the true wishes of our community.",
     "given_sentence": "",
     "choices": [
-      "시장 건물의 철거 계획이 확정되었음을 주민들에게 알리려고",
-      "지역 상인들을 개조된 시장 건물의 임차인으로 초대하려고",
-      "시장 건물을 처음부터 새로 짓기 위한 모금 캠페인을 제안하려고",
-      "이전 주민 회의에서 내린 최종 결정을 발표하려고",
-      "공공 건물 보존에 대한 지지를 호소하려고"
+      "① 새 상업 단지 건설의 경제적 이점을 홍보하려고",
+      "② 도시 계획부의 용도 변경 결정이 확정되었음을 통보하려고",
+      "③ 지역 놀이터 보수 공사를 위한 기부금을 모금하려고",
+      "④ 지역 주민들에게 시의회 선거 출마를 권유하려고",
+      "⑤ 용도 변경 관련 공청회에 주민 참여를 독려하려고"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n이웃 여러분께,\n\n저희는 오래된 시장 건물을 보존하기 위해 서명을 모으고 있습니다. 이 건물은 철거되는 것보다는 지역사회를 위해 개보수되어 사용될 수 있습니다. 목요일에 열리는 공개 회의에 참석해 주시기 바랍니다.\n\n[주요 어휘]\ngathering signatures : 서명을 모으다\npreserve : 보존하다, 지키다\nrenovated : 개축된, 새로 단장된\ndemolished : 철거된, 허물어진\ncommunity use : 공동 이용, 지역사회 용도\npublic meeting : 공개 회의\nrather than : ~보다는, ~이 아니라\n\n[해설]\n발신인이 수신자에게 직접 요청하거나 알리는 핵심은 “to encourage support for preserving a public building”입니다.\n\n[오답 해설]\n①번: ①은 시장 건물의 철거 계획이 '확정'되었음을 주민들에게 알리는 것이 목적이라고 했으나, 지문에서는 오히려 철거 대신 보존과 리모델링을 위한 서명을 모으고 있으므로 철거가 확정된 상황이 아니다.\n\n②번: ②는 리모델링된 시장 건물의 공간을 지역 상인들에게 임대하도록 초대하는 것이 목적이라고 했으나, 지문에서는 건물을 지역 사회 공동 용도로 활용하자는 취지를 밝힐 뿐 임대 모집에 대한 내용은 전혀 언급되지 않는다.\n\n③번: ③은 시장 건물을 완전히 새로 짓기 위한 모금 캠페인을 제안하는 것이 목적이라고 했으나, 지문에서는 기존 건물을 허물지 않고 보존·리모델링하자고 주장하고 있으므로 '처음부터 새로 건축'한다는 내용과 정반대이다.\n\n④번: ④는 이전 공개 회의에서 내려진 최종 결정을 발표하는 것이 목적이라고 했으나, 지문에서는 오는 목요일에 열릴 공개 회의에 참석해 달라고 요청하고 있으므로 아직 회의가 열리지 않은 상황임을 알 수 있다.",
+    "explanation": "[지문 해석]\nMaple Ridge 주민 여러분께,\n\n제7구역 시의회 대표로서 우리 동네에 큰 영향을 미칠 수 있는 변경 제안에 대해 알려드리고자 합니다. 시 도시 계획부가 Elm Street와 Third Avenue 모퉁이에 있는 공터를 주거 용도에서 상업 용도로 변경하는 제안서를 제출했습니다. 승인되면 해당 부지에 대형 상업 단지가 건설될 예정입니다. 상업 개발이 경제적 이점을 가져올 수 있지만, 많은 분들이 교통량 증가, 소음 공해, 그리고 현재 우리 아이들이 놀이터로 사용하는 녹지 공간의 상실에 대해 우려를 표명했습니다. 12월 15일 오후 7시에 주민센터 강당에서 공청회가 예정되어 있습니다. 각 가정에서 최소 한 명은 대표로 참석하여 의견을 개진하시기를 강력히 권장합니다. 서면 의견은 12월 10일까지 도시 계획부에 제출하실 수도 있습니다. 최종 결정이 우리 지역 사회의 진정한 뜻을 반영하도록 여러분의 참여가 필수적입니다.\n\n[주요 어휘]\n1. city council representative : 시의회 대표\n2. proposed change : 변경 제안\n3. rezone : 용도를 변경하다\n4. vacant lot : 공터, 빈 부지\n5. retail complex : 상업 단지\n6. noise pollution : 소음 공해\n7. green space : 녹지 공간\n8. public hearing : 공청회\n9. voice your opinion : 의견을 개진하다\n10. participation : 참여\n11. reflect : 반영하다\n\n[해설]\n필자는 공터의 용도 변경 제안에 대해 주민들에게 알리고, 12월 15일 공청회에 적극적으로 참여하여 의견을 개진할 것을 독려하고 있으므로 ⑤번이 정답이다.\n\n[오답 해설]\n①번: 필자는 상업 단지의 경제적 이점을 홍보하는 것이 아니라, 교통량 증가와 소음 공해, 녹지 상실 등 주민들의 우려를 전달하며 공청회 참석을 권장하고 있다.\n\n②번: 필자는 용도 변경이 '확정'되었다고 통보하는 것이 아니라 '제안(proposed)'된 상태임을 알리며 주민들이 의견을 낼 수 있는 공청회에 참여하라고 독려하고 있다.\n\n③번: 지문에는 놀이터 보수 공사나 기부금 모금에 대한 내용이 전혀 언급되지 않으며, 녹지 공간은 용도 변경으로 사라질 위험이 있는 대상으로만 언급된다.\n\n④번: 필자는 시의회 선거 출마를 권유하는 것이 아니라, 용도 변경 안건에 대한 공청회 참석과 서면 의견 제출을 독려하고 있다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5446,17 +5446,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0526",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA scientist studied how honeybees responded to artificial flowers. A colleague treated the first preference as a permanent instinct. In fact, bees initially favored brightly colored flowers but learned to follow consistent rewards. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Dear Faculty and Staff,\n\nI am writing to alert you to a safety concern that requires your immediate attention. During last Friday's routine inspection, our facilities team discovered that the emergency exit on the east side of Building C has a malfunctioning door mechanism. The door does not open smoothly and may become stuck during an emergency evacuation. Until the repair is completed, which is expected to take approximately two weeks, please use the west exit or the main entrance as alternative evacuation routes. We have posted temporary signage to redirect foot traffic, but I urge each of you to familiarize yourselves with the updated evacuation map attached to this email. Please also remind any visitors or students in your area about this temporary change. Fire drills scheduled for next week will follow the revised routes. Your safety is our highest priority, and we appreciate your prompt attention to this matter.",
     "given_sentence": "",
     "choices": [
-      "꿀벌 행동 연구를 중단하고 다른 종 연구로 전환할 것을 위원회에 알리려고",
-      "동료 연구자의 본능 기반 해석을 프로젝트의 공식 결론으로 채택할 것을 제안하려고",
-      "상충하는 증거를 고려한 재평가를 요청하려고",
-      "완전히 새로운 실험이 진행될 때까지 지원 결정을 보류할 것을 주장하려고",
-      "꿀벌이 처음에 밝은색 꽃을 선호했다는 것이 보고할 가치가 있는 유일한 발견이었다고 확인하려고"
+      "① 건물 정기 점검 결과를 보고하려고",
+      "② 비상구 추가 설치 계획을 발표하려고",
+      "③ 비상구 고장에 따른 대체 대피 경로를 안내하려고",
+      "④ 화재 대피 훈련의 일정 변경을 통보하려고",
+      "⑤ 시설 관리 팀의 인력 충원을 요청하려고"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 과학자가 꿀벌이 인공 꽃에 어떻게 반응하는지 연구했습니다. 동료는 처음의 선호도를 영구적인 본능으로 취급했습니다. 실제로 꿀벌은 처음에는 밝은 색의 꽃을 선호했지만 일관된 보상을 따르도록 학습했습니다. 저는 원래 프로젝트를 기각해 달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시해 달라고 요청합니다. 이 변경이 없으면 다음 자금 지원 결정은 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n경의를 표하며,\n프로젝트 참여자 일동\n\n[주요 어휘]\nrespond to : ~에 반응하다\nartificial : 인공의\ncolleague : 동료\ntreat A as B : A를 B로 취급하다\npermanent : 영구적인, 항구적인\ninstinct : 본능\ninitially : 처음에, 초기에\nfavor : 선호하다\nconsistent : 일관된, 꾸준한\ndismiss : 기각하다, 무시하다\nevaluation : 평가\nexplicitly : 명시적으로, 분명하게\nstate : 명시하다\nincomplete : 불완전한\nindicator : 지표\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 꿀벌 행동 연구를 포기하고 다른 종 연구로 전환해야 한다고 주장하는 내용이지만, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시하며 기존 연구 자체를 폐기하자는 것이 아님을 분명히 밝히고 있으므로 글의 목적과 정반대된다.\n\n②번: ②는 동료의 본능 기반 해석을 프로젝트의 공식 결론으로 채택하자고 제안하는 내용이지만, 지문에서 필자는 오히려 동료가 첫 번째 선호를 영구적 본능으로 단정한 것이 불완전한 해석임을 지적하며 추가 증거를 반영해야 한다고 주장하고 있으므로 글의 목적과 정반대된다.\n\n④번: ④는 완전히 새로운 실험이 진행될 때까지 펀딩 결정을 연기해야 한다고 주장하는 내용이지만, 지문에서 필자는 새로운 실험을 요구하는 것이 아니라 기존 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시해 달라고 요청하고 있으므로 글의 목적과 다르다.\n\n⑤번: ⑤는 꿀벌의 밝은 색 꽃에 대한 초기 선호가 보고할 가치 있는 유일한 발견이라고 확인하는 내용이지만, 지문에서 필자는 그 초기 선호만으로는 불완전하며 꿀벌이 일관된 보상을 따르도록 학습했다는 추가 증거도 평가에 반영되어야 한다고 주장하고 있으므로 글의 목적과 정반대된다.",
+    "explanation": "[지문 해석]\n교직원 여러분께,\n\n즉각적인 주의가 필요한 안전 문제를 알려드리고자 합니다. 지난 금요일 정기 점검 중 시설 관리 팀이 C동 동쪽 비상구의 문 작동 장치에 고장이 있음을 발견했습니다. 문이 원활하게 열리지 않으며 비상 대피 시 걸릴 수 있습니다. 약 2주가 소요될 것으로 예상되는 수리가 완료될 때까지, 서쪽 출구나 정문을 대체 대피 경로로 이용해 주시기 바랍니다. 보행 동선을 안내하기 위해 임시 표지판을 설치했으나, 이 이메일에 첨부된 수정된 대피 지도를 각자 숙지해 주시기를 강력히 당부드립니다. 또한 해당 구역의 방문객이나 학생들에게도 이 임시 변경 사항을 알려주시기 바랍니다. 다음 주로 예정된 화재 대피 훈련은 수정된 경로를 따를 것입니다. 여러분의 안전이 최우선이며, 이 문제에 대한 신속한 관심에 감사드립니다.\n\n[주요 어휘]\nalert : 경고하다, 알리다\nroutine inspection : 정기 점검\nfacilities team : 시설 관리 팀\nmalfunctioning : 고장 난, 오작동하는\nmechanism : 장치, 기구\nevacuation : 대피, 피난\nalternative : 대체의, 대안의\ntemporary signage : 임시 표지판\nredirect : 방향을 전환하다\nfamiliarize oneself with : ~을 숙지하다\nrevised : 수정된\nprompt attention : 신속한 관심\n\n[해설]\n이 글은 시설 관리자가 교직원들에게 비상구 고장 사실을 알리고, 수리 완료 시까지 대체 대피 경로를 사용하도록 안내하는 안전 공지문이다. 고장 상황, 대체 경로, 임시 표지판, 수정된 대피 지도 등 구체적인 안전 조치가 안내되어 있으므로 ③번이 정답이다.\n\n[오답 해설]\n①번: 정기 점검 결과를 보고하는 것이 아니라 점검 중 발견된 비상구 고장에 따른 대체 경로를 안내하는 것이 목적이므로, 단순 점검 보고와는 글의 성격이 다르다.\n②번: 비상구 추가 설치 계획에 대한 언급은 지문에 없으며, 기존 비상구의 고장과 그에 따른 임시 대피 경로 안내가 핵심이다.\n④번: 화재 대피 훈련은 수정된 경로를 따른다고 부수적으로 언급되었을 뿐이며, 훈련 일정 변경 자체가 글의 주된 목적은 아니다.\n⑤번: 시설 관리 팀의 인력 충원 요청은 지문에 전혀 언급되지 않으며, 글은 교직원들에게 안전 조치를 안내하는 것이 목적이다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5599,17 +5599,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0538",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA municipal team experimented with permeable pavement in a small plaza. Promoters advertised the material as a stand-alone solution to flooding. In fact, the surface absorbed light rain but struggled when drains beneath it were blocked. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Mr. Henderson,\n\nI am writing regarding the portable air purifier I purchased from your online store on October 15th. The product listing stated that the unit could cover rooms up to 500 square feet, but after testing it in my 300-square-foot bedroom, the air quality sensor showed no improvement even after running the device continuously for 48 hours. I also noticed a persistent rattling noise coming from the fan motor, which makes it impossible to use during the night. I contacted your customer service line twice, but each time I was told that a supervisor would call me back, and no one ever did. I would like either a full refund or a replacement unit that actually meets the specifications advertised. Please respond within five business days, or I will have no choice but to file a complaint with the consumer protection agency.\n\nSincerely,\nMargaret Collins",
     "given_sentence": "",
     "choices": [
-      "투수성 포장재를 기존 배수 시스템으로 교체할 것을 위원회에 촉구하려고",
-      "상충하는 증거를 고려한 재평가를 요청하려고",
-      "침수 문제가 오로지 포장재 아래의 막힌 배수관 때문이라고 주장하려고",
-      "투수성 포장재 사업을 시 전역의 추가 광장으로 확대할 것을 제안하려고",
-      "포장재 제조사가 침수 사태에 대한 책임을 져야 한다고 경고하려고"
+      "① 공기청정기의 올바른 사용법을 안내하려고",
+      "② 결함이 있는 제품에 대해 환불 또는 교환을 요구하려고",
+      "③ 공기청정기 신제품의 우수한 성능을 홍보하려고",
+      "④ 고객 서비스 담당자의 친절한 응대에 감사하려고",
+      "⑤ 소비자 보호 기관의 역할과 중요성을 설명하려고"
     ],
     "answer": 2,
-    "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n지방 정부 팀이 작은 광장에서 투수성 포장재를 실험했습니다. 홍보담당자들은 이 재료를 홍수 문제의 단독 해결책으로 광고했습니다. 실제로는 이 표면이 약한 빗물은 흡수했지만 그 아래 배수로가 막혔을 때는 제 역할을 하지 못했습니다. 저는 원래 사업 자체를 폐기하도록 요청하는 것이 아닙니다. 다만 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 언급해 줄 것을 요청합니다. 이러한 재검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n사업 참여자 일동\n\n[주요 어휘]\n# 주요 어휘/표현\n\npermeable pavement : 투수성 포장재\n\nmunicipal : 지방 자치단체의, 시립의\n\npromoter : 선전자, 주창자\n\nstand-alone solution : 독립적인 해결책\n\nabsorb : 흡수하다\n\ndrain : 배수로, 하수도\n\ndismiss : 기각하다, 무시하다\n\nrequest : 요청하다\n\nexplicitly : 명시적으로, 분명하게\n\nlimit : 한계, 제한\n\nassessment : 평가, 사정\n\nfairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 위원회에 투수성 포장재를 전통적인 배수 시스템으로 교체하도록 촉구한다는 내용이지만, 글쓴이는 'I am not asking you to dismiss the original project'라고 명시하며 기존 프로젝트 자체를 폐기하거나 대체하자는 주장을 하지 않으므로 글의 목적과 다르다.\n\n③번: ③번은 홍수 문제가 오직 포장재 아래 막힌 배수관 때문에 발생했다고 주장한다는 내용이지만, 글쓴이는 배수관 차단을 하나의 추가 증거로 언급할 뿐 홍수의 단독 원인으로 단정 짓지 않으며, 글의 핵심은 평가에 추가 증거를 반영해 달라는 요청이므로 글의 목적과 다르다.\n\n④번: ④번은 투수성 포장재 프로젝트를 시 전역의 추가 광장으로 확대하자고 제안한다는 내용이지만, 지문 어디에도 프로젝트 확장에 관한 내용은 없으며 글쓴이는 오히려 초기 결론의 한계를 명시해 달라고 요청하고 있으므로 글의 목적과 다르다.\n\n⑤번: ⑤번은 포장재 홍보자들이 홍수에 대한 책임을 져야 한다고 경고한다는 내용이지만, 글쓴이는 홍보자들의 책임 추궁을 요구하는 것이 아니라 평가 보고서에 추가 증거와 초기 결론의 한계를 포함시켜 달라고 요청하고 있으므로 글의 목적과 다르다.",
+    "explanation": "[지문 해석]\nHenderson 씨께,\n\n10월 15일에 귀사의 온라인 매장에서 구매한 휴대용 공기청정기에 관해 글을 씁니다. 제품 목록에는 이 장치가 500평방피트까지의 방을 커버할 수 있다고 되어 있었지만, 300평방피트인 제 침실에서 테스트한 결과, 48시간 동안 연속으로 가동해도 공기질 센서에 아무런 개선이 나타나지 않았습니다. 또한 팬 모터에서 지속적인 덜컹거리는 소음이 발생하여 밤에 사용하는 것이 불가능합니다. 고객 서비스 전화를 두 번 했지만, 매번 관리자가 다시 전화하겠다는 말만 들었고 아무도 연락하지 않았습니다. 전액 환불이나 광고된 사양을 실제로 충족하는 교체 제품을 받고 싶습니다. 영업일 기준 5일 이내에 응답해 주시기 바라며, 그렇지 않으면 소비자 보호 기관에 불만을 제기할 수밖에 없습니다.\n\n진심으로,\nMargaret Collins\n\n[주요 어휘]\nportable : 휴대용의\nair purifier : 공기청정기\ncover : (범위를) 커버하다, 처리하다\ncontinuously : 지속적으로, 연속으로\npersistent : 지속적인, 끈질긴\nrattling noise : 덜컹거리는 소음\nsupervisor : 관리자, 감독관\nrefund : 환불\nreplacement : 교체품, 대체품\nspecifications : 사양, 규격\nconsumer protection agency : 소비자 보호 기관\n\n[해설]\n필자는 온라인에서 구매한 공기청정기가 광고된 성능에 미치지 못하고 소음까지 발생하며, 고객 서비스 응대도 제대로 이루어지지 않은 상황을 설명한 뒤, 전액 환불 또는 교체를 요구하고 있다. 따라서 글의 목적은 결함이 있는 제품에 대한 환불 또는 교환 요구이다.\n\n[오답 해설]\n①번: 필자는 공기청정기의 사용법을 알려주는 것이 아니라, 제품의 결함을 지적하고 환불이나 교환을 요구하고 있으므로 글의 목적과 다르다.\n\n③번: 필자는 제품의 우수한 성능을 홍보하는 것이 아니라, 오히려 광고된 사양과 실제 성능의 차이에 대해 불만을 제기하고 있으므로 글의 목적과 다르다.\n\n④번: 필자는 고객 서비스에 감사하는 것이 아니라, 'no one ever did'라고 말하며 고객 서비스의 무응답에 불만을 표시하고 있으므로 글의 목적과 정반대이다.\n\n⑤번: 소비자 보호 기관은 환불을 받지 못할 경우 취할 조치로 언급된 것일 뿐, 그 기관의 역할이나 중요성을 설명하는 것은 글의 목적이 아니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5769,17 +5769,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0550",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA psychologist compared two ways of giving performance feedback. Managers believed positive labels alone would motivate improvement. In fact, specific descriptions of actions helped workers improve more than general praise. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Dear Professor Whitfield,\n\nThe Department of Environmental Science is pleased to invite you as the keynote speaker for our Annual Research Symposium, scheduled for March 22nd at the Grand Lecture Hall. This year's theme is \"Sustainable Urban Ecosystems,\" and your groundbreaking work on green infrastructure in metropolitan areas makes you the ideal candidate. The event will host approximately 300 attendees, including graduate students, faculty members, and industry professionals. We would be honored if you could deliver a 45-minute presentation followed by a 15-minute Q&A session. The department will cover all travel and accommodation expenses, and we can offer an honorarium of $2,000. Please let us know by February 10th whether you are available. We sincerely hope you will join us for this important academic gathering.\n\nWarm regards,\nDr. Sarah Kim\nSymposium Organizing Committee Chair",
     "given_sentence": "",
     "choices": [
-      "상충하는 증거를 고려한 재평가를 요청하려고",
-      "긍정적인 피드백 표현을 세부 행동 설명으로 완전히 대체할 것을 제안하려고",
-      "새로운 심리학자가 임명될 때까지 지원 결정을 연기할 것을 위원회에 촉구하려고",
-      "원래 프로젝트의 평가 기준을 향후 모든 지원 신청자와 공유할 것을 제안하려고",
-      "동기 부여 피드백에 관한 초기 결론이 충분히 검증되었다고 확인하려고"
+      "① 연례 연구 심포지엄의 기조 연설자로 초청하려고",
+      "② 환경과학과의 대학원 입학 절차를 안내하려고",
+      "③ 녹색 인프라 연구에 대한 추가 자금 지원을 요청하려고",
+      "④ 심포지엄 일정 변경 사항을 참가자들에게 통보하려고",
+      "⑤ 도시 생태계 관련 공동 연구 프로젝트를 제안하려고"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n검토 위원회께,\n\n한 심리학자가 업무 피드백을 제공하는 두 가지 방식을 비교했습니다. 관리자들은 긍정적인 평가만으로도 직원들의 개선 의욕을 불러일으킬 수 있다고 생각했습니다. 그러나 실제로는 구체적인 행동 설명이 일반적인 칭찬보다 직원들의 개선에 더 효과적이었습니다. 저는 원래 프로젝트를 폐기하도록 요청하는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명확히 명시해 줄 것을 요청하는 것입니다. 이러한 변경이 없다면, 다음 자금 지원 결정에서 프로젝트의 실제 성과가 아닌 불완전한 지표에 보상을 주는 결과를 초래할 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nperformance feedback : 업무 성과에 대한 피드백\npositive labels : 긍정적인 평가/표현\nmotivate : 동기를 부여하다\nspecific descriptions : 구체적인 설명\ngeneral praise : 일반적인 칭찬\ndismiss : 기각하다, 무시하다\nevaluation : 평가\nexplicitly state : 명시적으로 드러내다\nlimits : 한계, 제한점\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 지문에서 필자는 긍정적 피드백 방식을 완전히 대체하자고 주장하는 것이 아니라, 기존 프로젝트 평가에 추가적인 증거를 포함시켜 달라고 요청하고 있습니다. 'I am not asking you to dismiss the original project'라는 표현에서 알 수 있듯이, 기존 방식의 완전한 교체가 아닌 평가의 보완을 요구하는 것이 글의 핵심 목적입니다.\n\n③번: 지문 어디에도 새로운 심리학자 임명을 요구하거나 그것을 조건으로 자금 지원 결정을 연기해 달라는 내용은 등장하지 않습니다. 필자의 요청은 심리학자 교체가 아니라 기존 평가에 추가 증거를 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n④번: 필자는 평가 기준을 미래의 자금 신청자들과 공유하자는 제안을 한 적이 없으며, 이는 지문에서 전혀 언급되지 않는 내용입니다. 글의 목적은 현재 진행 중인 프로젝트 평가가 불완전한 근거에 기반한 자금 결정으로 이어지지 않도록 평가 내용을 보완해 달라는 것입니다.\n\n⑤번: 지문에서 필자는 초기 결론이 충분히 검증되었다고 확인하는 것이 아니라, 오히려 그 결론에 한계가 있음을 명시해야 한다고 주장하고 있습니다. 'explicitly state the limits of the initial conclusion'이라는 표현은 초기 결론의 불완전성을 지적하는 것으로, 선택지 ⑤의 내용과 정반대의 입장을 나타냅니다.",
+    "explanation": "[지문 해석]\nWhitfield 교수님께,\n\n환경과학과에서는 3월 22일 대강당에서 열리는 연례 연구 심포지엄의 기조 연설자로 교수님을 초청하게 되어 기쁘게 생각합니다. 올해의 주제는 \"지속 가능한 도시 생태계\"이며, 대도시 녹색 인프라에 관한 교수님의 선구적인 연구가 이상적인 후보로 만들어 줍니다. 이 행사에는 대학원생, 교수진, 산업 전문가 등 약 300명의 참석자가 참가할 예정입니다. 45분간의 발표와 15분간의 질의응답 세션을 진행해 주시면 영광이겠습니다. 학과에서 모든 여행 및 숙박 비용을 부담하며, 2,000달러의 사례금을 제공할 수 있습니다. 2월 10일까지 참석 가능 여부를 알려 주시기 바랍니다. 이 중요한 학술 행사에 함께해 주시길 진심으로 바랍니다.\n\n따뜻한 안부를 전하며,\nDr. Sarah Kim\n심포지엄 조직위원회 위원장\n\n[주요 어휘]\nkeynote speaker : 기조 연설자\nsymposium : 심포지엄, 학술 대회\ngroundbreaking : 획기적인, 선구적인\ngreen infrastructure : 녹색 인프라\nmetropolitan : 대도시의\nattendees : 참석자\nhonorarium : 사례금, 강연료\naccommodation : 숙박\nacademic gathering : 학술 모임\n\n[해설]\n이 편지는 환경과학과 심포지엄 조직위원장이 Whitfield 교수에게 기조 연설자로 참여해 달라고 초청하는 내용이다. 행사 일정, 주제, 발표 형식, 비용 부담 등의 세부 사항을 안내하며 참석을 요청하고 있으므로 글의 목적은 기조 연설자 초청이다.\n\n[오답 해설]\n②번: 이 편지는 대학원 입학 절차에 관한 내용이 아니라, 심포지엄 기조 연설 초청에 관한 내용이므로 글의 목적과 다르다.\n\n③번: 필자는 연구 자금 지원을 요청하는 것이 아니라, 교수님의 전문성을 인정하여 연설자로 초청하고 있으므로 글의 목적과 다르다.\n\n④번: 필자는 일정 변경을 통보하는 것이 아니라, 처음으로 행사에 초청하면서 일정을 안내하고 있으므로 글의 목적과 다르다.\n\n⑤번: 필자는 공동 연구를 제안하는 것이 아니라, 이미 계획된 심포지엄의 기조 연설자로 참석해 달라고 요청하고 있으므로 글의 목적과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5939,17 +5939,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0562",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA marine biologist compared fish abundance near old and new artificial reefs. A report counted every visiting fish as evidence of habitat restoration. In fact, young reefs attracted fish quickly but did not immediately support breeding. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Dear Mr. Henderson,\n\nI am writing on behalf of the Maplewood Community Library to express our sincere gratitude for your generous donation of $15,000 toward the children's reading room renovation project. Thanks to your contribution, we were able to purchase new bookshelves, install child-friendly seating areas, and add an interactive digital learning station that has already become the most popular spot in the library. Since the renovated reading room opened on October 1st, weekly attendance among children aged five to twelve has increased by forty percent. Last Saturday alone, over ninety children participated in our Story Hour program, which is the highest turnout we have recorded in the library's twenty-year history. Your name has been inscribed on the donor recognition wall near the entrance, as we discussed. We would be honored if you could visit the library in person to see how your generosity has transformed the space. Please feel free to contact me at 555-0192 to arrange a convenient time for your visit. Once again, thank you for making such a meaningful difference in our community.\n\nWith heartfelt appreciation,\nEleanor Park\nDirector, Maplewood Community Library",
     "given_sentence": "",
     "choices": [
-      "상충하는 증거를 고려한 재평가를 요청하려고",
-      "어류 개체수 계산을 번식률이라는 단일 평가 지표로 대체할 것을 제안하려고",
-      "신규 인공 어초가 이미 충분한 번식 지원을 입증했다고 확인하려고",
-      "해양 생물학자가 완전한 서식지 연구를 마칠 때까지 어초 건설을 중단할 것을 촉구하려고",
-      "지원 결정이 인공 어초를 방문하는 어류 수에만 의존할 것을 제안하려고"
+      "① 도서관 아동 열람실 기부에 대해 감사를 표하려고",
+      "② 아동 열람실 리모델링을 위한 추가 기부금을 요청하려고",
+      "③ 도서관의 새로운 디지털 학습 프로그램 참여를 권유하려고",
+      "④ 도서관 기부자 인정 벽 제막식 일정을 안내하려고",
+      "⑤ 아동 독서 프로그램 자원봉사자를 모집하려고"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 해양 생물학자가 오래된 인공 암초와 새로운 인공 암초 근처의 어류 개체수를 비교했습니다. 한 보고서는 서식지 복원의 증거로 방문하는 모든 물고기를 계산했습니다. 실제로 새로운 암초는 물고기를 빠르게 유인했지만 번식을 즉시 뒷받침하지는 못했습니다. 저는 원래 프로젝트를 무시해 달라고 요청하는 것이 아닙니다. 그 평가가 추가 증거를 포함하고 초기 결론의 한계를 명시할 것을 요청하고 있습니다. 이 변경 없이는 다음 자금 결정이 프로젝트의 실제 성과가 아닌 불완전한 지표에 보상을 할 수 있습니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\nmarine biologist : 해양 생물학자\nabundance : 풍부함, 많은 양\nartificial reef : 인공 산호초\nhabitat restoration : 서식지 복원\nbreeding : 번식\ndismiss : 배제하다, 무시하다\nevaluation : 평가\nexplicitly : 명확히, 분명히\nincomplete indicator : 불완전한 지표\nfunding decision : 자금 지원 결정\nactual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 필자는 번식률을 '유일한' 평가 지표로 대체하자고 제안하지 않았으며, 오히려 'I am not asking you to dismiss the original project'라고 밝히며 기존 평가를 완전히 바꾸려는 것이 아님을 명시하고 있다. 필자의 요청은 추가적인 증거를 포함하고 초기 결론의 한계를 명시하는 것이지, 특정 지표로의 전면 교체가 아니다.\n\n③번: 지문에서는 'young reefs attracted fish quickly but did not immediately support breeding'이라고 명시하여 어린 인공 암초가 번식을 충분히 지원하지 못했음을 분명히 밝히고 있다. 따라서 어린 인공 암초가 이미 충분한 번식 지원을 보여주었다는 선택지 ③의 내용은 지문의 내용과 정반대이다.\n\n④번: 필자는 'I am not asking you to dismiss the original project'라고 하며 기존 프로젝트 자체를 중단시키려는 의도가 없음을 분명히 밝혔다. 암초 건설을 중단하거나 해양 생물학자의 완전한 연구가 완료될 때까지 기다리자는 주장은 지문 어디에도 등장하지 않는다.\n\n⑤번: 필자는 오히려 물고기 방문 수만을 근거로 삼은 보고서의 한계를 지적하며, 그것이 불완전한 지표라고 비판하고 있다. 'the next funding decision could reward an incomplete indicator'라는 표현이 이를 뒷받침하므로, 물고기 방문 수에만 의존하자는 선택지 ⑤의 내용은 필자의 주장과 정반대이다.",
+    "explanation": "[지문 해석]\n헨더슨 씨께,\n\n메이플우드 지역 도서관을 대표하여 아동 열람실 리모델링 프로젝트에 15,000달러를 너그럽게 기부해 주신 것에 대해 진심으로 감사드리고자 이 글을 씁니다. 귀하의 기부 덕분에 새로운 책장을 구입하고, 아동 친화적 좌석 공간을 설치하며, 이미 도서관에서 가장 인기 있는 장소가 된 대화형 디지털 학습 스테이션을 추가할 수 있었습니다. 리모델링된 열람실이 10월 1일에 개장한 이래, 5세에서 12세 아동의 주간 방문 수가 40퍼센트 증가했습니다. 지난 토요일에만 90명 이상의 어린이가 우리의 스토리 아워 프로그램에 참여했는데, 이는 도서관의 20년 역사에서 가장 높은 참석률입니다. 논의드렸던 대로 입구 근처의 기부자 감사 벽에 귀하의 성함이 새겨졌습니다. 귀하의 너그러움이 이 공간을 어떻게 변화시켰는지 직접 방문하여 보신다면 영광이겠습니다. 편하신 시간에 방문 일정을 잡으시려면 555-0192로 연락해 주십시오. 다시 한번, 우리 지역사회에 이토록 의미 있는 변화를 만들어 주셔서 감사합니다.\n\n진심 어린 감사를 담아,\n엘리너 박\n메이플우드 지역 도서관 관장\n\n[주요 어휘]\non behalf of : ~을 대표하여\ngratitude : 감사\ngenerous donation : 너그러운 기부\nrenovation : 리모델링, 개보수\ncontribution : 기부(금), 공헌\nchild-friendly : 아동 친화적인\ninteractive : 상호작용적인, 대화형의\nattendance : 출석, 방문\nturnout : 참석률, 참가 인원\ninscribe : 새기다, 기입하다\ndonor recognition wall : 기부자 감사 벽\ntransform : 변화시키다\nmeaningful : 의미 있는\n\n[해설]\n이 글은 도서관 관장이 아동 열람실 리모델링에 기부해 준 사람에게 보내는 감사 편지이다. 'express our sincere gratitude for your generous donation'이라는 표현에서 기부에 대한 감사가 글의 핵심 목적임을 알 수 있으며, 기부금의 사용 결과와 성과를 구체적으로 보고하고 있다.\n\n[오답 해설]\n② 지문에서는 이미 받은 기부금에 대해 감사를 표하고 그 성과를 보고하고 있을 뿐, 추가적인 기부금을 요청하는 내용은 전혀 없다. 'thank you for making such a meaningful difference'라는 마무리에서도 감사가 목적임을 확인할 수 있다.\n③ 디지털 학습 스테이션은 기부금으로 설치한 시설의 하나로 언급된 것이며, 수신자에게 프로그램 참여를 권유하는 내용은 없다. 방문 제안은 감사의 연장선에서 이루어진 것이지 프로그램 참여 권유가 아니다.\n④ 기부자 감사 벽에 이름이 새겨졌다는 사실을 언급하고 있지만, 이는 기부 성과 보고의 일부일 뿐 제막식 일정을 안내하는 내용은 아니다.\n⑤ 자원봉사자 모집에 관한 내용은 지문 어디에도 등장하지 않는다. 글의 전체 흐름은 기부에 대한 감사와 그 결과 보고에 집중되어 있다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6109,17 +6109,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0574",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA chemist studied why a biodegradable cup decomposed slowly in households. Marketing presented biodegradability as an unconditional property. In fact, the material broke down rapidly only under controlled industrial conditions. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Customer Service Manager,\n\nI am writing to express my deep dissatisfaction with the washing machine I purchased from your store on October 3rd. The model is a FreshWave Pro 500, and the order number is WM-20261003-0847. Within the first two weeks of use, the machine began making a loud grinding noise during the spin cycle. I contacted your helpline on October 18th and was advised to run an empty cycle with the drum cleaner provided. I followed these instructions precisely, but the problem persisted. A technician visited my home on October 25th and stated that the drum bearing was defective and would need to be replaced. However, I was then informed that the replacement part was out of stock and that I would have to wait at least six weeks for it to arrive. This is completely unacceptable for a brand-new appliance that cost over $1,200. I have been forced to use a laundromat in the meantime, which has caused significant inconvenience and additional expense. I am requesting either an immediate replacement of the machine with the same model or a full refund, including the delivery fee I paid. I expect a written response within five business days.\n\nSincerely,\nDavid Park",
     "given_sentence": "",
     "choices": [
-      "생분해성 소재의 한계를 인식한 위원회를 칭찬하려고",
-      "산업용 퇴비화 조건이 가정용 사용을 완전히 대체해야 한다고 주장하려고",
-      "생분해성 표시를 모든 마케팅 자료에서 삭제할 것을 위원회에 촉구하려고",
-      "추가 평가 없이 프로젝트를 취소할 것을 요구하려고",
-      "상충하는 증거를 고려한 재평가를 요청하려고"
+      "① 세탁기 사용 설명서의 오류를 정정해 달라고 요청하려고",
+      "② 수리 기사의 친절한 서비스에 감사를 표하려고",
+      "③ 세탁기 보증 기간의 연장을 문의하려고",
+      "④ 세탁기 부품의 해외 직구 방법을 안내받으려고",
+      "⑤ 신제품 세탁기의 결함에 대해 교환 또는 환불을 요구하려고"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 화학자가 생분해성 컵이 가정에서 느리게 분해되는 이유를 연구했습니다. 마케팅팀은 생분해성을 무조건적인 특성으로 홍보했습니다. 사실 이 재료는 통제된 산업 환경에서만 빠르게 분해되었습니다. 저는 원래 프로젝트를 배제해 달라고 요청하는 것이 아닙니다. 다만 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 명시해 줄 것을 요청합니다. 이러한 재검토는 평가를 더욱 공정하게 만들 것입니다.\n\n감사합니다,\n프로젝트 참여자 일동\n\n[주요 어휘]\n1. biodegradable : 생분해 가능한\n2. decompose : 분해되다\n3. slowly : 천천히\n4. marketing : 마케팅, 판매 전략\n5. unconditional : 무조건적인, 조건 없는\n6. break down : 분해되다\n7. controlled conditions : 통제된 조건\n8. dismiss : 무시하다, 기각하다\n9. evaluation : 평가\n10. explicitly : 명시적으로, 분명하게\n11. assessment : 평가, 사정\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 위원회가 생분해성 소재의 한계를 인식한 것을 칭찬한다는 내용이지만, 지문에서 필자는 위원회를 칭찬하는 것이 아니라 추가 증거를 반영한 재평가를 요청하고 있으므로 글의 목적과 전혀 다르다.\n\n②번: ②는 산업용 퇴비화 조건이 가정용 사용을 완전히 대체해야 한다고 주장한다는 내용이지만, 지문에서 필자는 조건의 대체를 촉구하는 것이 아니라 초기 결론의 한계를 명시하는 공정한 재평가를 요청하고 있으므로 글의 목적과 다르다.\n\n③번: ③은 모든 마케팅 자료에서 생분해성 주장을 철회하도록 촉구한다는 내용이지만, 지문에서 필자는 마케팅 주장의 완전한 철회를 요구하는 것이 아니라 추가 증거를 포함한 평가 수정을 요청하고 있으므로 글의 목적과 다르다.\n\n④번: ④는 추가 평가 없이 프로젝트를 취소할 것을 요구한다는 내용이지만, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시하며 프로젝트 취소가 아닌 재평가를 원하고 있으므로 지문의 내용과 정반대이다.",
+    "explanation": "[지문 해석]\n고객 서비스 매니저님께,\n\n10월 3일에 귀 매장에서 구매한 세탁기에 대해 깊은 불만을 표하고자 이 글을 씁니다. 모델명은 FreshWave Pro 500이며, 주문 번호는 WM-20261003-0847입니다. 사용 첫 2주 이내에 세탁기가 탈수 과정에서 큰 갈리는 소음을 내기 시작했습니다. 10월 18일에 귀사 상담 전화에 연락했더니 제공된 드럼 세정제로 빈 통 세탁을 돌려보라는 안내를 받았습니다. 이 지시를 정확히 따랐지만 문제는 지속되었습니다. 10월 25일에 기술자가 방문하여 드럼 베어링이 불량이며 교체가 필요하다고 했습니다. 그러나 이후 교체 부품이 품절이라 도착까지 최소 6주를 기다려야 한다는 통보를 받았습니다. 1,200달러가 넘는 새 가전제품에 대해 이는 전혀 용납할 수 없습니다. 그동안 어쩔 수 없이 빨래방을 이용해야 했고, 이로 인해 상당한 불편과 추가 비용이 발생했습니다. 동일 모델로의 즉각적인 교환 또는 배송비를 포함한 전액 환불을 요청합니다. 영업일 기준 5일 이내에 서면 답변을 기대합니다.\n\n감사합니다,\nDavid Park\n\n[주요 어휘]\ndissatisfaction : 불만\ngrinding noise : 갈리는 소음\nspin cycle : 탈수 과정\nhelpline : 고객 상담 전화\npersist : 지속되다\ntechnician : 기술자, 수리 기사\ndrum bearing : 드럼 베어링\ndefective : 결함이 있는\nout of stock : 품절인, 재고가 없는\nunacceptable : 용납할 수 없는\nlaundromat : 빨래방, 셀프 세탁소\nreplacement : 교환, 교체\nrefund : 환불\n\n[해설]\n필자는 새로 구매한 세탁기의 결함 및 수리 불가 상황을 상세히 설명한 뒤, 동일 제품 교환 또는 전액 환불을 명확히 요구하고 있다.\n\n[오답 해설]\n①번: ①은 세탁기 사용 설명서의 오류 정정을 요청하는 것이 목적이라고 보지만, 필자의 불만은 사용 설명서가 아니라 세탁기 자체의 물리적 결함(드럼 베어링 불량)에 관한 것이므로 글의 목적과 다르다.\n\n②번: ②는 수리 기사의 친절한 서비스에 감사를 표하는 것이 목적이라고 보지만, 필자는 'deep dissatisfaction'을 표명하며 교환이나 환불을 요구하고 있어 감사 편지와는 전혀 다른 성격의 글이다.\n\n③번: ③은 세탁기 보증 기간의 연장을 문의하는 것이 목적이라고 보지만, 필자는 보증 기간 연장이 아니라 결함 제품에 대한 즉각적 교환 또는 환불을 요구하고 있으므로 글의 목적과 다르다.\n\n④번: ④는 세탁기 부품의 해외 직구 방법을 안내받으려는 것이 목적이라고 보지만, 필자는 부품을 직접 구하려는 것이 아니라 제품 교환이나 환불이라는 근본적 해결을 요구하고 있으므로 글의 목적과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6279,17 +6279,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0586",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA wildlife team built tunnels beneath a new road. Engineers initially measured success by the number of tunnels installed. In fact, many animals used the tunnels only after vegetation grew around the entrances. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Professor Langston,\n\nI am a third-year doctoral student in your department, and I am writing to bring a laboratory safety concern to your attention. During last Friday's experiment in Room 214, I noticed that the fume hood in the northeast corner was not functioning properly. The airflow indicator showed readings well below the minimum threshold, and a faint chemical odor was detectable outside the hood's enclosure. I reported this to the building maintenance office, but they informed me that repairs could take up to three weeks due to a backlog of work orders. In the meantime, graduate students continue to use the malfunctioning hood for experiments involving volatile organic compounds. I consulted the university's environmental health and safety handbook, which clearly states that defective fume hoods must be taken out of service immediately. I respectfully request that you place an out-of-service notice on the affected hood and arrange for students to use the functioning hoods in Room 310 until the repair is completed. Ensuring a safe working environment should take precedence over any scheduling inconvenience.",
     "given_sentence": "",
     "choices": [
-      "상충하는 증거를 고려한 재평가를 요청하려고",
-      "다른 도로 건설 현장으로 터널 설치를 확대할 것을 제안하려고",
-      "식생 성장만이 터널의 구조적 효과성을 결정한다고 주장하려고",
-      "초기 측정 기준에 책임이 있는 엔지니어링 팀을 교체할 것을 제안하려고",
-      "도로 주변의 동물들이 터널 이용을 완전히 중단했다고 보고하려고"
+      "① 고장 난 흄후드의 즉각적인 사용 중지와 대체 실험실 배정을 요청하려고",
+      "② 대학원생들의 실험 일정을 다음 학기로 연기해 줄 것을 건의하려고",
+      "③ 건물 유지보수 부서의 신속한 수리 서비스에 감사를 표하려고",
+      "④ 환경보건안전 편람의 규정을 개정할 것을 제안하려고",
+      "⑤ 새로운 흄후드 구매를 위한 연구비 지원을 요청하려고"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n야생동물 팀이 새 도로 아래에 터널을 건설했습니다. 엔지니어들은 처음에 설치된 터널의 개수로 성공 여부를 판단했습니다. 그런데 실제로 많은 동물들은 터널 입구 주변에 식생이 자란 후에야 터널을 이용했습니다. 저는 원래 프로젝트를 폐기할 것을 요청하는 것이 아닙니다. 다만 그 평가에 추가적인 증거를 포함시키고 초기 결론의 한계를 명확히 명시해 줄 것을 요청합니다. 이러한 재검토가 이루어진다면 평가가 더욱 공정할 것입니다.\n\n감사합니다,\n프로젝트 참여자 일동\n\n[주요 어휘]\nwildlife team : 야생동물 연구팀\ntunnel : 터널, 통로\ninitially : 처음에, 초기에\nmeasure success : 성공을 측정하다\nvegetation : 식생, 초목\nentrance : 입구\ndismiss : 무시하다, 버리다\nevaluation : 평가, 평정\nadditional evidence : 추가 증거\nexplicitly : 명시적으로, 분명하게\nlimit : 한계, 제한\nassessment : 평가, 사정\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 지문에서 필자는 터널 설치를 다른 도로 건설 현장으로 확대할 것을 제안한 적이 없으며, 오히려 기존 프로젝트 자체를 폐기하거나 확장하는 것이 아니라 평가 방식을 재검토해 달라고 요청하고 있습니다.\n\n③번: 필자는 식생 성장이 동물들의 터널 이용에 영향을 미쳤다는 추가 증거를 평가에 포함시켜 달라고 요청한 것이지, 식생 성장만이 터널의 구조적 효과를 결정했다고 주장한 것은 아닙니다.\n\n④번: 지문에서 필자는 초기 측정 기준을 담당한 엔지니어링 팀을 교체하자고 제안한 적이 없으며, 오히려 'I am not asking you to dismiss the original project'라고 명시하며 기존 팀이나 프로젝트를 부정하지 않겠다는 입장을 밝히고 있습니다.\n\n⑤번: 지문에서는 많은 동물들이 입구 주변에 식생이 자란 후에야 터널을 이용했다고 서술하고 있으므로, 동물들이 터널 이용을 완전히 중단했다는 내용은 지문과 정반대의 내용입니다.",
+    "explanation": "[지문 해석]\nLangston 교수님께,\n\n저는 교수님 학과의 박사 과정 3년 차 학생이며, 실험실 안전 문제를 알려드리고자 글을 씁니다. 지난 금요일 214호실 실험 중에 북동쪽 모서리에 있는 흄후드가 제대로 작동하지 않는 것을 발견했습니다. 기류 표시기가 최소 기준치보다 훨씬 낮은 수치를 보였고, 후드 외부에서도 희미한 화학 냄새가 감지되었습니다. 건물 유지보수 사무실에 신고했으나, 작업 의뢰가 밀려 있어 수리에 최대 3주가 소요될 수 있다는 답변을 받았습니다. 그 사이에 대학원생들이 휘발성 유기 화합물을 사용하는 실험에 고장 난 후드를 계속 사용하고 있습니다. 대학교 환경보건안전 편람을 확인한 결과, 결함이 있는 흄후드는 즉시 사용을 중단해야 한다고 명시되어 있었습니다. 해당 후드에 사용 중지 안내문을 부착하시고, 수리가 완료될 때까지 학생들이 310호실의 정상 작동 중인 후드를 사용할 수 있도록 조치해 주시기를 정중히 요청합니다. 안전한 작업 환경 보장이 일정상의 불편보다 우선되어야 합니다.\n\n[주요 어휘]\n1. doctoral student : 박사 과정 학생\n2. fume hood : 흄후드 (실험실 환기 장치)\n3. airflow indicator : 기류 표시기\n4. threshold : 기준치, 임계값\n5. detectable : 감지할 수 있는\n6. backlog : 밀린 업무, 적체\n7. volatile organic compounds : 휘발성 유기 화합물\n8. out of service : 사용 중지\n9. take precedence over : ~보다 우선하다\n10. defective : 결함이 있는\n11. enclosure : 외함, 밀폐 공간\n12. functioning : 정상 작동하는\n\n[해설]\n필자는 고장 난 흄후드의 안전 위험을 보고하면서, 해당 후드의 즉각적인 사용 중지와 대체 실험실 배정을 요청하고 있으므로 ①번이 정답이다.\n\n[오답 해설]\n②번: 필자는 실험 일정을 다음 학기로 연기하자고 건의하는 것이 아니라, 310호실의 정상 작동 중인 후드를 사용하여 실험을 계속할 수 있도록 조치해 달라고 요청하고 있다.\n\n③번: 필자는 유지보수 부서에 감사를 표하는 것이 아니라, 오히려 수리에 3주가 소요된다는 답변에 대한 우려를 표명하며 교수에게 별도 조치를 요청하고 있다.\n\n④번: 필자는 편람의 규정 개정을 제안하는 것이 아니라, 현행 편람 규정(결함 있는 흄후드는 즉시 사용 중단)에 근거하여 조치를 취해 달라고 요청하고 있다.\n\n⑤번: 필자는 새 흄후드 구매를 위한 연구비를 요청하는 것이 아니라, 기존 흄후드의 수리가 완료될 때까지 다른 실험실의 후드를 사용하게 해 달라고 요청하고 있다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6415,17 +6415,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0598",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA scientist compared the performance of two weather models. An agency selected models using only average error. In fact, one predicted average temperatures well but missed rare severe events. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Dear Residents of Maple Grove Apartments,\n\nWe are writing to inform you of an important change to our building's water supply system. Due to critical repairs on the main pipeline, water service will be temporarily suspended on Saturday, December 14, from 8:00 a.m. to 6:00 p.m. We strongly recommend that all residents store sufficient drinking water and fill bathtubs in advance for essential household needs. The maintenance crew has confirmed that the aging pipes on floors 3 through 7 require immediate replacement to prevent potential flooding. Emergency water stations will be set up in the lobby and parking garage for your convenience. Please also refrain from using washing machines or dishwashers during this period, as sudden pressure changes could damage your appliances. We apologize for any inconvenience and appreciate your cooperation in ensuring the safety of our building.",
     "given_sentence": "",
     "choices": [
-      "평균 오차를 유일한 평가 기준인 새로운 지표로 대체할 것을 제안하기 위해",
-      "심각한 기상 현상을 정확하게 예측한 기상 모델을 선택한 위원회를 칭찬하기 위해",
-      "원래 프로젝트의 지원금을 전면 감사가 완료될 때까지 중단해야 한다고 주장하기 위해",
-      "상충하는 증거를 고려한 재평가를 요청하기 위해",
-      "첫 번째 해석이 이미 완전히 확인되었음을 알리기 위해"
+      "① 아파트 주민들에게 수도 요금 인상을 공지하려고",
+      "② 배관 공사로 인한 소음 피해에 대해 사과하려고",
+      "③ 새로운 절수형 설비 설치 일정을 안내하려고",
+      "④ 단수 예정 사실을 알리고 사전 대비를 당부하려고",
+      "⑤ 아파트 공용 시설의 이용 규칙 변경을 통보하려고"
     ],
     "answer": 4,
-    "explanation": "[지문 해석]\n검토 위원회 여러분께,\n\n한 과학자가 두 가지 날씨 예측 모델의 성능을 비교했습니다. 한 기관은 평균 오차만을 기준으로 모델을 선택했습니다. 실제로 한 모델은 평균 기온은 잘 예측했지만 드문 극단적 기후 현상은 놓쳤습니다. 저는 원래 프로젝트를 폐기해 달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시해 달라고 요청하는 것입니다. 이러한 변화가 없다면, 다음 펀딩 결정은 프로젝트의 실제 성능이 아닌 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심을 담아,\n프로젝트 참여자 일동\n\n[주요 어휘]\nReview Committee : 심사위원회\nperformance : 성능, 실적\naverage error : 평균 오차\npredict : 예측하다\nsevere : 심각한, 극심한\ndismiss : 무시하다, 기각하다\nevaluation : 평가, 평가\nadditional evidence : 추가 증거\nexplicitly : 명시적으로, 분명히\nlimit : 한계, 제한\nfunding decision : 자금 지원 결정\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성능\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 '평균 오차를 새로운 지표로 대체하자'고 제안하는 것이 목적이라고 했으나, 지문에서 필자는 평균 오차를 완전히 폐기하자는 것이 아니라 추가적인 증거를 평가에 포함시키고 초기 결론의 한계를 명시해 달라고 요청하고 있으므로, 기존 지표를 단일 기준으로 교체하자는 내용은 지문의 의도와 다르다.\n\n②번: ②번은 '위원회가 심각한 기상 현상을 정확히 예측한 모델을 선정한 것을 칭찬하는 것'이 목적이라고 했으나, 지문에서는 오히려 기관이 평균 오차만으로 모델을 선정한 결과 드문 극단적 기상 현상을 놓쳤다는 문제점을 지적하고 있으므로, 위원회의 결정을 칭찬하는 내용은 지문과 정반대이다.\n\n③번: ③번은 '전면 감사가 이루어질 때까지 원래 프로젝트의 자금 지원을 중단해야 한다고 주장하는 것'이 목적이라고 했으나, 지문에서 필자는 명시적으로 'I am not asking you to dismiss the original project'라고 밝히며 프로젝트 자체를 중단하거나 기각하는 것을 원하지 않는다고 했으므로, 자금 중단 요청은 지문의 의도와 반대된다.\n\n⑤번: ⑤번은 '첫 번째 해석이 이미 완전히 확인되었다고 발표하는 것'이 목적이라고 했으나, 지문에서 필자는 초기 결론에 한계가 있음을 지적하며 추가 증거를 반영한 재평가를 요청하고 있으므로, 기존 해석이 이미 확정되었다는 내용은 지문의 주장과 정면으로 배치된다.",
+    "explanation": "[지문 해석]\nMaple Grove 아파트 주민 여러분께,\n\n건물 수도 공급 시스템에 관한 중요한 변경 사항을 알려드리고자 합니다. 주 배관의 긴급 수리로 인해 12월 14일 토요일 오전 8시부터 오후 6시까지 수도 서비스가 일시 중단될 예정입니다. 모든 주민 여러분께서는 충분한 식수를 저장하시고, 필수적인 가정용 용도를 위해 미리 욕조에 물을 받아 두실 것을 강력히 권고드립니다. 유지보수 팀은 3층부터 7층까지의 노후 배관이 잠재적인 침수를 방지하기 위해 즉각적인 교체가 필요하다고 확인했습니다. 주민 편의를 위해 로비와 주차장에 비상 급수대가 설치될 예정입니다. 또한 이 기간 동안 갑작스러운 수압 변화로 가전제품이 손상될 수 있으므로 세탁기나 식기세척기 사용을 삼가 주시기 바랍니다. 불편을 끼쳐 드려 죄송하며, 건물의 안전을 위한 협조에 감사드립니다.\n\n[주요 어휘]\nwater supply system : 수도 공급 시스템\ncritical repairs : 긴급 수리\npipeline : 배관, 파이프라인\ntemporarily suspended : 일시 중단된\nstore : 저장하다, 비축하다\nsufficient : 충분한\nmaintenance crew : 유지보수 팀\naging pipes : 노후 배관\nimmediate replacement : 즉각적인 교체\npotential flooding : 잠재적 침수\nrefrain from : ~을 삼가다\nappliances : 가전제품\n\n[해설]\n이 글은 아파트 관리 측이 주민들에게 배관 수리로 인한 단수 일정을 알리고, 식수 비축과 가전제품 사용 자제 등 사전 대비를 당부하는 공지문이다. 단수 일시, 비상 급수대 설치, 주의사항 등 구체적인 안내가 포함되어 있으므로 ④번이 정답이다.\n\n[오답 해설]\n①번: 수도 요금 인상에 대한 언급은 지문 어디에도 없으며, 글의 내용은 배관 수리로 인한 단수 안내이므로 요금 관련 공지와는 무관하다.\n②번: 소음 피해에 대한 사과가 아니라 단수에 대한 사전 안내이며, 공사 소음에 대한 언급은 지문에 전혀 나타나지 않는다.\n③번: 절수형 설비 설치가 아니라 노후 배관 교체 수리에 관한 내용이며, 새로운 설비 도입에 대한 언급은 없다.\n⑤번: 공용 시설 이용 규칙 변경이 아니라 일시적인 단수 상황에 대한 안내이므로 규칙 변경 통보와는 성격이 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6568,17 +6568,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0610",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA teacher assigned students to defend a view they initially rejected. Critics feared the exercise would force students to change their beliefs. In fact, many became better at identifying assumptions without adopting the opposing position. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Dear Parents and Guardians,\n\nI regret to inform you that the annual Spring Festival originally scheduled for April 18 has been cancelled due to unforeseen circumstances. Last week, the county health department issued an advisory regarding elevated pollen levels and air quality concerns expected to persist through late April. Given that many of our students have respiratory sensitivities, the school board determined that holding an outdoor event under these conditions would pose an unacceptable health risk. All ticket purchases will be fully refunded within five business days. We are currently exploring the possibility of rescheduling the event as an indoor celebration in May, and we will share updates as soon as a decision is made. We understand how much the children and families look forward to this tradition, and we sincerely apologize for the disappointment. Thank you for your understanding and continued support.",
     "given_sentence": "",
     "choices": [
-      "학생들이 처음에 반대했던 입장을 옹호하도록 과제를 받아서는 안 된다고 주장하기 위해",
-      "위원회가 평가를 실시하기 전에 프로젝트 기한을 연장할 것을 제안하기 위해",
-      "상충되는 증거를 반영한 재평가를 요청하기 위해",
-      "새로운 발견에도 불구하고 원래 프로젝트 결론이 옳았음을 인정하기 위해",
-      "현재 평가 위원회를 외부 자금 심사자로 교체할 것을 제안하기 위해"
+      "① 봄 축제의 자원봉사자를 모집하려고",
+      "② 학교 행사 일정의 전반적인 변경을 공지하려고",
+      "③ 건강상의 이유로 행사 취소를 알리고 환불을 안내하려고",
+      "④ 학부모들에게 실내 행사 참가 신청을 독려하려고",
+      "⑤ 꽃가루 알레르기 예방을 위한 건강 수칙을 안내하려고"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n검토 위원회께,\n\n한 교사가 학생들에게 처음에 거부했던 관점을 옹호하도록 과제를 부여했습니다. 비평가들은 이 과제가 학생들에게 신념을 바꾸도록 강요할 것을 우려했습니다. 실제로 많은 학생들이 상반된 입장을 수용하지 않으면서도 가정들을 파악하는 능력을 향상시켰습니다. 저는 원래 프로젝트를 무시해달라고 요청하는 것이 아닙니다. 대신 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시해달라고 요청합니다. 이러한 변화 없이는 다음 자금 지원 결정이 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nassign : 부과하다, 할당하다\ndefend : 옹호하다, 방어하다\ninitially : 처음에, 초기에\nreject : 거절하다, 반대하다\ncritic : 비평가, 비판자\nidentify : 파악하다, 식별하다\nassumption : 가정, 전제\nadopt : 채택하다, 수용하다\ndismiss : 무시하다, 각하하다\nevaluation : 평가, 검토\nexplicitly : 명시적으로, 분명히\nincomplete : 불완전한, 미완의\nindicator : 지표, 지시자\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 학생들이 처음에 반대했던 입장을 옹호하도록 과제를 부여해서는 안 된다고 주장한다고 설명하지만, 지문에서 필자는 오히려 그 과제의 긍정적 효과(가정 식별 능력 향상)를 인정하며 'I am not asking you to dismiss the original project'라고 명시적으로 밝히고 있어 이는 필자의 의도와 정반대이다.\n\n②번: ②는 위원회가 평가를 실시하기 전에 프로젝트 기한을 연장할 것을 제안한다고 설명하지만, 지문에서 필자는 기한 연장에 대해 전혀 언급하지 않으며, 오히려 기존 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시해 달라고 요청하고 있다.\n\n④번: ④는 새로운 발견에도 불구하고 원래 프로젝트 결론이 옳았음을 인정한다고 설명하지만, 지문에서 필자는 초기 결론에 한계가 있음을 지적하며 추가 증거를 반영해 달라고 요청하고 있으므로, 원래 결론을 그대로 인정하는 것은 필자의 주장과 정반대이다.\n\n⑤번: ⑤는 현재 평가 위원회를 외부 펀딩 심사자로 교체할 것을 제안한다고 설명하지만, 지문에서 필자는 위원회 교체를 요구한 적이 없으며, 기존 Review Committee에 평가 방식의 수정을 요청하고 있을 뿐이다.",
+    "explanation": "[지문 해석]\n학부모 및 보호자 여러분께,\n\n4월 18일로 예정되어 있던 연례 봄 축제가 예기치 못한 사정으로 취소되었음을 유감스럽게 알려드립니다. 지난주 군 보건부에서 4월 말까지 지속될 것으로 예상되는 높은 꽃가루 수치와 대기질 우려에 대한 권고문을 발표했습니다. 많은 학생들이 호흡기 민감성을 가지고 있는 점을 고려하여, 교육위원회는 이러한 조건에서 야외 행사를 개최하는 것이 용납할 수 없는 건강 위험을 초래할 것이라고 판단했습니다. 모든 티켓 구매 금액은 영업일 기준 5일 이내에 전액 환불됩니다. 현재 5월에 실내 행사로 일정을 재조정하는 방안을 검토 중이며, 결정이 내려지는 대로 최신 정보를 공유하겠습니다. 아이들과 가족들이 이 전통을 얼마나 기대하는지 잘 알고 있으며, 실망을 끼쳐 드려 진심으로 사과드립니다. 이해와 지속적인 지원에 감사드립니다.\n\n[주요 어휘]\nannual : 연례의, 매년의\nunforeseen circumstances : 예기치 못한 사정\nadvisory : 권고문, 주의보\nelevated : 높아진, 상승한\npollen levels : 꽃가루 수치\nrespiratory sensitivities : 호흡기 민감성\nunacceptable : 용납할 수 없는\nrefunded : 환불된\nexploring the possibility : 가능성을 모색하다\nrescheduling : 일정 재조정\ntradition : 전통\n\n[해설]\n이 글은 학교 측이 학부모들에게 대기질 문제로 인한 봄 축제 취소 사실을 알리고, 환불 절차와 향후 대안을 안내하는 공지문이다. 취소 사유(건강 위험), 환불 안내, 대안 검토 등이 명시되어 있으므로 ③번이 정답이다.\n\n[오답 해설]\n①번: 자원봉사자 모집에 대한 내용은 지문에 전혀 없으며, 오히려 행사가 취소되었음을 알리는 것이 글의 핵심이므로 봉사자 모집과는 무관하다.\n②번: 학교 행사 일정의 전반적인 변경이 아니라 특정 행사(봄 축제) 하나의 취소를 알리는 내용이며, 다른 행사 일정에 대한 언급은 없다.\n④번: 실내 행사 참가 신청을 독려하는 것이 아니라 아직 실내 행사 개최 여부를 검토 중이라고만 언급하고 있으므로, 참가 신청을 권유하는 단계가 아니다.\n⑤번: 꽃가루 알레르기 예방 수칙을 안내하는 것이 아니라 꽃가루 문제를 행사 취소의 사유로 언급하고 있을 뿐이므로, 건강 수칙 안내와는 글의 목적이 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6738,17 +6738,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0622",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA conservator analyzed the faded blue pigment in an old mural. A museum had blamed all discoloration on bright gallery lighting. In fact, the pigment changed color when exposed to humid air rather than sunlight alone. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Ms. Rivera,\n\nI am writing to request a change in my work schedule for the upcoming semester. As you may know, I recently enrolled in an evening MBA program at Westfield University, and my classes are held every Tuesday and Thursday from 6:30 to 9:00 PM. My current shift ends at 6:00 PM on those days, which does not leave me enough time to commute to campus. I would like to ask if it would be possible to start and finish two hours earlier on Tuesdays and Thursdays — that is, from 7:00 AM to 4:00 PM instead of 9:00 AM to 6:00 PM. I have already spoken with my colleague, Jason Park, and he has agreed to cover any late-afternoon responsibilities on those days. I am committed to maintaining the same level of productivity and will ensure that all deadlines are met. I would appreciate the opportunity to discuss this arrangement at your earliest convenience.\n\nBest regards,\nDaniel Cho",
     "given_sentence": "",
     "choices": [
-      "추가적인 색소 변색을 막기 위해 박물관의 갤러리 조명을 교체해 달라고 요청하기 위해",
-      "상충하는 증거를 고려한 재평가를 요청하기 위해",
-      "습도만을 벽화 퇴색의 결정적 원인으로 받아들여야 한다고 주장하기 위해",
-      "보존가의 분석을 칭찬하고 위원회가 연구 결과를 널리 알릴 것을 촉구하기 위해",
-      "원래 평가를 폐기하고 완전히 새로운 평가로 대체할 것을 제안하기 위해"
+      "① 동료 직원의 근무 태도에 대해 불만을 제기하려고",
+      "② 대학원 수업 참석을 위해 근무 시간 변경을 요청하려고",
+      "③ MBA 프로그램의 장점을 상사에게 소개하려고",
+      "④ 새로운 직원 채용의 필요성을 건의하려고",
+      "⑤ 부서 전체의 근무 시간 단축을 제안하려고"
     ],
     "answer": 2,
-    "explanation": "[지문 해석]\n검토위원회 귀중,\n\n한 보존처리 전문가가 오래된 벽화의 바래진 파란색 안료를 분석했습니다. 박물관은 모든 변색을 밝은 갤러리 조명 탓으로 돌렸습니다. 실제로 그 안료는 햇빛 단독이 아닌 습한 공기에 노출되었을 때 색이 변했습니다. 저는 원래 프로젝트를 무시해 달라고 요청하는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 밝혀 줄 것을 요청합니다. 이러한 재검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nconservator : 보존 전문가\nfaded : 바랜, 색이 바진\npigment : 안료, 색소\nmural : 벽화\ndiscoloration : 변색, 색 변함\nhumid : 습한, 습도가 높은\ndismiss : 기각하다, 무시하다\nexplicitly : 명시적으로, 분명히\ninitial : 처음의, 초기의\nassessment : 평가, 사정\nfairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 미술관이 갤러리 조명을 교체하도록 요청하는 것이 목적이라고 했으나, 지문에서 필자는 조명 교체에 대해 전혀 언급하지 않는다. 오히려 지문은 조명만이 변색의 원인이라는 기존 결론이 불완전하다는 점을 지적하며 평가 재검토를 요청하는 데 초점을 맞추고 있다.\n\n③번: ③번은 습기만을 벽화 퇴색의 결정적 원인으로 받아들여야 한다고 주장하는 것이 목적이라고 했으나, 지문에서 필자는 습기를 유일한 원인으로 단정짓지 않는다. 필자는 단지 초기 결론의 한계를 명시하고 추가 증거를 평가에 포함시켜 달라고 요청할 뿐이다.\n\n④번: ④번은 보존 전문가의 분석을 칭찬하고 연구 결과를 널리 알리도록 촉구하는 것이 목적이라고 했으나, 지문에서 필자는 보존 전문가를 칭찬하거나 연구 결과의 홍보를 요청하는 내용을 전혀 언급하지 않는다. 지문의 핵심은 기존 평가에 추가 증거를 반영한 재검토를 요청하는 것이다.\n\n⑤번: ⑤번은 기존 평가를 완전히 폐기하고 새로운 평가로 대체할 것을 제안하는 것이 목적이라고 했으나, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명확히 밝히며 원래 평가의 폐기를 원하지 않는다고 직접 부정하고 있다.",
+    "explanation": "[지문 해석]\nRivera 씨께,\n\n다가오는 학기에 근무 일정 변경을 요청하기 위해 글을 씁니다. 아시다시피 저는 최근 Westfield 대학교의 야간 MBA 프로그램에 등록했으며, 수업은 매주 화요일과 목요일 오후 6시 30분부터 9시까지 진행됩니다. 현재 제 근무는 그 날들에 오후 6시에 끝나는데, 캠퍼스까지 통근할 충분한 시간이 없습니다. 화요일과 목요일에 2시간 일찍 출퇴근하는 것이 가능한지 여쭤보고 싶습니다. 즉, 오전 9시~오후 6시 대신 오전 7시~오후 4시로 변경하는 것입니다. 이미 동료인 Jason Park과 이야기했으며, 그는 해당 날의 늦은 오후 업무를 대신 처리하기로 동의했습니다. 같은 수준의 생산성을 유지할 것을 약속드리며 모든 마감일을 지킬 것을 보장합니다. 가능한 빠른 시일 내에 이 사항에 대해 논의할 기회를 주시면 감사하겠습니다.\n\n안부를 전하며,\nDaniel Cho\n\n[주요 어휘]\nenroll : 등록하다, 입학하다\ncommute : 통근하다\nshift : 근무 교대, 근무 시간\ncover : 대신 맡다, 대행하다\nresponsibilities : 책임, 업무\ncommitted : 전념하는, 헌신적인\nproductivity : 생산성\ndeadline : 마감일\narrangement : 합의, 조정\nat your earliest convenience : 가능한 빠른 시일 내에\n\n[해설]\n필자는 야간 MBA 수업에 참석하기 위해 화요일과 목요일의 근무 시간을 2시간 앞당겨 달라고 상사에게 요청하고 있다. 동료의 협조를 구해 놓았다는 점과 생산성 유지를 약속하는 내용도 포함되어 있으므로, 글의 목적은 대학원 수업 참석을 위한 근무 시간 변경 요청이다.\n\n[오답 해설]\n①번: 필자는 동료에 대한 불만을 제기하는 것이 아니라, 오히려 동료 Jason Park이 업무를 대신해 주기로 했다고 긍정적으로 언급하고 있으므로 글의 목적과 다르다.\n\n③번: 필자는 MBA 프로그램 자체의 장점을 소개하려는 것이 아니라, MBA 수업 참석이 필요하다는 사유를 밝히며 근무 시간 조정을 요청하고 있으므로 글의 목적과 다르다.\n\n④번: 필자는 새로운 직원 채용을 건의하는 것이 아니라, 개인적인 근무 시간 변경을 요청하고 있으며, 기존 동료가 업무를 분담하겠다고 밝히고 있으므로 글의 목적과 다르다.\n\n⑤번: 필자는 부서 전체의 근무 시간 단축을 제안하는 것이 아니라, 본인만의 화요일·목요일 근무 시간을 조정해 달라고 요청하고 있으므로 글의 목적과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6925,17 +6925,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0634",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA researcher watched children invent rules for an unfamiliar board game. Adults had assumed the printed instructions would be sufficient. In fact, rules became stable only after players explained disputes to one another. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Parents and Guardians,\n\nI am writing to inform you of an important change to our school's morning drop-off procedure that will take effect on Monday, January 8th. Due to the construction of a new pedestrian crosswalk on Oak Avenue, the main entrance gate will be temporarily inaccessible for vehicle traffic during the morning hours from 7:30 to 8:30 a.m. Instead, all vehicles must use the south gate on Pine Street, where our staff members will be stationed to assist with safe drop-off. Students who walk or ride bicycles to school may continue to use the main entrance as usual. We have coordinated with the city traffic department to install temporary traffic signals at the Pine Street intersection to prevent congestion. This arrangement is expected to last for approximately three weeks until the crosswalk construction is completed. A detailed map showing the new drop-off route has been posted on our school website and will also be sent home with your child today. We kindly ask that you allow an extra ten minutes for the morning commute during this period. If you have any questions or concerns, please do not hesitate to contact the school office at 555-0347.\n\nSincerely,\nDavid Kim\nPrincipal, Oakwood Elementary School",
     "given_sentence": "",
     "choices": [
-      "위원회가 인쇄된 지침을 다시 작성해야 한다고 주장하기 위해",
-      "보드게임 실험을 프로젝트에서 완전히 제외할 것을 제안하기 위해",
-      "상충되는 증거를 고려한 재평가를 요청하기 위해",
-      "위원회가 직접 아이들의 보드게임 플레이를 관찰할 것을 제안하기 위해",
-      "연구자의 연구 결과가 적절한 문서화 없이 묵살되었다고 항의하기 위해"
+      "① 학교 등교 차량 통행로 변경을 학부모에게 안내하려고",
+      "② 학교 정문 앞 횡단보도 건설 반대 서명을 요청하려고",
+      "③ 학부모들에게 자녀의 도보 통학을 권장하려고",
+      "④ 학교 남쪽 출입구의 영구 폐쇄 계획을 공지하려고",
+      "⑤ 교통 혼잡으로 인한 등교 시간 지각에 대해 사과하려고"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n검토위원회에 드립니다,\n\n한 연구자가 아이들이 낯선 보드게임의 규칙을 만드는 과정을 관찰했습니다. 성인들은 인쇄된 지시사항만으로도 충분할 것이라고 가정했습니다. 그러나 실제로 규칙은 참가자들이 서로 분쟁에 대해 설명한 후에야 안정화되었습니다. 저는 원래 프로젝트를 무시해 달라는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시적으로 기술해 달을 요청하는 것입니다. 이러한 검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\n1. Review Committee : 검토위원회\n2. researcher : 연구자\n3. invent : 만들어내다, 창안하다\n4. unfamiliar : 낯선, 익숙하지 않은\n5. assume : 가정하다, 추정하다\n6. sufficient : 충분한\n7. stable : 안정적인, 확고한\n8. dispute : 분쟁, 논쟁\n9. dismiss : 무시하다, 배척하다\n10. evaluation : 평가, 검토\n11. additional evidence : 추가 증거\n12. explicitly state : 명시적으로 명시하다\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 인쇄된 설명서(printed instructions)를 위원회가 다시 작성해야 한다고 주장하는 것이 목적이라고 보았으나, 지문에서 필자는 설명서의 수정을 요청한 것이 아니라 'I am not asking you to dismiss the original project'라고 밝히며 기존 프로젝트의 평가에 추가 증거를 포함시켜 달라고 요청하고 있으므로 적절하지 않다.\n\n②번: ②는 보드게임 실험을 프로젝트에서 완전히 제외(excluded from the project entirely)할 것을 제안하는 것이 목적이라고 보았으나, 필자는 오히려 'I am not asking you to dismiss the original project'라고 명시하며 기존 프로젝트 자체를 배제하려는 의도가 없음을 분명히 밝히고 있으므로 적절하지 않다.\n\n④번: ④는 위원회가 직접 아이들의 보드게임 하는 장면을 관찰(personally observe children playing the board game)할 것을 제안하는 것이 목적이라고 보았으나, 지문에서 필자는 위원회의 직접 관찰을 요청한 것이 아니라 평가 과정에 추가적인 증거를 포함하고 초기 결론의 한계를 명시해 달라고 요청하고 있으므로 적절하지 않다.\n\n⑤번: ⑤는 연구자의 연구 결과가 적절한 문서 없이 묵살(dismissed without proper documentation)된 것에 대해 불만을 제기하는 것이 목적이라고 보았으나, 지문에서 필자는 연구 결과가 묵살되었다는 불만을 토로하는 것이 아니라 평가에 추가 증거를 반영하고 초기 결론의 한계를 명시함으로써 평가를 더 공정하게 해달라고 요청하고 있으므로 적절하지 않다.",
+    "explanation": "[지문 해석]\n학부모 및 보호자 여러분께,\n\n1월 8일 월요일부터 시행되는 본교의 아침 등교 차량 절차에 관한 중요한 변경 사항을 알려드리고자 이 글을 씁니다. 오크 애비뉴에 새로운 보행자 횡단보도 공사로 인해, 아침 7시 30분부터 8시 30분까지 정문 출입구가 차량 통행이 임시로 불가능합니다. 대신 모든 차량은 파인 스트리트의 남쪽 출입구를 이용하셔야 하며, 그곳에 직원들이 안전한 하차를 도와드리기 위해 배치될 것입니다. 도보나 자전거로 등교하는 학생들은 평소처럼 정문을 계속 이용할 수 있습니다. 혼잡을 방지하기 위해 시 교통부와 협력하여 파인 스트리트 교차로에 임시 교통 신호등을 설치했습니다. 이 조치는 횡단보도 공사가 완료될 때까지 약 3주간 지속될 예정입니다. 새로운 하차 경로를 보여주는 상세한 지도가 학교 웹사이트에 게시되었으며, 오늘 자녀 편에 가정으로도 발송됩니다. 이 기간 동안 아침 통학에 10분 정도 여유를 두시기 바랍니다. 질문이나 우려 사항이 있으시면 학교 사무실 555-0347로 연락해 주십시오.\n\n데이비드 김 드림\n오크우드 초등학교 교장\n\n[주요 어휘]\ndrop-off procedure : 하차 절차\ntake effect : 시행되다, 발효되다\npedestrian crosswalk : 보행자 횡단보도\ninaccessible : 접근할 수 없는\nbe stationed : 배치되다\ncoordinate : 조정하다, 협력하다\ntemporary traffic signal : 임시 교통 신호등\ncongestion : 혼잡, 정체\narrangement : 조치, 배치\ncommute : 통학, 통근\nhesitate : 망설이다\n\n[해설]\n이 글은 학교 교장이 학부모들에게 보내는 공지문으로, 횡단보도 공사로 인해 아침 등교 시 차량 통행 경로가 변경됨을 안내하는 것이 목적이다. 'I am writing to inform you of an important change to our school's morning drop-off procedure'라는 첫 문장에서 글의 목적이 명확히 드러난다.\n\n[오답 해설]\n② 지문에서는 횡단보도 건설이 이미 진행 중이며 그에 따른 대응 조치를 안내하고 있을 뿐, 건설에 반대하는 서명을 요청하는 내용은 전혀 없다.\n③ 도보 통학 학생이 정문을 계속 이용할 수 있다는 내용은 있지만, 이는 변경 사항의 세부 안내일 뿐 도보 통학을 권장하는 것이 글의 목적이 아니다.\n④ 'temporarily inaccessible'이라고 명시하고 약 3주간의 한시적 조치임을 밝히고 있으므로, 남쪽 출입구의 영구 폐쇄라는 내용과는 맞지 않는다. 또한 폐쇄되는 것은 정문이지 남쪽 출입구가 아니다.\n⑤ 지문에서는 등교 지각에 대한 사과가 아니라, 여유 시간을 확보해 달라는 사전 안내를 하고 있다. 이미 발생한 문제에 대한 사과가 아닌, 앞으로의 변경 사항을 미리 알리는 것이 목적이다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7112,17 +7112,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0646",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA botanist observed roots growing around a buried stone. A textbook diagram had represented growth as a fixed straight line. In fact, the roots altered direction while continuing toward moisture. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Attention All Senior Students,\n\nThe Office of Financial Aid is pleased to announce the newly established Harrison Community Leadership Scholarship for the 2027-2028 academic year. This scholarship awards $5,000 per semester to one outstanding student who has demonstrated exceptional commitment to community service. To be eligible, applicants must have completed at least 200 hours of verified volunteer work during their time at the university. Additionally, candidates must maintain a cumulative GPA of 3.5 or above and be enrolled as a full-time student for the upcoming academic year. The application package should include a personal essay describing your most meaningful community service experience, two letters of recommendation from community organizations you have served, and an official transcript. All materials must be submitted electronically through the student portal by February 28th. Incomplete applications will not be reviewed. Recipients will be notified by April 1st via their university email. For detailed guidelines and frequently asked questions, please visit the Financial Aid section of the university website. We encourage all qualified students to apply.\n\nOffice of Financial Aid",
     "given_sentence": "",
     "choices": [
-      "교과서 삽화를 식물학자의 현장 관찰로 대체할 것을 제안하려고",
-      "뿌리 성장 데이터가 기존의 모든 식물학 연구 결과를 대체해야 한다고 주장하려고",
-      "수분 관련 측정값을 더 수집하기 위해 프로젝트 기간을 연장할 것을 제안하려고",
-      "위원회가 이미 뿌리 방향 연구 결과를 인정했다고 확인하려고",
-      "상충하는 증거를 고려한 재평가를 요청하려고"
+      "① 자원봉사 시간 인증 절차의 변경 사항을 안내하려고",
+      "② 기존 장학금 수혜자에게 성적 미달 경고를 통보하려고",
+      "③ 졸업 예정 학생들에게 취업 박람회 참가를 독려하려고",
+      "④ 재학생 등록금 인상에 대한 의견 수렴을 요청하려고",
+      "⑤ 신설 장학금의 내용과 지원 방법을 안내하려고"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n검토위원회께,\n\n한 식물학자가 묻힌 돌 주변에서 뿌리가 자라는 모습을 관찰했습니다. 교과서의 도표는 뿌리의 성장을 고정된 직선으로 표현했었습니다. 그러나 실제로 뿌리는 수분을 향해 계속 나아가면서도 방향을 바꾸었습니다. 저는 원래 프로젝트를 배척해 달라는 것이 아닙니다. 다만 그 평가에 이 추가 증거를 포함하고 초기 결론의 한계를 명확히 명시해 주기를 요청합니다. 이러한 변경이 없다면, 다음 펀딩 결정은 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 할 수 있습니다.\n\n감사합니다,\n프로젝트 참여자 일동\n\n[주요 어휘]\nbotanist : 식물학자\nobserved : 관찰했다\ntextbook diagram : 교과서 그림/도표\nrepresented : 나타내다, 표현하다\naltered direction : 방향을 바꾸다\nmoisture : 수분, 습기\ndismiss : 무시하다, 거절하다\nevaluation : 평가\nexplicitly state : 명시적으로 드러내다\nlimits : 한계, 제한\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 교과서 도표를 식물학자의 현장 관찰로 대체할 것을 제안한다고 했지만, 필자는 'I am not asking you to dismiss the original project'라고 명시하며 기존 결과물을 폐기하거나 대체하자는 주장을 하지 않았으므로 틀렸습니다.\n\n②번: ②는 뿌리 성장 데이터가 기존의 모든 식물학적 발견을 무효화해야 한다고 주장한다는 내용이지만, 필자는 추가 증거를 평가에 포함하고 초기 결론의 한계를 명시해 달라고 요청할 뿐, 기존 연구 전체를 부정하자는 주장은 전혀 하지 않았으므로 틀렸습니다.\n\n③번: ③은 수분 관련 측정치를 더 수집하기 위해 프로젝트 기간을 연장하자고 제안한다는 내용이지만, 지문에서 필자는 기간 연장이나 추가 실험에 대해 언급하지 않고 기존 평가 보고서에 추가 증거를 반영해 달라고 요청하고 있으므로 틀렸습니다.\n\n④번: ④는 위원회가 이미 뿌리 방향 연구 결과를 인정했다는 사실을 확인하려 한다는 내용이지만, 필자는 오히려 그 증거가 아직 평가에 포함되지 않았기 때문에 반영해 달라고 요청하는 것이므로 사실 관계가 지문과 정반대여서 틀렸습니다.",
+    "explanation": "[지문 해석]\n4학년 학생 여러분께,\n\n재정 지원실에서는 2027-2028학년도를 위해 새롭게 설립된 Harrison 지역사회 리더십 장학금을 기쁘게 알려드립니다. 이 장학금은 지역사회 봉사에 뛰어난 헌신을 보여준 우수 학생 1명에게 학기당 5,000달러를 수여합니다. 지원 자격을 갖추려면 대학 재학 중 최소 200시간의 인증된 자원봉사 활동을 완료해야 합니다. 또한 누적 평점 3.5 이상을 유지해야 하며 다가오는 학년도에 정규 등록 학생이어야 합니다. 지원 서류에는 가장 의미 있었던 지역사회 봉사 경험을 서술한 자기소개서, 봉사한 지역사회 단체 2곳의 추천서, 공식 성적 증명서가 포함되어야 합니다. 모든 자료는 2월 28일까지 학생 포털을 통해 전자적으로 제출해야 합니다. 불완전한 지원서는 심사하지 않습니다. 선발 결과는 4월 1일까지 대학 이메일로 통보됩니다. 세부 지침과 자주 묻는 질문은 대학 웹사이트의 재정 지원 섹션을 방문해 주십시오. 자격을 갖춘 모든 학생들의 지원을 권장합니다.\n\n재정 지원실\n\n[주요 어휘]\nfinancial aid : 재정 지원, 학자금 지원\nscholarship : 장학금\nexceptional : 뛰어난, 탁월한\ncommitment : 헌신, 전념\ncommunity service : 지역사회 봉사\neligible : 자격이 있는\nverified : 인증된, 확인된\ncumulative GPA : 누적 평점\ntranscript : 성적 증명서\nsubmit electronically : 전자적으로 제출하다\nrecipient : 수혜자, 수령인\nnotify : 통보하다, 알리다\n\n[해설]\n재정 지원실이 새로 설립된 장학금의 수여 금액, 지원 자격, 필요 서류, 제출 기한, 결과 통보 일정 등을 종합적으로 안내하는 공지문이다.\n\n[오답 해설]\n①번: ①은 자원봉사 시간 인증 절차의 변경 사항을 안내하는 것이 목적이라고 보지만, 지문에서 자원봉사 200시간은 장학금 지원 자격 요건으로 언급된 것이지 인증 절차 변경을 안내하는 것이 아니므로 글의 목적과 다르다.\n\n②번: ②는 기존 장학금 수혜자에게 성적 미달 경고를 통보하는 것이 목적이라고 보지만, 지문은 신설 장학금을 소개하고 지원을 독려하는 내용이지 기존 수혜자에 대한 경고 통보가 아니므로 글의 목적과 다르다.\n\n③번: ③은 졸업 예정 학생들에게 취업 박람회 참가를 독려하는 것이 목적이라고 보지만, 지문에서는 취업이나 박람회에 대한 언급이 전혀 없으며 장학금 지원 안내가 핵심이므로 글의 목적과 다르다.\n\n④번: ④는 재학생 등록금 인상에 대한 의견 수렴을 요청하는 것이 목적이라고 보지만, 지문은 학생들에게 재정 지원(장학금)을 안내하는 것이지 등록금 인상에 대한 의견을 구하는 것이 아니므로 글의 목적과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7282,17 +7282,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0658",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA researcher studied how mushrooms responded to fallen branches. An observer classified the dead wood as having no further ecological value. In fact, fungi accelerated decomposition where moisture remained trapped. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Dr. Harrison,\n\nI am writing on behalf of the parents' association at Greenfield Elementary School regarding the recent changes to the school lunch program. As you know, the cafeteria switched to a new vendor last month, and while the administration stated that nutritional standards would improve, many parents have observed the opposite. Several children have reported stomach discomfort, and the portion sizes appear to have decreased significantly. We collected feedback from over 150 families, and nearly 80 percent expressed dissatisfaction with the current menu options. We are not suggesting that the school revert to the previous vendor immediately. However, we strongly urge you to form an independent review panel that includes a licensed nutritionist and parent representatives to evaluate the new vendor's compliance with the district's dietary guidelines. We believe transparency in this process will restore the trust that families have placed in the school's commitment to student health.",
     "given_sentence": "",
     "choices": [
-      "죽은 나무에 대한 관찰자의 분류를 최종 결론으로 채택할 것을 제안하기 위해",
-      "분해 과정에서 균류의 역할이 원래 프로젝트에서 이미 인정되었음을 주장하기 위해",
-      "연구자가 쓰러진 나뭇가지의 수분 보유에 관한 별도 연구를 수행할 것을 제안하기 위해",
-      "원래 연구자를 더 자격 있는 균류학자로 교체할 것을 권고하기 위해",
-      "상충하는 증거를 고려한 재평가를 요청하기 위해"
+      "① 학교 급식 업체 변경에 대해 학부모들의 지지를 표명하려고",
+      "② 학교 카페테리아의 새로운 메뉴 옵션을 홍보하려고",
+      "③ 이전 급식 업체로 즉시 복귀할 것을 요구하려고",
+      "④ 학교 급식의 영양 기준이 개선되었음을 확인하려고",
+      "⑤ 새 급식 업체에 대한 독립적 검토를 촉구하려고"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 연구자가 버려진 가지에 대한 버섯의 반응을 연구했습니다. 한 관찰자는 죽은 나무를 더 이상의 생태학적 가치가 없는 것으로 분류했습니다. 실제로 곰팡이는 수분이 갇혀 있는 곳에서 분해를 가속화했습니다. 저는 원래의 프로젝트를 무시해 달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 언급해 주실 것을 요청합니다. 그러한 검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\n# 수능 영어 지문 핵심 어휘\n\n1. Review Committee : 검토 위원회\n2. researcher : 연구자\n3. classify : 분류하다\n4. ecological value : 생태학적 가치\n5. fungi : 곰팡이, 균류\n6. accelerate : 촉진하다, 가속화하다\n7. decomposition : 분해\n8. dismiss : 무시하다, 기각하다\n9. explicitly : 명시적으로, 명확하게\n10. assessment : 평가, 사정\n11. fairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 관찰자의 죽은 나무 분류를 최종 결론으로 채택하자고 제안한다고 했지만, 지문에서 필자는 오히려 그 관찰자의 분류('더 이상 생태적 가치가 없다')가 불완전하다는 점을 지적하며 추가 증거를 평가에 포함시킬 것을 요청하고 있으므로 지문의 내용과 정반대이다.\n\n②번: ②는 균류의 분해 역할이 원래 프로젝트에서 이미 인정되었다고 주장한다고 했지만, 지문에서 필자는 균류의 역할이 기존 평가에서 반영되지 않았기 때문에 추가 증거를 포함한 재검토를 요청하고 있으므로 사실과 다르다.\n\n③번: ③은 연구자에게 낙엽 가지의 수분 보유에 관한 별도의 연구를 수행하도록 제안한다고 했지만, 지문에서 필자는 새로운 연구 수행을 요청하는 것이 아니라 기존 프로젝트 평가에 이미 존재하는 추가 증거를 반영해 달라고 요청하고 있다.\n\n④번: ④는 원래 연구자를 더 자격 있는 균류학자로 교체할 것을 권고한다고 했지만, 지문에서 필자는 원래 프로젝트를 무시하거나 연구자를 교체하자는 것이 아니라('I am not asking you to dismiss the original project') 평가의 공정성을 높이기 위한 재검토를 요청하고 있을 뿐이다.",
+    "explanation": "[지문 해석]\nHarrison 박사님께,\n\n저는 Greenfield 초등학교 학부모 협회를 대표하여 최근 학교 급식 프로그램의 변경 사항에 관해 글을 씁니다. 아시다시피, 지난달 학교 식당은 새로운 업체로 교체되었고, 학교 측은 영양 기준이 개선될 것이라고 했지만, 많은 학부모가 그 반대 현상을 관찰했습니다. 여러 아이들이 위장 불편감을 호소했고, 1인분 양도 상당히 줄어든 것으로 보입니다. 저희는 150가정 이상에서 의견을 수집했으며, 약 80퍼센트가 현재 메뉴에 불만족을 표시했습니다. 저희는 학교가 즉시 이전 업체로 복귀해야 한다고 주장하는 것이 아닙니다. 다만, 공인 영양사와 학부모 대표가 참여하는 독립적인 검토 위원회를 구성하여 새 업체가 교육청의 식단 지침을 준수하는지 평가할 것을 강력히 촉구합니다. 이러한 과정의 투명성이 학생 건강에 대한 학교의 헌신에 가족들이 보낸 신뢰를 회복시킬 것이라고 믿습니다.\n\n[주요 어휘]\n1. on behalf of : ~을 대표하여\n2. parents' association : 학부모 협회\n3. vendor : 납품업체, 공급업체\n4. nutritional standards : 영양 기준\n5. portion sizes : 1인분 양\n6. dissatisfaction : 불만족\n7. revert : 되돌리다, 복귀하다\n8. urge : 촉구하다, 강력히 권하다\n9. independent review panel : 독립적 검토 위원회\n10. compliance : 준수, 이행\n11. dietary guidelines : 식단 지침\n12. transparency : 투명성\n\n[해설]\n필자는 새로운 급식 업체의 식단에 대해 학부모들의 불만을 전달하면서, 독립적인 검토 위원회를 구성하여 업체의 지침 준수 여부를 평가해 달라고 촉구하고 있으므로 ⑤번이 정답이다.\n\n[오답 해설]\n①번: 필자는 새 업체에 대해 지지를 표명하는 것이 아니라 오히려 불만족을 전달하며 검토를 요청하고 있으므로 글의 목적과 반대된다.\n\n②번: 필자는 새 메뉴를 홍보하려는 것이 아니라 메뉴에 대한 불만족(위장 불편, 양 감소 등)을 제기하고 있으므로 지문의 내용과 맞지 않는다.\n\n③번: 필자는 'We are not suggesting that the school revert to the previous vendor immediately'라고 명시하여 이전 업체로의 즉각적 복귀를 요구하는 것이 아님을 분명히 밝히고 있다.\n\n④번: 필자는 영양 기준이 개선되었다고 확인하는 것이 아니라, 학교 측의 개선 약속과 달리 실제로는 반대 결과가 나타났다고 지적하고 있다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7435,17 +7435,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0670",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA school measured the effect of quiet spaces on learning. Administrators tried to impose one ideal study environment. In fact, some pupils worked better alone while others needed brief discussion to clarify ideas. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Mr. Whitfield,\n\nI am a registered nurse at Riverside Community Health Center, and I am reaching out to request your assistance with an urgent staffing matter. Over the past three months, our patient volume has increased by nearly 40 percent due to the closure of Oakdale Clinic. Despite repeated requests to the regional office, we have not received any additional nursing staff. Currently, each nurse handles an average of 25 patients per shift, which far exceeds the recommended ratio of 1 to 15. Last week, two experienced nurses resigned, citing burnout and unsafe working conditions. I fear that if this trend continues, the quality of care will deteriorate further, and we may face serious medical incidents. I respectfully ask that you authorize the immediate hiring of at least four full-time nurses and approve overtime compensation for existing staff until the new hires are onboarded. The well-being of both our patients and our healthcare workers depends on swift action.",
     "given_sentence": "",
     "choices": [
-      "상충되는 증거를 반영한 재평가를 요청하기 위해",
-      "조용한 공간이 모든 학생에게 일관되게 동등한 혜택을 준다고 제안하기 위해",
-      "개인 학습을 그룹 토론으로 대체하여 유일한 학습 방법으로 삼을 것을 제안하기 위해",
-      "원래 프로젝트를 포기하고 새로운 프로젝트로 대체해야 한다고 주장하기 위해",
-      "모든 학습 환경을 아우르는 평가를 설계한 위원회를 칭찬하기 위해"
+      "① 간호 인력 충원과 초과근무 수당 승인을 요청하려고",
+      "② Oakdale 진료소의 폐쇄 결정을 재고해 달라고 요청하려고",
+      "③ 지역 보건소의 환자 만족도 조사 결과를 보고하려고",
+      "④ 간호사들의 자발적 사직에 대해 징계 조치를 건의하려고",
+      "⑤ 새로 도입된 근무 교대 시스템의 효과를 칭찬하려고"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n검토 위원회께,\n\n한 학교에서 조용한 공간이 학습에 미치는 영향을 측정했습니다. 행정 담당자들은 하나의 이상적인 학습 환경을 강제하려고 했습니다. 실제로 어떤 학생들은 혼자일 때 더 잘 공부했던 반면, 다른 학생들은 아이디어를 명확히 하기 위해 짧은 토론이 필요했습니다. 저는 원래의 프로젝트를 폐기하라고 요청하는 것이 아닙니다. 대신 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시적으로 서술할 것을 요청합니다. 이러한 검토는 평가를 더욱 공정하게 만들 것입니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\n# 수능 영어 지문 주요 단어/표현\n\n1. Review Committee : 심사 위원회\n2. measure : 측정하다\n3. effect : 영향, 효과\n4. impose : 강요하다, 부과하다\n5. ideal : 이상적인\n6. environment : 환경\n7. clarify : 명확히 하다, 분명히 하다\n8. dismiss : 기각하다, 무시하다\n9. explicitly : 명시적으로, 명확하게\n10. conclusion : 결론\n11. assessment : 평가, 사정\n12. fairer : 더 공정한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n②번: 이 선택지는 조용한 공간이 모든 학생에게 동등하게 효과적이라고 주장한다고 보지만, 지문에서는 오히려 '일부 학생은 혼자 공부할 때, 다른 학생은 간단한 토론이 필요하다'고 언급하며 단일 환경의 한계를 지적하고 있으므로 글의 목적과 정반대된다.\n\n③번: 이 선택지는 개인 학습을 집단 토론으로 완전히 대체하자고 제안한다고 보지만, 필자는 특정 방식을 유일한 학습법으로 강요하는 것 자체를 문제 삼고 있으며 두 방식 모두를 고려한 균형 잡힌 평가를 요청하고 있을 뿐이다.\n\n④번: 이 선택지는 원래 프로젝트를 폐기하고 새로운 것으로 대체해야 한다고 주장한다고 보지만, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시적으로 밝히며 원래 프로젝트의 폐기를 원하지 않는다고 직접 부정하고 있다.\n\n⑤번: 이 선택지는 위원회가 모든 학습 환경을 다룬 평가를 설계한 것에 대해 칭찬한다고 보지만, 지문에서 필자는 오히려 초기 결론의 한계가 명시되지 않았다고 지적하며 평가의 보완을 요청하고 있으므로 글의 태도와 반대된다.",
+    "explanation": "[지문 해석]\nWhitfield 님께,\n\n저는 Riverside 지역 보건소에 근무하는 정규 간호사이며, 긴급한 인력 문제에 대해 도움을 요청하고자 연락드립니다. 지난 3개월간 Oakdale 진료소의 폐쇄로 인해 우리 보건소의 환자 수가 약 40퍼센트 증가했습니다. 지역 사무소에 여러 차례 요청했음에도 추가 간호 인력을 배정받지 못했습니다. 현재 간호사 1인당 교대 근무 시 평균 25명의 환자를 담당하고 있는데, 이는 권장 비율인 1대 15를 훨씬 초과합니다. 지난주에는 경험이 풍부한 간호사 두 명이 번아웃과 불안전한 근무 조건을 이유로 사직했습니다. 이러한 추세가 계속되면 의료의 질이 더욱 악화되고 심각한 의료 사고가 발생할 수 있을 것이 우려됩니다. 최소 4명의 정규 간호사 즉시 채용 승인과, 신규 인력이 배치될 때까지 기존 직원에 대한 초과근무 수당 승인을 정중히 요청합니다. 환자와 의료진 모두의 안녕이 신속한 조치에 달려 있습니다.\n\n[주요 어휘]\n1. registered nurse : 정규 간호사\n2. staffing matter : 인력 문제\n3. patient volume : 환자 수\n4. closure : 폐쇄\n5. recommended ratio : 권장 비율\n6. burnout : 번아웃, 탈진\n7. resign : 사직하다\n8. deteriorate : 악화되다\n9. authorize : 승인하다, 허가하다\n10. overtime compensation : 초과근무 수당\n11. onboarded : 배치된, 합류한\n12. swift action : 신속한 조치\n\n[해설]\n필자는 환자 증가와 간호사 사직으로 인한 심각한 인력 부족 상황을 설명하면서, 정규 간호사 채용 승인과 초과근무 수당 승인을 요청하고 있으므로 ①번이 정답이다.\n\n[오답 해설]\n②번: 필자는 Oakdale 진료소의 폐쇄를 환자 증가의 원인으로 언급했을 뿐, 폐쇄 결정 자체를 재고해 달라고 요청한 것은 아니다.\n\n③번: 필자는 환자 만족도 조사 결과를 보고하는 것이 아니라, 인력 부족으로 인한 의료 서비스 질 저하 위험을 경고하며 인력 충원을 요청하고 있다.\n\n④번: 필자는 사직한 간호사들에 대해 징계를 건의하는 것이 아니라, 오히려 그들이 번아웃과 불안전한 근무 조건 때문에 떠났다고 설명하며 근본적 원인 해결을 촉구하고 있다.\n\n⑤번: 필자는 새로운 근무 시스템을 칭찬하는 것이 아니라, 현재의 과중한 근무 상황을 문제 삼으며 개선을 요청하고 있으므로 글의 목적과 반대된다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7622,17 +7622,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0682",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA beekeeper recorded flowering times across several valleys. A farm report focused only on total yearly flower numbers. In fact, unusual warmth shifted blossoms earlier than the arrival of some pollinators. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Dear Members of the Greenfield Community Association,\n\nAs many of you are aware, the recent storms have caused significant damage to the walking trails and picnic areas in Riverside Park. The estimated cost of restoring the damaged facilities, including the collapsed wooden bridge and eroded pathways, exceeds $45,000. Our current reserve fund covers only a fraction of this amount. We are reaching out to ask for your generous contributions to the Riverside Park Restoration Fund. Any donation, regardless of size, will make a meaningful difference. Additionally, we are organizing a fundraising barbecue on November 23 at the community center, where all proceeds will go directly toward the repairs. Those who wish to contribute can do so through our website or by mailing a check to the association office. Together, we can restore this beloved space that has brought our community together for over twenty years.",
     "given_sentence": "",
     "choices": [
-      "양봉가의 현장 데이터를 표준화된 농업 보고서로 대체할 것을 제안하기 위해",
-      "연간 총 꽃 수가 꽃가루 매개체 활동의 충분한 지표임을 확인하기 위해",
-      "다음 자금 평가에서 이른 개화 계곡을 완전히 제외할 것을 제안하기 위해",
-      "상충하는 증거를 고려한 재평가를 요청하기 위해",
-      "기온 상승이 향후 모든 꽃가루 매개체 연구를 영구적으로 방해할 것임을 경고하기 위해"
+      "① 공원 시설의 정기 점검 일정을 공지하려고",
+      "② 커뮤니티 바비큐 행사의 자원봉사자를 모집하려고",
+      "③ 공원 내 새로운 산책로 건설 계획을 발표하려고",
+      "④ 폭풍 피해 복구를 위한 기금 모금을 요청하려고",
+      "⑤ 공원 이용 규칙 위반에 대한 경고를 전달하려고"
     ],
     "answer": 4,
-    "explanation": "[지문 해석]\n평가위원회 귀중,\n\n한 양봉업자가 여러 계곡의 개화 시기를 기록했습니다. 농장 보고서는 연간 총 개화 수만 집중했습니다. 실제로 비정상적인 따뜻함으로 인해 꽃들이 일부 수분 매개자의 도래보다 먼저 피었습니다. 저는 원래 프로젝트를 기각하도록 요청하는 것이 아닙니다. 다만 그 평가에 추가 증거를 포함하고 초기 결론의 한계를 명시적으로 밝혀줄 것을 요청합니다. 이러한 변경이 없으면, 다음 자금 지원 결정은 프로젝트의 실제 성과가 아닌 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\nbeekeeper : 양봉가\nflowering times : 개화 시간/시기\npollinator : 수분 매개자\ndismiss : 무시하다, 배제하다\nevaluation : 평가\nadditional evidence : 추가 증거\nexplicitly : 명시적으로, 분명히\nlimits : 한계, 제한\nincomplete indicator : 불완전한 지표\nactual performance : 실제 성과\nfunding decision : 자금 지원 결정\nreward : 보상하다\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 양봉가의 현장 데이터를 표준화된 농장 보고서로 대체하자고 제안하는 내용이지만, 글쓴이는 오히려 농장 보고서가 연간 꽃 수만을 집계한 불완전한 자료임을 지적하며 양봉가의 추가 증거를 평가에 포함시킬 것을 요청하고 있으므로 글의 목적과 정반대이다.\n\n②번: ②는 연간 꽃 개수 합계가 화분 매개자 활동을 측정하는 충분한 지표라고 확인하는 내용이지만, 글쓴이는 해당 수치가 화분 매개자의 도착 시기와 개화 시기의 불일치를 반영하지 못한다는 점에서 불완전한 지표라고 비판하고 있으므로 지문의 주장과 정반대이다.\n\n③번: ③은 조기 개화 계곡을 차기 자금 지원 평가에서 완전히 제외하자고 제안하는 내용이지만, 글쓴이는 기존 프로젝트를 기각하거나 특정 지역을 배제하자는 것이 아니라 추가 증거를 포함하여 초기 결론의 한계를 명시하는 재평가를 요청하고 있으므로 글의 목적과 다르다.\n\n⑤번: ⑤는 온난화가 앞으로의 모든 화분 매개자 연구를 영구적으로 방해할 것이라고 경고하는 내용이지만, 글쓴이는 기온 상승으로 인한 개화 시기 변화를 현재 평가의 한계를 보완하는 근거로 언급하는 데 그칠 뿐 미래 연구 전반에 대한 경고를 목적으로 삼고 있지 않다.",
+    "explanation": "[지문 해석]\nGreenfield 커뮤니티 협회 회원 여러분께,\n\n많은 분들이 아시다시피, 최근 폭풍으로 인해 Riverside 공원의 산책로와 피크닉 구역에 상당한 피해가 발생했습니다. 무너진 목조 다리와 침식된 보행로를 포함하여 손상된 시설을 복구하는 데 드는 예상 비용은 45,000달러를 초과합니다. 현재 적립 기금은 이 금액의 일부만 충당할 수 있습니다. Riverside 공원 복구 기금에 대한 여러분의 넉넉한 기부를 요청드리고자 연락드립니다. 금액에 관계없이 어떤 기부든 의미 있는 차이를 만들 것입니다. 또한 11월 23일 커뮤니티 센터에서 모금 바비큐 행사를 개최할 예정이며, 모든 수익금은 수리 비용으로 직접 사용됩니다. 기부를 원하시는 분은 웹사이트를 통해 또는 협회 사무실로 수표를 우편으로 보내실 수 있습니다. 함께라면 20년 넘게 우리 커뮤니티를 하나로 모아온 이 소중한 공간을 복구할 수 있습니다.\n\n[주요 어휘]\nsignificant damage : 상당한 피해\nwalking trails : 산책로\ncollapsed : 무너진, 붕괴된\neroded : 침식된\nexceeds : 초과하다\nreserve fund : 적립 기금\na fraction of : ~의 일부\ngenerous contributions : 넉넉한 기부\nregardless of : ~에 관계없이\nfundraising : 모금, 기금 조성\nproceeds : 수익금\nbeloved : 사랑받는, 소중한\n\n[해설]\n이 글은 커뮤니티 협회가 회원들에게 폭풍으로 손상된 공원 시설의 복구 비용 마련을 위해 기부를 요청하는 편지이다. 피해 현황, 복구 비용, 기부 방법, 모금 행사 안내 등이 포함되어 있으므로 ②번이 정답이다.\n\n[오답 해설]\n①번: 정기 점검 일정 공지가 아니라 이미 발생한 폭풍 피해에 대한 복구 기금 모금 요청이므로, 사전 점검과는 글의 목적이 다르다.\n③번: 새로운 산책로 건설 계획이 아니라 기존 시설의 복구를 위한 기금 모금이 목적이므로, 신규 건설 발표와는 성격이 다르다.\n②번: 자원봉사자 모집이 아니라 기부금 요청이다.\n⑤번: 공원 이용 규칙 위반에 대한 경고는 지문에 전혀 언급되지 않으며, 글의 내용은 피해 복구를 위한 협조 요청이다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7809,17 +7809,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0694",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA gardener compared lawns cut at two different heights. The neighborhood argued over a single best height for every area. In fact, taller grass retained moisture longer yet offered less space for sports. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Notice to All Residents of Maple Grove Apartments\n\nThe building management wishes to inform you that essential maintenance work on the central heating system will be carried out from December 5th to December 8th. During this period, the heating in all units will be temporarily shut off between 9:00 AM and 5:00 PM. We understand this may cause inconvenience, especially given the cold weather forecast for that week. Portable electric heaters will be available for loan at the front desk on a first-come, first-served basis. Please bring your resident ID card to borrow one. Additionally, the hot water supply will be intermittently disrupted, so we recommend storing water in advance for daytime use. We apologize for any inconvenience and assure you that this maintenance is necessary to prevent potential system failures during the peak winter season. For questions, please contact the management office at extension 302.\n\nMaple Grove Building Management",
     "given_sentence": "",
     "choices": [
-      "원래 프로젝트를 더 긴 잔디 관리 계획으로 대체할 것을 제안하기 위해",
-      "초기 잔디 높이 평가에만 근거하여 예산 결정을 내릴 것을 제안하기 위해",
-      "상충되는 증거를 고려한 재평가를 요청하기 위해",
-      "수분 보유가 잔디 상태를 판단하는 유일한 기준이 되어야 한다고 주장하기 위해",
-      "위원회가 모든 주거 구역에 단일 잔디 높이 기준을 채택할 것을 권고하기 위해"
+      "① 아파트 신규 입주자를 위한 환영 행사를 안내하려고",
+      "② 난방 시스템의 에너지 절약 방법을 주민들에게 교육하려고",
+      "③ 난방 시스템 보수 공사 일정과 관련 조치 사항을 공지하려고",
+      "④ 주민들에게 관리비 인상의 불가피한 사유를 설명하려고",
+      "⑤ 겨울철 화재 예방을 위한 안전 수칙을 전달하려고"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n검토 위원회 귀중,\n\n한 명의 정원사가 서로 다른 높이로 깎은 잔디를 비교했습니다. 그 지역사회는 모든 곳에 적용할 수 있는 단 하나의 최적 높이를 두고 논쟁했습니다. 사실 키 큰 풀은 수분을 더 오래 유지했지만 스포츠를 위한 공간은 더 적게 제공했습니다. 저는 원래 프로젝트를 무시하도록 요청하는 것이 아닙니다. 오히려 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 명시할 것을 요청합니다. 이러한 변화가 없다면, 다음 자금 지원 결정은 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n진심으로,\n프로젝트 참여자 일동\n\n[주요 어휘]\n# 수능 영어 중요 단어/표현\n\n1. retain : 보유하다, 유지하다\n2. moisture : 습기, 수분\n3. dismiss : 무시하다, 배제하다\n4. evaluation : 평가, 검토\n5. additional evidence : 추가 증거\n6. explicitly : 명확하게, 명시적으로\n7. limits of conclusion : 결론의 한계\n8. funding decision : 자금 지원 결정\n9. incomplete indicator : 불완전한 지표\n10. actual performance : 실제 성과\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①번은 원래 프로젝트를 더 키 큰 잔디 관리 계획으로 대체하자고 제안한다는 내용이지만, 지문에서 필자는 'I am not asking you to dismiss the original project(원래 프로젝트를 기각해 달라는 것이 아니다)'라고 명확히 밝히고 있으므로, 프로젝트 자체를 대체하자는 주장은 지문의 내용과 정반대이다.\n\n②번: ②번은 초기 잔디 높이 평가만을 기반으로 자금 지원 결정을 내려야 한다고 제안한다는 내용이지만, 지문에서 필자는 오히려 초기 결론의 한계를 명시하고 추가 증거를 포함시켜야 한다고 요청하고 있으므로, 초기 평가만을 근거로 삼자는 주장은 필자의 의도와 완전히 반대된다.\n\n④번: ④번은 수분 보유력이 잔디 상태를 판단하는 유일한 기준이 되어야 한다고 주장한다는 내용이지만, 지문에서 수분 보유력(moisture retention)은 잔디 높이에 따른 여러 상충된 증거 중 하나의 예시로 언급된 것일 뿐이며, 필자는 다양한 증거를 종합적으로 평가에 반영할 것을 요청하고 있으므로 단일 기준을 강조하는 이 선택지는 적절하지 않다.\n\n⑤번: ⑤번은 위원회가 모든 동네 구역에 단일 잔디 높이 기준을 채택하도록 권고한다는 내용이지만, 지문에서는 오히려 동네 사람들이 단일 최적 높이를 두고 논쟁했다는 사실을 문제점으로 제시하고 있으며, 필자의 목적은 기준 통일이 아니라 평가 과정에 추가 증거와 한계를 명시해 달라는 것이므로 이 선택지는 지문의 요지와 맞지 않는다.",
+    "explanation": "[지문 해석]\nMaple Grove 아파트 전체 입주민께 알림\n\n건물 관리사무소에서 12월 5일부터 12월 8일까지 중앙 난방 시스템에 대한 필수 보수 공사가 진행될 예정임을 알려드립니다. 이 기간 동안 오전 9시부터 오후 5시까지 모든 세대의 난방이 일시적으로 중단됩니다. 해당 주에 추운 날씨가 예보되어 있어 불편을 끼칠 수 있다는 점을 이해합니다. 휴대용 전기 히터를 프런트 데스크에서 선착순으로 대여할 수 있습니다. 대여 시 입주민 신분증을 지참해 주십시오. 또한 온수 공급도 간헐적으로 중단될 수 있으므로 주간 사용을 위해 미리 물을 저장해 두시기를 권장합니다. 불편을 드려 죄송하며, 이번 보수 공사는 겨울 성수기에 발생할 수 있는 시스템 고장을 예방하기 위해 반드시 필요한 것임을 알려드립니다. 문의 사항은 관리사무소 내선 302번으로 연락해 주십시오.\n\nMaple Grove 건물 관리사무소\n\n[주요 어휘]\nmaintenance : 유지 보수, 정비\ncentral heating system : 중앙 난방 시스템\ntemporarily : 일시적으로\nshut off : 차단하다, 중단하다\nportable : 휴대용의\nfirst-come, first-served : 선착순\nintermittently : 간헐적으로\ndisrupted : 중단된, 방해받은\nin advance : 미리, 사전에\npeak season : 성수기, 최성기\nassure : 보장하다, 확신시키다\nextension : 내선 번호\n\n[해설]\n이 공지문은 아파트 관리사무소가 입주민들에게 중앙 난방 시스템 보수 공사 일정(12월 5~8일)을 알리고, 난방 및 온수 중단 시간, 임시 히터 대여, 물 저장 권장 등의 대처 방법을 안내하고 있다. 따라서 글의 목적은 난방 시스템 보수 공사 일정과 관련 조치 사항의 공지이다.\n\n[오답 해설]\n①번: 이 공지문은 신규 입주자 환영 행사에 관한 내용이 아니라, 기존 전체 입주민을 대상으로 보수 공사 일정을 알리는 내용이므로 글의 목적과 다르다.\n\n②번: 필자는 에너지 절약 방법을 교육하려는 것이 아니라, 보수 공사로 인한 난방 중단을 사전에 공지하고 대처 방법을 안내하고 있으므로 글의 목적과 다르다.\n\n④번: 이 공지문에는 관리비 인상에 대한 언급이 전혀 없으며, 보수 공사 일정과 그에 따른 불편 사항 및 대안을 안내하는 것이 목적이므로 글의 목적과 다르다.\n\n⑤번: 이 공지문은 화재 예방 안전 수칙을 전달하는 것이 아니라, 난방 시스템 보수 공사에 따른 일시적 서비스 중단과 대처 방안을 알리는 것이므로 글의 목적과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7996,17 +7996,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0706",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA historian traced how a borrowed musical instrument circulated. A catalog assigned it to a single famous musician. In fact, repair marks showed that several owners adapted the instrument for different performers. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Such a review would make the assessment fairer.\n\nSincerely,\nA project participant",
+    "passage": "Dear Mr. and Mrs. Thompson,\n\nI hope this letter finds you well. I am Dr. Laura Chen, the lead veterinarian at Riverside Animal Hospital, and I am writing to strongly recommend that your golden retriever, Max, undergo a dental cleaning procedure as soon as possible. During Max's routine checkup last Friday, I noticed significant tartar buildup on his upper molars and early signs of gum inflammation on the left side of his mouth. If left untreated, this condition can progress to periodontal disease, which may lead to tooth loss, chronic pain, and in severe cases, bacterial infections that can affect the heart and kidneys. I recommend scheduling the dental cleaning within the next two to three weeks, before the inflammation worsens. The procedure requires general anesthesia, so Max will need to fast for twelve hours beforehand. The estimated cost is between $350 and $450, depending on whether any extractions are necessary. Our clinic offers a ten percent discount for patients who schedule within fourteen days of a recommendation. I have enclosed a brochure explaining the procedure in detail. Please call our front desk at 555-0821 to book an appointment at your earliest convenience.\n\nWarm regards,\nDr. Laura Chen\nRiverside Animal Hospital",
     "given_sentence": "",
     "choices": [
-      "유명 음악가에 대한 목록의 귀속을 영구적으로 유지해야 한다고 주장하려고",
-      "수리 흔적만으로도 악기의 모든 이전 소유자를 확인하기에 충분하다고 제안하려고",
-      "위원회가 추가 역사학자들을 초청하여 원래 프로젝트를 완전히 맡도록 할 것을 제안하려고",
-      "상충하는 증거를 고려한 재평가를 요청하려고",
-      "위원회에 추가 평가 없이 악기의 전체 소유 이력을 출판할 것을 요청하려고"
+      "① 반려견의 구강 질환 예방을 위한 스케일링 시술을 권고하려고",
+      "② 반려견의 정기 건강검진 결과를 통보하려고",
+      "③ 동물 병원의 새로운 치과 진료 서비스를 홍보하려고",
+      "④ 반려견 마취 수술에 대한 보호자의 동의서를 요청하려고",
+      "⑤ 반려견 치료비 할인 프로모션을 안내하려고"
     ],
     "answer": 4,
-    "explanation": "[지문 해석]\n친애하는 심사위원회,\n\n한 역사학자가 빌려진 악기가 어떻게 유통되었는지를 추적했습니다. 한 카탈로그는 그 악기를 한 명의 유명한 음악가에게만 귀속시켰습니다. 그런데 실제로는 수리 흔적들이 여러 소유자가 서로 다른 연주자들을 위해 그 악기를 개조했음을 보여주었습니다. 저는 원래의 프로젝트를 무시해달라고 요청하는 것이 아닙니다. 오히려 그 평가에 이러한 추가 증거를 포함시키고 초기 결론의 한계를 명시해달라고 요청하는 것입니다. 이러한 재검토가 이루어진다면 더욱 공정한 평가가 될 것입니다.\n\n진심으로,\n프로젝트 참여자\n\n[주요 어휘]\ntrace : 추적하다\nborrowed : 빌린, 차용한\ncirculate : 유통되다, 돌아다니다\ncatalog : 목록에 올리다, 분류하다\nrepair marks : 수리 자국\nadapt : 개조하다, 적응시키다\ndismiss : 무시하다, 기각하다\nrequest : 요청하다\nevaluation : 평가\nadditional evidence : 추가 증거\nexplicitly : 명확하게, 분명하게\nstate : 진술하다, 명시하다\nlimits : 한계, 제한\nassessment : 평가, 사정\nfairer : 더 공평한\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 카탈로그가 유명 음악가에게 귀속시킨 결론을 영구적으로 유지해야 한다고 주장하는 내용인데, 지문에서 필자는 오히려 수리 흔적이 보여주는 추가 증거를 평가에 포함시켜야 한다고 요청하며 기존 결론의 한계를 명시해야 한다고 주장하므로 정반대의 내용이다.\n\n②번: ②는 수리 흔적만으로도 이전 소유자 전체를 파악하기에 충분하다고 제안하는 내용인데, 지문에서 필자는 수리 흔적을 추가 증거로서 평가에 포함시켜 달라고 요청할 뿐, 수리 흔적이 단독으로 모든 소유자를 특정할 수 있다는 주장은 전혀 하지 않는다.\n\n③번: ③은 위원회가 추가 역사학자들을 초청해 원래 프로젝트를 전면적으로 인계받도록 제안하는 내용인데, 지문에서 필자는 'I am not asking you to dismiss the original project'라고 명시하며 프로젝트 자체의 대체나 교체를 원하는 것이 아니라 기존 평가에 추가 증거를 반영해 달라고 요청하고 있다.\n\n⑤번: ⑤는 위원회에 추가 평가 없이 악기의 전체 소유 이력을 출판해 달라고 요청하는 내용인데, 지문에서 필자는 출판을 요구하는 것이 아니라 기존 프로젝트의 평가(evaluation)에 추가 증거를 포함하고 초기 결론의 한계를 명시해 줄 것을 요청하고 있으므로 목적이 다르다.",
+    "explanation": "[지문 해석]\n톰슨 부부께,\n\n이 편지가 잘 전해지기를 바랍니다. 저는 리버사이드 동물병원의 수석 수의사 로라 첸 박사이며, 귀하의 골든 리트리버 맥스가 가능한 빨리 치아 스케일링 시술을 받을 것을 강력히 권고드리고자 이 글을 씁니다. 지난 금요일 맥스의 정기 검진 중에 위쪽 어금니에 상당한 치석 축적과 입 왼쪽의 초기 잇몸 염증 징후를 발견했습니다. 치료하지 않으면 이 상태는 치주 질환으로 진행될 수 있으며, 이로 인해 치아 손실, 만성 통증, 심한 경우 심장과 신장에 영향을 미칠 수 있는 세균 감염으로 이어질 수 있습니다. 염증이 악화되기 전 향후 2~3주 이내에 치아 스케일링을 예약하실 것을 권합니다. 시술에는 전신 마취가 필요하므로 맥스는 사전에 12시간 금식해야 합니다. 예상 비용은 발치 필요 여부에 따라 350달러에서 450달러 사이입니다. 저희 병원에서는 권고 후 14일 이내에 예약하시는 환자에게 10퍼센트 할인을 제공합니다. 시술에 대한 상세한 설명이 담긴 안내 책자를 동봉하였습니다. 가능한 빠른 시일 내에 예약하시려면 접수처 555-0821로 전화해 주십시오.\n\n로라 첸 박사 드림\n리버사이드 동물병원\n\n[주요 어휘]\nveterinarian : 수의사\nstrongly recommend : 강력히 권고하다\nundergo : (시술 등을) 받다\ndental cleaning : 치아 스케일링, 치석 제거\ntartar buildup : 치석 축적\nmolar : 어금니\ngum inflammation : 잇몸 염증\nperiodontal disease : 치주 질환\nchronic pain : 만성 통증\ngeneral anesthesia : 전신 마취\nfast : 금식하다\nextraction : 발치, 추출\nbrochure : 안내 책자\nat your earliest convenience : 가능한 빠른 시일 내에\n\n[해설]\n이 글은 수의사가 반려견 보호자에게 보내는 편지로, 정기 검진에서 발견된 치석 축적과 잇몸 염증 때문에 치아 스케일링 시술을 조속히 받을 것을 권고하는 것이 목적이다. 'I am writing to strongly recommend that your golden retriever, Max, undergo a dental cleaning procedure'라는 표현에서 글의 목적이 시술 권고임을 명확히 알 수 있다.\n\n[오답 해설]\n② 정기 건강검진 중 발견된 사항을 언급하고 있지만, 검진 결과를 단순히 통보하는 것이 아니라 그 결과를 바탕으로 치아 스케일링이라는 구체적인 시술을 권고하는 것이 핵심이다.\n③ 치과 진료 서비스에 대해 설명하고 있지만, 이는 불특정 다수를 대상으로 한 홍보가 아니라 맥스라는 특정 환자의 건강 상태에 근거한 개별적인 시술 권고이다.\n④ 마취가 필요하다는 사실을 언급하고 있지만, 이는 시술 관련 정보 제공의 일부일 뿐 동의서를 요청하는 내용은 지문에 없다. 글의 목적은 시술 자체를 권고하는 것이다.\n⑤ 14일 이내 예약 시 10퍼센트 할인이 있다는 내용이 있지만, 이는 부수적인 정보에 불과하며 글의 주된 목적은 할인 프로모션 안내가 아니라 반려견의 건강을 위한 시술 권고이다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -8166,17 +8166,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0718",
     "type": "글의 목적",
-    "passage": "Dear Review Committee,\n\nA biographer compared private letters and public speeches by a reformer. Readers treated the difference as proof that one source must be dishonest. In fact, both defended the same aims but used strikingly different language. I am not asking you to dismiss the original project; I am requesting that its evaluation include the additional evidence and explicitly state the limits of the initial conclusion. Without this change, the next funding decision could reward an incomplete indicator rather than the project's actual performance.\n\nSincerely,\nA project participant",
+    "passage": "Dear Professor Whitfield,\n\nI am writing to ask if you would be willing to serve as a reference for my application to the graduate program in Environmental Engineering at Stanford University. During your Advanced Water Treatment course last spring, I completed a semester-long research project on membrane filtration systems, for which I received the highest grade in the class. You also supervised my independent study on wastewater recycling technologies, where I designed a pilot-scale treatment model that was later presented at the Regional Environmental Conference. I believe your firsthand knowledge of my analytical skills and dedication to environmental research would provide the admissions committee with a meaningful perspective on my qualifications. The application deadline is January 15th, and the recommendation can be submitted through the university's online portal. I have attached my personal statement and resume for your reference. I would be happy to meet at your convenience to discuss this further. Thank you sincerely for considering my request.\n\nRespectfully,\nSarah Mitchell",
     "given_sentence": "",
     "choices": [
-      "전기 작가의 편지와 연설 비교가 완전히 폐기되어야 한다고 주장하기 위해",
-      "향후 프로젝트가 사적인 편지보다 공개 연설에만 의존할 것을 제안하기 위해",
-      "개혁가의 사적 편지가 공개 연설보다 더 신뢰할 수 있음을 확인하기 위해",
-      "새로운 전기 작가가 임명될 때까지 위원회가 모든 지원 결정을 연기할 것을 제안하기 위해",
-      "상충하는 증거를 고려한 재평가를 요청하기 위해"
+      "① 환경공학 대학원 과정의 커리큘럼 변경을 건의하려고",
+      "② 수처리 연구 프로젝트의 실험 결과를 보고하려고",
+      "③ 학회 발표에 함께 참여해 줄 것을 요청하려고",
+      "④ 독립 연구 과제의 기한 연장을 부탁하려고",
+      "⑤ 대학원 지원을 위한 추천서 작성을 부탁하려고"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n검토위원회 귀중,\n\n한 전기 작가가 개혁가의 사적 편지와 공개 연설을 비교했습니다. 독자들은 이 차이를 한 자료가 반드시 거짓이어야 한다는 증거로 받아들였습니다. 사실상 둘 다 같은 목표를 옹호했지만 현저히 다른 표현을 사용했을 뿐입니다. 저는 원래의 프로젝트를 무시해달라고 요청하는 것이 아닙니다. 그 평가에 추가 증거를 포함시키고 초기 결론의 한계를 명시적으로 밝혀달라고 요청하는 것입니다. 이러한 변경 없이는 다음 기금 지원 결정이 프로젝트의 실제 성과보다는 불완전한 지표에 보상을 줄 수 있습니다.\n\n경의를 표하며,\n프로젝트 참여자 일동\n\n[주요 어휘]\nbiographer : 전기 작가\nprivate letters : 개인 편지\npublic speeches : 공개 연설\nproof : 증거\ndishonest : 부정직한\ndefend : 옹호하다, 지지하다\ndismiss : 일축하다, 무시하다\nevaluation : 평가\nexplicitly : 명시적으로\nlimits : 한계\nincomplete : 불완전한\nindicator : 지표\n\n[해설]\n편지의 핵심 요청은 기존 평가에 후속 관찰을 반영하고 초기 결론의 한계를 명시해 달라는 것입니다.\n\n[오답 해설]\n①번: ①은 전기 작가의 편지와 연설 비교 작업을 완전히 폐기해야 한다고 주장하는 내용이지만, 필자는 지문에서 'I am not asking you to dismiss the original project'라고 명시적으로 밝히며 기존 프로젝트를 버리라는 것이 아님을 분명히 하고 있으므로 글의 목적과 정반대된다.\n\n②번: ②는 향후 프로젝트가 사적 편지 대신 공개 연설에만 의존해야 한다고 제안하는 내용이지만, 필자는 두 자료 중 하나를 배제하자는 것이 아니라 오히려 추가적 증거를 평가에 포함시켜야 한다('include the additional evidence')고 요청하고 있으므로 지문의 내용과 다르다.\n\n③번: ③은 개혁가의 사적 편지가 공개 연설보다 더 신뢰할 수 있다고 확인하는 내용이지만, 필자는 두 자료 모두 같은 목적을 옹호했다('both defended the same aims')고 설명하며 어느 한쪽이 더 신뢰할 수 있다고 주장하지 않으므로 글의 목적에 부합하지 않는다.\n\n④번: ④는 새로운 전기 작가가 임명될 때까지 모든 자금 지원 결정을 연기할 것을 제안하는 내용이지만, 필자는 새 전기 작가 선임을 요구한 적이 없으며 현재 평가에 추가 증거를 반영하고 초기 결론의 한계를 명시해 달라고 요청하는 것이므로 지문에 근거가 없다.",
+    "explanation": "[지문 해석]\nWhitfield 교수님께,\n\n스탠퍼드 대학교 환경공학 대학원 프로그램 지원을 위해 추천인이 되어 주실 수 있는지 여쭙고자 이 글을 씁니다. 지난 봄 교수님의 고급 수처리 수업에서 저는 막여과 시스템에 관한 한 학기 연구 프로젝트를 수행하여 반에서 가장 높은 성적을 받았습니다. 또한 교수님께서는 제 폐수 재활용 기술 독립 연구를 지도해 주셨는데, 그곳에서 제가 설계한 파일럿 규모 처리 모델이 이후 지역 환경 학회에서 발표되었습니다. 교수님의 제 분석 능력과 환경 연구에 대한 헌신에 대한 직접적인 지식이 입학 위원회에 제 자격에 대한 의미 있는 관점을 제공할 수 있으리라 믿습니다. 지원 마감일은 1월 15일이며, 추천서는 대학의 온라인 포털을 통해 제출하실 수 있습니다. 참고하실 수 있도록 자기소개서와 이력서를 첨부하였습니다. 편하신 시간에 만나 더 논의할 수 있으면 좋겠습니다. 제 부탁을 고려해 주셔서 진심으로 감사드립니다.\n\n경의를 표하며,\nSarah Mitchell\n\n[주요 어휘]\nreference : 추천인, 참고인\napplication : 지원, 신청\nmembrane filtration : 막여과\nindependent study : 독립 연구\npilot-scale : 시범 규모의\nfirsthand knowledge : 직접적인 지식\nadmissions committee : 입학 위원회\nqualifications : 자격 요건\ndeadline : 마감일\npersonal statement : 자기소개서\n\n[해설]\n필자는 교수에게 대학원 지원을 위한 추천서 작성을 부탁하고 있으며, 수업 성적, 연구 경험, 학회 발표 등 교수가 추천서에 활용할 수 있는 근거를 구체적으로 제시하고 있다.\n\n[오답 해설]\n①번: ①은 환경공학 대학원 과정의 커리큘럼 변경을 건의하는 것이 목적이라고 보지만, 필자는 대학원 과정의 내용 변경에 대해 전혀 언급하지 않고 오직 자신의 대학원 지원을 위한 추천서를 부탁하고 있으므로 글의 목적과 다르다.\n\n②번: ②는 수처리 연구 프로젝트의 실험 결과를 보고하는 것이 목적이라고 보지만, 필자가 막여과 시스템 연구를 언급한 것은 추천서 작성의 근거를 제공하기 위한 것이지 연구 결과 자체를 보고하려는 것이 아니므로 글의 목적과 다르다.\n\n③번: ③은 학회 발표에 함께 참여해 줄 것을 요청하는 것이 목적이라고 보지만, 지역 환경 학회 발표는 이미 완료된 과거 사실로 언급되었을 뿐이며, 필자의 실제 요청은 추천인이 되어 달라는 것이므로 글의 목적과 다르다.\n\n④번: ④는 독립 연구 과제의 기한 연장을 부탁하는 것이 목적이라고 보지만, 독립 연구는 이미 완료된 것으로 언급되어 있으며, 필자의 요청은 추천서 작성이지 연구 기한 연장이 아니므로 글의 목적과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
