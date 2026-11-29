@@ -256,24 +256,33 @@ const MATH_APPS = [
   { id: 'past', name: '수능 기출문제', icon: '📝', desc: '최근 10개년 수능·모의평가 전 단원', url: 'https://suneung-math-past.onrender.com', questions: '1,231문제', color: 'gold' },
 ];
 
+const MASTER_EMAILS = ['juyoungjeong@gmail.com'];
 let currentUser = null;
 let isPremium = false;
+let isMaster = false;
 let selectedSubjects = [];
 
 auth.onAuthStateChanged(async (user) => {
   currentUser = user;
   if (user) {
+    isMaster = MASTER_EMAILS.includes(user.email);
     document.getElementById('userName').textContent = user.displayName || user.email;
     document.getElementById('loginBtn').textContent = '로그아웃';
     document.getElementById('loginBtn').onclick = () => { auth.signOut(); location.reload(); };
     document.getElementById('demoBtn').style.display = 'none';
-    await loadSubscription();
+    if (isMaster) {
+      isPremium = true;
+      selectedSubjects = MATH_APPS.map(a => a.id);
+    } else {
+      await loadSubscription();
+    }
   } else {
     document.getElementById('userName').textContent = '로그인이 필요합니다';
     document.getElementById('loginBtn').textContent = 'Google 로그인';
     document.getElementById('loginBtn').onclick = handleLogin;
     document.getElementById('demoBtn').style.display = 'inline-block';
     isPremium = false;
+    isMaster = false;
     selectedSubjects = [];
   }
   renderUI();
@@ -330,15 +339,15 @@ async function loadSubscription() {
 
 function renderUI() {
   // 구독 배너
-  document.getElementById('subBanner').style.display = isPremium ? 'none' : 'block';
-  document.getElementById('subStatus').style.display = isPremium ? 'block' : 'none';
+  document.getElementById('subBanner').style.display = (isPremium || isMaster) ? 'none' : 'block';
+  document.getElementById('subStatus').style.display = (isPremium && !isMaster) ? 'block' : 'none';
 
   // 유저 뱃지
-  const badge = isPremium ? '<span class="user-badge badge-premium">💎 구독 중</span>' : '<span class="user-badge badge-free">무료</span>';
+  const badge = isMaster ? '<span class="user-badge badge-premium">🔑 Master</span>' : isPremium ? '<span class="user-badge badge-premium">💎 구독 중</span>' : '<span class="user-badge badge-free">무료</span>';
   document.getElementById('userName').innerHTML = (currentUser ? (currentUser.displayName || '학생') : '로그인 필요') + ' ' + badge;
 
-  // 수학 과목 선택 (구독자만)
-  if (isPremium) {
+  // 수학 과목 선택 (구독자만, 마스터 제외)
+  if (isPremium && !isMaster) {
     document.getElementById('mathSelection').style.display = 'block';
     const now = new Date();
     document.getElementById('mathMonth').textContent = `${now.getFullYear()}년 ${now.getMonth()+1}월 선택 과목`;
@@ -382,7 +391,7 @@ function toggleMathSubject(id, el) {
     selectedSubjects.splice(idx, 1);
     el.classList.remove('active');
   } else {
-    if (selectedSubjects.length >= 2) { alert('최대 2과목까지 선택 가능합니다.'); return; }
+    if (!isMaster && selectedSubjects.length >= 2) { alert('최대 2과목까지 선택 가능합니다.'); return; }
     selectedSubjects.push(id);
     el.classList.add('active');
   }
@@ -397,7 +406,7 @@ function updateMathCount() {
 
 async function saveMathSelection() {
   if (!currentUser) return;
-  if (selectedSubjects.length !== 2) { alert('수학 과목 2개를 선택해주세요.'); return; }
+  if (!isMaster && selectedSubjects.length !== 2) { alert('수학 과목 2개를 선택해주세요.'); return; }
   try {
     await db.collection('users').doc(currentUser.uid).update({
       selectedMathSubjects: selectedSubjects,
@@ -423,7 +432,10 @@ function renderMathApps() {
   const container = document.getElementById('mathApps');
   container.innerHTML = MATH_APPS.map((app, i) => {
     let cls = '', badge = '';
-    if (isPremium) {
+    if (isMaster) {
+      cls = 'active-sub';
+      badge = '<span class="lock-badge" style="color:var(--gold)">🔑 무제한</span>';
+    } else if (isPremium) {
       if (app.id === 'past' || selectedSubjects.includes(app.id)) {
         cls = 'active-sub';
         badge = app.id === 'past'

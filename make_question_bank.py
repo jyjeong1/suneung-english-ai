@@ -71,7 +71,7 @@ def q_card(q, idx):
 <div style="margin-top:8px;font-size:13px;color:#cbd5e1;line-height:1.8;background:rgba(0,85,212,0.06);padding:12px;border-radius:8px">{esc(expl)}</div>
 </details>'''
 
-    return f'''<div class="q-card" id="{qid}" style="background:rgba(0,85,212,0.07);border:1px solid rgba(0,85,212,0.25);border-left:4px solid {ACCT};border-radius:12px;padding:16px 18px;margin-bottom:14px">
+    return f'''<div class="q-card" id="{qid}" data-type="{esc(qtype)}" style="background:rgba(0,85,212,0.07);border:1px solid rgba(0,85,212,0.25);border-left:4px solid {ACCT};border-radius:12px;padding:16px 18px;margin-bottom:14px">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:4px">
     <span style="font-size:12px;font-weight:700;background:rgba(0,85,212,0.2);color:#60a5fa;padding:2px 8px;border-radius:4px">{qid}</span>
     <span style="font-size:11px;color:#666">{idx}번 · {esc(qtype)} {rev_badge}</span>
@@ -110,17 +110,23 @@ def main():
             type_order.append(t)
         type_groups[t].append(q)
 
+    # 유형 옵션
+    type_options = "\n".join(
+        f'      <option value="{t}">{t} ({len(type_groups[t])})</option>'
+        for t in type_order
+    )
+
     body = ""
     idx_global = 0
     for t in type_order:
         slug = t.replace(" ","_").replace("/","_")
         qs = type_groups[t]
-        body += f'<div class="type-header" id="{slug}" style="font-size:20px;font-weight:800;color:{ACCT};padding:12px 0;border-bottom:3px solid {ACCT};margin:32px 0 16px">{t} <span style="font-size:14px;font-weight:400;color:#666">({len(qs)}문제)</span></div>\n'
+        body += f'<div class="type-header" id="{slug}" data-type="{esc(t)}">{t} <span style="font-size:14px;font-weight:400;color:#666">({len(qs)}문제)</span></div>\n'
         for q in qs:
             idx_global += 1
             body += q_card(q, idx_global) + "\n"
 
-    stat = f'총 {total}문제 | 감수완료 {rev_cnt} | answer 미설정 {zero_cnt}'
+    stat = f'총 {total}문제 | 감수완료 {rev_cnt}'
 
     html = f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -128,20 +134,35 @@ def main():
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
 *{{margin:0;padding:0;box-sizing:border-box}}
-body{{font-family:'Noto Sans KR',sans-serif;background:#0a0f1a;color:#e0e0e0;max-width:960px;margin:0 auto;padding:20px}}
+body{{font-family:'Noto Sans KR',sans-serif;background:#0a0f1a;color:#e0e0e0;max-width:960px;margin:0 auto;padding:0 20px 20px}}
 h1{{font-size:24px;font-weight:900;color:{ACCT};margin-bottom:8px}}
-.summary{{font-size:13px;color:#888;margin-bottom:24px}}
-.toc{{background:rgba(255,255,255,0.03);border:1px solid rgba(0,85,212,0.2);border-radius:12px;padding:16px;margin-bottom:24px}}
-.toc h2{{font-size:16px;margin-bottom:10px;color:{ACCT}}}
+.top-bar{{background:#0a0f1a;position:sticky;top:0;z-index:100;padding:16px 0 0;border-bottom:1px solid rgba(0,85,212,0.3)}}
+.summary{{font-size:13px;color:#888;margin-bottom:12px}}
+.controls{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-bottom:12px}}
+.controls label{{font-size:11px;font-weight:600;color:#888}}
+.controls select{{padding:5px 8px;border:1px solid rgba(0,85,212,0.4);border-radius:6px;font-size:13px;background:#111827;color:#e0e0e0}}
+.filter-group{{display:flex;flex-direction:column;gap:2px}}
+.count-badge{{background:{ACCT};color:#fff;padding:4px 12px;border-radius:12px;font-size:13px;font-weight:600;margin-left:auto}}
+.btn{{border:none;padding:7px 14px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer}}
+.btn-green{{background:#22c55e;color:#fff}}.btn-green:hover{{background:#16a34a}}
+.type-header{{font-size:20px;font-weight:800;color:{ACCT};padding:12px 0;border-bottom:3px solid {ACCT};margin:32px 0 16px}}
+.type-header.hidden{{display:none}}
+.q-card.hidden{{display:none}}
 details summary::-webkit-details-marker{{display:none}}
 </style>
 </head><body>
-<h1>📘 Prof.AI 수능영어 — 문제은행</h1>
-<div class="summary">RPI 공학박사 · 삼성전자/GE 연구원 · 29년 교수 감수 | {stat}</div>
-
-<div class="toc">
-  <h2>📌 목차 (유형별)</h2>
-  {toc_links(type_order)}
+<div class="top-bar">
+  <h1>Prof.AI 수능영어 — 문제은행</h1>
+  <div class="summary">{stat}</div>
+  <div class="controls">
+    <div class="filter-group"><label>유형</label>
+      <select id="filterType" onchange="applyFilter()">
+        <option value="all">전체</option>
+{type_options}
+      </select></div>
+    <span class="count-badge" id="countBadge">{total}문제</span>
+    <button class="btn btn-green" onclick="toggleAllAnswers()">해설 전체 보기/숨기기</button>
+  </div>
 </div>
 
 {body}
@@ -149,6 +170,30 @@ details summary::-webkit-details-marker{{display:none}}
 <div style="text-align:center;margin:40px 0 20px;font-size:13px;color:#555">
   Prof.AI 수능영어 문제은행 · {total}문제 · 2026
 </div>
+<script>
+function applyFilter(){{
+  const t=document.getElementById('filterType').value;
+  let count=0;
+  document.querySelectorAll('.q-card').forEach(c=>{{
+    const typ=c.dataset.type||'';
+    const show=(t==='all'||typ===t);
+    c.classList.toggle('hidden',!show);
+    if(show)count++;
+  }});
+  document.querySelectorAll('.type-header').forEach(h=>{{
+    const typ=h.dataset.type||'';
+    h.classList.toggle('hidden',t!=='all'&&typ!==t);
+  }});
+  document.getElementById('countBadge').textContent=count+'문제';
+}}
+let allShown=false;
+function toggleAllAnswers(){{
+  allShown=!allShown;
+  document.querySelectorAll('details').forEach(d=>{{
+    d.open=allShown;
+  }});
+}}
+</script>
 </body></html>'''
 
     with open(OUT_HTML, "w", encoding="utf-8") as f:
