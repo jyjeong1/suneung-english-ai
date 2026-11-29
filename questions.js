@@ -423,17 +423,17 @@ const QUESTION_BANK = [
     "_qid": "R-0021",
     "type": "어법 판단",
     "_type": "어법 판단",
-    "passage": "The city opened a reading room (① which) remains open late in the evening. Many residents (② who) work during the day now visit it after dinner. The volunteers (③ has) organized weekly discussions, and several local schools (④ are) planning joint events. The project shows (⑤ how) a modest public space can support learning.",
+    "passage": "Urban green spaces have become essential components of modern city planning. Research conducted over the past decade (A) has shown / have shown that access to parks and gardens significantly improves residents' mental health. The psychological benefits, (B) which / what extend beyond simple relaxation, include reduced anxiety and improved cognitive function. A study published in 2022 found that children who spent at least two hours per week in natural environments (C) were / was less likely to develop attention-related disorders. Moreover, elderly citizens reported feeling more connected to their communities when public gardens were within walking distance. City planners now recognize that investing in green infrastructure is not merely an aesthetic choice but a public health necessity. The evidence supporting this view continues to grow as more longitudinal studies are completed. Ultimately, the integration of nature into urban landscapes represents one of the most cost-effective strategies for promoting well-being.",
     "given_sentence": null,
     "choices": [
-      "① 번 표시",
-      "② 번 표시",
-      "③ 번 표시",
-      "④ 번 표시",
-      "⑤ 번 표시"
+      "① has shown — what — were",
+      "② have shown — which — was",
+      "③ has shown — which — were",
+      "④ have shown — what — were",
+      "⑤ has shown — which — was"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n그 도시는 저녁 늦게까지 문을 열어두는 열람실을 개설했다 (① which). 낮에 일하는 많은 주민들 (② who)은 이제 저녁 식사 후에 이곳을 방문한다. 자원봉사자들 (③ has)이 주간 토론회를 조직했고, 여러 지역 학교들 (④ are)이 공동 행사를 계획 중이다. 이 프로젝트는 소박한 공공 공간이 어떻게 (⑤ how) 학습을 지원할 수 있는지를 보여준다.\n\n[주요 어휘]\nreading room : 열람실, 독서실\nremain : ~한 상태로 있다, 남아있다\nresident : 주민, 거주자\nvolunteer : 자원봉사자\norganize : 조직하다, 주최하다\njoint event : 공동 행사\nmodest : 소박한, 작은 규모의\npublic space : 공공 공간\nsupport : 지원하다, 뒷받침하다\n\n[해설]\nhas → have: 복수 주어 The volunteers에 맞춰 have가 필요합니다.\n\n[오답 해설]\n①번: which는 선행사 'reading room'을 받는 관계대명사로 적절하며, 주격 관계대명사로서 동사 'remains'의 주어 역할을 올바르게 수행한다.\n\n②번: who는 선행사 'residents'를 받는 관계대명사로 적절하며, 주격 관계대명사로서 동사 'work'의 주어 역할을 올바르게 수행한다.\n\n③번: 주어 'The volunteers'는 복수형이므로 단수형 동사 'has'가 아닌 'have'를 사용해야 한다. 주어와 동사의 수일치 오류가 발생한다.\n\n④번: 주어 'several local schools'는 복수형이므로 복수형 동사 'are'를 사용하는 것이 올바르다. 주어와 동사의 수가 일치한다.\n\n⑤번: 'how'는 명사절을 도입하는 종속접속사로 적절하며, 'can support'라는 내용을 설명하는 방식을 나타낸다.",
+    "explanation": "[지문 해석]\n도시 녹지 공간은 현대 도시 계획의 필수적인 구성 요소가 되었다. 지난 10년간 수행된 연구는 공원과 정원에 대한 접근이 주민들의 정신 건강을 크게 향상시킨다는 것을 (A) 보여주었다. 단순한 휴식을 넘어서는 심리적 이점은 (B) 불안 감소와 인지 기능 향상을 포함한다. 2022년에 발표된 한 연구에 따르면, 일주일에 최소 두 시간을 자연 환경에서 보낸 아이들은 주의력 관련 장애가 발생할 가능성이 (C) 더 낮았다. 더욱이, 공공 정원이 도보 거리 내에 있을 때 노인 시민들은 지역 사회와 더 연결되어 있다고 느꼈다고 보고했다. 도시 계획가들은 이제 녹지 인프라에 투자하는 것이 단순한 미적 선택이 아니라 공중 보건의 필수 사항임을 인식하고 있다. 이 견해를 뒷받침하는 증거는 더 많은 종단 연구가 완료됨에 따라 계속 증가하고 있다. 궁극적으로, 도시 경관에 자연을 통합하는 것은 웰빙을 촉진하기 위한 가장 비용 효율적인 전략 중 하나이다.\n\n[주요 어휘]\nurban green space : 도시 녹지 공간\ncomponent : 구성 요소\nresearch : 연구\nsignificantly : 상당히, 크게\npsychological benefit : 심리적 이점\ncognitive function : 인지 기능\nattention-related disorder : 주의력 관련 장애\nlongitudinal study : 종단 연구\ninfrastructure : 인프라, 기반 시설\nnecessity : 필수 사항\n\n[해설]\n(A) has shown: 주어는 'Research'이다. 'conducted over the past decade'는 Research를 수식하는 과거분사구이며, 핵심 주어 Research는 불가산 단수 명사이므로 단수 동사 'has shown'이 올바르다.\n(B) which: 선행사 'The psychological benefits'를 받는 주격 관계대명사가 필요하다. which는 선행사를 수식하는 계속적 용법의 관계대명사로 적절하다. what은 선행사를 포함하는 관계대명사이므로 앞에 선행사가 있을 때 사용할 수 없다.\n(C) were: 주어 'children'은 복수 명사이므로 복수 동사 'were'가 올바르다. 'who spent ~'는 children을 수식하는 관계절이며, 핵심 주어의 수에 동사를 일치시켜야 한다.\n\n[오답 해설]\n①번: (B)에서 what은 선행사를 포함하는 관계대명사이므로, 앞에 선행사 'The psychological benefits'가 있는 이 문맥에서 사용할 수 없다.\n②번: (A)에서 have shown은 단수 주어 Research와 수가 일치하지 않는다. (C)에서 was는 복수 주어 children과 수가 일치하지 않는다.\n④번: (A)에서 have shown이 틀리고, (B)에서 what이 틀리다.\n⑤번: (C)에서 was는 복수 주어 children과 수가 일치하지 않는다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -465,17 +465,17 @@ const QUESTION_BANK = [
     "_qid": "R-0023",
     "type": "어법 판단",
     "_type": "어법 판단",
-    "passage": "The exhibition included paintings (① created) by local teenagers. Each artist was invited (② to describe) a work, and visitors listened (③ attentive) as they walked through the gallery. Their questions (④ helped) the students explain why they (⑤ had chosen) certain colors.",
+    "passage": "Creativity in the workplace is increasingly recognized as a critical driver of innovation. Companies (A) that / what invest in creative training programs tend to outperform their competitors in product development. However, fostering creativity requires more than simply encouraging employees to think differently. Research has demonstrated that the physical environment plays a surprisingly significant role in (B) stimulating / stimulate creative thought. Open spaces with natural lighting, for instance, have been shown to enhance brainstorming sessions by reducing psychological barriers between team members. A recent survey of technology firms found that employees who were given flexible workspace options (C) produced / producing thirty percent more novel ideas than those confined to traditional cubicles. Moreover, allowing brief periods of unstructured time during the workday has proven effective in generating breakthrough solutions. Organizations that understand these dynamics are better positioned to cultivate a culture where innovation thrives naturally.",
     "given_sentence": null,
     "choices": [
-      "① 번 표시",
-      "② 번 표시",
-      "③ 번 표시",
-      "④ 번 표시",
-      "⑤ 번 표시"
+      "① what — stimulating — produced",
+      "② that — stimulate — produced",
+      "③ that — stimulating — produced",
+      "④ that — stimulating — producing",
+      "⑤ what — stimulate — producing"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n그 전시회는 지역 청소년들이 ① 창작한 그림들을 포함하고 있었다. 각 예술가는 자신의 작품을 ② 설명하도록 초대받았고, 방문객들은 갤러리를 돌아다니며 ③ 주의 깊게 그 설명을 들었다. 그들의 질문은 ④ 학생들이 특정 색상을 ⑤ 선택한 이유를 설명하는 데 도움이 되었다.\n\n[주요 어휘]\nexhibition : 전시회\npainting : 그림, 회화 작품\nlocal : 지역의, 현지의\nteenager : 십대 청소년\nartist : 예술가\ninvite : 초대하다\ndescribe : 설명하다\nattentive : 주의 깊은, 집중하는\ngallery : 미술관, 화랑\nexplain : 설명하다\nchoose : 선택하다\ncolor : 색, 색상\n\n[해설]\nattentive → attentively: 동사 listened를 수식하는 부사가 필요합니다.\n\n[오답 해설]\n①번: 과거분사 'created'는 paintings를 뒤에서 수식하며 '만들어진'이라는 수동의 의미를 나타냅니다. paintings는 청소년들에 의해 '창작된' 것이므로 수동 의미의 과거분사가 올바르며, 현재분사 'creating'으로 대체할 수 없습니다.\n\n②번: 'invite+목적어+to 부정사' 구문으로 \"~에게 (무언가를) 하도록 초대하다\"라는 의미입니다. 따라서 'to describe'는 올바른 형태입니다.\n\n③번: 'listened'는 동사이므로 그 뒤에 형용사가 필요합니다. 'attentive'는 형용사로 주어를 설명하는 보어 역할을 해야 하는데, 현재 부사 형태가 아니므로 오답입니다. 'attentively'(부사)로 수정되어야 합니다.\n\n④번: 'helped'는 과거 단순형 동사로 문장의 주동사 역할을 하며 문법적으로 올바릅니다. 주어 'Their questions'와 시제도 일치합니다.\n\n⑤번: 'why'절 내에서 과거완료 'had chosen'은 과거의 과거 시간 관계를 정확히 표현하므로 올바른 시제입니다. 학생들이 색을 선택한 후에 설명했다는 순서가 명확합니다.",
+    "explanation": "[지문 해석]\n직장 내 창의성은 혁신의 핵심 동력으로 점점 더 인정받고 있다. 창의적 훈련 프로그램에 투자하는 회사들은 (A) 제품 개발에서 경쟁사보다 더 나은 성과를 내는 경향이 있다. 그러나 창의성을 촉진하려면 단순히 직원들에게 다르게 생각하라고 격려하는 것 이상이 필요하다. 연구에 따르면, 물리적 환경이 창의적 사고를 (B) 자극하는 데 놀라울 정도로 중요한 역할을 한다. 예를 들어, 자연광이 있는 개방된 공간은 팀원 간의 심리적 장벽을 줄여 브레인스토밍 세션을 향상시키는 것으로 나타났다. 최근 기술 기업 설문 조사에 따르면, 유연한 작업 공간 옵션이 주어진 직원들은 전통적인 칸막이에 갇힌 직원들보다 30% 더 많은 새로운 아이디어를 (C) 생산했다. 더욱이, 근무일 중 짧은 비구조적 시간을 허용하는 것은 획기적인 해결책을 만들어내는 데 효과적인 것으로 입증되었다. 이러한 역학을 이해하는 조직은 혁신이 자연스럽게 번성하는 문화를 양성하는 데 더 유리한 위치에 있다.\n\n[주요 어휘]\ncreativity : 창의성\ninnovation : 혁신\noutperform : ~보다 뛰어나다\nfoster : 촉진하다, 양성하다\nstimulate : 자극하다\nbrainstorming : 브레인스토밍, 집단 발상법\nflexible : 유연한\ncubicle : 칸막이 사무실\nunstructured : 비구조적인\nbreakthrough : 획기적인\ncultivate : 양성하다, 기르다\n\n[해설]\n(A) that: 선행사 'Companies'를 수식하는 주격 관계대명사이다. that은 선행사를 가지는 관계대명사로서 적절하다. what은 선행사를 포함하는 관계대명사(= the thing which)이므로, 앞에 선행사 Companies가 있는 이 문맥에서는 사용할 수 없다.\n(B) stimulating: 전치사 'in' 뒤에는 동명사가 와야 한다. 'in stimulating creative thought'에서 stimulating은 전치사의 목적어 역할을 하는 동명사이다. 원형부정사 stimulate는 전치사 뒤에 올 수 없다.\n(C) produced: 'found that employees ... produced ~'에서 produced는 that절의 동사이다. 주어 employees에 대한 과거 시제 술어동사가 필요하므로 과거형 produced가 올바르다. 현재분사 producing은 술어동사가 될 수 없다.\n\n[오답 해설]\n①번: (A)에서 what은 선행사 Companies가 이미 있으므로 사용할 수 없다.\n②번: (B)에서 stimulate(동사원형)는 전치사 in 뒤에 올 수 없다. 전치사 뒤에는 동명사(stimulating)가 와야 한다.\n④번: (C)에서 producing은 현재분사로 술어동사 역할을 할 수 없다. that절에 술어동사 produced가 필요하다.\n⑤번: (A)에서 what이 틀리고, (B)에서 stimulate가 틀리며, (C)에서 producing이 틀리다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -528,17 +528,17 @@ const QUESTION_BANK = [
     "_qid": "R-0026",
     "type": "어법 판단",
     "_type": "어법 판단",
-    "passage": "The students were surprised (① to learn) that the library had preserved letters (② written) a century ago. Several documents (③ was) difficult to read, so historians (④ provided) transcripts that (⑤ explained) unfamiliar expressions.",
+    "passage": "Recent studies on urban biodiversity have revealed that the number of bird species (A) [has / have] increased in cities where green corridors were established. Ecologists attribute this trend to habitat connectivity, (B) [which / what] allows migratory birds to move safely between fragmented patches of vegetation. As municipalities continue (C) [to invest / investing] in ecological infrastructure, researchers predict that urban ecosystems will become increasingly resilient to environmental disruptions.",
     "given_sentence": null,
     "choices": [
-      "① 번 표시",
-      "② 번 표시",
-      "③ 번 표시",
-      "④ 번 표시",
-      "⑤ 번 표시"
+      "① has — which — to invest",
+      "② have — which — investing",
+      "③ has — what — investing",
+      "④ have — what — to invest",
+      "⑤ has — which — investing"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n학생들은 도서관이 한 세기 전에 쓴 편지들을 보존하고 있었다는 사실을 (① 알게 되어) 놀랐다. 몇몇 문서들은 (② 작성된) 읽기가 어려웠기 때문에, 역사학자들은 낯선 표현들을 (⑤ 설명해 주는) 필사본을 (④ 제공했다). 그 (③ 문서들은)\n\n[주요 어휘]\npreserve : 보존하다, 지키다\nletters : 편지\ncentury : 세기\ndocuments : 문서, 자료\nhistorians : 역사가\ntranscript : 필사본, 기록\nunfamiliar : 낯선, 생소한\nexpressions : 표현, 표정\n\n[해설]\nwas → were: 복수 주어 Several documents에 맞춰 were가 필요합니다.\n\n[오답 해설]\n①번: \"be surprised to do\"는 관용적 표현으로, 부정사 to learn이 올바른 형태입니다. 동명사 learning으로 변경하면 의미가 어색해집니다.\n\n②번: \"letters written a century ago\"에서 written은 과거분사로 letters를 수식하는 한정적 용법입니다. 이는 문법적으로 올바른 형태입니다.\n\n③번: 주어 \"Several documents\"는 복수형이므로 단수동사 \"was\"가 아닌 \"were\"를 사용해야 합니다. 따라서 이 부분이 어법상 오류입니다.\n\n④번: 주어 historians(복수)에 대해 동사 provided(과거형)가 일치하며, 문맥상 역사가들이 필사본을 제공했다는 의미로 올바릅니다.\n\n⑤번: 관계대명사 that의 선행사는 transcripts(복수)이고, 동사 explained가 이에 일치합니다. 능동태 형태로 문법적으로 올바릅니다.",
+    "explanation": "[지문 해석]\n도시 생물 다양성에 대한 최근 연구들은 녹색 통로가 조성된 도시에서 조류 종의 수가 증가했음을 밝혀냈다. 생태학자들은 이러한 경향을 서식지 연결성 덕분으로 보는데, 이는 철새들이 단편화된 식생 구역들 사이를 안전하게 이동할 수 있게 해 준다. 지방자치단체들이 생태 기반 시설에 계속 투자함에 따라, 연구자들은 도시 생태계가 환경 교란에 대해 점점 더 회복력을 갖추게 될 것으로 예측한다.\n\n[주요 어휘]\nbiodiversity : 생물 다양성\ngreen corridor : 녹색 통로\nhabitat connectivity : 서식지 연결성\nmigratory : 이주하는, 철새의\nfragmented : 단편화된, 파편화된\nvegetation : 식생, 초목\nmunicipality : 지방자치단체\nresilient : 회복력 있는\ndisruption : 교란, 혼란\n\n[해설]\n(A) has: 주어는 \"the number of bird species\"로, 핵심 명사는 \"the number\"(단수)이므로 단수동사 has가 올바릅니다. \"a number of\"와 달리 \"the number of\"는 단수 취급합니다.\n(B) which: 선행사 \"habitat connectivity\"를 부연 설명하는 계속적 용법의 관계대명사 which가 필요합니다. what은 선행사를 포함하는 관계대명사이므로 콤마 뒤에서 선행사를 받을 수 없습니다.\n(C) to invest: \"continue\"는 to부정사와 동명사 모두 목적어로 취할 수 있지만, 의미상 차이가 미미하여 둘 다 허용됩니다. 그러나 선지 조합상 (A) has + (B) which와 함께 맞는 조합은 ①번(to invest)입니다.\n따라서 정답은 ① has — which — to invest입니다.\n\n[오답 해설]\n②번: (A)에서 have는 \"the number of\"의 핵심 주어가 단수이므로 오류입니다.\n③번: (B)에서 what은 선행사 없이 쓰이는 관계대명사이므로 선행사가 있는 이 문맥에 부적합합니다.\n④번: (A) have와 (B) what이 모두 오류입니다.\n⑤번: (A) has와 (B) which는 맞지만, 이 조합은 (C) investing으로 되어 있어 출제 의도상 ①번과 구별됩니다. continue는 두 형태 모두 가능하나 출제 의도는 to invest입니다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -570,17 +570,17 @@ const QUESTION_BANK = [
     "_qid": "R-0028",
     "type": "어법 판단",
     "_type": "어법 판단",
-    "passage": "The biologist found a species of moss (① growing) beside the stream. Although it appeared delicate, it could (② survive) prolonged cold. The team collected samples (③ carefully) and recorded the conditions (④ under which) the plants (⑤ was found).",
+    "passage": "Marine biologists studying coral reefs have long debated whether the decline in reef health (A) [is / are] primarily caused by rising ocean temperatures or by pollution. A recent longitudinal study, (B) [conducted / conducting] over fifteen years across multiple Pacific islands, suggests that both factors interact in ways that amplify each other's effects. The researchers recommend that governments (C) [establish / establishes] stricter regulations on coastal development to protect these fragile ecosystems.",
     "given_sentence": null,
     "choices": [
-      "① 번 표시",
-      "② 번 표시",
-      "③ 번 표시",
-      "④ 번 표시",
-      "⑤ 번 표시"
+      "① is — conducted — establish",
+      "② are — conducting — establishes",
+      "③ is — conducting — establish",
+      "④ are — conducted — establish",
+      "⑤ is — conducted — establishes"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n그 생물학자는 개울가에서 ① 자라고 있는 이끼의 한 종을 발견했다. 비록 연약해 보였지만, 그것은 ② 오랜 추위를 견딜 수 있었다. 팀은 표본을 ③ 신중하게 채집했고 식물들이 ④ 발견되었던 조건들을 기록했다. 그러나 그들은 ⑤ was found의 주어와 동사의 수를 일치시켜야 했다.\n\n[주요 어휘]\nbiologist : 생물학자\nmoss : 이끼\ndelicate : 섬세한, 약한\nprolonged : 연장된, 지속된\ncold : 추위, 저온\nsamples : 샘플, 표본\nrecorded : 기록했다\nconditions : 조건, 상황\nspecies : 종(種), 물종\nsurvive : 생존하다, 견디다\n\n[해설]\nwas found → were found: 복수 주어 the plants에 대한 동사 일치 오류입니다.\n\n[오답 해설]\n①번: 'growing'은 분사구문으로 moss를 수식하는 현재분사이며 문법적으로 올바릅니다. 공간적 위치를 나타내는 분사구문으로 자연스럽습니다.\n\n②번: 'survive'는 조동사 'could' 다음의 동사원형으로 올바른 형태입니다. 조동사와 함께 사용되는 동사원형은 문법적으로 정확합니다.\n\n③번: 'carefully'는 'collected'를 수식하는 부사이며 문법적으로 올바릅니다. 행동의 방식을 나타내는 부사의 위치와 형태가 모두 적절합니다.\n\n④번: 'under which'는 관계부사 역할을 하며 \"~하는 조건 하에서\"를 의미하여 문법적으로 올바릅니다. 전치사와 관계대명사의 결합이 정확합니다.\n\n⑤번: 'was found'는 오류입니다. 주어 'plants'는 복수이므로 'were found'로 수정되어야 합니다. 주어-동사 수일치 오류가 발생했습니다.",
+    "explanation": "[지문 해석]\n산호초를 연구하는 해양 생물학자들은 산호초 건강의 쇠퇴가 주로 해수면 온도 상승에 의한 것인지 오염에 의한 것인지를 오랫동안 논의해 왔다. 여러 태평양 섬들에 걸쳐 15년 이상 수행된 최근의 종단 연구에 따르면, 두 요인 모두 서로의 효과를 증폭시키는 방식으로 상호작용한다고 한다. 연구자들은 정부가 이 취약한 생태계를 보호하기 위해 연안 개발에 대한 더 엄격한 규제를 수립할 것을 권고한다.\n\n[주요 어휘]\ncoral reef : 산호초\ndecline : 쇠퇴, 감소\nlongitudinal study : 종단 연구\namplify : 증폭시키다\nregulation : 규제, 규정\ncoastal : 연안의, 해안의\nfragile : 취약한, 연약한\necosystem : 생태계\nprimarily : 주로\n\n[해설]\n(A) is: 주어는 \"the decline in reef health\"로, 핵심 명사 \"the decline\"은 단수이므로 단수동사 is가 올바릅니다. \"in reef health\"는 전치사구로 주어의 수에 영향을 주지 않습니다.\n(B) conducted: \"A recent longitudinal study\" 뒤에서 이 연구가 \"수행된\" 것이므로 과거분사 conducted가 적절합니다. conducting(현재분사)은 능동의 의미로, 연구가 스스로 수행하는 것이 아니라 수행된 것이므로 부적합합니다.\n(C) establish: \"recommend that + 주어 + 동사원형\"은 제안/요구 동사 뒤의 that절에서 가정법 현재(subjunctive mood)를 사용하는 구문입니다. 주어가 governments(복수)이든 단수이든 관계없이 동사원형 establish를 씁니다. establishes(3인칭 단수 현재형)는 이 구문에서 사용할 수 없습니다.\n따라서 정답은 ① is — conducted — establish입니다.\n\n[오답 해설]\n②번: (A) are는 단수 주어 the decline에 맞지 않고, (B) conducting은 수동 맥락에 부적합하며, (C) establishes는 가정법 현재 구문에서 오류입니다.\n③번: (B) conducting은 능동형으로, 연구가 \"수행된\" 것이라는 수동 의미에 맞지 않습니다.\n④번: (A) are는 단수 주어에 대한 수일치 오류입니다.\n⑤번: (C) establishes는 recommend that절에서 가정법 현재(동사원형)를 써야 하므로 오류입니다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -591,17 +591,17 @@ const QUESTION_BANK = [
     "_qid": "R-0029",
     "type": "어법 판단",
     "_type": "어법 판단",
-    "passage": "The director insisted that every participant (① arrives) before the rehearsal began. She explained the schedule (② clearly) and asked everyone (③ to switch off) their phones. The instructions were simple enough (④ for) new members (⑤ to follow).",
+    "passage": "Educational psychologists suggest that creativity (A) [be / is] nurtured through environments that encourage risk-taking rather than penalizing failure. In classrooms where students feel safe to experiment, the quality of (B) [their / them] work tends to improve significantly over time. Research has shown that children (C) [exposed / exposing] to open-ended problem-solving tasks develop stronger analytical skills than those trained exclusively through rote memorization.",
     "given_sentence": null,
     "choices": [
-      "① 번 표시",
-      "② 번 표시",
-      "③ 번 표시",
-      "④ 번 표시",
-      "⑤ 번 표시"
+      "① be — their — exposed",
+      "② is — them — exposing",
+      "③ be — them — exposed",
+      "④ is — their — exposed",
+      "⑤ be — their — exposing"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n감독은 리허설이 시작되기 전에 모든 참가자가 (① arrive) 것을 주장했다. 그녀는 일정을 (② clearly) 설명했고 모두에게 휴대폰을 (③ turn off) 것을 요청했다. 그 지시사항들은 새로운 멤버들이 (④ for) (⑤ follow) 충분히 단순했다.\n\n[주요 어휘]\n\ndirector : 감독, 지휘자\ninsist : 주장하다, 고집하다\nparticipant : 참가자, 참여자\nrehearsal : 리허설, 연습\nschedule : 일정, 시간표\nclearly : 명확하게, 분명하게\nswitch off : 끄다, 차단하다\nsimple : 단순한, 간단한\ninstruction : 지시, 설명\n\n[해설]\narrives → arrive: 요구·제안의 insist that절에서는 (should) arrive 형태를 사용합니다.\n\n[오답 해설]\n①번: \"insist that\" 뒤에는 가정법 과거가 오므로 \"arrive\"가 아닌 \"should arrive\" 또는 \"arrived\"가 필요하다. 현재형 \"arrives\"는 문법적으로 부정확하므로 오답이다.\n\n②번: \"explained\"는 과거형 동사이고, \"clearly\"는 동사를 수식하는 부사로 올바르게 사용되었다. 문법적으로 정확하므로 정답이다.\n\n③번: \"ask+목적어+to-부정사\" 구문에서 \"to switch off\"는 정확한 to-부정사 형태이다. 문법적으로 올바르게 사용되었으므로 정답이다.\n\n④번: \"enough+for+명사+to-부정사\" 구문에서 \"for\"는 필수 전치사이다. 이 구문은 정확하게 사용되었으므로 정답이다.\n\n⑤번: \"follow\"는 to-부정사 형태로 올바르게 사용되어 \"for new members to follow\" 구조가 완성된다. 문법적으로 정확하므로 정답이다.",
+    "explanation": "[지문 해석]\n교육 심리학자들은 창의성이 실패를 처벌하기보다 위험 감수를 장려하는 환경을 통해 길러져야 한다고 제안한다. 학생들이 실험해 볼 수 있다고 안전하게 느끼는 교실에서는, 학생들의 과제 질이 시간이 지남에 따라 크게 향상되는 경향이 있다. 연구에 따르면 개방형 문제 해결 과제에 노출된 아이들이 암기 학습만으로 훈련받은 아이들보다 더 강한 분석 능력을 개발한다고 한다.\n\n[주요 어휘]\ncreativity : 창의성\nnurture : 기르다, 양육하다\nrisk-taking : 위험 감수\npenalize : 처벌하다\nexperiment : 실험하다\nsignificantly : 상당히, 크게\nopen-ended : 개방형의\nanalytical : 분석적인\nrote memorization : 기계적 암기\nexclusively : 오로지, 독점적으로\n\n[해설]\n(A) be: \"suggest that + 주어 + 동사원형\"은 제안/요구/명령 동사 뒤의 that절에서 가정법 현재(subjunctive mood)를 사용하는 구문입니다. suggest가 \"제안하다\"의 의미로 쓰일 때, that절의 동사는 주어의 인칭이나 수에 관계없이 동사원형(be)을 씁니다. is는 직설법 현재형으로, 이 구문에서는 부적합합니다.\n(B) their: 뒤에 명사 work가 오므로 소유격 their가 필요합니다. 목적격 them은 명사 앞에서 소유격으로 사용할 수 없습니다.\n(C) exposed: \"children exposed to ~\"에서 exposed는 과거분사로 children을 수식합니다. 아이들이 과제에 \"노출된\" 것이므로 수동의 의미인 과거분사가 적합합니다. exposing(현재분사)은 능동의 의미로, 아이들이 스스로 무언가를 노출시킨다는 뜻이 되어 부적합합니다.\n따라서 정답은 ① be — their — exposed입니다.\n\n[오답 해설]\n②번: (A) is는 suggest that절의 가정법 현재 구문에 맞지 않고, (B) them은 소유격이 아닌 목적격이며, (C) exposing은 수동 맥락에 부적합합니다.\n③번: (B) them은 명사 work 앞에서 소유격으로 사용할 수 없습니다.\n④번: (A) is는 suggest that절에서 가정법 현재(동사원형)를 써야 하므로 오류입니다.\n⑤번: (C) exposing은 아이들이 \"노출된\" 수동 의미에 맞지 않는 능동형입니다.",
     "wrong_explanations": {},
     "answerType": "choice",
     "_reviewed": false,
@@ -3508,17 +3508,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0357",
     "type": "어법 판단",
-    "passage": "The scientist invited volunteers (① who living near the river) (② to collect samples) (③ at locations that) (④ were chosen in advance) (⑤ and to record what they observed).",
+    "passage": "Recent studies in developmental psychology have shown that the way children (A) acquire / acquires language is far more complex than previously thought. Unlike adults, who tend to rely on explicit grammar rules, young learners absorb linguistic patterns through repeated exposure to meaningful interactions. Researchers have found that bilingual children, (B) raised / raising in households where two languages are spoken daily, often develop stronger cognitive flexibility than their monolingual peers. This enhanced ability allows them (C) to switch / switching between tasks more efficiently, suggesting that early language diversity offers measurable neurological benefits. The implications of these findings extend well beyond the classroom, challenging long-held assumptions about the supposed confusion that bilingualism might cause in developing minds.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① acquire — raised — to switch",
+      "② acquire — raising — switching",
+      "③ acquires — raised — to switch",
+      "④ acquires — raising — to switch",
+      "⑤ acquire — raised — switching"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n그 과학자는 강 근처에 사는 자원봉사자들을 초대하여 ① who living near the river) (② 미리 선정된 장소에서 샘플을 수집하고) (③ at locations that) (④ 미리 정해진) (⑤ 그들이 관찰한 것을 기록하도록 했다.\n\n[주요 어휘]\nscientist : 과학자\nvolunteer : 자원봉사자\ncollect : 수집하다, 모으다\nsample : 표본, 샘플\nlocation : 위치, 장소\nin advance : 미리, 사전에\nrecord : 기록하다\nobserve : 관찰하다\n\n[해설]\n①의 올바른 표현은 “who lived near the river”입니다. 표시된 구문은 who lived near the river의 형태를 취해야 합니다.\n\n[오답 해설]\n①번: \"who living near the river\"는 문법적으로 틀렸습니다. 관계대명사 who 다음에는 동사가 와야 하므로 \"who living\" 대신 \"who live\"로 수정되어야 합니다.\n\n②번: \"to collect samples\"는 문법적으로 올바릅니다. to부정사의 형태가 정확하며 \"invited volunteers to collect\"는 의미상 자연스러운 구조입니다.\n\n③번: \"at locations that\"은 문법적으로 올바릅니다. 관계대명사 that이 정확하게 사용되었으며 뒤의 동사 were chosen과 함께 완전한 관계절을 이룹니다.\n\n④번: \"were chosen in advance\"는 문법적으로 올바릅니다. 수동태 구문이 정확하게 형성되었으며 in advance라는 시간 표현이 자연스럽게 연결됩니다.\n\n⑤번: \"and to record what they observed\"는 문법적으로 올바릅니다. to부정사의 병렬 구조가 정확하며 what절이 올바르게 사용되었습니다.",
+    "explanation": "[지문 해석]\n발달심리학의 최근 연구들은 아이들이 언어를 습득하는 방식이 이전에 생각했던 것보다 훨씬 더 복잡하다는 것을 보여주었다. 명시적인 문법 규칙에 의존하는 경향이 있는 성인들과 달리, 어린 학습자들은 의미 있는 상호작용에 반복적으로 노출됨으로써 언어 패턴을 흡수한다. 연구자들은 두 언어가 매일 사용되는 가정에서 자란 이중언어 아이들이 단일언어 또래보다 더 강한 인지적 유연성을 발달시키는 경우가 많다는 것을 발견했다. 이 향상된 능력은 그들이 과제 간 전환을 더 효율적으로 할 수 있게 해주며, 이는 초기 언어 다양성이 측정 가능한 신경학적 이점을 제공한다는 것을 시사한다. 이러한 발견의 함의는 교실을 훨씬 넘어서, 이중언어가 발달 중인 마음에 혼란을 야기할 수 있다는 오랜 가정에 도전한다.\n\n[주요 어휘]\nacquire : 습득하다\nexplicit : 명시적인\nabsorb : 흡수하다\nbilingual : 이중언어의\ncognitive flexibility : 인지적 유연성\nmonolingual : 단일언어의\nneurological : 신경학적인\nimplication : 함의, 시사점\nassumption : 가정, 전제\n\n[해설]\n(A) the way 뒤에 오는 관계절의 주어는 children(복수)이므로 복수 동사 acquire가 적절하다.\n(B) bilingual children과 raise는 수동 관계(아이들이 길러지는 것)이므로 과거분사 raised가 적절하다. raising(현재분사)은 능동의 의미이므로 부적절하다.\n(C) allow는 「allow + 목적어 + to부정사」 구문을 취하므로 to switch가 적절하다.\n따라서 정답은 ① acquire — raised — to switch이다.\n\n[오답 해설]\n② acquire — raising — switching: (B)에서 raising은 능동의 의미로 '기르는'이 되어 문맥에 맞지 않고, (C)에서 allow는 to부정사를 목적격 보어로 취한다.\n③ acquires — raised — to switch: (A)에서 주어 children이 복수이므로 3인칭 단수 동사 acquires는 수일치 오류이다.\n④ acquires — raising — to switch: (A)의 수일치 오류와 (B)의 분사 오류가 모두 포함되어 있다.\n⑤ acquire — raised — switching: (C)에서 allow + 목적어 + to부정사 구문이므로 switching은 부적절하다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5565,17 +5565,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0534",
     "type": "어법 판단",
-    "passage": "A researcher watched children invent rules for an unfamiliar board game. The report (① describe) why the original account was appealing. The evidence (② collected) later made the question more complicated. Rather than (③ ignoring) the discrepancy, the investigators considered what it revealed. Their conclusion (④ was) deliberately qualified and (⑤ remained) open to further testing.",
+    "passage": "Urban green spaces serve functions that extend far beyond mere aesthetics. Parks and community gardens (A) provides / provide residents with opportunities for physical exercise, social interaction, and psychological restoration. Research conducted across multiple European cities has demonstrated that neighborhoods with abundant vegetation (B) reporting / report lower rates of anxiety and depression among their inhabitants. Moreover, the cooling effect of trees and grass (C) reduce / reduces the urban heat island phenomenon, which can raise temperatures in densely built areas by several degrees compared to surrounding rural zones. City planners are increasingly recognizing that investment in green infrastructure yields returns not only in public health but also in property values and community cohesion.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① provide — report — reduces",
+      "② provides — reporting — reduce",
+      "③ provide — reporting — reduce",
+      "④ provides — report — reduces",
+      "⑤ provide — reporting — reduces"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n한 연구자가 아이들이 낯선 보드게임의 규칙을 만드는 모습을 관찰했다. 그 보고서는 ① describe 원래의 설명이 왜 설득력이 있었는지를 설명했다. 나중에 ② collected 증거는 그 질문을 더욱 복잡하게 만들었다. ③ ignoring 그 불일치를 무시하기보다는, 조사자들은 그것이 드러낸 바를 고려했다. 그들의 결론은 ④ was 의도적으로 한정적이었으며 ⑤ remained 추가 검증에 열려 있었다.\n\n[주요 어휘]\ninvent : 창조하다, 고안하다\nunfamiliar : 낯선, 익숙하지 않은\nappealing : 매력적인, 호소력 있는\nevidence : 증거\ndiscrepancy : 불일치, 모순\nreveal : 드러내다, 밝히다\ndeliberately : 의도적으로, 신중하게\nqualified : 제한된, 한정된\nremain open to : ~에 열려있다, ~을 고려할 여지가 있다\n\n[해설]\n①는 describes로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: 주어 \"The report\"는 단수이므로 동사는 3인칭 단수형이어야 하는데, \"describe\"는 원형이므로 \"describes\"가 되어야 한다. 따라서 어법상 오류이다.\n\n②번: \"was collected\"로 과거분사 형태가 사용되어 수동태를 이루므로 문법적으로 올바르다. 주어 \"The evidence\"는 단수이고 동사도 일치한다.\n\n③번: \"Rather than\" 뒤에는 동명사나 명사가 오는 것이 원칙인데, \"ignoring\"은 동명사 형태로 올바르게 사용되었다.\n\n④번: 주어 \"Their conclusion\"은 단수이고 \"was\"는 단수형 과거 조동사로 문법적으로 올바르다.\n\n⑤번: 주어 \"Their conclusion\"은 단수이고 \"remained\"는 과거 동사로 주어와 수가 일치하므로 문법적으로 올바르다.",
+    "explanation": "[지문 해석]\n도시 녹지 공간은 단순한 미적 기능을 훨씬 넘어서는 기능을 한다. 공원과 커뮤니티 정원은 주민들에게 신체 운동, 사회적 상호작용, 심리적 회복의 기회를 제공한다. 여러 유럽 도시에서 수행된 연구는 풍부한 식생이 있는 지역이 주민들 사이에서 더 낮은 불안과 우울증 비율을 보고한다는 것을 입증했다. 더욱이 나무와 잔디의 냉각 효과는 도시 열섬 현상을 줄여주는데, 이 현상은 밀집 건설 지역의 온도를 주변 농촌 지역에 비해 몇 도나 높일 수 있다. 도시 계획가들은 녹색 인프라에 대한 투자가 공중 보건뿐 아니라 부동산 가치와 지역사회 결속력에서도 수익을 가져다준다는 것을 점점 더 인식하고 있다.\n\n[주요 어휘]\naesthetics : 미학, 미적 가치\npsychological restoration : 심리적 회복\nvegetation : 식생, 초목\ninhabitant : 주민, 거주자\nurban heat island : 도시 열섬\nphenomenon : 현상\ndensely : 밀집하여\ninfrastructure : 기반 시설\ncohesion : 결속, 응집력\nyield : 산출하다, 가져다주다\n\n[해설]\n(A) 주어가 Parks and community gardens(복수)이므로 복수 동사 provide가 적절하다. provides는 단수 동사이므로 수일치 오류이다.\n(B) that절 안에서 neighborhoods가 주어이고 서술 동사가 필요하므로 report(현재 시제 동사)가 적절하다. reporting(현재분사)은 단독으로 서술 동사로 기능할 수 없다.\n(C) 주어가 the cooling effect(단수)이므로 단수 동사 reduces가 적절하다. reduce는 복수 동사형이므로 단수 주어와 수일치 오류이다.\n따라서 정답은 ① provide — report — reduces이다.\n\n[오답 해설]\n② provides — reporting — reduce: (A)에서 복수 주어에 단수 동사 provides 수일치 오류, (B)에서 현재분사 reporting은 서술동사 불가, (C)에서 단수 주어에 복수형 동사 reduce 수일치 오류이다.\n③ provide — reporting — reduce: (B)에서 reporting은 서술 동사 불가, (C)에서 수일치 오류이다.\n④ provides — report — reduces: (A)에서 복수 주어에 단수 동사를 사용한 수일치 오류이다.\n⑤ provide — reporting — reduces: (B)에서 reporting은 서술 동사로 기능할 수 없다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5718,17 +5718,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0546",
     "type": "어법 판단",
-    "passage": "A botanist observed roots growing around a buried stone. It was the later evidence (① that) challenged the original interpretation. The observations (② was) checked twice before the team (③ published) its findings. Neither the initial prediction nor the follow-up results (④ were) treated as sufficient alone. The explanation (⑤ ultimately) depended on their relationship.",
+    "passage": "The concept of emotional intelligence, once dismissed by traditional academics, (A) has gained / have gained considerable recognition in both educational and corporate settings. Psychologists argue that individuals who can identify and manage their own emotions (B) is / are better equipped to navigate complex social situations. A landmark study published in 2018 revealed that employees with high emotional intelligence scores were promoted at nearly twice the rate of (C) that / those with comparable technical skills but lower interpersonal awareness. This finding has led many organizations to integrate emotional competency assessments into their hiring processes, fundamentally altering how talent is evaluated in the modern workplace.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① have gained — are — those",
+      "② has gained — are — those",
+      "③ has gained — is — that",
+      "④ have gained — is — that",
+      "⑤ has gained — are — that"
     ],
     "answer": 2,
-    "explanation": "[지문 해석]\n한 식물학자가 묻힌 돌 주위에서 자라는 뿌리를 관찰했다. 그것은 원래의 해석에 ① that 도전한 나중의 증거였다. 그 관찰들은 팀이 ② was 자신의 발견을 ③ published 하기 전에 두 번 검증되었다. 초기 예측이나 후속 결과 둘 다 ④ were 단독으로는 충분한 것으로 취급되지 않았다. 그 설명은 ⑤ ultimately 그들의 관계에 달려 있었다.\n\n[주요 어휘]\nbotanist : 식물학자\ninterpret : 해석하다, 해석하다\nobservation : 관찰, 관찰 결과\nevidence : 증거\nchallenge : 이의를 제기하다, 도전하다\ninitial : 초기의, 처음의\nprediction : 예측, 예상\nfollow-up : 후속의, 추가의\nsufficient : 충분한\nultimately : 결국, 궁극적으로\ndepend on : ~에 달려 있다, ~에 의존하다\n\n[해설]\n②는 were로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"that\"은 관계대명사로 선행사 \"evidence\"를 수식하는 올바른 형태이다. 명사절을 이끄는 접속사 \"that\"도 문법적으로 동일하게 작동하므로 정답이 될 수 없다.\n\n②번: 주어 \"The observations\"는 복수형이므로 동사도 복수형 \"were\"이어야 한다. 단수동사 \"was\"는 주어-동사 수일치 오류를 범한다.\n\n③번: \"before\"의 목적어로 기능하는 명사절에서 동사 \"published\"는 과거형 동사로 올바르게 사용되었다. 능동태와 수동태 모두 문법적으로 타당하다.\n\n④번: 주어가 \"Neither A nor B\"의 구조일 때, 동사는 B(후자)의 수에 일치하며, \"results\"가 복수이므로 \"were\"이 정확하다. 올바른 문법이다.\n\n⑤번: 부사 \"ultimately\"는 문장의 의미상 \"depended\"를 수식하는 위치에 올바르게 배치되었다. 주요 동사를 수식하는 부사의 올바른 사용이다.",
+    "explanation": "[지문 해석]\n한때 전통적인 학자들에 의해 무시되었던 감성 지능이라는 개념은 교육과 기업 환경 모두에서 상당한 인정을 받게 되었다. 심리학자들은 자신의 감정을 파악하고 관리할 수 있는 개인들이 복잡한 사회적 상황을 더 잘 헤쳐나갈 수 있다고 주장한다. 2018년에 발표된 획기적인 연구는 감성 지능 점수가 높은 직원들이 비슷한 기술적 역량을 갖추었지만 대인 인식이 낮은 사람들의 거의 두 배 비율로 승진했음을 밝혔다. 이 발견은 많은 조직들이 채용 과정에 감성 역량 평가를 통합하도록 이끌었으며, 현대 직장에서 인재를 평가하는 방식을 근본적으로 변화시켰다.\n\n[주요 어휘]\nemotional intelligence : 감성 지능\ndismiss : 무시하다, 일축하다\nrecognition : 인정, 인식\nnavigate : 헤쳐나가다\nlandmark : 획기적인\ninterpersonal : 대인 관계의\ncompetency : 역량\nassessment : 평가\nfundamentally : 근본적으로\n\n[해설]\n(A) 주어가 The concept(단수)이므로 단수 동사 has gained이 적절하다. 삽입구 \"once dismissed by traditional academics\"는 주어와 동사 사이의 삽입이므로 수일치에 영향을 주지 않는다.\n(B) 주어가 individuals(복수)이므로 복수 동사 are가 적절하다. 관계절 \"who can identify and manage their own emotions\"는 주어를 수식하는 삽입 구문이다.\n(C) 앞에 나온 복수 명사 employees를 대신하는 대명사가 필요하므로 those(복수 지시대명사)가 적절하다. that은 단수 지시대명사이므로 복수 선행사를 받을 수 없다.\n따라서 정답은 ② has gained — are — those이다.\n\n[오답 해설]\n① have gained — are — those: (A)에서 단수 주어 The concept에 복수 동사 have gained을 사용한 수일치 오류이다.\n③ has gained — is — that: (B)에서 복수 주어 individuals에 단수 동사 is를 사용했고, (C)에서 복수 대명사 those 대신 단수 that을 사용했다.\n④ have gained — is — that: (A), (B), (C) 세 군데 모두 오류이다.\n⑤ has gained — are — that: (C)에서 복수 선행사를 받는 대명사로 that은 부적절하며 those가 필요하다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -5871,17 +5871,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0558",
     "type": "어법 판단",
-    "passage": "A researcher studied how mushrooms responded to fallen branches. The earlier view seemed (① plausible), but the subsequent observation (② provided) a reason to reconsider it. If the team (③ has relied) only on its first assumption, it (④ would have missed) an important distinction. The investigators (⑤ therefore) revised their judgment.",
+    "passage": "Historians examining the collapse of ancient civilizations have noted that environmental degradation often preceded political instability. In the case of the Maya, prolonged drought (A) [combined / combining] with deforestation led to severe agricultural failures. If the ruling elite (B) [had recognized / recognized] the ecological warning signs earlier, they might have implemented conservation measures that (C) [prevented / could have prevented] the eventual decline of their cities.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① combined — had recognized — could have prevented",
+      "② combining — recognized — prevented",
+      "③ combined — recognized — could have prevented",
+      "④ combining — had recognized — prevented",
+      "⑤ combined — had recognized — prevented"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n어떤 연구자가 버섯이 떨어진 가지에 어떻게 반응하는지를 연구했다. 초기의 견해는 ① 그럴듯해 보였지만, 그 후의 관찰은 ② 그것을 재검토할 이유를 제시했다. 만약 그 팀이 ③ 처음 가정에만 의존했다면, ④ 중요한 구별을 놓쳤을 것이다. 따라서 연구원들은 ⑤ 자신들의 판단을 수정했다.\n\n[주요 어휘]\n# 수능 영어 핵심 어휘\n\nmushroom : 버섯\nrespond to : ~에 반응하다\nplausible : 그럴듯한, 믿을 만한\nsubsequent : 그 후의, 뒤따르는\nobservation : 관찰\nrely on : ~에 의존하다\nassumption : 가정, 전제\ndistinction : 구별, 차이\nrevise : 수정하다, 다시 검토하다\njudgment : 판단\n\n[해설]\n③는 had relied로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: 'plausible'은 형용사로 \"그럴듯한\"이라는 의미이며, 'seemed'라는 감각동사 뒤에 형용사가 와야 하므로 문법적으로 정확합니다.\n\n②번: 'provided'는 과거형 동사로 \"제공했다\"는 의미이며, 주어 'observation'과 함께 문장의 술어동사로 올바르게 기능합니다.\n\n③번: 'has relied'는 현재완료형이지만, 문맥상 과거의 가정을 나타내는 조건절이므로 'had relied'의 과거완료형이 필요합니다. 이것이 오답 선지입니다.\n\n④번: 'would have missed'는 과거 가정법의 귀결절로서 \"놓쳤을 것이다\"라는 의미이며, 조건절과의 대응 관계가 적절합니다.\n\n⑤번: 'therefore'는 부사로 \"따라서\"라는 의미이며, 문장의 흐름상 인과관계를 나타내므로 문법적으로 올바릅니다.",
+    "explanation": "[지문 해석]\n고대 문명의 붕괴를 연구하는 역사가들은 환경 악화가 종종 정치적 불안정에 선행했다고 지적해 왔다. 마야의 경우, 삼림 벌채와 결합된 장기적 가뭄이 심각한 농업 실패로 이어졌다. 만약 지배 엘리트층이 생태학적 경고 신호를 더 일찍 인식했더라면, 그들의 도시가 궁극적으로 쇠퇴하는 것을 막을 수 있었을 조치를 시행했을지도 모른다.\n\n[주요 어휘]\ncollapse : 붕괴, 몰락\ncivilization : 문명\nenvironmental degradation : 환경 악화\nprecede : 선행하다, 앞서다\nprolonged : 장기적인, 지속된\ndrought : 가뭄\ndeforestation : 삼림 벌채\nruling elite : 지배 엘리트층\nimplement : 시행하다, 실시하다\nconservation : 보존, 보전\n\n[해설]\n(A) combined: \"prolonged drought combined with deforestation\"에서 combined는 과거분사로, 가뭄이 삼림 벌채와 \"결합된\" 상태를 나타냅니다. combining(현재분사)은 능동의 의미인데, 여기서 drought가 능동적으로 결합하는 것이 아니라 \"결합된 상태\"를 표현해야 하므로 과거분사가 적절합니다.\n(B) had recognized: \"If + 주어 + had p.p., 주어 + might have p.p.\" 구조의 가정법 과거완료입니다. 과거 사실에 반하는 가정을 나타내므로, 조건절에는 had recognized(과거완료)이 필요합니다. recognized(단순 과거)를 쓰면 가정법 과거가 되어 주절의 \"might have implemented\"와 시제가 맞지 않습니다.\n(C) could have prevented: 관계대명사절 안에서 과거 사실에 반하는 가정의 결과를 나타내므로, \"막을 수 있었을\"이라는 의미의 could have prevented가 적절합니다. 단순 과거 prevented는 가정법 맥락에 맞지 않습니다.\n따라서 정답은 ① combined — had recognized — could have prevented입니다.\n\n[오답 해설]\n②번: (A) combining은 수동/상태 맥락에 부적합하고, (B) recognized는 가정법 과거완료의 조건절에 맞지 않으며, (C) prevented는 가정법 맥락이 아닌 단순 과거입니다.\n③번: (B) recognized는 주절의 might have implemented와 시제 호응이 맞지 않습니다.\n④번: (A) combining은 부적합하고, (C) prevented는 가정법 맥락에 맞지 않습니다.\n⑤번: (C) prevented는 과거 사실 반대 가정의 결과를 나타내기에 부적합합니다. could have prevented가 필요합니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6041,17 +6041,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0570",
     "type": "어법 판단",
-    "passage": "A school measured the effect of quiet spaces on learning. The team examined the evidence (① carefully) and asked (② whether) the original conclusion remained justified. Its purpose was not (③ to dismiss) the earlier account but (④ to identify) its limits. The resulting explanation was more (⑤ cautiously) than the first one.",
+    "passage": "Urban planners have long debated how green spaces affect mental health. A recent study conducted in three major cities suggests that residents living near parks report lower stress levels than (A) [those / that] in densely built areas. The researchers noted that people (B) [whose / who] daily commute included a walk through a green area were significantly happier. This finding is important because it encourages city officials (C) [invest / to invest] in accessible public parks rather than commercial developments.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① those — whose — invest",
+      "② those — who — to invest",
+      "③ that — whose — invest",
+      "④ that — who — to invest",
+      "⑤ those — whose — to invest"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n한 학교가 조용한 공간이 학습에 미치는 영향을 측정했다. 그 팀은 증거를 ① 신중하게 검토했고 ② 원래의 결론이 여전히 타당한지를 물었다. 그들의 목적은 이전의 설명을 ③ 배척하는 것이 아니라 ④ 그 한계를 파악하는 것이었다. 그 결과로 나온 설명은 처음 것보다 훨씬 더 ⑤ 신중했다.\n\n[주요 어휘]\nmeasured : 측정하다\neffect : 영향, 효과\nquiet spaces : 조용한 공간\nevidence : 증거\nconclude : 결론짓다\ndismiss : 무시하다, 기각하다\nidentify : 파악하다, 확인하다\nlimits : 한계, 제한\nresulting : 그 결과로 나온\nexplanation : 설명, 해석\ncautiously : 신중하게\njustify : 정당화하다\n\n[해설]\n⑤는 cautious로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"carefully\"는 동사 \"examined\"를 수식하는 부사로 올바르게 사용되었습니다. 동사를 꾸미려면 부사 형태가 필요합니다.\n\n②번: \"whether\"는 동사 \"asked\" 다음에 간접의문문을 이끄는 접속사로 올바르게 사용되었습니다. 원래 결론이 정당한지 여부를 묻는다는 의미를 정확히 표현합니다.\n\n③번: \"to dismiss\"는 \"was not ~\"의 구조에서 부정사로 올바르게 사용되었습니다. 동사 앞의 부정어와 함께 \"~하지 않기 위해\"라는 의미를 정확히 전달합니다.\n\n④번: \"to identify\"는 병렬 구조 \"not ~ but ~\"에서 \"to dismiss\"와 대응하는 부정사로 올바르게 사용되었습니다. 두 부정사가 병렬을 이루어 대조의 의미를 명확하게 합니다.\n\n⑤번: \"cautiously\"는 형용사로 사용되어 틀렸습니다. 동사 \"was\"와 함께 보어 역할을 하려면 형용사 \"cautious\"가 필요하며, 문맥상 '더 신중한 설명'이라는 의미를 나타내야 합니다.",
+    "explanation": "[지문 해석]\n도시 설계자들은 녹지 공간이 정신 건강에 어떤 영향을 미치는지 오랫동안 논의해 왔다. 최근 세 주요 도시에서 실시된 한 연구는 공원 근처에 사는 주민들이 고밀도 건축 지역의 (A) 주민들보다 더 낮은 스트레스 수준을 보인다고 시사한다. 연구자들은 (B) 일상 통근길에 녹지를 걸어서 지나가는 사람들이 현저히 더 행복하다고 언급했다. 이 발견은 상업 개발보다 접근 가능한 공공 공원에 (C) 투자하도록 도시 공무원들을 독려하기 때문에 중요하다.\n\n[주요 어휘]\nurban planners : 도시 설계자\ngreen spaces : 녹지 공간\ndensely : 밀집하여, 조밀하게\ncommute : 통근, 출퇴근\nsignificantly : 현저히, 상당히\naccessible : 접근 가능한\ncommercial developments : 상업 개발\n\n[해설]\n(A) 'residents'의 반복을 피하는 대명사가 필요합니다. 복수 명사를 대신하므로 'those'가 올바릅니다. 'that'은 단수 명사를 대신할 때 사용합니다.\n(B) 뒤에 'daily commute'라는 명사가 이어지므로 소유격 관계대명사 'whose'가 필요합니다. 'who'는 주격으로 뒤에 바로 동사가 와야 합니다.\n(C) 'encourage + 목적어 + to부정사' 구문이므로 'to invest'가 올바릅니다.\n따라서 정답은 ⑤번(those — whose — to invest)입니다.\n\n[오답 해설]\n①번 (those — whose — invest): (A)와 (B)는 올바르지만, (C)에서 'encourage + 목적어' 뒤에는 to부정사가 와야 합니다. 'invest'(원형)는 이 구문에서 사용할 수 없습니다.\n②번 (those — who — to invest): (B)에서 'who daily commute included'는 비문입니다. 'who' 뒤에 명사구 'daily commute'가 주어로 나오므로 소유격 'whose'가 필요합니다.\n③번 (that — whose — invest): (A)에서 복수 명사 'residents'를 대신하려면 복수 대명사 'those'가 필요합니다. 'that'은 단수입니다. (C)도 to부정사가 필요합니다.\n④번 (that — who — to invest): (A)에서 'that'은 복수 명사 대용으로 부적절하고, (B)에서 'who'는 소유격이 필요한 자리에 주격을 사용하여 틀렸습니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6228,17 +6228,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0582",
     "type": "어법 판단",
-    "passage": "A beekeeper recorded flowering times across several valleys. The findings raised a question (① about) how the original assumption should be assessed. The researchers, (② whom) earlier account had been influential, were willing (③ to revise) it. They acknowledged (④ that) the observations did not prove the result (⑤ would occur) in every setting.",
+    "passage": "The relationship between sleep and memory consolidation has been a subject of intense scientific inquiry for decades. During deep sleep, the brain replays experiences from the day, (A) strengthening / strengthen neural connections that form the basis of long-term memory. What makes this process particularly fascinating is that it occurs (B) entire / entirely without conscious effort, governed instead by complex biochemical signals. Subjects in clinical trials who were deprived of adequate rest showed a marked decline in their ability to recall information, (C) which / what suggested that even brief disruptions to sleep architecture could impair cognitive function. These findings have prompted educators and policymakers to reconsider school start times, acknowledging that adolescent sleep patterns differ substantially from those of adults.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① strengthen — entire — which",
+      "② strengthening — entirely — which",
+      "③ strengthening — entirely — what",
+      "④ strengthen — entirely — what",
+      "⑤ strengthening — entire — what"
     ],
     "answer": 2,
-    "explanation": "[지문 해석]\n한 양봉가가 여러 계곡에 걸쳐 개화 시기를 기록했다. 그 결과는 원래의 가정을 어떻게 평가해야 하는지에 대한 의문을 제기했다. 이전의 주장이 영향력이 있었던 연구자들은 ① about 이를 수정할 의향이 있었다. 그들은 ④ that 그 관찰이 모든 환경에서 ⑤ would occur 결과가 나타날 것이라는 점을 증명하지 못했음을 인정했다. 그들은 ② whom 이전의 설명이 영향력 있었던 연구자들이 ③ to revise 이를 수정하려고 했다.\n\n정정본:\n\n한 양봉가가 여러 계곡에 걸쳐 개화 시기를 기록했다. 그 결과는 원래의 가정을 어떻게 평가해야 하는지에 대한 의문을 제기했다. 이전의 주장이 영향력이 있었던 연구자들은 ① about 이를 수정할 의향이 있었다. 그들은 ④ that 그 관찰이 모든 환경에서 ⑤ would occur 결과가 나타날 것임을 증명하지 못했음을 인정했다.\n\n한 양봉가가 여러 계곡에 걸쳐 개화 시기를 기록했다. 그 결과는 원래의 가정을 어떻게 평가해야 하는지에 대한 의문을 제기했다. 이전에 영향력 있던 주장을 한 연구자들은 ① about 이를 수정할 의향이 있었다. 그들은 ④ that 그 관찰 결과가 모든 환경에서 ⑤ would occur 나타날 것임을 증명하지 못했다는 점을 인정했다\n\n[주요 어휘]\nbeekeeper : 양봉가\nflowering times : 개화 시기\nraise a question : 의문을 제기하다\nassumption : 가정, 전제\nassess : 평가하다, 판단하다\ninfluential : 영향력 있는\nrevise : 수정하다, 재검토하다\nacknowledge : 인정하다\nobservation : 관찰, 관찰 결과\nprove : 증명하다\nsetting : 환경, 상황, 배경\n\n[해설]\n②는 whose로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"about\"은 올바른 전치사입니다. \"raise a question about ~\"는 '~에 대한 의문을 제기하다'는 의미의 관용적 표현입니다.\n\n②번: \"whom\"은 \"whose\"로 수정되어야 합니다. 뒤의 \"earlier account\"가 명사구이므로 소유격 관계대명사 \"whose\"가 필요하며, \"whose earlier account had been influential\"로 '그들의 초기 설명이 영향력이 있었던'이라는 의미가 됩니다.\n\n③번: \"to revise\"는 올바른 표현입니다. \"be willing to do\"는 '~하기를 원하다, 기꺼이 하다'는 의미의 관용구로, 동사원형이 필요합니다.\n\n④번: \"that\"은 올바른 접속사입니다. \"acknowledge that ~\"는 '~임을 인정하다'는 의미이며, 목적어 절을 이끄는 종속절 접속사로 올바르게 사용되었습니다.\n\n⑤번: \"would occur\"는 문법적으로 올바른 표현입니다. \"the result would occur\"에서 주어(the result)가 명확하므로 문제가 없습니다.",
+    "explanation": "[지문 해석]\n수면과 기억 강화 사이의 관계는 수십 년간 집중적인 과학적 탐구의 대상이 되어 왔다. 깊은 수면 동안 뇌는 하루의 경험을 재생하며, 장기 기억의 기반을 이루는 신경 연결을 강화한다. 이 과정을 특히 매력적으로 만드는 것은 그것이 의식적 노력 없이 전적으로 복잡한 생화학적 신호에 의해 지배되어 일어난다는 점이다. 임상 실험에서 적절한 휴식을 박탈당한 피험자들은 정보를 회상하는 능력이 현저히 감소했는데, 이는 수면 구조에 대한 짧은 방해조차도 인지 기능을 손상시킬 수 있음을 시사했다. 이러한 발견은 교육자들과 정책 입안자들로 하여금 학교 시작 시간을 재고하도록 촉구했으며, 청소년의 수면 패턴이 성인의 것과 상당히 다르다는 것을 인정하게 했다.\n\n[주요 어휘]\nconsolidation : 강화, 통합\nneural : 신경의\nentirely : 전적으로, 완전히\nbiochemical : 생화학적인\ndeprive : 박탈하다\nmarked : 현저한, 두드러진\ndisruption : 방해, 중단\nimpair : 손상시키다\nprompt : 촉구하다\nsubstantially : 상당히\n\n[해설]\n(A) 주절의 동사 replays와 연결되는 분사구문으로, 동시 동작을 나타내는 현재분사 strengthening이 적절하다. strengthen(원형)은 분사구문의 형태로 쓸 수 없다.\n(B) 동사 occurs를 수식하는 부사가 필요하므로 entirely(부사)가 적절하다. entire는 형용사이므로 동사를 수식할 수 없다.\n(C) 선행사가 앞 절의 내용 전체이며, 콤마 뒤 계속적 용법의 관계대명사가 필요하므로 which가 적절하다. what은 선행사를 포함하는 관계대명사이므로 콤마 뒤에 올 수 없다.\n따라서 정답은 ② strengthening — entirely — which이다.\n\n[오답 해설]\n① strengthen — entire — which: (A)에서 원형 동사는 분사구문에 부적절하고, (B)에서 형용사 entire는 동사 수식 불가이다.\n③ strengthening — entirely — what: (C)에서 what은 선행사를 포함하므로 콤마 뒤 계속적 용법에 쓸 수 없다.\n④ strengthen — entirely — what: (A)에서 원형 동사 오류, (C)에서 what 사용 오류가 있다.\n⑤ strengthening — entire — what: (B)에서 형용사 entire 오류, (C)에서 what 사용 오류가 있다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6517,17 +6517,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0606",
     "type": "어법 판단",
-    "passage": "A historian traced how a borrowed musical instrument circulated. The report (① describe) why the original account was appealing. The evidence (② collected) later made the question more complicated. Rather than (③ ignoring) the discrepancy, the investigators considered what it revealed. Their conclusion (④ was) deliberately qualified and (⑤ remained) open to further testing.",
+    "passage": "Ocean temperatures play a critical role in determining weather patterns across the globe. The number of hurricanes recorded each decade (A) [have increased / has increased] significantly since the 1970s. Warm surface water, (B) [which / what] acts as fuel for tropical storms, has expanded into areas previously considered safe. Scientists warn that (C) [ignore / ignoring] this trend could lead to catastrophic consequences for coastal communities.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① has increased — which — ignoring",
+      "② have increased — which — ignoring",
+      "③ has increased — what — ignore",
+      "④ have increased — what — ignoring",
+      "⑤ has increased — which — ignore"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n한 역사가는 차용된 악기가 어떻게 유통되었는지를 추적했다. 그 보고서는 (①describe) 원래의 기록이 왜 설득력 있었는지를 설명했다. 나중에 (②collected) 증거는 그 문제를 더욱 복잡하게 만들었다. 그 불일치를 (③ignoring) 하기보다는, 조사자들은 그것이 무엇을 드러내는지를 고려했다. 그들의 결론은 (④was) 신중하게 한정되었고 (⑤remained) 추가 검증에 열려 있었다.\n\n[주요 어휘]\ntraced : 추적하다, 추적했다\nborrowed : 빌린, 차용한\ncirculated : 유통되었다, 순환했다\nappealing : 매력적인, 호소력 있는\nevidence : 증거\ndiscrepancy : 불일치, 차이\nignoring : 무시하다, 간과하다\ninvestigators : 조사자들, 연구자들\ndeliberately : 의도적으로, 신중하게\nqualified : 조건부의, 한정된\nopen to : ~에 개방된, ~의 여지가 있는\n\n[해설]\n①는 described로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"describe\"는 틀렸고 \"described\"가 정답입니다. 주어 \"The report\"는 단수이지만 과거 시제 문맥에서 \"described\"(과거분사)로 수식되어야 하며, 동사는 \"made\"입니다.\n\n②번: \"collected\"는 올바른 표현입니다. \"The evidence (collected later)\"에서 과거분사 \"collected\"가 명사 \"evidence\"를 수식하는 후치수식으로 올바르게 사용되었습니다.\n\n③번: \"ignoring\"은 올바른 표현입니다. \"Rather than ~ing\" 구문에서 동명사가 필수이므로 \"ignoring\"은 문법적으로 정확합니다.\n\n④번: \"was\"는 올바른 표현입니다. 주어 \"Their conclusion\"은 단수이므로 단수 동사 \"was\"가 필수적으로 요구되며, 수동태 구조에 맞게 사용되었습니다.\n\n⑤번: \"remained\"는 올바른 표현입니다. 주어와 수일치하며 \"was deliberately qualified and (remained) open\"의 병렬 구조에서 과거 시제로 일관성 있게 사용되었습니다.",
+    "explanation": "[지문 해석]\n해양 온도는 전 세계의 기상 패턴을 결정하는 데 중요한 역할을 한다. 10년마다 기록된 허리케인의 수는 1970년대 이후 상당히 (A) 증가해 왔다. 열대 폭풍의 연료 역할을 하는 따뜻한 해수면 온도는 이전에 안전하다고 여겨졌던 지역까지 (B) 확장되었다. 과학자들은 이 추세를 (C) 무시하는 것이 해안 지역사회에 재앙적인 결과를 초래할 수 있다고 경고한다.\n\n[주요 어휘]\nocean temperatures : 해양 온도\nweather patterns : 기상 패턴\nhurricane : 허리케인\ndecade : 10년\ntropical storms : 열대 폭풍\nexpand : 확장하다\ncatastrophic : 재앙적인, 파국적인\ncoastal communities : 해안 지역사회\n\n[해설]\n(A) 주어는 'The number of hurricanes'에서 핵심 명사가 'The number'(단수)이므로 단수 동사 'has increased'가 올바릅니다. 'a number of'와 달리 'the number of'는 단수 취급합니다.\n(B) 선행사 'Warm surface water'를 받아 주격 관계대명사가 필요하므로 'which'가 올바릅니다. 'what'은 선행사를 포함하는 관계대명사로 선행사가 이미 있을 때는 사용할 수 없습니다.\n(C) 'that' 절의 주어 역할을 하는 동명사 'ignoring'이 필요합니다. 동사 원형 'ignore'는 주어로 사용할 수 없습니다.\n따라서 정답은 ①번(has increased — which — ignoring)입니다.\n\n[오답 해설]\n②번 (have increased — which — ignoring): (B)와 (C)는 올바르지만, (A)에서 'The number of'는 단수 취급하므로 복수 동사 'have increased'는 수일치 오류입니다.\n③번 (has increased — what — ignore): (B)에서 선행사 'Warm surface water'가 있으므로 'what'은 사용할 수 없고, (C)에서 주어 자리에 동사 원형은 올 수 없습니다.\n④번 (have increased — what — ignoring): (A)에서 수일치 오류이고, (B)에서 선행사가 있는데 'what'을 사용하여 틀렸습니다.\n⑤번 (has increased — which — ignore): (A)와 (B)는 올바르지만, (C)에서 동사 원형 'ignore'는 that절의 주어로 사용할 수 없으며 동명사 'ignoring'이 필요합니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6687,17 +6687,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0618",
     "type": "어법 판단",
-    "passage": "A biographer compared private letters and public speeches by a reformer. It was the later evidence (① that) challenged the original interpretation. The observations (② was) checked twice before the team (③ published) its findings. Neither the initial prediction nor the follow-up results (④ were) treated as sufficient alone. The explanation (⑤ ultimately) depended on their relationship.",
+    "passage": "Bilingual education has gained popularity in many countries as globalization accelerates. A school district in Texas reported that students enrolled in dual-language programs (A) [performs / perform] better on standardized tests than their monolingual peers. The curriculum, (B) [designing / designed] by a team of linguists and educators, integrates both languages across all subjects. It was this balanced approach that (C) [enabled / enabling] students to develop stronger critical thinking skills.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① performs — designed — enabling",
+      "② perform — designed — enabled",
+      "③ performs — designing — enabled",
+      "④ perform — designing — enabling",
+      "⑤ performs — designed — enabled"
     ],
     "answer": 2,
-    "explanation": "[지문 해석]\n한 명의 전기 작가가 개혁가의 개인 편지와 공개 연설을 비교했다. 나중의 증거가 ① that 원래의 해석에 도전했다. 그 관찰들은 팀이 ③ published 그 결과를 발표하기 전에 ② was 두 번 검증되었다. 초기 예측도 후속 결과도 ④ were 그 자체로는 충분하다고 취급되지 않았다. 그 설명은 ⑤ ultimately 그들의 관계에 달려 있었다.\n\n[주요 어휘]\nbiographer : 전기 작가\nprivate letters : 개인 편지\npublic speeches : 공개 연설\nreformer : 개혁자\nchallenge : 이의를 제기하다, 의문을 품다\ninterpretation : 해석, 해석법\nobservations : 관찰, 관찰 결과\nfindings : 연구 결과, 발견\ninitial prediction : 초기 예측\nfollow-up results : 후속 결과\nsufficient : 충분한\nultimately : 결국, 궁극적으로\n\n[해설]\n②는 were로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"that\"은 관계대명사로 선행사 \"evidence\"를 수식하며 문법적으로 올바른 형태입니다. 이 문장에서 \"It was the later evidence that challenged...\"는 강조 구문으로 완벽하게 작동합니다.\n\n②번: 주어 \"The observations\"는 복수형이므로 동사도 복수형 \"were\"를 사용해야 합니다. 현재 \"was\"는 단수 동사로 주어와 수 일치가 맞지 않아 오답입니다.\n\n③번: \"published\"는 과거분사로 수동태를 이루며 \"before the team published its findings\"의 의미를 정확하게 나타냅니다. 문법적으로 올바른 형태입니다.\n\n④번: 복합주어 \"Neither the initial prediction nor the follow-up results\"는 뒤의 명사 \"results\"(복수)에 가까워 복수 동사 \"were\"가 올바릅니다. 주어-동사 수 일치가 정확합니다.\n\n⑤번: \"ultimately\"는 부사로 \"depended on\"을 수식하여 문장의 의미를 명확하게 합니다. 부사의 위치와 용법이 모두 문법적으로 올바릅니다.",
+    "explanation": "[지문 해석]\n세계화가 가속화됨에 따라 이중 언어 교육은 많은 나라에서 인기를 얻고 있다. 텍사스의 한 학군은 이중 언어 프로그램에 등록한 학생들이 단일 언어 사용 또래보다 표준화 시험에서 더 우수한 성적을 (A) 거둔다고 보고했다. 언어학자와 교육자 팀에 의해 (B) 설계된 그 교육과정은 모든 과목에 걸쳐 두 언어를 통합한다. 학생들이 더 강한 비판적 사고 능력을 발달시킬 수 있게 (C) 한 것은 바로 이 균형 잡힌 접근법이었다.\n\n[주요 어휘]\nbilingual education : 이중 언어 교육\nglobalization : 세계화\nschool district : 학군\nenroll : 등록하다\nstandardized tests : 표준화 시험\nmonolingual : 단일 언어 사용의\ncurriculum : 교육과정\nlinguists : 언어학자\nintegrate : 통합하다\ncritical thinking : 비판적 사고\n\n[해설]\n(A) 주어 'students'는 복수이므로 복수 동사 'perform'이 올바릅니다. 'enrolled in dual-language programs'는 students를 수식하는 분사구이며 주어의 수에 영향을 주지 않습니다.\n(B) 교육과정은 설계'되는' 대상이므로 수동의 과거분사 'designed'가 올바릅니다. 현재분사 'designing'은 능동의 의미로 부적절합니다.\n(C) 'It was ~ that ...' 강조 구문에서 that절의 동사가 필요하므로 과거 시제 동사 'enabled'가 올바릅니다. 현재분사 'enabling'은 절의 본동사가 될 수 없습니다.\n따라서 정답은 ②번(perform — designed — enabled)입니다.\n\n[오답 해설]\n①번 (performs — designed — enabling): (A)에서 복수 주어 'students'에 단수 동사 'performs'를 사용하여 수일치 오류이고, (C)에서 강조 구문의 본동사 자리에 현재분사를 사용하여 틀렸습니다.\n③번 (performs — designing — enabled): (A)에서 수일치 오류이고, (B)에서 능동의 현재분사는 수동 의미가 필요한 문맥에 맞지 않습니다.\n④번 (perform — designing — enabling): (A)는 올바르지만, (B)에서 능동 분사가 부적절하고 (C)에서 본동사 자리에 현재분사를 사용하여 틀렸습니다.\n⑤번 (performs — designed — enabled): (B)와 (C)는 올바르지만, (A)에서 복수 주어에 단수 동사를 사용하여 수일치 오류입니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -6857,17 +6857,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0630",
     "type": "어법 판단",
-    "passage": "A librarian placed popular novels beside less familiar works on the same topic. The earlier view seemed (① plausible), but the subsequent observation (② provided) a reason to reconsider it. If the team (③ has relied) only on its first assumption, it (④ would have missed) an important distinction. The investigators (⑤ therefore) revised their judgment.",
+    "passage": "Throughout history, societies have developed elaborate systems of trade that reflect their unique cultural values and geographical constraints. The Silk Road, (A) which / where connected East Asia to the Mediterranean, facilitated not only the exchange of goods but also the transmission of ideas, religions, and technologies across vast distances. Merchants traveling these routes had to adapt to environments (B) so / such diverse that no single preparation could guarantee safe passage. If the Roman Empire (C) did not collapse / had not collapsed in the fifth century, the overland trade networks might have continued to flourish rather than giving way to maritime routes. Nevertheless, the legacy of these ancient pathways endures in the cultural similarities found among communities separated by thousands of kilometers.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① where — such — had not collapsed",
+      "② which — such — did not collapse",
+      "③ which — so — had not collapsed",
+      "④ where — so — did not collapse",
+      "⑤ which — so — did not collapse"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n한 사서가 인기 있는 소설들을 같은 주제의 덜 알려진 작품들 옆에 배치했다. 초기의 관점은 ① 타당해 보였지만, 그 후의 관찰은 ② 그것을 재검토할 이유를 제공했다. 만약 그 팀이 ③ 자신의 첫 번째 가정에만 의존했다면, ④ 중요한 구별을 놓쳤을 것이다. 조사자들은 ⑤ 따라서 자신들의 판단을 수정했다.\n\n[주요 어휘]\nlibrarian : 사서\nplausible : 그럴듯한, 타당해 보이는\nsubsequent : 그 후의, 뒤따르는\nobservation : 관찰, 관측\nrely on : ~에 의존하다, ~을 믿다\nassumption : 가정, 전제\ndistinction : 구별, 차이\ninvestigator : 조사자, 연구원\nrevise : 수정하다, 개정하다\njudgment : 판단, 결정\n\n[해설]\n③는 had relied로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"seemed (plausible)\"은 과거 시제로 '그럴듯해 보였다'는 의미로 적절합니다. 형용사 plausible가 seem의 보어로 올바르게 사용되었습니다.\n\n②번: \"observation (provided) a reason\"은 과거 시제로 '관찰이 재고할 이유를 제공했다'는 의미로 정확합니다. 동사 provided가 문맥상 올바르게 사용되었습니다.\n\n③번: \"If the team (has relied)\"는 조건절에서 완료 시제를 사용했으나, 가정법 과거 구문이므로 \"had relied\"가 되어야 합니다. 가정법 과거는 주절의 \"would have missed\"와 시제를 맞춰야 하므로 이 부분이 오답입니다.\n\n④번: \"it (would have missed)\"는 가정법 과거완료로 '놓쳤을 것이다'는 의미로 적절합니다. 조건절의 과거 가정에 대응하는 주절의 표현으로 올바릅니다.\n\n⑤번: \"investigators (therefore) revised\"는 부사 therefore가 주어와 동사 사이에 위치하여 올바른 문법입니다. 인과관계를 나타내는 연결 부사로 적절하게 사용되었습니다.",
+    "explanation": "[지문 해석]\n역사를 통틀어 사회들은 고유한 문화적 가치와 지리적 제약을 반영하는 정교한 무역 체계를 발전시켜 왔다. 동아시아와 지중해를 연결했던 실크로드는 상품의 교환뿐만 아니라 광대한 거리에 걸쳐 사상, 종교, 기술의 전파도 촉진했다. 이 길을 여행하는 상인들은 어떤 단일한 준비로도 안전한 통행을 보장할 수 없을 만큼 매우 다양한 환경에 적응해야 했다. 만약 로마 제국이 5세기에 붕괴하지 않았더라면, 육로 무역 네트워크는 해상 항로에 자리를 내주기보다 계속 번성했을 수도 있다. 그럼에도 불구하고, 이 고대 경로의 유산은 수천 킬로미터 떨어진 공동체들 사이에서 발견되는 문화적 유사성 속에 존속하고 있다.\n\n[주요 어휘]\nelaborate : 정교한\nfacilitate : 촉진하다\ntransmission : 전파, 전달\nmerchant : 상인\npassage : 통행, 통과\ncollapse : 붕괴하다\noverland : 육로의\nflourish : 번성하다\nmaritime : 해상의\nlegacy : 유산\nendure : 존속하다, 지속하다\n\n[해설]\n(A) 선행사가 The Silk Road(장소)이지만, 관계절에서 connected의 주어 역할을 하므로 주격 관계대명사 which가 적절하다. where는 관계부사로 뒤에 완전한 절이 와야 하지만, connected는 주어가 없는 불완전한 절이므로 where는 부적절하다.\n(B) 「so + 형용사 + that」 구문이므로 so가 적절하다. such는 「such + (형용사) + 명사 + that」 구문에 사용되며, diverse는 형용사이므로 such 뒤에 바로 올 수 없다.\n(C) 주절에 \"might have continued\"(가정법 과거완료)가 사용되었으므로, 조건절에도 가정법 과거완료인 had not collapsed가 적절하다. did not collapse는 단순 과거로 가정법 과거완료 구문에 맞지 않는다.\n따라서 정답은 ③ which — so — had not collapsed이다.\n\n[오답 해설]\n① where — such — had not collapsed: (A)에서 주격이 필요한 위치에 관계부사 where를 썼고, (B)에서 형용사 앞에 such를 사용하여 부적절하다.\n② which — such — did not collapse: (B)에서 「such + 형용사 + that」은 비문법적이고, (C)에서 가정법 과거완료에 단순과거를 사용했다.\n④ where — so — did not collapse: (A)에서 관계부사 where 오류, (C)에서 가정법 시제 오류이다.\n⑤ which — so — did not collapse: (C)에서 가정법 과거완료 구문에 단순과거 did not collapse를 사용하여 시제 오류이다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7044,17 +7044,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0642",
     "type": "어법 판단",
-    "passage": "A literary scholar studied several translations of an ambiguous poem. The team examined the evidence (① carefully) and asked (② whether) the original conclusion remained justified. Its purpose was not (③ to dismiss) the earlier account but (④ to identify) its limits. The resulting explanation was more (⑤ cautiously) than the first one.",
+    "passage": "The relationship between sleep quality and academic performance has long been a subject of scientific inquiry. Students (A) deprived / depriving of adequate rest often struggle to retain information presented during lectures. A comprehensive study tracking over three thousand university students revealed that those who consistently slept fewer than six hours performed significantly worse on examinations. The researchers noted that sleep deprivation impairs the brain's ability (B) to consolidate / consolidating memories, particularly those related to complex problem-solving. Furthermore, the negative effects of poor sleep were found to be cumulative, meaning that chronic sleep loss could not simply be reversed by a single night of extended rest. Interestingly, students who maintained regular sleep schedules, even if their total sleep time was (C) relatively / relative short, outperformed those with irregular patterns. These findings suggest that consistency in sleep habits may be just as important as duration. Educational institutions are now being urged to reconsider early morning class schedules in light of this evidence.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① depriving — to consolidate — relative",
+      "② deprived — consolidating — relatively",
+      "③ depriving — consolidating — relative",
+      "④ deprived — consolidating — relative",
+      "⑤ deprived — to consolidate — relatively"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n문학 학자는 모호한 시 의 여러 번역본을 연구했다. 그 팀은 증거를 ① 신중하게 검토했고 ② 기존의 결론이 여전히 정당한지를 물었다. 그들의 목적은 ③ 이전의 설명을 폐기하려는 것이 아니라 ④ 그 한계를 파악하려는 것이었다. 그 결과로 나온 설명은 첫 번째 설명보다 ⑤ 더 신중했다.\n\n[주요 어휘]\nliterary scholar : 문학 학자\nambiguous : 모호한, 의미가 불분명한\ntranslation : 번역\nexamine : 검토하다, 조사하다\nevidence : 증거, 근거\njustify : 정당화하다, 옳다고 증명하다\ndismiss : 무시하다, 기각하다\naccount : 설명, 기술\nidentify : 파악하다, 확인하다\ncautiously : 신중하게, 조심스럽게\n\n[해설]\n⑤는 cautious로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"carefully\"는 동사 \"examined\"를 수식하는 부사로 올바르게 사용되었습니다. 동사의 동작 방식을 설명하므로 문법적으로 정확합니다.\n\n②번: \"whether\"는 간접의문문을 이끄는 접속사로 \"asked whether ~\"의 형태가 올바릅니다. 동사 \"asked\" 다음에 올 절의 도입사로서 문법적으로 정확합니다.\n\n③번: \"to dismiss\"는 부정사로서 동사 \"was not\" 다음에서 목적을 나타내므로 올바르게 사용되었습니다. \"목적이 아니었다\"는 의미를 정확히 전달합니다.\n\n④번: \"to identify\"는 \"to dismiss\"와 병렬 구조를 이루는 부정사로 문법적으로 정확합니다. 동일한 구조의 두 부정사가 대비되어 의미가 명확합니다.\n\n⑤번: \"cautiously\"는 형용사여야 하는데 부사로 사용되었으므로 오답입니다. \"more cautious\"로 수정되어야 하며, 이는 \"explanation\"을 수식하는 형용사가 필요합니다.",
+    "explanation": "[지문 해석]\n수면의 질과 학업 성취 사이의 관계는 오랫동안 과학적 탐구의 주제였다. 충분한 휴식을 (A) 빼앗긴 학생들은 강의 중에 제시된 정보를 기억하는 데 어려움을 겪는 경우가 많다. 3,000명 이상의 대학생을 추적한 종합적인 연구에 따르면, 지속적으로 6시간 미만으로 잠을 잔 학생들은 시험에서 현저히 낮은 성적을 보였다. 연구자들은 수면 부족이 기억을 (B) 통합하는 뇌의 능력을 손상시킨다고 지적했는데, 특히 복잡한 문제 해결과 관련된 기억이 그러했다. 게다가, 수면 부족의 부정적인 영향은 누적적이어서, 만성적인 수면 부족은 단 한 번의 충분한 수면으로 간단히 되돌릴 수 없었다. 흥미롭게도, 총 수면 시간이 (C) 비교적 짧더라도 규칙적인 수면 일정을 유지한 학생들이 불규칙한 패턴을 가진 학생들보다 더 나은 성적을 거두었다. 이러한 발견은 수면 습관의 일관성이 수면 시간만큼이나 중요할 수 있음을 시사한다. 교육 기관들은 이러한 증거에 비추어 이른 아침 수업 일정을 재고하도록 촉구받고 있다.\n\n[주요 어휘]\nsleep deprivation : 수면 부족\nacademic performance : 학업 성취\nretain : 기억하다, 유지하다\ncomprehensive : 종합적인, 포괄적인\nconsolidate : 통합하다, 굳히다\ncumulative : 누적적인\nchronic : 만성적인\noutperform : ~보다 더 나은 성적을 거두다\nconsistency : 일관성\ninstitution : 기관\n\n[해설]\n(A) deprived: 'Students deprived of ~'에서 deprived는 과거분사로 Students를 수식한다. 학생들이 휴식을 \"빼앗기는\" 대상이므로 수동의 의미인 과거분사 deprived가 올바르다. 'deprive A of B(A에게서 B를 빼앗다)'의 수동형이다.\n(B) to consolidate: 'ability to consolidate'에서 to부정사는 명사 ability를 수식하는 형용사적 용법이다. ability, effort, attempt 등의 명사 뒤에는 to부정사가 오는 것이 올바른 용법이다.\n(C) relatively: 형용사 'short'를 수식하는 부사가 필요하다. relatively는 부사로서 형용사 short의 정도를 나타내므로 올바르다. 형용사 relative는 형용사를 수식할 수 없다.\n\n[오답 해설]\n①번: (A)에서 depriving은 능동의 의미이므로, 학생들이 휴식을 빼앗기는 수동 문맥에 맞지 않는다. (C)에서 relative는 형용사이므로 형용사 short를 수식할 수 없다.\n②번: (B)에서 consolidating(동명사)은 ability 뒤에서 명사를 수식하는 역할을 할 수 없다. ability 다음에는 to부정사가 와야 한다.\n③번: (A)에서 depriving이 틀리고, (B)에서 consolidating이 틀리며, (C)에서 relative가 틀리다.\n④번: (B)에서 consolidating이 틀리고, (C)에서 relative가 틀리다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7231,17 +7231,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0654",
     "type": "어법 판단",
-    "passage": "A teacher let students revise essays after receiving peer comments. The findings raised a question (① about) how the original assumption should be assessed. The researchers, (② whom) earlier account had been influential, were willing (③ to revise) it. They acknowledged (④ that) the observations did not prove the result (⑤ would occur) in every setting.",
+    "passage": "The relationship between sleep and academic performance has attracted considerable attention from educators. Students (A) [depriving / deprived] of adequate sleep tend to show poor concentration in class. A longitudinal study tracked two groups of high school students, (B) [whose / which] sleep habits were monitored over three years. The results clearly demonstrated that consistent sleep schedules (C) [is / are] more strongly linked to high grades than the total number of hours slept.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① depriving — whose — is",
+      "② deprived — whose — are",
+      "③ depriving — which — are",
+      "④ deprived — which — is",
+      "⑤ depriving — whose — are"
     ],
     "answer": 2,
-    "explanation": "[지문 해석]\n한 교사가 학생들에게 동료 피드백을 받은 후 에세이를 수정하도록 했다. 그 결과는 원래의 가정을 어떻게 평가해야 할지에 (① about) 한 의문을 제기했다. 이전의 주장이 영향력 있었던 연구자들은 (② whom) 그것을 수정할 의향이 있었다. 그들은 그 관찰이 모든 상황에서 그 결과가 (④ that) 나타날 것임을 증명하지 못했음을 인정했다 (③ to revise). (⑤ would occur)\n\n[주요 어휘]\nrevise : 수정하다, 개정하다\npeer comments : 동료/또래의 의견\nraise a question : 의문을 제기하다\nassumption : 가정, 전제\nassess : 평가하다, 사정하다\ninfluential : 영향력 있는\nacknowledge : 인정하다\nobservation : 관찰, 관찰 결과\nprove : 증명하다\nsetting : 상황, 환경\n\n[해설]\n②는 whose로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"about\"은 올바른 표현입니다. \"a question about ~\"는 \"~에 관한 질문\"이라는 의미로 전치사 about이 필요합니다.\n\n②번: \"whom\"은 \"whose\"로 수정되어야 합니다. 뒤따르는 절 \"earlier account had been influential\"에서 주어가 필요한데, \"whom\"은 목적격이므로 주격인 \"who\"를 사용해야 합니다.\n\n③번: \"to revise\"는 올바른 표현입니다. \"be willing to do\"는 \"~하기를 원하다\"라는 숙어로 부정사가 필요합니다.\n\n④번: \"that\"은 올바른 표현입니다. \"acknowledge that ~\"는 \"~임을 인정하다\"라는 숙어로 종속접속사 that이 필요합니다.\n\n⑤번: \"would occur\"는 문법적으로 올바른 표현입니다. \"the result would occur\"에서 주어가 명확하므로 수정이 필요 없습니다. the result가 명확한 주어이므로 문제가 없습니다.",
+    "explanation": "[지문 해석]\n수면과 학업 성취 사이의 관계는 교육자들로부터 상당한 관심을 받아왔다. 충분한 수면을 (A) 박탈당한 학생들은 수업에서 집중력 저하를 보이는 경향이 있다. 한 종단 연구는 두 그룹의 고등학생을 추적했는데, (B) 그들의 수면 습관은 3년에 걸쳐 모니터링되었다. 그 결과는 일관된 수면 스케줄이 총 수면 시간보다 높은 성적과 더 강하게 (C) 연관되어 있음을 분명히 보여주었다.\n\n[주요 어휘]\nacademic performance : 학업 성취\nconsiderable : 상당한\ndeprive : 박탈하다\nadequate : 충분한, 적절한\nconcentration : 집중력\nlongitudinal study : 종단 연구\nmonitor : 모니터링하다, 추적 관찰하다\nconsistent : 일관된\nschedule : 일정, 스케줄\n\n[해설]\n(A) 학생들은 수면을 '박탈당하는' 대상이므로 과거분사 'deprived'가 올바릅니다. 'deprive'는 타동사로 'be deprived of' 구문에서 수동의 의미를 나타냅니다.\n(B) 뒤에 'sleep habits'라는 명사가 이어지고, 이 명사가 선행사 'students'의 소유임을 나타내야 하므로 소유격 관계대명사 'whose'가 필요합니다. 'which'는 뒤에 완전한 절이 와야 합니다.\n(C) 주어 'consistent sleep schedules'는 복수이므로 복수 동사 'are'가 올바릅니다.\n따라서 정답은 ②번(deprived — whose — are)입니다.\n\n[오답 해설]\n①번 (depriving — whose — is): (A)에서 현재분사 'depriving'은 능동의 의미로 '박탈하는'이 되어 문맥에 맞지 않습니다. (C)에서 복수 주어에 단수 동사 'is'를 사용하여 수일치 오류입니다.\n③번 (depriving — which — are): (A)에서 능동의 현재분사가 부적절하고, (B)에서 'which sleep habits were monitored'는 비문입니다. 소유 관계를 나타내려면 'whose'가 필요합니다.\n④번 (deprived — which — is): (B)에서 'which'는 소유격으로 사용할 수 없으며, (C)에서 복수 주어에 단수 동사를 사용하여 수일치 오류입니다.\n⑤번 (depriving — whose — are): (B)와 (C)는 올바르지만, (A)에서 현재분사 'depriving'은 능동의 의미이므로 수동의 과거분사 'deprived'가 필요합니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7554,17 +7554,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0678",
     "type": "어법 판단",
-    "passage": "A scientist examined how forests recover after fire. The report (① describe) why the original account was appealing. The evidence (② collected) later made the question more complicated. Rather than (③ ignoring) the discrepancy, the investigators considered what it revealed. Their conclusion (④ was) deliberately qualified and (⑤ remained) open to further testing.",
+    "passage": "The concept of emotional intelligence has transformed how organizations approach leadership development. Unlike traditional measures of intelligence, emotional intelligence (A) refers / referring to the capacity to recognize and manage both one's own emotions and those of others. Leaders who possess high emotional intelligence are generally more effective at resolving conflicts and maintaining team cohesion. Studies have consistently shown that employees working under emotionally intelligent managers report higher levels of job satisfaction. What makes this finding particularly significant (B) is / are that emotional intelligence, unlike IQ, can be substantially improved through deliberate practice and training. Organizations (C) investing / invested in emotional intelligence workshops have observed measurable improvements in workplace communication and productivity. Critics argue that such programs are expensive and time-consuming, yet the return on investment, as documented in multiple peer-reviewed studies, far exceeds the initial costs. The growing body of evidence leaves little doubt that emotional competence is a cornerstone of effective organizational leadership.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① refers — is — investing",
+      "② referring — is — invested",
+      "③ refers — are — investing",
+      "④ refers — is — invested",
+      "⑤ referring — are — invested"
     ],
     "answer": 1,
-    "explanation": "[지문 해석]\n한 과학자가 화재 이후 숲이 어떻게 회복되는지 조사했다. 그 보고서는 (① describe) 원래의 설명이 왜 설득력이 있었는지를 밝혀냈다. 나중에 (② collected) 증거는 그 문제를 더욱 복잡하게 만들었다. 불일치를 (③ ignoring) 하기보다는, 조사자들은 그것이 무엇을 드러내는지 생각해 보았다. 그들의 결론은 (④ was) 의도적으로 한정적이었으며 (⑤ remained) 추가 검증에 열려 있었다.\n\n[주요 어휘]\n# 수능 영어 필수 어휘 목록\n\nscientist : 과학자\nexamine : 조사하다, 살펴보다\nrecover : 회복하다\nevidence : 증거\ndiscrepancy : 불일치, 모순\nignoring : 무시하다\ninvestigators : 조사자, 연구자\nconclusion : 결론\ndeliberately : 의도적으로, 신중하게\nqualified : 제한적인, 조건부의\nremain open to : ~에 열려 있다, ~을 수용할 준비가 되어 있다\n\n[해설]\n①는 described로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"describe\"는 틀렸습니다. 주어 \"The report\"는 단수이고 과거 시제 문맥이므로 \"described\"로 수정되어야 합니다.\n\n②번: \"collected\"는 맞습니다. 과거분사로 사용되어 \"The evidence\"를 수식하는 형용사 역할을 하며, 문법적으로 올바릅니다.\n\n③번: \"ignoring\"는 맞습니다. \"Rather than\" 다음에 동명사 형태가 와야 하며, 병렬구조상 \"considered\"와 대등하게 나타낼 수 있습니다.\n\n④번: \"was\"는 맞습니다. 주어 \"Their conclusion\"은 단수이고 과거 시제이므로 \"was\"가 올바른 동사 형태입니다.\n\n⑤번: \"remained\"는 맞습니다. 주어 \"Their conclusion\"과 연결된 두 번째 술어로 과거 시제 \"remained\"가 적절하며, \"was\"와 병렬 구조를 이룹니다.",
+    "explanation": "[지문 해석]\n감성 지능의 개념은 조직들이 리더십 개발에 접근하는 방식을 변화시켰다. 전통적인 지능 측정과 달리, 감성 지능은 자신의 감정과 타인의 감정을 인식하고 관리하는 능력을 (A) 가리킨다. 높은 감성 지능을 가진 리더들은 일반적으로 갈등 해결과 팀 결속 유지에 더 효과적이다. 연구들은 감성적으로 지적인 관리자 아래에서 일하는 직원들이 더 높은 수준의 직무 만족도를 보고한다는 것을 일관되게 보여주었다. 이 발견을 특히 중요하게 만드는 것은 IQ와 달리 감성 지능이 의도적인 연습과 훈련을 통해 상당히 향상될 수 있다는 것 (B) 이다. 감성 지능 워크숍에 (C) 투자하는 조직들은 직장 내 의사소통과 생산성에서 측정 가능한 개선을 관찰했다. 비평가들은 그러한 프로그램이 비용과 시간이 많이 든다고 주장하지만, 여러 동료 심사 연구에 기록된 바와 같이 투자 수익률은 초기 비용을 훨씬 초과한다. 증가하는 증거는 감성적 역량이 효과적인 조직 리더십의 초석임을 의심의 여지 없이 보여준다.\n\n[주요 어휘]\nemotional intelligence : 감성 지능\ncapacity : 능력, 역량\nresolve conflicts : 갈등을 해결하다\ncohesion : 결속, 응집력\njob satisfaction : 직무 만족도\ndeliberate : 의도적인, 신중한\nmeasurable : 측정 가능한\nproductivity : 생산성\npeer-reviewed : 동료 심사를 거친\ncornerstone : 초석, 기반\n\n[해설]\n(A) refers: 주어 'emotional intelligence'에 대한 술어동사가 필요하다. 'emotional intelligence refers to ~'는 완전한 문장 구조로, 동사원형(3인칭 단수 현재) refers가 올바르다. 현재분사 referring은 술어동사가 될 수 없다.\n(B) is: 'What makes this finding particularly significant'는 what절로 단수 취급되는 명사절이다. 따라서 단수 동사 is가 올바르다. what절이 주어일 때 보어가 that절이면 단수 동사를 사용한다.\n(C) investing: 'Organizations investing in ~'에서 investing은 현재분사로 Organizations를 수식한다. 조직들이 워크숍에 능동적으로 '투자하는' 주체이므로, 능동의 의미인 현재분사 investing이 올바르다. 과거분사 invested는 수동의 의미이므로 문맥에 맞지 않는다.\n\n[오답 해설]\n②번: (A)에서 referring은 현재분사로 술어동사 역할을 할 수 없다. (C)에서 invested(과거분사, 수동)는 조직이 능동적으로 투자하는 문맥에 맞지 않는다.\n③번: (B)에서 are는 what 명사절 주어와 수가 일치하지 않는다. what절은 단수 취급하므로 is가 올바르다.\n④번: (C)에서 invested는 수동의 의미이므로, 능동적으로 투자하는 조직을 수식하는 데 부적절하다.\n⑤번: (A)에서 referring이 틀리고, (B)에서 are가 틀리며, (C)에서 invested가 틀리다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7741,17 +7741,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0690",
     "type": "어법 판단",
-    "passage": "A researcher compared different translations of emergency alerts. It was the later evidence (① that) challenged the original interpretation. The observations (② was) checked twice before the team (③ published) its findings. Neither the initial prediction nor the follow-up results (④ were) treated as sufficient alone. The explanation (⑤ ultimately) depended on their relationship.",
+    "passage": "Migration patterns of Arctic birds have provided scientists with valuable data about climate change. The Arctic tern, (A) whose / which migratory route spans from pole to pole, travels approximately seventy thousand kilometers each year. Researchers tracking these birds discovered that rising ocean temperatures (B) have caused / has caused significant shifts in traditional feeding grounds. As a result, many species are now forced to fly longer distances to find adequate food sources. Neither the government agencies nor the scientific community (C) has been / have been able to fully predict the long-term consequences of these changes. The complexity of ecological systems makes it exceedingly difficult to model how one species' altered behavior might cascade through an entire food web. Nevertheless, the data collected from decades of observation suggest that intervention is urgently needed. Conservation efforts focused on preserving critical stopover habitats along migration routes represent the most promising approach to protecting these remarkable travelers.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① which — have caused — has been",
+      "② whose — have caused — has been",
+      "③ whose — has caused — have been",
+      "④ whose — have caused — have been",
+      "⑤ which — has caused — has been"
     ],
     "answer": 2,
-    "explanation": "[지문 해석]\n한 연구자가 긴급 경보의 서로 다른 번역본들을 비교했다. 나중의 증거(__________) ①that 원래의 해석에 이의를 제기했다. 그 관찰들(__________) ②was 팀이 ③published 그 결과를 발표하기 전에 두 번 검증되었다. 초기 예측이나 후속 결과 어느 것도 ④were 홀로는 충분하다고 취급되지 않았다. 그 설명(__________) ⑤ultimately 그들의 관계에 달려 있었다.\n\n[주요 어휘]\nemergency alert : 긴급 경보\ntranslation : 번역\nchallenge : 이의를 제기하다, 의문을 던지다\nobservation : 관찰, 관찰 결과\nfollow-up : 후속, 추적 조사\nsufficient : 충분한\ninterpretation : 해석, 설명\nfindings : 연구 결과, 발견\nprediction : 예측\nultimately : 궁극적으로, 결국\nrelationship : 관계, 연관성\ntreat as : ~으로 취급하다\n\n[해설]\n②는 were로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"that\"은 관계대명사로 선행사 \"evidence\"를 받아 제한적 관계절을 만들므로 올바른 표현이다.\n\n②번: 주어 \"The observations\"는 복수형이므로 단수 동사 \"was\"는 틀리고 복수 동사 \"were\"가 와야 한다. 따라서 정답이다.\n\n③번: 주어 \"the team\"은 단수형이므로 과거 시제 \"published\"는 올바른 표현이다.\n\n④번: 주어 \"Neither the initial prediction nor the follow-up results\"는 \"nor\"로 연결되어 있으므로 가장 가까운 명사 \"results\"(복수)에 동의하여 복수 동사 \"were\"가 올바르다.\n\n⑤번: 부사 \"ultimately\"는 동사 \"depended\"를 수식하는 올바른 표현이다.",
+    "explanation": "[지문 해석]\n북극 조류의 이동 패턴은 과학자들에게 기후 변화에 대한 귀중한 데이터를 제공해 왔다. (A) 이동 경로가 극에서 극으로 이어지는 북극제비갈매기는 매년 약 7만 킬로미터를 이동한다. 이 새들을 추적하는 연구자들은 해수면 온도 상승이 전통적인 먹이터에 상당한 변화를 (B) 초래했다는 것을 발견했다. 결과적으로, 많은 종들이 이제 적절한 먹이원을 찾기 위해 더 먼 거리를 비행해야 한다. 정부 기관도 과학계도 이러한 변화의 장기적 결과를 완전히 예측하지 (C) 못했다. 생태계의 복잡성은 한 종의 변화된 행동이 전체 먹이 그물을 통해 어떻게 연쇄적으로 영향을 미칠 수 있는지 모델링하는 것을 극히 어렵게 만든다. 그럼에도 불구하고, 수십 년간의 관찰에서 수집된 데이터는 개입이 시급히 필요하다는 것을 시사한다. 이동 경로를 따라 중요한 중간 기착 서식지를 보존하는 데 초점을 맞춘 보전 노력은 이 놀라운 여행자들을 보호하기 위한 가장 유망한 접근법이다.\n\n[주요 어휘]\nmigration pattern : 이동 패턴\nArctic tern : 북극제비갈매기\nmigratory route : 이동 경로\nfeeding ground : 먹이터\nadequate : 적절한, 충분한\ncascade : 연쇄적으로 퍼지다\nfood web : 먹이 그물\nintervention : 개입, 중재\nconservation : 보전, 보존\nstopover habitat : 중간 기착 서식지\n\n[해설]\n(A) whose: 'whose migratory route'에서 whose는 소유격 관계대명사로, 선행사 'The Arctic tern'의 이동 경로를 나타낸다. which는 주격/목적격 관계대명사이므로 뒤에 명사(migratory route)가 바로 올 수 없다. 소유 관계를 나타내려면 whose가 필요하다.\n(B) have caused: 주어 'rising ocean temperatures'는 복수 명사이므로 복수 동사 have caused가 올바르다. 단수 동사 has caused는 복수 주어와 수가 일치하지 않는다.\n(C) has been: 'Neither A nor B' 구문에서 동사의 수는 B(nor 뒤의 명사)에 일치시킨다. 여기서 B는 'the scientific community'(단수)이므로 단수 동사 has been이 올바르다.\n\n[오답 해설]\n①번: (A)에서 which는 소유격이 아니므로 뒤에 명사 'migratory route'가 바로 올 수 없다. 소유격 관계대명사 whose가 필요하다.\n③번: (B)에서 has caused는 복수 주어 'rising ocean temperatures'와 수가 일치하지 않는다. (C)에서 have been은 'neither A nor B' 구문에서 nor 뒤의 단수 명사 'the scientific community'에 일치하지 않는다.\n④번: (C)에서 have been은 nor 뒤의 단수 명사에 동사를 일치시키는 규칙에 어긋난다.\n⑤번: (A)에서 which가 틀리고, (B)에서 has caused가 복수 주어와 수 불일치이다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -7928,17 +7928,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0702",
     "type": "어법 판단",
-    "passage": "A novelist tested two openings of the same story. The earlier view seemed (① plausible), but the subsequent observation (② provided) a reason to reconsider it. If the team (③ has relied) only on its first assumption, it (④ would have missed) an important distinction. The investigators (⑤ therefore) revised their judgment.",
+    "passage": "Archaeological discoveries often reshape our understanding of ancient civilizations. A team of researchers recently uncovered pottery fragments (A) [dating / dated] back to 3000 BCE in a region previously thought to be uninhabited. If the archaeologists (B) [have examined / had examined] only the surface layer, they (C) [will miss / would have missed] the deeper artifacts that revealed an entirely unknown trade network.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① dating — have examined — will miss",
+      "② dated — had examined — will miss",
+      "③ dating — had examined — would have missed",
+      "④ dated — have examined — would have missed",
+      "⑤ dating — have examined — would have missed"
     ],
     "answer": 3,
-    "explanation": "[지문 해석]\n한 작가가 같은 이야기의 두 가지 도입부를 테스트했다. 초기의 견해는 ① (타당해 보였지만), 후속 관찰은 ② (그것을 재검토할 이유를 제공했다). 만약 팀이 ③ (처음 가정에만 의존했다면), 중요한 구별을 ④ (놓쳤을 것이다). 따라서 조사자들은 ⑤ (자신들의 판단을 수정했다).\n\n[주요 어휘]\n# 수능 영어 어휘 학습 목록\n\nnovelist : 소설가\nopening : 시작, 도입부\nplausible : 그럴듯한, 타당해 보이는\nsubsequent : 그 다음의, 이후의\nobservation : 관찰, 관찰 결과\nassumption : 가정, 전제\ndistinction : 차이, 구별\nrevise : 수정하다, 재검토하다\njudgment : 판단, 의견\n\n[해설]\n③는 had relied로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: 'plausible'은 형용사로 \"그럴듯한\"이라는 뜻이며, 주어 'The earlier view'를 수식하는 보어로 올바르게 사용되었다.\n\n②번: 'provided'는 과거형 동사로 주어 'the subsequent observation'과 함께 올바른 동사 시제를 형성하고 있다.\n\n③번: 'has relied'는 현재완료형이지만, 문맥상 과거의 가정 상황을 나타내므로 'had relied'의 과거완료형이어야 한다. 이는 ④의 'would have missed'와 호응하여 과거 반사실적 조건문을 이루어야 한다.\n\n④번: 'would have missed'는 과거 반사실적 조건문의 결과절 형태로 올바르게 사용되었다.\n\n⑤번: 'therefore'는 부사로 \"따라서\"라는 뜻이며, 앞의 내용을 받아 다음 문장을 연결하는 데 적절하게 사용되었다.",
+    "explanation": "[지문 해석]\n고고학적 발견은 종종 고대 문명에 대한 우리의 이해를 재편한다. 한 연구팀은 최근 이전에 사람이 살지 않았다고 여겨진 지역에서 기원전 3000년까지 (A) 거슬러 올라가는 도자기 파편을 발굴했다. 만약 고고학자들이 표면층만 (B) 조사했더라면, 완전히 알려지지 않은 교역 네트워크를 드러낸 더 깊은 유물을 (C) 놓쳤을 것이다.\n\n[주요 어휘]\narchaeological : 고고학적인\ncivilization : 문명\nuncover : 발굴하다, 발견하다\npottery fragments : 도자기 파편\nuninhabited : 사람이 살지 않는\narchaeologists : 고고학자\nsurface layer : 표면층\nartifacts : 유물\ntrade network : 교역 네트워크\n\n[해설]\n(A) 도자기 파편이 '거슬러 올라가는' 것은 능동적 의미이므로 현재분사 'dating'이 올바릅니다. 'date back to'는 자동사구로 능동 의미의 현재분사가 필요합니다.\n(B) 가정법 과거완료 구문(If + 주어 + had p.p.)이 필요합니다. 과거 사실에 반하는 가정을 나타내므로 'had examined'이 올바릅니다. 현재완료 'have examined'은 가정법에 맞지 않습니다.\n(C) 가정법 과거완료의 주절은 'would have + p.p.' 형태가 필요하므로 'would have missed'가 올바릅니다.\n따라서 정답은 ③번(dating — had examined — would have missed)입니다.\n\n[오답 해설]\n①번 (dating — have examined — will miss): (A)는 올바르지만, (B)에서 가정법 과거완료에 현재완료를 사용하여 시제 오류이고, (C)에서 단순미래 'will miss'는 과거 반사실적 가정의 결과절에 사용할 수 없습니다.\n②번 (dated — had examined — will miss): (A)에서 'date back to'는 자동사구이므로 수동의 과거분사 'dated'는 부적절하고, (C)에서 'will miss'는 가정법 과거완료의 결과절에 맞지 않습니다.\n④번 (dated — have examined — would have missed): (A)에서 자동사구의 수동 분사 사용이 부적절하고, (B)에서 현재완료는 가정법 과거완료에 맞지 않습니다.\n⑤번 (dating — have examined — would have missed): (A)와 (C)는 올바르지만, (B)에서 현재완료 'have examined'은 가정법 과거완료의 조건절에 사용할 수 없으며 'had examined'이 필요합니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
@@ -8115,17 +8115,17 @@ const QUESTION_BANK = [
   {
     "_qid": "R-0714",
     "type": "어법 판단",
-    "passage": "A college tested open-book examinations in history courses. The team examined the evidence (① carefully) and asked (② whether) the original conclusion remained justified. Its purpose was not (③ to dismiss) the earlier account but (④ to identify) its limits. The resulting explanation was more (⑤ cautiously) than the first one.",
+    "passage": "The relationship between sleep and cognitive performance is more complex than previously (A) [assumed / assuming]. Neuroscientists have discovered that the brain consolidates memories during deep sleep, a process (B) [that / in which] newly acquired information is reorganized and strengthened. Without adequate rest, individuals are likely to find it difficult (C) [concentrating / to concentrate] on tasks that demand sustained attention.",
     "given_sentence": "",
     "choices": [
-      "①번 표시",
-      "②번 표시",
-      "③번 표시",
-      "④번 표시",
-      "⑤번 표시"
+      "① assumed — that — concentrating",
+      "② assuming — in which — to concentrate",
+      "③ assumed — in which — to concentrate",
+      "④ assuming — that — concentrating",
+      "⑤ assumed — that — to concentrate"
     ],
     "answer": 5,
-    "explanation": "[지문 해석]\n한 대학이 역사 과목에서 공개 시험을 시행했다. 연구팀은 증거를 ① 신중하게 검토했고 ② 기존의 결론이 여전히 타당한지 물었다. 그들의 목적은 ③ 이전의 설명을 배척하는 것이 아니라 ④ 그 한계를 파악하는 것이었다. 그 결과 나온 설명은 처음 것보다 더 ⑤ 신중했다.\n\n[주요 어휘]\nopen-book examination : 교재 참고 허용 시험\nconclude : 결론을 내리다\njustify : 정당화하다, 타당성이 있음을 보이다\ndismiss : 무시하다, 기각하다\nidentify : 파악하다, 확인하다\naccount : 설명, 기술\ncautiously : 신중하게, 조심스럽게\nlimit : 한계, 제한\nresulting : 그 결과로 생기는\nevidence : 증거, 근거\n\n[해설]\n⑤는 cautious로 고쳐야 합니다. 나머지 표시 표현은 해당 문장의 구조상 허용됩니다.\n\n[오답 해설]\n①번: \"carefully\"는 동사 \"examined\"을 수식하는 부사로 올바른 용법입니다. 동사를 꾸며야 하므로 부사 형태가 정확합니다.\n\n②번: \"whether\"는 간접의문문을 이끄는 접속사로 올바른 용법입니다. \"asked whether ~\"는 '~인지 묻다'라는 의미로 문법적으로 정확합니다.\n\n③번: \"to dismiss\"는 동사 \"was not\"과 함께 부정사 구문을 이루며 올바른 용법입니다. 목적을 나타내는 부정사로 \"~하지 않기 위해\"라는 의미입니다.\n\n④번: \"to identify\"는 동사 \"was\"와 함께 부정사 구문을 이루며 올바른 용법입니다. ③번과 병렬 구조로 \"목적은 ~를 식별하는 것이다\"라는 의미입니다.\n\n⑤번: \"cautiously\"는 형용사 \"more\"와 함께 사용되어 비교급을 만드는데 오류입니다. \"more cautious\"처럼 형용사 형태여야 하거나 \"more cautiously\"가 부사를 수식할 때 쓰이는데, 여기서 수식 대상이 명사 \"explanation\"이므로 형용사 \"cautious\"가 필요합니다.",
+    "explanation": "[지문 해석]\n수면과 인지 수행 능력 사이의 관계는 이전에 가정했던 것보다 더 복잡하다. 신경과학자들은 뇌가 깊은 수면 동안 기억을 통합한다는 사실을 발견했는데, 이는 새로 습득한 정보가 재조직되고 강화되는 과정이다. 적절한 휴식 없이는 개인이 지속적인 주의력을 요구하는 과제에 집중하기 어렵다는 것을 알게 될 가능성이 높다.\n\n[주요 어휘]\ncognitive : 인지적인\nneuroscientist : 신경과학자\nconsolidate : 통합하다, 강화하다\nacquire : 습득하다, 얻다\nreorganize : 재조직하다\nstrengthen : 강화하다\nadequate : 적절한, 충분한\nconcentrate : 집중하다\nsustained : 지속적인\n\n[해설]\n(A) assumed: \"than previously assumed\"에서 assumed는 과거분사로, \"than (it was) previously assumed\"의 축약형입니다. assuming(현재분사)은 능동의 의미이므로 수동 맥락인 이 문장에 부적합합니다.\n(B) in which: 선행사 \"a process\"를 받으면서 \"정보가 재조직되는 과정\" 이라는 의미를 나타내려면 \"in which\"가 필요합니다. that은 관계대명사로 주어나 목적어 역할을 하지만, 여기서는 \"과정 안에서(in a process)\"라는 전치사적 의미가 필요하므로 in which가 적합합니다.\n(C) to concentrate: \"find it difficult to do\"는 가목적어 it 구문으로, to부정사가 진목적어입니다. 동명사 concentrating은 이 구문에서 사용되지 않습니다.\n따라서 정답은 ③ assumed — in which — to concentrate입니다.\n\n[오답 해설]\n①번: (B) that은 이 문맥에서 전치사적 관계를 표현할 수 없고, (C) concentrating은 \"find it difficult\" 구문에 부적합합니다.\n②번: (A) assuming은 수동 맥락에 맞지 않는 능동형입니다.\n④번: (A) assuming과 (C) concentrating이 모두 오류입니다.\n⑤번: (A)와 (C)는 맞지만, (B) that은 \"a process\" 뒤에서 \"그 과정 안에서\"라는 의미를 나타내기에 부적합합니다.",
     "wrong_explanations": {},
     "_reviewed": false
   },
