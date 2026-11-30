@@ -419,13 +419,19 @@ async function saveMathSelection() {
   }
 }
 
-function getAppUrl(baseUrl) {
-  // 로그인된 경우 uid를 URL 파라미터로 전달
+async function openApp(baseUrl, event) {
+  if (event) event.preventDefault();
+  let url = baseUrl;
   if (currentUser) {
-    const sep = baseUrl.includes('?') ? '&' : '?';
-    return baseUrl + sep + 'uid=' + encodeURIComponent(currentUser.uid) + '&name=' + encodeURIComponent(currentUser.displayName || '') + '&email=' + encodeURIComponent(currentUser.email || '');
+    try {
+      const idToken = await currentUser.getIdToken(true);
+      const sep = baseUrl.includes('?') ? '&' : '?';
+      url = baseUrl + sep + 'auth_token=' + encodeURIComponent(idToken);
+    } catch(e) {
+      console.error('Token 발급 실패:', e);
+    }
   }
-  return baseUrl;
+  window.open(url, '_blank');
 }
 
 function renderMathApps() {
@@ -448,8 +454,7 @@ function renderMathApps() {
     } else {
       badge = '<span class="lock-badge">무료 5문제/일</span>';
     }
-    const url = getAppUrl(app.url);
-    return `<a class="app-card math-card ${cls}" href="${url}" target="_blank" style="animation-delay:${i*0.05}s">
+    return `<a class="app-card math-card ${cls}" href="#" onclick="openApp('${app.url}',event)" style="animation-delay:${i*0.05}s">
       <div class="icon">${app.icon}</div>
       <div class="info">
         <div class="name">${app.name}</div>
