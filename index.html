@@ -2100,10 +2100,20 @@ async function startWeakTraining() {
   await loadQuestion(quizQueue[0]);
 }
 
+function recordAdaptiveHistory(type, correct) {
+  const history = JSON.parse(localStorage.getItem('adaptiveHistory') || '{}');
+  if (!history[type]) history[type] = [];
+  history[type].push(correct ? 1 : 0);
+  if (history[type].length > 30) history[type] = history[type].slice(-30);
+  localStorage.setItem('adaptiveHistory', JSON.stringify(history));
+}
+
 function getDifficulty(type) {
-  const typeStats = state.stats.types[type];
-  if (!typeStats || typeStats.total < 3) return 'medium';  // 데이터 부족하면 보통
-  const pct = Math.round(typeStats.correct / typeStats.total * 100);
+  const history = JSON.parse(localStorage.getItem('adaptiveHistory') || '{}');
+  const recent = (history[type] || []).slice(-10);
+  if (recent.length < 3) return 'medium';
+  const correct = recent.filter(x => x === 1).length;
+  const pct = Math.round(correct / recent.length * 100);
   if (pct >= 80) return 'hard';
   if (pct <= 50) return 'easy';
   return 'medium';
@@ -2111,9 +2121,11 @@ function getDifficulty(type) {
 
 function getDifficultyPrompt(type) {
   const diff = getDifficulty(type);
-  const typeStats = state.stats.types[type];
-  const pct = typeStats ? Math.round(typeStats.correct / typeStats.total * 100) : 0;
-  const total = typeStats ? typeStats.total : 0;
+  const history = JSON.parse(localStorage.getItem('adaptiveHistory') || '{}');
+  const recent = (history[type] || []).slice(-10);
+  const correct = recent.filter(x => x === 1).length;
+  const pct = recent.length > 0 ? Math.round(correct / recent.length * 100) : 0;
+  const total = recent.length;
 
   if (diff === 'hard') {
     return `\n\n[난이도 조절] 이 학생은 이 유형 정답률 ${pct}% (${total}문제)입니다. 최고 난이도로 생성하세요:
@@ -3277,6 +3289,7 @@ ${JSON.stringify({
 const DIFFICULTY_SCORE = { easy: 1, medium: 2, hard: 3 };
 
 function updateStats(type, correct) {
+  recordAdaptiveHistory(type, correct);
   // 진단 모드 결과 기록
   recordDiagResult(type, correct);
   state.stats.total++;
@@ -3331,18 +3344,19 @@ function updateStatsDisplay() {
   const diffNames = {hard:'1등급 도전', medium:'2등급 도전', easy:'3등급 도전'};
   const diffIcons = {hard:'🥇', medium:'🥈', easy:'🥉'};
   let diffHtml = '';
+  const adaptHistory = JSON.parse(localStorage.getItem('adaptiveHistory') || '{}');
   allTypes.forEach(type => {
-    const ts = state.stats.types[type];
+    const recent = (adaptHistory[type] || []).slice(-10);
     const diff = getDifficulty(type);
-    const pct = ts ? Math.round(ts.correct / ts.total * 100) : 0;
-    const total = ts ? ts.total : 0;
+    const correctCnt = recent.filter(x => x === 1).length;
+    const pct = recent.length > 0 ? Math.round(correctCnt / recent.length * 100) : 0;
     diffHtml += '<div style="display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid var(--border);">';
     diffHtml += '<span style="font-size:13px;">' + (TYPE_NAMES[type]||type) + '</span>';
-    if (total < 3) {
-      diffHtml += '<span style="font-size:12px; color:var(--sub);">데이터 부족 (' + total + '/3)</span>';
+    if (recent.length < 3) {
+      diffHtml += '<span style="font-size:12px; color:var(--sub);">데이터 수집 중 (' + recent.length + '/3)</span>';
     } else {
       diffHtml += '<span style="font-size:13px;"><span style="font-weight:700; color:' + diffColors[diff] + ';">' + diffIcons[diff] + ' ' + diffNames[diff] + '</span>';
-      diffHtml += ' <span style="font-size:11px; color:var(--sub);">정답률 ' + pct + '%</span></span>';
+      diffHtml += ' <span style="font-size:11px; color:var(--sub);">최근 ' + recent.length + '문제 ' + pct + '%</span></span>';
     }
     diffHtml += '</div>';
   });
