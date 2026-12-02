@@ -19,6 +19,22 @@ MASTER_EMAILS = ['juyoungjeong@gmail.com']
 # 인당 일일 사용량 추적 {날짜: {uid: 횟수}}
 usage_tracker = {}
 
+# 영어 key → 한글 _type 매핑 (클라이언트가 영어 key로 요청)
+TYPE_EN_TO_KR = {
+    'blank':     '빈칸 추론',
+    'insert':    '문장 삽입',
+    'grammar':   '어법 판단',
+    'vocab':     '어휘 적절성',
+    'main_idea': '요지/주제',
+    'order':     '글의 순서',
+    'purpose':   '글의 목적',
+    'mood':      '심경 추론',
+    'claim':     '필자의 주장',
+    'title':     '제목 추론',
+    'irrelevant':'무관한 문장',
+    'summary':   '요약문 완성',
+}
+
 # 문제은행 서버 메모리 로드
 question_bank = []
 question_ids = {}  # {qid: index} 미리 계산
@@ -92,6 +108,7 @@ class AppHandler(http.server.SimpleHTTPRequestHandler):
             from urllib.parse import urlparse, parse_qs
             params = parse_qs(urlparse(self.path).query)
             q_type = params.get('type', [''])[0]
+            q_type_kr = TYPE_EN_TO_KR.get(q_type, q_type)
             count = int(params.get('count', ['1'])[0])
             uid = params.get('uid', [''])[0]
 
@@ -108,7 +125,7 @@ class AppHandler(http.server.SimpleHTTPRequestHandler):
                 return (q.get('passage', '') or '')[:80].replace('  ', ' ').strip()
 
             available = [q for q in question_bank
-                        if (not q_type or q.get('_type') == q_type)
+                        if (not q_type or q.get('_type') == q_type_kr or q.get('_type') == q_type)
                         and get_qid(q) not in exclude_set]
 
             # 부족하면 전체에서 (이력 무시)
@@ -133,11 +150,13 @@ class AppHandler(http.server.SimpleHTTPRequestHandler):
             data = json.loads(body) if body else {}
 
             q_type = data.get('type', '')
+            # 영어 key → 한글 _type 변환
+            q_type_kr = TYPE_EN_TO_KR.get(q_type, q_type)
             count = int(data.get('count', 1))
             exclude_set = set(data.get('exclude', []))
 
             # 미리 분류된 유형별 목록 사용 (빠름)
-            pool = question_by_type.get(q_type, question_bank) if q_type else question_bank
+            pool = question_by_type.get(q_type_kr, question_by_type.get(q_type, question_bank)) if q_type else question_bank
             if exclude_set:
                 available = [q for q in pool if get_qid(q) not in exclude_set]
             else:
