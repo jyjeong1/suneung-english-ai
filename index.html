@@ -685,6 +685,36 @@ body {
       <div class="title">글의 순서</div>
       <div class="desc">단락 배열</div>
     </div>
+    <div class="menu-item" onclick="startTypeTraining('purpose')">
+      <div class="emoji">✉️</div>
+      <div class="title">글의 목적</div>
+      <div class="desc">18번 유형</div>
+    </div>
+    <div class="menu-item" onclick="startTypeTraining('mood')">
+      <div class="emoji">😊</div>
+      <div class="title">심경 추론</div>
+      <div class="desc">19번 유형</div>
+    </div>
+    <div class="menu-item" onclick="startTypeTraining('claim')">
+      <div class="emoji">✍️</div>
+      <div class="title">필자의 주장</div>
+      <div class="desc">20번 유형</div>
+    </div>
+    <div class="menu-item" onclick="startTypeTraining('title')">
+      <div class="emoji">🏷️</div>
+      <div class="title">제목 추론</div>
+      <div class="desc">24번 유형</div>
+    </div>
+    <div class="menu-item" onclick="startTypeTraining('irrelevant')">
+      <div class="emoji">✂️</div>
+      <div class="title">무관한 문장</div>
+      <div class="desc">35번 유형</div>
+    </div>
+    <div class="menu-item" onclick="startTypeTraining('summary')">
+      <div class="emoji">📝</div>
+      <div class="title">요약문 완성</div>
+      <div class="desc">40번 유형</div>
+    </div>
   </div>
 
   <!-- 공지 & 갤러리 -->
@@ -2012,8 +2042,14 @@ const TYPE_NAMES = {
   insert: '문장 삽입',
   grammar: '어법 판단',
   vocab: '어휘 적절성',
-  main_idea: '요지 파악',
+  main_idea: '요지/주제',
   order: '글의 순서',
+  purpose: '글의 목적',
+  mood: '심경 추론',
+  claim: '필자의 주장',
+  title: '제목 추론',
+  irrelevant: '무관한 문장',
+  summary: '요약문 완성',
 };
 
 const TYPE_INSTRUCTIONS = {
