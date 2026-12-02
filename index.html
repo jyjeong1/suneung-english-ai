@@ -792,7 +792,7 @@ body {
       <span class="type-badge" id="quizTypeBadge">빈칸 추론</span>
       <span class="timer" id="quizTimer">01:30</span>
     </div>
-    <p style="font-size:16px; color:#ffd700; font-weight:800; margin-bottom:14px;" id="quizInstruction">
+    <p style="font-size:16px; color:#ff3333; font-weight:800; margin-bottom:14px;" id="quizInstruction">
       다음 글의 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.
     </p>
     <div class="passage" id="quizPassage"></div>
@@ -2859,7 +2859,7 @@ function renderQuestion() {
   const qidBadge = q._qid ? ' <span style="margin-left:6px;font-size:10px;font-weight:600;color:#666;background:#f0f0f0;padding:2px 6px;border-radius:4px;">' + q._qid + '</span>' : '';
   const reviewedMark = q._reviewed ? ' <span style="margin-left:4px;font-size:11px;font-weight:700;color:#1a8f3c;background:#e8f5e9;padding:2px 6px;border-radius:4px;">감수완료</span>' : ' <span style="margin-left:4px;font-size:11px;font-weight:600;color:#888;background:#f0f0f0;padding:2px 6px;border-radius:4px;">AI 생성</span>';
   document.getElementById('quizTypeBadge').innerHTML = (q.type || TYPE_NAMES[q._type]) + ' <span style="margin-left:8px;font-size:12px;font-weight:800;color:#fff;background:' + diffColor + ';padding:2px 8px;border-radius:4px;">' + diffLabel + '</span>' + qidBadge + reviewedMark;
-  document.getElementById('quizInstruction').textContent = TYPE_INSTRUCTIONS[q._type];
+  document.getElementById('quizInstruction').textContent = TYPE_INSTRUCTIONS[q._type] || TYPE_INSTRUCTIONS[q.type] || '';
 
   // 지문
   let passageHtml = q.passage.replace(/\n/g, '<br>');
