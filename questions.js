@@ -4349,7 +4349,7 @@ const QUESTION_BANK = [
       "④ (B)-(C)-(A)",
       "⑤ (C)-(A)-(B)"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "[지문 해석]\n한 식물학자는 나무 묘목이 군집된 심기에서 더 잘 생존하는지를 검사했다.\n\n(A) 그러한 집단에서 인접한 줄기들은 바람 노출을 줄이고 가장 더운 시간에 그늘을 만들었다.\n\n(B) 식물학자는 한 묘목 세트는 멀리 떨어져 심고 다른 하나는 촘촘하게 간격을 두고 심었다.\n\n(C) 이러한 보호 작용은 군집된 묘목이 고립된 묘목보다 더 높은 생존율을 보인 이유를 설명해주었다.\n\n[주요 어휘]\nbotanist : 식물학자\nseedling : 묘목, 어린 나무\nclustered : 무리 지은, 집단을 이룬\nsurvive : 생존하다, 살아남다\ntightly spaced : 촘촘하게 배치된\nneighboring : 인접한, 옆의\nwind exposure : 바람에 노출\nshade : 그늘\nprotection : 보호\nisolated : 고립된, 떨어진\nrate : 비율, 속도\nexplained : 설명했다\n\n[해설]\n정답은 ③ (B)-(A)-(C)입니다. 도입문에서 '군집 심기의 생존율'이라는 연구 주제를 제시한 뒤, (B)의 'The botanist'가 도입문의 주어를 받으며 멀리 심기와 촘촘하게 심기라는 두 가지 실험 조건을 설정합니다. (A)의 'In those groups'는 (B)에서 언급된 'tightly spaced groups'를 직접 지시하며, 바람 차단과 그늘 형성이라는 메커니즘을 설명합니다. (C)의 'This protection'은 (A)에서 묘사한 바람 감소와 그늘 효과를 하나의 보호 작용으로 묶어 받으며, 군집 묘목의 높은 생존율이라는 최종 결론으로 연결됩니다. 따라서 실험 설계(B) → 보호 메커니즘(A) → 생존율 결론(C)의 순서가 성립합니다.\n\n[오답 해설]\n①번: 지문의 도입부(A)부터 시작하면 \"In those groups\"의 지시 대상이 명확하지 않아 문맥이 끊긴다. 실험 설정이 먼저 제시되어야 한다.\n\n②번: (A)-(C)-(B) 순서로는 (A)의 \"In those groups\"가 아직 언급되지 않은 대상을 가리키고, 결론(C) 이후에 실험 방법(B)이 나와 논리적 흐름이 역순이 된다.\n\n③번: (B)에서 실험 설정을 제시한 후, (A)에서 그 그룹에서 일어난 현상을 설명하고, (C)에서 그 현상이 결과를 설명한다는 논리적 인과관계가 완성된다.\n\n④번: (B)-(C)-(A) 순서는 실험 설정 후 곧바로 결론(C)을 제시하고 그 근거(A)를 뒤에 배치하여 인과관계의 순서가 뒤바뀐다.\n\n⑤번: (C)부터 시작하면 \"This protection\"이 무엇을 의미하는지 앞뒤 문맥이 없어 의미 파악이 불가능하다.",
     "wrong_explanations": {},
     "_reviewed": false,
@@ -4367,7 +4367,7 @@ const QUESTION_BANK = [
       "④ (B)-(A)-(C)",
       "⑤ (B)-(C)-(A)"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "[지문 해석]\n한 기자가 널리 공유된 사진을 조사했다.\n\n(C) 그녀는 먼저 그 사진이 널리 유포된 캡션에 기재된 위치와 날짜와 원본 사진을 대조했다.\n\n(B) 기록 보관소에서 확인한 결과 진정한 사진은 그 캡션에 명시된 사건보다 훨씬 이전에 촬영되었음이 드러났다.\n\n(A) 이러한 불일치는 인증된 이미지라도 그에 따른 설명이 거짓이면 사람들을 오도할 수 있다는 것을 보여주었다.\n\n[주요 어휘]\ninvestigate : 조사하다\nwidely shared : 광범위하게 공유된\ndiscrepancy : 불일치, 모순\nauthentic : 진정한, 본물의\nmislead : 오도하다, 잘못 인도하다\naccompanying : 함께 따르는, 동반되는\narchive : 기록 보관소\ngenuine : 진정한, 실제의\ncirculated : 유포된, 널리 퍼진\ncaption : 설명문, 캡션\n\n[해설]\n정답은 ①번 (C)→(B)→(A)입니다. 도입문의 \"She investigated\"에 이어, (C)의 \"She first checked\"가 부사 first를 통해 조사의 첫 단계임을 명시합니다. (C)에서 \"its widely circulated caption\"의 위치·날짜를 확인한 후, (B)의 \"The archive\"가 그 확인 작업의 구체적 결과로서 \"that caption\"(지시 형용사 that이 (C)의 캡션을 지칭)에 명시된 사건보다 사진이 훨씬 이전에 촬영되었음을 밝힙니다. 마지막으로 (A)의 \"This discrepancy\"(지시 형용사 this가 (B)에서 발견된 날짜 불일치를 직접 지칭)가 '진짜 사진도 거짓 설명이 붙으면 오도한다'는 일반적 교훈을 도출합니다. 따라서 확인(C) → 발견(B) → 결론(A)이라는 조사 절차의 시간순이 완성됩니다.\n\n[오답 해설]\n①번: 정답. 기자가 먼저 사진과 캡션을 확인하고(C), 아카이브에서 불일치를 발견하며(B), 최종적으로 진정한 사진도 잘못된 설명이 있으면 오도할 수 있다는 결론(A)에 도달하는 논리적 순서를 따른다.\n\n②번: 오답. (A)의 \"This discrepancy\"가 가리킬 선행 내용이 없으며, 결론을 먼저 제시하고 검증 과정을 뒤에 배치하여 논리적 흐름이 역순이 된다.\n\n③번: 오답. (A)의 결론이 (C)보다 앞에 오면, 아직 확인되지 않은 내용에 대한 결론을 미리 제시하는 것이 되어 인과 관계가 맞지 않는다.\n\n④번: 오답. (B)의 아카이브 발견 결과를 (C)의 초기 확인보다 먼저 제시하여, \"that caption\"이 가리킬 대상이 없으므로 조사 절차의 순서가 뒤바뀐다.\n\n⑤번: 오답. (B)에서 (C)로 이어지는 전개가 자연스럽지 않으며, 아카이브 발견이 초기 확인보다 먼저 나온다는 점에서 시간 순서상 모순이 생긴다.",
     "wrong_explanations": {},
     "_reviewed": false,
@@ -4385,7 +4385,7 @@ const QUESTION_BANK = [
       "④ (A)-(C)-(B)",
       "⑤ (C)-(A)-(B)"
     ],
-    "answer": 4,
+    "answer": 3,
     "explanation": "[지문 해석]\n한 연구자가 학생들의 자신감을 그들의 실제 시험 성적과 비교했다.\n\n(A) 학생들은 일련의 연습 시험에 대한 피드백을 받기 전에 자신의 성적을 예측했다.\n\n(B) 이러한 반복적인 비교를 통해, 그들의 성적이 즉시 올라가지 않았음에도 불구하고 이후의 예측은 더욱 정확해졌다.\n\n(C) 각 시험 후, 그들은 이러한 예측을 실제 결과와 비교하고 자신의 실수를 검토했다.\n\n[주요 어휘]\nconfidence : 확신, 자신감\nactual : 실제의, 실제로 일어난\npredict : 예측하다, 예상하다\nfeedback : 피드백, 반응\nseries : 일련의, 연속\ncomparison : 비교, 대조\nrepeated : 반복된, 되풀이되는\naccurate : 정확한, 정밀한\nexamine : 검토하다, 살펴보다\nimmediately : 즉시, 곧바로\n\n[해설]\n정답은 ④ (A)-(C)-(B)입니다.\n\n제시문은 연구자가 학생들의 자신감과 실제 성적을 비교했다는 연구 배경을 제시합니다. (A)는 \"Students predicted their scores before receiving feedback\"으로 연구의 첫 단계인 사전 예측 행위를 서술하며, 제시문의 \"confidence\"를 \"predicted their scores\"로 구체화합니다. (C)의 \"those predictions\"는 (A)에서 학생들이 한 예측을 직접 가리키는 지시어이므로, (C)는 반드시 (A) 뒤에 와야 합니다. \"After each test\"라는 시간 표현은 (A)의 사전 예측 → 시험 → 사후 비교라는 시간 순서를 명확히 합니다. (B)의 \"that repeated comparison\"은 (C)에서 서술한 예측과 결과의 비교 행위를 가리키며, \"their later predictions became more accurate\"로 반복 비교의 최종 효과를 제시합니다. 양보절 \"even when their scores did not rise immediately\"는 예측 정확성 향상이 성적 향상과 무관하게 나타났음을 강조하여 결론을 완성합니다.\n\n[오답 해설]\n①번: (A)-(B)-(C)는 (B)의 \"that repeated comparison\"이 (C)의 비교 과정보다 먼저 나와, 아직 서술되지 않은 비교를 지시어로 가리키게 되어 응집성이 깨집니다.\n\n②번: (B)-(A)-(C)는 (B)의 \"that repeated comparison\"이 첫 문단에 오면 선행사가 없고, 결론이 도입보다 앞서 나옵니다.\n\n③번: (B)-(C)-(A)는 ②번과 마찬가지로 결론이 먼저 나오며, (A)의 사전 예측이 마지막에 오면 시간 순서가 완전히 역전됩니다.\n\n④번: (A)-(C)-(B)가 정답입니다.\n\n⑤번: (C)-(A)-(B)는 (C)의 \"those predictions\"가 첫 문단에 오면 아직 예측 행위가 서술되지 않아 지시어가 가리킬 대상이 없습니다.",
     "wrong_explanations": {},
     "_reviewed": false,
@@ -4439,7 +4439,7 @@ const QUESTION_BANK = [
       "④ (B)-(C)-(A)",
       "⑤ (C)-(A)-(B)"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "[지문 해석]\n어느 작곡가가 하루 중 다른 시간대의 자연음을 녹음했다.\n\n(A) 그 작곡가는 동일한 장비를 사용하여 같은 공원을 새벽에 녹음한 후 일몰 이후에 다시 녹음했다.\n\n(B) 그녀는 이러한 음향의 차이를 작곡에 담아내어 청취자들이 익숙한 환경의 변화를 주목하도록 유도했다.\n\n(C) 두 녹음을 비교해보니 새벽 녹음에는 저녁 녹음에 없는 새소리와 발걸음 소리가 포함되어 있었다.\n\n[주요 어휘]\ncomposer : 작곡가\nrecord : 녹음하다\nnatural sounds : 자연음\nidentical equipment : 동일한 장비\ncompare : 비교하다\nbirdsong : 새의 지저귐\nabsent from : ~에 없는\nweave : 짜다, 엮다\ncontrast : 대조, 대비\ncomposition : 곡, 작품\nencourage : 장려하다, 권장하다\nnotice : 알아차리다, 주목하다\n\n[해설]\n정답은 ③번 (A)→(C)→(B)입니다. 도입문에서 '다른 시간대의 자연음을 녹음했다'는 배경을 제시한 후, (A)가 \"The composer recorded the same park at dawn and again after sunset\"으로 녹음 행위의 구체적 내용을 서술합니다. (C)의 \"When she compared the recordings\"에서 정관사 the가 (A)에서 언급된 두 녹음을 가리키며, \"the dawn track\"과 \"the evening one\"이 (A)의 dawn과 after sunset을 각각 받아 비교 결과를 제시합니다. 마지막으로 (B)의 \"those contrasts\"는 지시 형용사 those가 (C)에서 발견된 새소리·발걸음 소리의 차이를 가리키며, 이를 \"a composition\"에 엮어 최종 창작 결과물로 연결합니다. 따라서 녹음 실행(A) → 비교·발견(C) → 작품 완성(B)이라는 시간순 인과 흐름이 완성됩니다.\n\n[오답 해설]\n①번: (A)-(B)-(C)는 녹음 → 작곡 → 비교 순서인데, 작곡을 하기 전에 먼저 녹음을 비교해야 하므로 논리적 순서가 맞지 않습니다.\n\n②번: (B)-(A)-(C)는 \"그 대조들을 작곡에 짜넣었다\"는 (B)가 먼저 나오는데, 대조를 발견하기 전에 작곡할 수 없으므로 인과관계가 성립하지 않습니다.\n\n③번: (A)-(C)-(B)는 녹음 → 녹음 비교 후 차이 발견 → 그 차이를 작곡에 활용이라는 완벽한 시간 순서와 인과관계를 이루므로 정답입니다.\n\n④번: (B)-(C)-(A)는 작곡이 녹음보다 먼저 나오는 역순이며, \"녹음을 비교했을 때\"라는 (C)의 시간 설정이 (A) 이전에 올 수 없으므로 불가능합니다.\n\n⑤번: (C)-(A)-(B)는 비교 결과가 녹음 행위보다 먼저 나오는 모순이며, 결과 없는 작곡 행위도 말이 되지 않습니다.",
     "wrong_explanations": {},
     "_reviewed": false,
@@ -4457,7 +4457,7 @@ const QUESTION_BANK = [
       "④ (B)-(C)-(A)",
       "⑤ (C)-(A)-(B)"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "[지문 해석]\n한 지역 시장에서 소규모 생산자들을 위해 테이블을 확보했다.\n\n(A) 그 재배자들이 도착하자 쇼핑객들은 대형 공급업체에서는 좀처럼 볼 수 없는 특이한 품종들을 만나게 되었다.\n\n(B) 시장은 처음에 소량의 계절 수확만을 생산하는 재배자들을 위해 여러 판매대를 확보했다.\n\n(C) 그러나 수확량이 주마다 달랐기 때문에, 주최자들은 더 큰 다양성을 제공하려면 유연한 계획이 필요하다는 것을 깨닫게 되었다.\n\n[주요 어휘]\nreserve : 예약하다, (특정 목적으로) 남겨두다\nproducer : 생산자\ngrower : 재배자, 농부\nencounter : 마주치다, 접하다\nvariety : 다양성, 여러 종류\nsupplier : 공급자, 납품업체\nstall : 노점, 판매대\nseasonal : 계절의, 계절에 따른\nharvest : 수확\nvary : 다양하다, 변하다\norganizer : 주최자, 조직자\nflexible : 유연한, 융통성 있는\n\n[해설]\n정답은 ① (B)-(A)-(C)입니다.\n\n제시문은 지역 시장이 소규모 생산자를 위해 테이블을 확보했다는 배경을 소개합니다. (B)는 \"The market first reserved several stalls\"로 제시문의 \"reserved tables\"를 구체화하면서, \"first\"라는 시간 부사가 이것이 첫 번째 조치임을 나타냅니다. \"growers who produced only small seasonal harvests\"는 제시문의 \"small producers\"를 상세히 설명합니다. (A)의 \"those growers\"는 (B)에서 소개된 소규모 재배자들을 직접 가리키는 지시어이므로, (A)는 (B) 바로 뒤에 와야 합니다. (A)는 재배자들이 도착한 후 쇼핑객들이 특이한 품종을 만나게 된 긍정적 결과를 서술합니다. (C)의 \"Yet\"은 앞의 긍정적 결과에 대한 역접 연결어로, (A)의 다양한 품종이라는 장점에 대비하여 수확량의 불규칙성이라는 과제를 제시합니다. \"the harvests\"는 (B)의 \"seasonal harvests\"를 다시 받으며, 최종적으로 유연한 계획이라는 교훈으로 마무리됩니다.\n\n[오답 해설]\n①번: (B)-(A)-(C)가 정답입니다.\n\n②번: (A)-(B)-(C)는 (A)의 \"those growers\"가 첫 문단에 오면 아직 재배자들이 소개되기 전이므로 지시어의 선행사가 불명확합니다. 제시문의 \"small producers\"만으로는 \"growers\"와 직접 연결되기 어렵습니다.\n\n③번: (A)-(C)-(B)는 ②번과 같은 지시어 문제에 더해, (B)의 \"first\"라는 시간 표현이 마지막 문단에 오면 시간 순서가 역전됩니다.\n\n④번: (B)-(C)-(A)는 (B) 뒤에 바로 (C)가 오면 \"Yet\"의 역접이 연결할 긍정적 결과가 빠져 있습니다. 판매대를 확보한 것 자체에 대해 \"Yet\"으로 전환하면 수확량 변동과의 논리적 연결이 약해집니다.\n\n⑤번: (C)-(A)-(B)는 \"Yet\"으로 시작하는 (C)가 첫 문단이 되면 역접할 선행 내용이 없어 접속 관계가 성립하지 않습니다.",
     "wrong_explanations": {},
     "_reviewed": false,
@@ -5771,7 +5771,7 @@ const QUESTION_BANK = [
       "그녀는 기억이 장면의 중립적인 복사본을 보존할 것이라고 기대했다.",
       "기억이 장면의 형태를 왜곡할 때는 이전 관찰을 버려야 한다."
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "[지문 해석]\n한 화가가 기억으로 그린 스케치와 현장에서 그린 스케치를 비교했다. 그녀는 기억이 그 장면을 중립적으로 보존할 것이라고 예상했다. 첫 번째 해석은 쉽게 눈에 띄는 특징에 초점을 맞췄기 때문에 타당해 보였다. 그러나 기억으로 그린 그림들은 그녀의 주의를 끌었던 형태들을 과장했다. 이것이 이전의 관찰을 쓸모없게 만들지는 않았다. 오히려 원래의 설명이 중요한 조건을 놓쳤음을 보여주었다. 기억하기는 수동적 저장이 아니라 선택적 재구성인 것이다.\n\n[주요 어휘]\ncompare : 비교하다\npreserve : 보존하다, 유지하다\nneutral : 중립적인, 객관적인\nplausible : 그럴듯한, 타당한\nexaggerate : 과장하다\nattract : 끌다, 주목하게 하다\nreveal : 드러내다, 밝히다\ncondition : 조건, 상황\nselective : 선별적인, 골라서 하는\nreconstruction : 재구성\npassive : 수동적인\nstorage : 저장, 보관\n\n[해설]\n초기 기대와 다른 관찰을 통해 얻은 제한적인 결론이 요지입니다. 다른 선택지는 단정적 일반화 또는 근거 없는 판단입니다.\n\n[오답 해설]\n①번: ①은 기억으로 그린 스케치가 현장 스케치보다 원래 장면을 더 정확하게 보존한다고 주장하지만, 지문에서는 오히려 기억 드로잉이 화가의 주의를 끌었던 형태를 과장했다(exaggerated the shapes that had attracted her attention)고 명시하므로 지문의 내용과 정반대이다.\n\n②번: ②는 첫 번째 해석이 추가 관찰을 통해 궁극적으로 옳다고 증명되었다고 하지만, 지문에서는 원래의 설명이 중요한 조건을 놓쳤음(the original explanation had missed an important condition)이 드러났다고 했으므로 첫 번째 해석이 옳다는 것은 지문의 내용과 다르다.\n\n④번: ④는 기억이 중립적인 복사본을 보존할 것이라는 화가의 기대가 모든 상황에서 정당하다고 주장하지만, 지문에서는 그 기대가 충족되지 않았으며 기억은 선택적 재구성임이 밝혀졌으므로 이 선택지는 지문의 결론과 반대되는 내용이다.\n\n⑤번: ⑤는 기억이 형태를 왜곡할 때 이전 관찰을 폐기해야 한다고 하지만, 지문에서는 이전 관찰이 쓸모없어진 것이 아니라(did not make the earlier observation useless) 오히려 원래 설명이 놓친 중요한 조건을 드러냈다고 했으므로 지문의 내용과 다르다.",
     "wrong_explanations": {},
     "_reviewed": false,
