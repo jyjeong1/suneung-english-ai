@@ -1476,11 +1476,11 @@ const QUESTION_BANK = [
     "passage": "Mina checked the clock on the wall for the third time in five minutes. The auditorium doors were still closed, but she could hear the murmur of hundreds of voices inside. She pressed her palms together, trying to stop them from trembling. When the doors finally opened, she walked down the aisle on legs that felt as though they belonged to someone else. Standing at the podium, she looked out at a sea of unfamiliar faces and her mind went completely blank. Her first sentence came out in a whisper that barely reached the front row. Then, from somewhere in the middle, she caught sight of her best friend giving her a thumbs-up, and a few classmates began nodding along to her words. Something loosened in her chest. Her voice grew steadier with each sentence, filling the room more naturally than she had ever imagined possible. By the time the moderator opened the floor for questions, Mina found herself leaning forward eagerly, genuinely enjoying the exchange of ideas. She stepped off the stage with a smile she could not contain, already thinking about what she would say differently next time.",
     "given_sentence": null,
     "choices": [
-      "① 지루한 → 흥분한",
-      "② 긴장한 → 자신감 있는",
-      "③ 화난 → 실망한",
-      "④ 편안한 → 겁먹은",
-      "⑤ 자신감 있는 → 부끄러운"
+      "① bored → excited",
+      "② nervous → confident",
+      "③ angry → disappointed",
+      "④ relaxed → frightened",
+      "⑤ confident → ashamed"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n미나는 5분 사이에 세 번째로 벽시계를 확인했다. 강당 문은 아직 닫혀 있었지만, 안에서 수백 명의 웅성거리는 소리가 들렸다. 그녀는 떨리는 손을 멈추려고 두 손을 꼭 맞잡았다. 마침내 문이 열리자, 마치 남의 다리인 것처럼 느껴지는 다리로 복도를 걸어 내려갔다. 연단에 서서 낯선 얼굴들의 바다를 바라보니 머릿속이 완전히 하얘졌다. 첫 문장은 앞줄에 간신히 닿을 정도의 속삭임으로 나왔다. 그때 중간 어딘가에서 가장 친한 친구가 엄지를 치켜세우는 것이 눈에 들어왔고, 몇몇 반 친구들이 그녀의 말에 고개를 끄덕이기 시작했다. 가슴속에서 무언가가 풀려나갔다. 문장이 이어질수록 목소리가 안정되어 갔고, 상상했던 것보다 훨씬 자연스럽게 강당을 채웠다. 사회자가 질문 시간을 열었을 때, 미나는 자신도 모르게 몸을 앞으로 기울이며 의견 교환을 진심으로 즐기고 있었다. 그녀는 감출 수 없는 미소를 지으며 무대에서 내려왔고, 벌써 다음에는 무엇을 다르게 말할지 생각하고 있었다.\n\n[주요 어휘]\n1. auditorium : 강당, 공연장\n2. murmur : 웅성거림, 속삭임\n3. trembling : 떨리는\n4. aisle : 복도, 통로\n5. podium : 연단, 강연대\n6. go blank : 머리가 하얘지다\n7. thumbs-up : 엄지를 치켜세우기, 격려 표시\n8. nod along : 고개를 끄덕이며 동조하다\n9. steadier : 더 안정된 (steady의 비교급)\n10. moderator : 사회자, 진행자\n11. eagerly : 열심히, 간절히\n12. contain : 억누르다, 담다\n\n[해설]\n미나는 처음에 손이 떨리고, 다리에 힘이 없으며, 머릿속이 하얘지는 등 극심한 긴장 상태를 보여준다. 그러나 친구들의 격려를 계기로 목소리가 안정되고, 질문 시간을 즐기며, 무대에서 미소를 지으며 내려오는 등 자신감 있는 모습으로 변화한다. 따라서 '긴장한 → 자신감 있는'이 가장 적절하다.\n\n[오답 해설]\n① 지루한 → 흥분한: 미나는 처음에 지루함이 아닌 긴장감을 느끼고 있었다. 손이 떨리고 머릿속이 하얘진 것은 지루함의 증거가 아니므로 초기 감정이 일치하지 않는다.\n③ 화난 → 실망한: 지문 전체에 분노나 실망의 감정적 단서가 전혀 나타나지 않는다. 미나는 불안에서 시작하여 긍정적 감정으로 변하므로 부정적 감정의 연속인 이 선지는 적절하지 않다.\n④ 편안한 → 겁먹은: 미나는 처음부터 떨림과 긴장을 보이므로 '편안한'이라는 초기 감정이 지문과 모순되며, 감정 변화의 방향도 정반대이다.\n⑤ 자신감 있는 → 부끄러운: 미나는 처음에 자신감이 없었고(떨림, 속삭임), 끝에서는 미소를 지으며 즐거워했으므로 시작과 끝 모두 지문의 감정과 반대이다.",
@@ -1497,11 +1497,11 @@ const QUESTION_BANK = [
     "passage": "Daniel opened the envelope expecting news of a scholarship. Instead, he learned that he had not been selected. He sat quietly for a while, disappointed by months of effort that seemed wasted. Later, his teacher pointed out how much his research skills had grown and encouraged him to apply again. Daniel began outlining a stronger proposal.",
     "given_sentence": null,
     "choices": [
-      "기쁜 → 혼란스러운",
-      "무관심한 → 격분한",
-      "실망한 → 희망에 찬",
-      "두려운 → 부끄러운",
-      "자랑스러운 → 질투하는"
+      "① delighted → confused",
+      "② indifferent → furious",
+      "③ disappointed → hopeful",
+      "④ fearful → ashamed",
+      "⑤ proud → jealous"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n다니엘은 장학금 소식을 기대하며 봉투를 열었다. 그러나 그는 자신이 선발되지 않았다는 것을 알게 되었다. 그는 한동안 조용히 앉아 있었는데, 수개월간의 노력이 헛수고인 것 같아 실망했다. 나중에 그의 선생님은 그의 연구 능력이 얼마나 향상되었는지 지적해 주었고 다시 지원할 것을 격려했다. 다니엘은 더욱 견고한 제안서를 작성하기 시작했다.\n\n[주요 어휘]\nenvelope : 봉투\nscholarship : 장학금\nselected : 선택된\ndisappointed : 실망한\nwasted : 낭비된\nresearch skills : 연구 능력\nencouraged : 격려하다\nproposal : 제안서, 계획안\noutlining : 개요를 잡다\nstronger : 더 강한, 더 나은\n\n[해설]\n장학금 탈락으로 실망했다가 재도전 가능성을 보고 희망을 얻습니다.\n\n[오답 해설]\n①번: Daniel은 장학금 소식을 기대했으므로 처음부터 기쁜 상태가 아니었고, 혼란스러워 보이지도 않습니다. 지문의 감정 변화와 맞지 않습니다.\n\n②번: Daniel은 장학금 결과에 대해 명백히 실망감을 드러냈으므로 무관심하지 않았고, 분노하는 모습도 보이지 않습니다.\n\n③번: Daniel은 처음에 노력이 낭비되었다고 느껴 \"disappointed\"하지만, 선생님의 격려 후 \"stronger proposal\"을 작성하기 시작하며 \"hopeful\"로 변합니다. 문맥상 명확한 감정 변화를 나타냅니다.\n\n④번: 지문에서 Daniel이 두려움이나 수치심을 느끼는 모습은 나타나지 않습니다. 단순히 실망감과 그 이후의 희망만 드러납니다.\n\n⑤번: Daniel이 자신의 성과를 자랑스러워하거나 질투심을 보이는 내용이 없습니다. 지문의 감정 흐름과 무관합니다.",
@@ -1518,11 +1518,11 @@ const QUESTION_BANK = [
     "passage": "When Hana entered the unfamiliar forest trail, every rustle in the bushes made her stop. She worried that she had taken the wrong turn. Soon she found the official trail marker and recognized the distant tower from her map. She slowed her breathing and continued, enjoying the sound of birds around her.",
     "given_sentence": null,
     "choices": [
-      "불안한 → 안도한",
-      "기쁜 → 분개한",
-      "차분한 → 겁에 질린",
-      "실망한 → 화가 난",
-      "호기심 있는 → 죄책감을 느끼는"
+      "① anxious → relieved",
+      "② delighted → indignant",
+      "③ calm → terrified",
+      "④ disappointed → angry",
+      "⑤ curious → guilty"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n하나가 낯선 숲길에 들어섰을 때, 수풀에서 나는 작은 소리마다 그녀는 발을 멈췄다. 길을 잘못 들었을 것이라는 불안감이 들었다. 곧 공식 이정표를 발견했고 지도에서 본 멀리 있는 탑을 알아보았다. 그녀는 숨을 고르고 걸음을 이어갔으며, 주변에서 울어대는 새소리를 즐기며 길을 걸었다.\n\n[주요 어휘]\nunfamiliar : 낯선, 익숙하지 않은\nrustle : (바스락거리는) 소리\ntrail marker : 길 표지, 경로 표시\nrecognize : 알아보다, 인식하다\ndistant : 먼\nanxiety : 불안감, 걱정\nrelief : 안도감, 완화\nbreathing : 숨, 호흡\ntake the wrong turn : 잘못된 방향으로 가다\nenjoy : 즐기다\n\n[해설]\n길을 잃었을까 불안했다가 이정표를 확인하고 안도합니다.\n\n[오답 해설]\n①번: 정답. 지문에서 Hana는 처음에 \"every rustle\"에 멈추고 길을 잃을까 \"worried\"하다가, 표지판을 발견하고 지도상의 탑을 인식한 후 \"breathing을 느리게\"하고 \"enjoying\"하며 계속 진행하므로 불안에서 안도로의 심경 변화가 명확히 드러난다.\n\n②번: 오답. 지문에서 Hana가 처음부터 기쁨(joyful)을 느꼈다는 증거가 없으며, 끝까지 분노(resentful)로 변한다는 내용도 없다.\n\n③번: 오답. 처음 불안(anxious)한 상태는 맞지만, 지문은 최종적으로 안도하며 새소리를 즐기는 모습을 보이므로 공포(terrified)로 악화되지 않는다.\n\n④번: 오답. Hana가 실망(disappointed)한 상태라는 구체적 증거가 없으며, 지문 끝에서 분노(angry)를 드러내는 표현이 전혀 없다.\n\n⑤번: 오답. 호기심(curious)과 죄책감(guilty) 모두 지문의 맥락에서 주된 심경이 아니며, 지문은 안전성 확인에 따른 정서 변화를 다룬다.",
@@ -1539,11 +1539,11 @@ const QUESTION_BANK = [
     "passage": "Leo had been looking forward to the outdoor concert all week. When dark clouds gathered and the organizers announced its cancellation, he sighed and put away his ticket. A moment later, a message arrived: the musicians would perform an acoustic set inside the library. Leo grabbed his coat and hurried out again.",
     "given_sentence": null,
     "choices": [
-      "감사한 → 지루한",
-      "화난 → 부끄러운",
-      "두려운 → 차분한",
-      "실망한 → 기쁜",
-      "자신 있는 → 좌절한"
+      "① grateful → bored",
+      "② angry → ashamed",
+      "③ fearful → calm",
+      "④ disappointed → delighted",
+      "⑤ confident → frustrated"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n레오는 일주일 내내 야외 콘서트를 손꼽아 기다리고 있었다. 먹구름이 몰려오고 주최 측이 공연 취소를 발표하자 그는 한숨을 쉬며 표를 치워 버렸다. 그 순간 메시지가 날아왔다. 뮤지션들이 도서관 안에서 어쿠스틱 세트 공연을 진행하기로 한 것이었다. 레오는 재빨리 코트를 입고 다시 밖으로 나갔다.\n\n[주요 어휘]\nlook forward to : ~을 기대하다\ndark clouds : 먹구름\norganizers : 주최자, 운영자\nannouncement : 공고, 발표\ncancellation : 취소\nsigh : 한숨을 쉬다\nacoustic set : 어쿠스틱 공연\nhurried out : 서둘러 나가다\ngather : 모이다, 모아지다\nput away : 치워두다\n\n[해설]\n공연 취소로 실망했지만 실내 공연 소식에 기뻐합니다.\n\n[오답 해설]\n①번: Leo가 티켓을 치워두며 한숨을 쉰 것으로 보아 실망한 상태이지만, 콘서트가 취소되었다고 해서 지루해하지는 않았습니다. 감정의 변화가 맞지 않습니다.\n\n②번: 지문에서 Leo가 화내거나 부끄러워하는 모습이 나타나지 않습니다. 콘서트 취소 후 긍정적으로 대응하므로 이 감정 변화는 부적절합니다.\n\n③번: Leo는 처음부터 테러 같은 두려움을 느끼지 않았으며, 음악회 장소 변경에 대해 침착함을 유지하고 있습니다. 지문의 상황과 맞지 않습니다.\n\n④번: Leo는 콘서트 취소 소식에 한숨을 쉬며 실망(disappointed)했지만, 실내 공연 소식을 받자 즉시 코트를 입고 서둘러 나가므로 기뻐하고 만족(delighted)하는 감정으로 변합니다. 이것이 정답입니다.\n\n⑤번: Leo가 처음부터 자신감 있는 상태였다는 근거가 없으며, 계획 변경에도 불구하고 좌절하지 않고 적극적으로 대응합니다. 감정 변화가 부적절합니다.",
@@ -1560,11 +1560,11 @@ const QUESTION_BANK = [
     "passage": "Sora proudly showed her handmade robot to the judges. During the demonstration, one wheel suddenly stopped moving. She felt her face grow warm and wanted to hide the device. A judge asked her to explain the problem, and she described how she would redesign the connection. The judges praised her analysis, and she left smiling.",
     "given_sentence": null,
     "choices": [
-      "호기심 있는 → 겁먹은",
-      "당황스러운 → 용기를 얻은",
-      "편안한 → 질투하는",
-      "흥분한 → 무관심한",
-      "감사한 → 격분한"
+      "① curious → frightened",
+      "② embarrassed → encouraged",
+      "③ relaxed → jealous",
+      "④ excited → indifferent",
+      "⑤ grateful → furious"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n소라가 자신이 만든 로봇을 심사위원들에게 자랑스럽게 보여주었다. 시연 중에 한 바퀴가 갑자기 움직임을 멈췄다. 그녀는 얼굴이 화끈거리는 것을 느꼈고 그 기계를 숨기고 싶었다. 한 심사위원이 그 문제를 설명해달라고 요청했고, 그녀는 연결 부분을 어떻게 다시 설계할 것인지 설명했다. 심사위원들은 그녀의 분석을 칭찬했고, 그녀는 웃으며 떠났다.\n\n[주요 어휘]\nproudly : 자랑스럽게\nhandmade : 손으로 만든\njudges : 심사위원\ndemonstration : 시연, 실연\nwheel : 바퀴\nsuddenly : 갑자기\nstopped : 멈추다\nface grow warm : 얼굴이 화끈거리다\nhide : 숨기다\ndevice : 장치\nredesign : 다시 설계하다\nconnection : 연결\npraised : 칭찬하다\nanalysis : 분석\n\n[해설]\n시연 실패로 당황했지만 개선 계획에 대한 칭찬을 받고 격려받습니다.\n\n[오답 해설]\n①번: Sora가 처음부터 frightened 상태였다는 증거가 없으며, 지문에서 proud하게 시작하므로 curious → frightened는 맞지 않습니다.\n\n②번: 바퀴가 멈췄을 때 얼굴이 화끈거리고 숨고 싶어하는 부끄러움(embarrassed)을 느꼈고, 판사들의 칭찬 후 웃으며 떠나는 용기 또는 격려받은 상태(encouraged)로 변화합니다. ✓\n\n③번: Sora가 시연 중 문제가 발생했을 때 relaxed 상태가 아니었으며, 판사들로부터 칭찬받은 후 jealous를 느낄 이유가 없으므로 부적절합니다.\n\n④번: 지문에서 proudly 시작했지만 excited라고 명시되지 않았으며, 판사들의 긍정적 반응 이후 indifferent(무관심)해질 이유가 전혀 없습니다.\n\n⑤번: Sora가 grateful 상태라는 근거가 없으며, 판사들로부터 칭찬과 격려를 받은 후 furious(분노)를 느낄 만한 상황이 없으므로 틀렸습니다.",
@@ -1581,11 +1581,11 @@ const QUESTION_BANK = [
     "passage": "The envelope from Marcus had been sitting on Amir's desk for five days, its edges slightly curled from the humidity. Every morning he glanced at it, then quickly looked away, as if the paper itself might confirm what he dreaded most. He paced around his apartment, running his fingers through his hair, unable to shake the thought that ten years of silence had erased whatever bond they once shared. His stomach tightened each time he imagined reading words of blame or cold indifference. On the sixth morning, with trembling hands, he finally tore the seal open and unfolded the letter. The handwriting was the same messy scrawl he remembered from their school notebooks. Marcus wrote about the summer they built a treehouse together, the afternoons spent racing bicycles down the hill behind the library. At the bottom of the page, in larger letters, was an invitation to meet at their old café the following Saturday. A warmth spread through Amir's chest, and the knot in his stomach loosened for the first time in days. He grabbed his phone from the counter, already smiling as he searched for Marcus's number.",
     "given_sentence": null,
     "choices": [
-      "① 억울한 → 부끄러운",
-      "② 자신감 있는 → 불안한",
-      "③ 불안한 → 안도한",
-      "④ 지루한 → 적대적인",
-      "⑤ 기쁜 → 후회하는"
+      "① resentful → ashamed",
+      "② confident → anxious",
+      "③ anxious → relieved",
+      "④ bored → hostile",
+      "⑤ joyful → regretful"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n마커스로부터 온 봉투가 아미르의 책상 위에 5일째 놓여 있었고, 습기로 모서리가 약간 말려 있었다. 매일 아침 그는 그것을 흘끗 보다가 얼른 시선을 돌렸는데, 마치 종이 자체가 그가 가장 두려워하는 것을 확인해 줄 것만 같았다. 그는 아파트를 서성이며 머리카락 사이로 손가락을 훑었고, 10년간의 침묵이 한때 공유했던 유대감을 지워버렸을 것이라는 생각을 떨칠 수 없었다. 비난이나 차가운 무관심의 말을 읽게 될 것을 상상할 때마다 위가 조여 왔다. 6일째 아침, 떨리는 손으로 마침내 봉인을 뜯고 편지를 펼쳤다. 필체는 학교 노트에서 기억하던 그 엉성한 글씨 그대로였다. 마커스는 함께 나무 위 오두막을 만들었던 여름, 도서관 뒤 언덕에서 자전거 경주를 하던 오후를 적어 놓았다. 편지 맨 아래에는 더 큰 글씨로 다음 토요일에 그들의 옛 카페에서 만나자는 초대가 적혀 있었다. 따스한 온기가 아미르의 가슴에 퍼지고, 며칠 만에 처음으로 위의 매듭이 풀렸다. 그는 카운터에서 휴대폰을 집어 들었고, 마커스의 번호를 검색하며 이미 미소를 짓고 있었다.\n\n[주요 어휘]\n1. envelope 봉투\n2. curled 말린, 구부러진\n3. glance at ~을 흘끗 보다\n4. dread 두려워하다\n5. pace 서성이다\n6. tighten 조이다, 긴장하다\n7. indifference 무관심\n8. trembling 떨리는\n9. seal 봉인\n10. scrawl 갈겨 쓴 글씨\n11. warmth 따스함, 온기\n12. loosen 풀리다, 느슨해지다\n\n[해설]\n아미르는 편지를 열기 전 오랜 침묵이 우정을 망쳤을 것이라는 두려움에 시달리며 불안해한다(paced, stomach tightened, trembling hands). 그러나 편지 내용이 따뜻한 추억과 만남 초대임을 알게 되자 가슴에 온기가 퍼지고 위의 매듭이 풀리며 미소를 짓는 등 안도감을 느낀다. 따라서 '불안한 → 안도한'이 화자의 심경 변화를 가장 잘 나타낸다.\n\n[오답 해설]\n① 억울한 → 부끄러운: 아미르가 억울함을 느꼈다는 근거가 지문에 없으며, 편지를 읽은 후의 심경도 부끄러움이 아니라 안도와 기쁨이다.\n② 자신감 있는 → 불안한: 아미르는 처음부터 편지를 열지 못할 정도로 불안해했으므로 초반에 자신감이 있었다는 것은 지문과 모순된다.\n④ 지루한 → 적대적인: 아미르는 편지에 대해 무관심하거나 지루해한 것이 아니라 두려움을 느꼈고, 편지를 읽은 후에도 적대감이 아닌 따스함을 느꼈다.\n⑤ 기쁜 → 후회하는: 아미르는 처음에 기뻐한 것이 아니라 불안해했으며, 편지를 읽은 후에도 후회가 아닌 안도감을 느꼈다.",
@@ -1602,11 +1602,11 @@ const QUESTION_BANK = [
     "passage": "After months of training, Jisoo stood at the starting line feeling eager to test herself. But halfway through the race, she twisted an ankle and had to stop. She watched others finish while sitting beside the track, frustrated that she could not complete the course.",
     "given_sentence": null,
     "choices": [
-      "의욕적인 → 좌절한",
-      "죄책감을 느끼는 → 자랑스러운",
-      "두려운 → 홀가분한",
-      "실망한 → 흥분한",
-      "부끄러운 → 감사하는"
+      "① motivated → frustrated",
+      "② guilty → proud",
+      "③ fearful → relieved",
+      "④ disappointed → excited",
+      "⑤ ashamed → grateful"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n몇 개월간의 훈련을 마친 지수는 출발선에 서서 자신의 실력을 시험해보고 싶은 열정으로 가득 찼다. 하지만 경주 중반에 발목을 삐끗하게 되어 계속 나아갈 수 없었다. 그녀는 트랙 옆에 앉아 다른 선수들이 결승선을 통과하는 것을 지켜봐야 했고, 결국 완주하지 못한 자신의 상황에 답답함을 느꼈다.\n\n[주요 어휘]\n1. training : 훈련, 연습\n2. starting line : 출발선\n3. eager : 열망하는, 간절한\n4. halfway through : ~의 중간쯤에\n5. twisted an ankle : 발목을 삐끗하다\n6. frustrated : 답답한, 좌절한\n7. complete the course : 과정/코스를 마치다\n8. test oneself : 자신의 실력을 시험해보다\n9. sit beside the track : 트랙 옆에 앉다\n10. finish : 완주하다, 끝내다\n\n[해설]\n경주 전 기대감에서 부상 후 좌절로 심경이 변화합니다.\n\n[오답 해설]\n①번: 정답. 지문에서 Jisoo는 처음에 \"eager to test herself\"로 시작했으나, 발목을 삐끗하고 완주하지 못한 후 \"frustrated\"라고 명시되어 있어 심경의 변화를 정확히 나타낸다.\n\n②번: 오답. 지문에는 죄책감이나 자책에 대한 언급이 없으며, 완주하지 못했다는 것이 자신의 잘못이 아니라 부상 때문임이 명확하므로 부적절하다.\n\n③번: 오답. Jisoo가 처음부터 두렵거나 불안해하지 않았으며, 부상 후에도 안심하거나 편안해한다는 내용이 지문에 없으므로 맞지 않다.\n\n④번: 오답. 지문에서 Jisoo는 완주하지 못해 좌절감을 느꼈으며, 부상 후 경기를 마친 후 환희나 기쁨의 감정이 드러나지 않으므로 부적절하다.\n\n⑤번: 오답. 지문에는 수치심이나 감사의 감정이 표현되어 있지 않으며, Jisoo는 완주하지 못한 것에 대해 답답함을 느끼고 있을 뿐이다.",
@@ -1623,11 +1623,11 @@ const QUESTION_BANK = [
     "passage": "Noah was annoyed when his younger brother knocked over a model bridge he had spent days building. He raised his voice, but then saw that his brother was crying and had been trying to help move it. Noah took a breath, showed him the broken pieces, and suggested that they repair the bridge together.",
     "given_sentence": null,
     "choices": [
-      "자신감 있는 → 질투하는",
-      "호기심 있는 → 겁에 질린",
-      "희망적인 → 분개한",
-      "화가 난 → 이해하는",
-      "느긋한 → 당혹스러운"
+      "① confident → jealous",
+      "② curious → frightened",
+      "③ hopeful → indignant",
+      "④ angry → understanding",
+      "⑤ laid-back → bewildered"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n노아는 며칠에 걸쳐 만든 모형 다리를 어린 동생이 쓰러뜨렸을 때 짜증을 냈다. 목소리를 높였지만 동생이 울고 있었고 다리를 옮기려고 도와주려던 참이었다는 것을 알았다. 노아는 심호흡을 한 후 부서진 조각들을 보여주고 함께 다리를 수리해보자고 제안했다.\n\n[주요 어휘]\nannoyed : 짜증난, 화난\nknock over : ~을 넘어뜨리다\nraise one's voice : 목소리를 높이다\nbroken pieces : 부서진 조각들\nrepair : 수리하다, 고치다\ntake a breath : 숨을 쉬다, 진정하다\nsuggest : 제안하다, 제시하다\nemotion regulation : 감정 조절\nempathy : 공감, 감정 이입\ncompassion : 동정심, 연민\n\n[해설]\n처음 화가 났지만 동생의 의도를 이해하고 함께 수리합니다.\n\n[오답 해설]\n①번: Noah는 처음부터 자신감이 있었고, 마지막에 질투심을 느끼지 않았으므로 부적절합니다.\n\n②번: Noah는 호기심이 많은 상태가 아니었고, 지문에서 공포감으로 변하는 모습도 나타나지 않습니다.\n\n③번: Noah가 처음부터 희망적이었다는 근거가 없으며, 끝내 형을 원망하지 않고 함께 수리하자고 제안합니다.\n\n④번: \"annoyed\"와 \"raised his voice\"로 분노한 상태에서 시작하지만, 형의 울음과 의도를 알게 된 후 \"took a breath\"하며 공감과 이해로 태도가 변합니다.\n\n⑤번: Noah가 처음부터 편한 상태가 아니었고, 마지막에 수치심을 느낀다는 근거가 지문에 없습니다.",
@@ -1644,11 +1644,11 @@ const QUESTION_BANK = [
     "passage": "Yuna entered the art contest believing that her unusual design would be rejected. As the judges studied her work, she avoided their eyes. They then announced that her painting had won a special award for originality. She stared at the certificate, hardly able to believe what she heard.",
     "given_sentence": null,
     "choices": [
-      "자랑스러운 → 부끄러운",
-      "불안한 → 놀란",
-      "화난 → 무관심한",
-      "즐거운 → 지루한",
-      "희망찬 → 실망한"
+      "① proud → ashamed",
+      "② anxious → surprised",
+      "③ angry → indifferent",
+      "④ pleasant → bored",
+      "⑤ hopeful → disappointed"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n유나는 자신의 독특한 디자인이 떨어질 것이라고 생각하며 미술 대회에 출전했다. 심사위원들이 그녀의 작품을 살펴보자, 그녀는 그들의 시선을 피했다. 그러자 그들은 그녀의 그림이 독창성으로 특별상을 수상했다고 발표했다. 그녀는 자신이 들은 말을 거의 믿을 수 없다는 듯 인증서를 바라봤다.\n\n[주요 어휘]\n\n1. enter a contest : 대회에 참가하다\n2. unusual : 특이한, 평범하지 않은\n3. be rejected : 거절되다, 탈락하다\n4. avoid one's eyes : (누군가의) 눈을 피하다\n5. judge : 심사위원\n6. announce : 발표하다, 공고하다\n7. win an award : 상을 받다, 수상하다\n8. originality : 독창성, 창의성\n9. stare at : ~을 응시하다, 바라보다\n10. certificate : 증명서, 상장\n11. hardly : 거의 ~지 않다, 간신히\n12. believe : 믿다, 신뢰하다\n\n[해설]\n자신이 없어하던 중 뜻밖의 수상 소식에 놀랍니다.\n\n[오답 해설]\n①번: Yuna가 작품이 거절될 것이라고 믿었고 심사위원들의 눈을 피했으므로 처음부터 자랑스러워하지 않았다. 따라서 proud → ashamed의 심경 변화는 지문 내용과 맞지 않는다.\n\n②번: Yuna는 \"거절될 것이라 믿으며\" 불확실한(uncertain) 심정으로 대기했다가, 상을 받자 \"거의 믿을 수 없었다\"며 놀라움(astonished)을 드러낸다. 이는 예상 밖의 결과로 인한 자연스러운 심경 변화이다.\n\n③번: 지문에서 Yuna가 화나거나 무관심한 태도를 보이지 않았다. 오히려 초긍정적인 상황에 놀라워하므로 angry → indifferent는 전혀 부적절하다.\n\n④번: Yuna는 웃으며 즐거워하는 모습이 드러나지 않으며, 상을 받은 후에도 지루해하는 것이 아니라 놀라움을 느낀다. 따라서 amused → bored는 맞지 않다.\n\n⑤번: Yuna가 작품이 거절될 것이라고 생각했으므로 처음부터 희망적이지 않았다. hopeful → disappointed의 변화는 지문의 초기 심정과 맞지 않는다.",
@@ -1665,11 +1665,11 @@ const QUESTION_BANK = [
     "passage": "The rescue team searched the coastline throughout the night. With each hour, Captain Lee grew more worried about the missing kayaker. Just before dawn, the radio reported that the person had reached a nearby island safely. Lee leaned against the railing and finally smiled.",
     "given_sentence": null,
     "choices": [
-      "조급한 → 질투하는",
-      "자랑스러운 → 후회하는",
-      "걱정되는 → 안도한",
-      "흥분한 → 두려운",
-      "차분한 → 격분한"
+      "① impatient → jealous",
+      "② proud → regretful",
+      "③ worried → relieved",
+      "④ excited → fearful",
+      "⑤ calm → furious"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n구조대는 밤새도록 해안선을 수색했다. 시간이 지날수록 이 대장은 실종된 카약 선수에 대해 더욱 걱정이 커졌다. 새벽 직전, 라디오에서 그 사람이 근처 섬에 안전하게 도착했다는 보도가 흘러나왔다. 이 대장은 난간에 기대어 마침내 미소를 지었다.\n\n[주요 어휘]\nrescue team : 구조대\ncoastline : 해안선\nkayaker : 카약을 타는 사람\ngrow + 형용사 : (점점) ~해지다\ndawn : 새벽\nradio : 무선통신, 라디오\nreach : 도달하다\nsafely : 안전하게\nlean against : ~에 기대다\nrailing : 난간\nfinally : 마침내, 드디어\nrelieved : 안심한, 홀가분한\n\n[해설]\n실종자를 걱정하다 구조 소식에 안도합니다.\n\n[오답 해설]\n①번: 구조 자체는 심경 변화를 나타내지만, 지문에서 Captain Lee가 인내심이 없다거나 다른 사람을 질투한다는 근거가 전혀 없으므로 부적절하다.\n\n②번: Lee가 처음부터 걱정하고 있었으므로 자랑스러워하는 심경이 아니며, 구조 뉴스 이후 후회할 이유도 없기 때문에 맞지 않다.\n\n③번: 지문에서 \"With each hour, Captain Lee grew more worried\"로 처음 심경이 걱정이고, \"finally smiled\"로 마지막에 안도감을 보이므로 worry에서 relieved로의 명확한 심경 변화를 정확히 포착한 정답이다.\n\n④번: 지문에서 Lee가 흥분했다는 표현이 없으며, 구조 뉴스 이후 두려움이 생겨날 이유가 없으므로 논리적이지 않다.\n\n⑤번: 지문 전반에 걸쳐 Lee가 침착한 태도를 유지하고 있으며, 좋은 소식을 받은 후 분노할 이유가 전혀 없다.",
@@ -4577,11 +4577,11 @@ const QUESTION_BANK = [
     "passage": "Maya wiped her palms on her skirt for the third time before pushing open the heavy door of the audition hall. The vast stage, lit by a single overhead spotlight, made her violin feel impossibly small in her hands. She could hear the scratching of the judges' pens behind their long table, and her sheet music trembled as she placed it on the stand. The first few bars came out thin and unsteady, and when she reached the difficult passage in the middle, her bow slipped and produced a sharp, ugly note that echoed through the silent hall. Her cheeks burned and she nearly lowered the instrument, but something inside her refused to stop. She closed her eyes, took a slow breath, and let the final movement pour out from memory alone. When the last note faded, the silence felt endless. Then the head judge leaned forward, nodded slowly, and said, \"We'd like to hear you again in the final round.\" Maya's hands, which had been shaking moments ago, suddenly steadied, and a wide, uncontrollable smile spread across her face as she clutched the violin to her chest.",
     "given_sentence": "",
     "choices": [
-      "① 설레는 → 실망스러운",
-      "② 차분한 → 창피한",
-      "③ 지루한 → 무관심한",
-      "④ 긴장한 → 안도하고 기쁜",
-      "⑤ 즐거운 → 의심스러운"
+      "① excited → disappointed",
+      "② calm → embarrassed",
+      "③ bored → indifferent",
+      "④ nervous → relieved and delighted",
+      "⑤ pleasant → doubtful"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\nMaya는 오디션 홀의 무거운 문을 밀기 전에 치마에 손바닥을 세 번째로 닦았다. 하나의 머리 위 스포트라이트로 비춰진 넓은 무대는 그녀의 바이올린이 손 안에서 불가능할 정도로 작게 느껴지게 만들었다. 그녀는 긴 탁자 뒤에서 심사위원들의 펜이 긁히는 소리를 들을 수 있었고, 악보를 보면대에 올려놓을 때 악보가 떨렸다. 처음 몇 마디는 가늘고 불안정하게 나왔고, 중간의 어려운 구절에 도달했을 때 활이 미끄러져 조용한 홀에 울려 퍼지는 날카롭고 듣기 싫은 음이 나왔다. 볼이 달아올랐고 악기를 내려놓을 뻔했지만, 내면의 무언가가 멈추기를 거부했다. 눈을 감고 천천히 숨을 쉰 뒤 마지막 악장을 오직 기억만으로 쏟아냈다. 마지막 음이 사라졌을 때, 침묵이 끝없이 느껴졌다. 그때 수석 심사위원이 몸을 앞으로 기울이고 천천히 고개를 끄덕이며 말했다. \"최종 라운드에서 다시 듣고 싶습니다.\" 방금 전까지 떨리던 Maya의 손이 갑자기 안정되었고, 바이올린을 가슴에 꼭 안으며 넓고 주체할 수 없는 미소가 그녀의 얼굴에 퍼졌다.\n\n[주요 어휘]\naudition hall : 오디션 홀, 심사 공연장\nspotlight : 스포트라이트, 조명\ntrembled : 떨렸다\nunsteady : 불안정한\nbow slipped : 활이 미끄러지다\nburned (cheeks) : (볼이) 달아올랐다\npour out : 쏟아내다\nfinal round : 최종 라운드, 결선\nuncontrollable : 주체할 수 없는\nclutched : 꼭 쥐다, 움켜쥐다\n\n[해설]\n지문 전반부에서 Maya는 손바닥을 반복해서 닦고, 악보가 떨리고, 활이 미끄러지는 등 극심한 긴장(nervous/tense) 상태를 보여줍니다. 후반부에서 최종 라운드 초대를 받은 후 떨리던 손이 안정되고 주체할 수 없는 미소가 번지는 모습은 안도감과 기쁨(relieved and delighted)을 나타냅니다. 따라서 정답은 ④번 '긴장한 → 안도하고 기쁜'입니다.\n\n[오답 해설]\n①번: 처음 심경을 '설레는(excited)'으로 보았으나, 지문에서 Maya는 손바닥을 반복해서 닦고 악보가 떨리는 등 긴장과 불안의 신체적 반응을 보이고 있으므로 설렘과는 거리가 멉니다. 또한 최종 라운드 초대 후 미소를 짓고 있으므로 '실망스러운'이라는 후반 심경도 지문과 맞지 않습니다.\n②번: 처음 심경을 '차분한(calm)'으로 보았으나, 세 번이나 손을 닦고 악보가 떨리는 모습은 차분함과 정반대입니다. 후반 심경 '창피한'도 최종 라운드에 초대받아 기뻐하는 장면과 부합하지 않습니다.\n③번: 처음 심경 '지루한(bored)'은 긴장으로 떨리는 Maya의 상태와 전혀 맞지 않으며, 후반 심경 '무관심한'도 환한 미소를 짓는 모습과 완전히 반대됩니다.\n⑤번: 처음 심경 '즐거운(cheerful)'은 떨림과 불안의 묘사와 모순되며, 후반 심경 '의심스러운'도 주체할 수 없는 미소라는 명확한 기쁨의 표현과 맞지 않습니다.",
@@ -4595,11 +4595,11 @@ const QUESTION_BANK = [
     "passage": "An elderly gardener saw his seedlings flattened by rain. He sighed and gathered the broken trays. The next morning neighbors arrived with spare plants, and his eyes filled with tears.",
     "given_sentence": "",
     "choices": [
-      "걱정되는 → 감사한",
-      "지친 → 안도한",
-      "낙담한 → 감동받은",
-      "외로운 → 희망찬",
-      "슬픈 → 무관심한"
+      "① worried → grateful",
+      "② exhausted → relieved",
+      "③ discouraged → touched",
+      "④ lonely → hopeful",
+      "⑤ sad → indifferent"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n한 노인 정원사가 빗에 의해 쓰러진 묘목들을 보았다. 그는 한숨을 쉬며 부러진 트레이들을 모았다. 다음날 아침 이웃들이 여분의 식물들을 들고 나타났고, 그의 눈에는 눈물이 맺혔다.\n\n[주요 어휘]\n\nelderly : 나이가 많은, 노인의\n\nseedling : 모종, 어린 식물\n\nflatten : 납작하게 하다, 누르다\n\nsigh : 한숨을 쉬다\n\ngather : 모으다, 거두다\n\nspare : 여유 있는, 남은\n\nfill with tears : 눈물로 가득 차다\n\narrive with : ~을 가지고 도착하다\n\n[해설]\n사건 이전과 이후에 묘사된 표정·행동이 “discouraged → touched”의 흐름을 뒷받침합니다.\n\n[오답 해설]\n①번: 지문에서 노인이 비로 인해 모종이 쓰러진 것을 보고 한숨을 쉬며 부서진 트레이를 거두는 모습은 단순한 걱정(worried)이 아니라 낙담에 가까우며, 이웃들이 식물을 가져왔을 때 눈물을 흘린 것은 감사함(grateful)보다 감동(touched)에 해당하므로 적절하지 않다.\n\n②번: 지문에는 노인이 신체적으로 지쳐 있다는 묘사가 없으며, 이웃들의 방문 이후 느끼는 감정도 안도(relieved)보다는 깊은 감동(touched)에 해당하므로 지문의 맥락과 맞지 않는다.\n\n③번: 빗에 맞아 좌절한 노인(discouraged)이 이웃의 따뜻한 도움으로 감동하여 눈물까지 흘리는(touched) 긍정적인 심경 변화가 지문의 내용과 정확히 일치합니다.\n\n④번: 노인이 혼자 모종을 정리하는 장면만으로 외로움(lonely)을 단정하기 어려우며, 이웃들이 여분의 식물을 가져왔을 때 눈물을 흘린 반응은 단순한 희망(hopeful)이 아니라 감동(touched)을 나타내므로 적절하지 않다.\n\n⑤번: 노인이 비로 인한 피해를 보고 한숨을 쉬는 모습에서 슬픔(sorrowful)은 어느 정도 유추할 수 있으나, 이웃들이 식물을 가져오자 눈물을 흘린 것은 무관심(indifferent)이 아니라 감동받은 반응이므로 후반부 감정이 완전히 반대 방향으로 틀렸다.",
@@ -4613,11 +4613,11 @@ const QUESTION_BANK = [
     "passage": "Jenna tightened the straps of her backpack and scanned the trailhead sign one more time before turning to face the group of twelve hikers gathered behind her. The weather forecast had promised clear skies, but a thick wall of fog had rolled in overnight, swallowing the mountain peaks and reducing visibility to barely twenty meters. She bit her lower lip as she counted heads, her mind racing through every emergency scenario she had rehearsed during training. One of the newer hikers asked if the trail would be safe, and Jenna forced a calm expression even though her palms were damp inside her gloves. She kept glancing at the ridge where the path curved sharply, imagining loose rocks hidden beneath the mist. For the first half hour, the group moved in near silence, their footsteps muffled by the damp earth, and every distant crack of a branch made Jenna's pulse quicken. Then, almost imperceptibly at first, golden light began to filter through the haze. Within minutes the fog thinned into wisps, revealing a wide trail bordered by wildflowers and a sweeping view of the valley below. The hikers broke into excited chatter, following Jenna's hand signals without hesitation. She exhaled slowly, feeling the tension drain from her shoulders as the sun finally warmed her face.",
     "given_sentence": "",
     "choices": [
-      "① 불안한 → 안도한",
-      "② 긴장한 → 단호한",
-      "③ 흥분한 → 실망한",
-      "④ 망설이는 → 자신감 있는",
-      "⑤ 압도된 → 감사한"
+      "① anxious → relieved",
+      "② nervous → determined",
+      "③ excited → disappointed",
+      "④ hesitant → confident",
+      "⑤ overwhelmed → grateful"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n제나는 배낭 끈을 조이고 뒤에 모인 12명의 등산객 무리를 돌아보기 전에 등산로 입구 표지판을 한 번 더 살펴보았다. 일기예보는 맑은 하늘을 약속했지만, 짙은 안개 벽이 밤새 밀려와 산봉우리를 삼키고 가시거리를 겨우 20미터로 줄여 놓았다. 그녀는 인원을 세며 아랫입술을 깨물었고, 훈련 중 연습했던 모든 비상 시나리오가 머릿속을 스쳐 지나갔다. 경험이 적은 등산객 한 명이 등산로가 안전한지 물었고, 제나는 장갑 안에서 손바닥이 축축했지만 평정한 표정을 지어 보였다. 그녀는 길이 급격히 꺾이는 능선을 계속 쳐다보며, 안개 아래 숨겨진 느슨한 바위를 상상했다. 처음 30분 동안 일행은 거의 침묵 속에 이동했고, 축축한 땅에 발소리가 묻혔으며, 멀리서 나뭇가지 부러지는 소리 하나에도 제나의 맥박이 빨라졌다. 그러다 처음에는 거의 감지할 수 없을 정도로, 금빛 빛이 안개 사이로 스며들기 시작했다. 몇 분 만에 안개가 엷은 실오라기로 걷히며 야생화가 둘러싼 넓은 등산로와 아래 계곡의 탁 트인 전망이 드러났다. 등산객들은 신난 수다를 떨기 시작했고, 주저 없이 제나의 수신호를 따랐다. 그녀는 천천히 숨을 내쉬며, 마침내 햇살이 얼굴을 데우는 가운데 어깨에서 긴장이 빠져나가는 것을 느꼈다.\n\n[주요 어휘]\n1. strap 끈, 스트랩\n2. trailhead 등산로 입구\n3. visibility 가시거리\n4. rehearse 연습하다, 예행연습하다\n5. damp 축축한, 습한\n6. ridge 능선\n7. muffle 소리를 죽이다\n8. quicken 빨라지다\n9. imperceptibly 감지할 수 없을 정도로\n10. wisp 가닥, 실오라기\n11. hesitation 주저, 망설임\n12. drain 빠져나가다\n\n[해설]\n제나는 예상치 못한 짙은 안개로 인해 등산 안내에 대한 불안감을 보인다(bit her lower lip, palms were damp, pulse quicken). 이후 안개가 걷히고 등산객들이 순조롭게 따르자, 긴장이 풀리며 안도감을 느낀다(exhaled slowly, tension drain from her shoulders). 따라서 '불안한 → 안도한'이 심경 변화를 가장 잘 나타낸다.\n\n[오답 해설]\n② 긴장한 → 단호한: 초반의 긴장은 지문과 연결될 수 있으나, 안개가 걷힌 후의 심경은 단호함이 아니라 안도감이므로 적절하지 않다.\n③ 흥분한 → 실망한: 제나는 초반에 흥분한 것이 아니라 불안해했고, 상황이 호전된 후 실망이 아닌 안도를 느꼈다.\n④ 망설이는 → 자신감 있는: 제나는 망설인 것이 아니라 걱정하면서도 가이드 역할을 수행했고, 이후 심경도 자신감보다는 긴장 해소에 가깝다.\n⑤ 압도된 → 감사한: 제나가 상황에 압도되었다는 직접적 근거가 약하며, 이후의 감정도 감사보다는 안도에 해당한다.",
@@ -4631,11 +4631,11 @@ const QUESTION_BANK = [
     "passage": "Nina's taxi had been trapped in traffic for forty minutes, and she kept pressing the screen of her phone to check the time, her fingers leaving smudges on the glass. The train was scheduled to depart at 9:15, and it was already 9:22 when the cab finally pulled up to the station entrance. She threw a crumpled bill at the driver without waiting for change and burst through the revolving door, nearly colliding with a family dragging suitcases. Her heart hammered against her ribs as she sprinted across the marble floor, her heels clicking in a frantic rhythm. When she reached Platform 3, the electronic board displayed her train number beside the word 'Departed,' and the track stretched out empty under the fluorescent lights. She dropped her bag at her feet and pressed both hands against her face, feeling the sting of tears building behind her eyes. A security guard nearby glanced at her with mild sympathy. Then a crackling announcement echoed through the station: due to a signal fault ahead, Train 714 had been held at the next station and would return to Platform 3 within ten minutes. Nina lowered her hands and stared at the speaker mounted on the ceiling, hardly daring to believe what she had heard. A shaky laugh escaped her lips, and she sank onto a bench, her legs suddenly weak with relief.",
     "given_sentence": "",
     "choices": [
-      "① 서두르는 → 안도하는",
-      "② 당황한 → 안도하는",
-      "③ 불안한 → 감사하는",
-      "④ 초조한 → 당혹스러운",
-      "⑤ 서두르는 → 실망한"
+      "① hurried → relieved",
+      "② embarrassed → relieved",
+      "③ anxious → grateful",
+      "④ nervous → bewildered",
+      "⑤ hurried → disappointed"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n니나의 택시는 40분간 교통 체증에 갇혀 있었고, 그녀는 계속 휴대폰 화면을 눌러 시간을 확인했으며, 손가락이 유리에 얼룩을 남겼다. 기차는 9시 15분에 출발 예정이었고, 택시가 역 입구에 도착했을 때는 이미 9시 22분이었다. 그녀는 거스름돈도 기다리지 않고 구겨진 지폐를 운전사에게 던지고 회전문을 뚫고 나갔으며, 가방을 끌고 가는 가족과 거의 부딪칠 뻔했다. 대리석 바닥을 전력 질주하며 심장이 갈비뼈를 두들겼고, 구두 굽이 다급한 리듬으로 찰칵거렸다. 3번 승강장에 도착했을 때 전광판은 그녀의 열차 번호 옆에 '출발함'이라는 단어를 표시하고 있었고, 선로는 형광등 아래 텅 비어 있었다. 그녀는 발치에 가방을 내려놓고 두 손으로 얼굴을 감쌌으며, 눈 뒤에서 눈물이 차오르는 따끔함을 느꼈다. 근처의 경비원이 가벼운 동정의 눈빛으로 그녀를 흘끗 보았다. 그때 지직거리는 안내 방송이 역 안에 울려 퍼졌다: 전방 신호 고장으로 714열차가 다음 역에 정차 중이며 10분 내에 3번 승강장으로 돌아올 것이라고. 니나는 손을 내리고 천장에 달린 스피커를 응시했으며, 감히 들은 것을 믿을 수 없었다. 떨리는 웃음이 입술에서 새어 나왔고, 그녀는 벤치에 주저앉았다. 다리에서 갑자기 힘이 빠지며 안도감이 밀려왔다.\n\n[주요 어휘]\n1. trapped 갇힌\n2. smudge 얼룩, 번짐\n3. crumpled 구겨진\n4. revolving door 회전문\n5. collide 충돌하다\n6. hammer 세차게 두드리다\n7. sprint 전력 질주하다\n8. frantic 다급한, 광란의\n9. fluorescent 형광의\n10. sting 따끔함, 쓰라림\n11. crackling 지직거리는\n12. shaky 떨리는\n\n[해설]\n니나는 기차를 놓쳤다고 확신하며 극도의 당황과 충격을 보인다(heart hammered, tears building, pressed hands against her face). 이후 열차가 돌아온다는 방송을 듣고 떨리는 웃음과 함께 벤치에 주저앉으며 안도감을 느낀다. 따라서 '당황한 → 안도하는'이 심경 변화를 가장 잘 나타낸다.\n\n[오답 해설]\n① 서두르는 → 안도하는: '서두르는'은 초반 질주 행동의 묘사이지 심리 상태가 아니다. 니나는 단순히 서두른 것이 아니라 열차를 놓쳤다는 사실에 충격과 당혹감을 느꼈으므로 초반 심경을 정확히 반영하지 못한다.\n③ 불안한 → 감사하는: 택시 안에서의 초조함은 '불안한'과 연결될 수 있으나, 니나의 핵심 심경 변화 지점은 열차를 놓친 순간의 당황에서 시작된다. 또한 이후의 감정은 감사함이 아니라 안도감이다.\n④ 초조한 → 당혹스러운: 초반의 초조함은 부분적으로 맞지만, 열차 복귀 소식을 들은 후의 심경은 당혹이 아니라 안도이다.\n⑤ 서두르는 → 실망한: 니나는 열차 복귀 소식에 안도했으므로 실망했다는 것은 지문의 결말과 완전히 모순된다.",
@@ -4649,11 +4649,11 @@ const QUESTION_BANK = [
     "passage": "Jihoon stared at the stack of papers his professor had just returned, the margins filled with red ink from top to bottom. Every paragraph had arrows, crossed-out sentences, and scribbled questions that seemed to challenge each point he had labored over for weeks. He shoved the draft into his backpack without reading a single comment and walked out of the lecture hall with his jaw clenched. In the cafeteria, he sat alone, stirring his cold coffee, replaying the image of all that red ink and feeling as if his effort had meant nothing. That evening, still irritated, he reluctantly pulled the draft out again under the dim light of his desk lamp. He began reading the first comment, then the second, and gradually noticed a pattern: each mark pointed out where his logic was vague and offered a clearer way to phrase his argument. By the third page, he realized the professor had not dismissed his ideas but had pushed them further than he ever could on his own. A quiet sense of appreciation replaced the heaviness in his chest. The next morning he arrived at the professor's office ten minutes before it opened, the revised outline in his hand and a genuine smile of gratitude on his face.",
     "given_sentence": "",
     "choices": [
-      "① 불안한 → 안도한",
-      "② 무관심한 → 감사하는",
-      "③ 당혹스러운 → 의욕이 생긴",
-      "④ 압도된 → 자신감 있는",
-      "⑤ 좌절한 → 감사하는"
+      "① anxious → relieved",
+      "② indifferent → grateful",
+      "③ embarrassed → motivated",
+      "④ overwhelmed → confident",
+      "⑤ frustrated → grateful"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\n지훈은 교수님이 방금 돌려준 서류 뭉치를 응시했다. 여백이 위부터 아래까지 빨간 잉크로 가득 차 있었다. 모든 단락에 화살표, 줄 그어 지운 문장, 몇 주간 공들인 각 요점에 의문을 제기하는 듯한 휘갈긴 질문들이 있었다. 그는 댓글 하나 읽지 않고 초안을 배낭에 쑤셔 넣었고, 턱을 꽉 다문 채 강의실을 나왔다. 식당에서 그는 혼자 앉아 차가운 커피를 저으며 빨간 잉크의 이미지를 되새겼고, 자신의 노력이 아무것도 아니었던 것 같은 느낌이 들었다. 그날 저녁, 여전히 짜증이 난 채로 책상 램프의 어두운 빛 아래 마지못해 다시 초안을 꺼냈다. 첫 번째 댓글, 그다음 두 번째를 읽기 시작하면서 점차 패턴을 발견했다: 각 표시는 그의 논리가 모호한 부분을 짚어주고 논증을 더 명확하게 표현하는 방법을 제시하고 있었다. 세 번째 페이지쯤 되자, 교수님이 자신의 아이디어를 무시한 것이 아니라 혼자서는 절대 할 수 없었을 정도로 밀어붙여 주었다는 것을 깨달았다. 가슴의 무거움이 사라지고 조용한 감사의 마음이 들어찼다. 다음 날 아침 그는 사무실이 열리기 10분 전에 도착했고, 수정한 개요를 손에 들고 진심 어린 감사의 미소를 짓고 있었다.\n\n[주요 어휘]\n1. margin 여백\n2. crossed-out 줄 그어 지운\n3. scribble 휘갈겨 쓰다\n4. shove 쑤셔 넣다\n5. clench 꽉 다물다\n6. reluctantly 마지못해\n7. vague 모호한, 막연한\n8. phrase 표현하다\n9. dismiss 무시하다, 일축하다\n10. appreciation 감사, 고마움\n11. heaviness 무거움\n12. gratitude 감사, 고마움\n\n[해설]\n지훈은 빨간 잉크로 가득한 초안을 보고 좌절감을 느낀다(shoved the draft, jaw clenched, feeling as if his effort had meant nothing). 이후 댓글을 하나씩 읽으며 교수님의 피드백이 자신의 논증을 발전시켜 준 것임을 깨닫고, 무거움이 사라지며 진심 어린 감사의 마음을 갖게 된다. 따라서 '좌절한 → 감사하는'이 심경 변화를 가장 잘 나타낸다.\n\n[오답 해설]\n① 불안한 → 안도한: 지훈의 초반 감정은 불안이 아니라 좌절감이며, 이후의 감정도 단순한 안도가 아니라 적극적인 감사이다.\n② 무관심한 → 감사하는: 지훈은 초안을 밀쳐낼 만큼 강한 감정 반응을 보였으므로 무관심했다고 볼 수 없다.\n③ 당혹스러운 → 의욕이 생긴: 초반 감정은 당혹보다 좌절에 가깝고, 이후 감정도 의욕보다 감사에 초점이 맞춰져 있다.\n④ 압도된 → 자신감 있는: 빨간 잉크에 압도되었다고 볼 여지는 있으나, 이후 심경은 자신감이 아니라 교수님에 대한 고마움으로 귀결된다.",
@@ -4667,11 +4667,11 @@ const QUESTION_BANK = [
     "passage": "Hana stared at the conference room screen where her design proposal was displayed. One by one, her teammates pointed out flaws she hadn't considered — the color scheme was inconsistent, the layout cluttered, the user flow confusing. Her face flushed as she closed her laptop and sat back in her chair, unable to meet anyone's eyes. The room fell silent for a moment. Then Jisoo, her closest colleague, leaned forward and said, \"Actually, your navigation menu idea is brilliant. What if we build the whole new plan around that feature?\" Hana blinked, her lips parting slightly in surprise. She slowly reopened her notebook and began sketching alongside Jisoo, her pen moving faster as new possibilities took shape. By the end of the meeting, Hana was smiling as the team gathered around her revised sketches, nodding in approval.",
     "given_sentence": "",
     "choices": [
-      "① 당황한 → 안도한",
-      "② 무관심한 → 답답한",
-      "③ 긴장된 → 지루한",
-      "④ 상처받은 → 희망찬",
-      "⑤ 실망한 → 원망하는"
+      "① embarrassed → relieved",
+      "② indifferent → frustrated",
+      "③ nervous → bored",
+      "④ hurt → hopeful",
+      "⑤ disappointed → resentful"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n하나는 자신의 디자인 제안서가 표시된 회의실 화면을 바라보았다. 팀원들이 하나씩 그녀가 고려하지 못한 결함들을 지적했다 — 색상 체계가 일관성이 없고, 레이아웃이 어수선하며, 사용자 흐름이 혼란스럽다는 것이었다. 그녀는 얼굴이 붉어지며 노트북을 닫고 의자에 기대앉았고, 아무도 눈을 마주칠 수 없었다. 잠시 방이 조용해졌다. 그때 가장 가까운 동료인 지수가 몸을 앞으로 기울이며 말했다. \"사실 네 내비게이션 메뉴 아이디어는 훌륭해. 그 기능을 중심으로 새로운 계획을 세우면 어떨까?\" 하나는 눈을 깜빡이며 살짝 놀란 듯 입술을 벌렸다. 그녀는 천천히 노트를 다시 펼치고 지수와 함께 스케치를 시작했으며, 새로운 가능성이 형태를 갖추면서 펜이 점점 빨라졌다. 회의가 끝날 무렵, 하나는 팀이 그녀의 수정된 스케치 주위로 모여 고개를 끄덕이는 가운데 미소를 짓고 있었다.\n\n[주요 어휘]\nproposal : 제안서\nflaw : 결함, 결점\ninconsistent : 일관성이 없는\ncluttered : 어수선한, 복잡한\nflushed : 붉어진, 상기된\nbrilliant : 훌륭한, 뛰어난\nrevised : 수정된\napproval : 승인, 동의\n\n[해설]\n하나는 팀원들의 비판에 얼굴이 붉어지고 눈을 마주치지 못하는 등 상처받은 모습을 보였으나, 동료의 건설적 제안 이후 적극적으로 스케치하며 미소 짓는 모습으로 변화하여 '상처받은 → 희망찬'이 적절하다.\n\n[오답 해설]\n①번: 하나가 얼굴이 붉어진 것은 단순한 당황이 아니라 자신의 작품이 거부당한 데 따른 감정적 상처이며, 이후 변화도 단순한 안도가 아닌 새로운 가능성에 대한 희망이므로 적절하지 않다.\n②번: 하나는 팀원들의 비판에 눈을 마주치지 못할 정도로 감정적으로 반응했으므로 무관심과는 거리가 멀며, 이후 감정도 답답함이 아닌 희망이므로 적절하지 않다.\n③번: 지문에서 하나가 긴장했다는 묘사는 있을 수 있으나, 이후 적극적으로 스케치하며 미소 짓는 모습은 지루함과는 전혀 관련이 없으므로 적절하지 않다.\n⑤번: 하나가 초반에 실망했을 수 있으나, 동료의 제안 이후 함께 작업하며 미소 짓는 모습은 원망이 아닌 희망을 보여주므로 적절하지 않다.",
@@ -4685,11 +4685,11 @@ const QUESTION_BANK = [
     "passage": "Jisoo stared at the electronic scoreboard flashing her split time and felt her stomach drop. She had fallen nearly thirty seconds behind the leading pack, and the gap was only widening with every stride. Her legs ached from the uphill section, and a sharp stitch in her side made each breath feel like swallowing glass. For a brief, terrible moment she considered stepping off the course and disappearing into the crowd of spectators lining the road. Then a cluster of strangers near the twenty-kilometer mark began clapping in rhythm and chanting her bib number. An elderly man in a faded baseball cap held out a small paper cup of water and shouted, \"You've already done the hardest part!\" Something shifted inside her chest. She lengthened her stride, fixed her eyes on the distant finish-line banner, and refused to look at the clock again. When she finally crossed the line, her time was far from what she had trained for, yet she raised both fists in the air and laughed out loud, tears mixing with sweat on her cheeks.",
     "given_sentence": "",
     "choices": [
-      "① 불안한 → 안도한",
-      "② 지루한 → 감사한",
-      "③ 긴장한 → 후회스러운",
-      "④ 의기양양한 → 허탈한",
-      "⑤ 낙담한 → 뿌듯한"
+      "① anxious → relieved",
+      "② bored → grateful",
+      "③ nervous → regretful",
+      "④ triumphant → dejected",
+      "⑤ discouraged → proud"
     ],
     "answer": 4,
     "explanation": "[지문 해석]\nJisoo는 전광판에 깜빡이는 자신의 중간 기록을 보며 속이 철렁 내려앉았다. 선두 그룹에서 거의 30초나 뒤처졌고, 한 걸음마다 그 격차는 벌어지기만 했다. 오르막 구간에서 다리가 아팠고, 옆구리의 날카로운 통증이 숨 쉴 때마다 유리를 삼키는 것처럼 느끼게 했다. 잠깐의 끔찍한 순간 동안 그녀는 코스를 벗어나 도로변에 늘어선 관중 사이로 사라지는 것을 고려했다. 그때 20킬로미터 지점 근처의 낯선 사람들이 리듬에 맞춰 박수를 치며 그녀의 번호를 외치기 시작했다. 빛바랜 야구모자를 쓴 노인이 작은 종이컵의 물을 내밀며 소리쳤다. \"가장 어려운 부분은 이미 끝났어요!\" 그녀의 가슴속에서 무언가가 바뀌었다. 보폭을 늘리고 먼 결승선 현수막에 시선을 고정한 채 다시는 시계를 보지 않기로 했다. 마침내 결승선을 통과했을 때, 기록은 훈련했던 것과는 거리가 멀었지만, 그녀는 두 주먹을 하늘 높이 들어 올리고 큰 소리로 웃었으며, 눈물이 볼 위의 땀과 뒤섞였다.\n\n[주요 어휘]\nscoreboard : 점수판, 전광판\nsplit time : 중간 기록, 구간 기록\nstitch : (운동 시) 옆구리 통증\nspectators : 관중, 구경꾼\nbib number : (경기) 배번호\nlengthen one's stride : 보폭을 늘리다\nfinish-line banner : 결승선 현수막\nraised both fists : 두 주먹을 올리다\n\n[해설]\n지문 전반부에서 Jisoo는 뒤처진 기록을 보고 속이 철렁하며, 포기를 고려할 정도로 심하게 낙담(discouraged/dejected)한 상태입니다. 후반부에서 관중의 응원에 힘입어 완주한 뒤 두 주먹을 들어 올리고 웃음과 눈물을 동시에 보이는 모습은 자신에 대한 뿌듯함(proud)을 보여줍니다. 기록이 좋지 않았음에도 주먹을 올리고 웃은 것은 단순한 안도가 아니라 완주해낸 자신에 대한 자부심입니다. 따라서 정답은 ⑤번입니다.\n\n[오답 해설]\n①번: 전반부 감정이 단순한 '불안(anxious)'이라고 보기에는, 지문에서 포기를 고려할 정도의 좌절과 낙담이 더 두드러집니다. 또한 후반부에서 두 주먹을 들고 웃으며 우는 모습은 '안도(relieved)'보다 훨씬 적극적인 감정인 뿌듯함에 해당합니다.\n②번: 전반부를 '지루한(bored)'으로 보는 것은 속이 철렁하고 포기를 고려하는 심각한 감정 상태와 전혀 맞지 않습니다.\n③번: 전반부의 '긴장한(nervous)'은 경기 초반의 감정으로는 가능하나, 지문 시점에서 이미 20km를 달린 후 뒤처져 있는 상황이므로 긴장보다 낙담이 더 적절합니다. 또한 후반부 '후회스러운'은 주먹을 올리고 웃는 장면과 완전히 모순됩니다.\n④번: 전반부에 '의기양양한(triumphant)'이라는 감정의 근거가 지문에 전혀 없으며, 후반부 '허탈한'도 적극적으로 기뻐하는 모습과 반대됩니다.",
@@ -4703,11 +4703,11 @@ const QUESTION_BANK = [
     "passage": "Dr. Kang carefully lifted the lid of the final archive box and sifted through the yellowed documents inside, but the last page of the century-old diary was not there. He slumped back in his chair and pressed his fingertips against his closed eyes, feeling the weight of six months of research threatening to collapse. The university had funded his project specifically to publish the complete diary, and without that final entry the edition would remain forever incomplete. He paced the narrow aisle between the shelves, running his hand along the spines of unrelated volumes simply to keep himself from leaving the room in defeat. On his third pass, a loose sheet slipped from between the pages of an oversized atlas on the bottom shelf and drifted to the floor. He picked it up with little expectation, then froze. The handwriting, the faded ink, the date in the upper corner — it was unmistakably the missing page. His hands began to tremble, and he had to set the sheet down on the reading table before he damaged it. He read the entry once, twice, three times, each reading confirming what he could scarcely believe. A slow, incredulous laugh escaped his lips, and he pressed both palms flat on the table as if to steady a world that had suddenly tilted in his favor.",
     "given_sentence": "",
     "choices": [
-      "① 무관심한 → 짜증나는",
-      "② 희망찬 → 체념한",
-      "③ 걱정스러운 → 감격스러운",
-      "④ 의심스러운 → 확신에 찬",
-      "⑤ 불안한 → 지친"
+      "① indifferent → irritated",
+      "② hopeful → resigned",
+      "③ worried → overwhelmed",
+      "④ doubtful → confident",
+      "⑤ anxious → exhausted"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\nKang 박사는 마지막 보관 상자의 뚜껑을 조심스럽게 들어 올리고 안에 든 누렇게 변한 문서들을 뒤졌지만, 100년 된 일기의 마지막 페이지는 거기 없었다. 그는 의자에 풀썩 주저앉으며 감은 눈에 손끝을 대고, 6개월간의 연구가 무너질 위기에 놓인 부담감을 느꼈다. 대학은 완전한 일기를 출판하기 위해 특별히 그의 프로젝트에 자금을 지원했고, 마지막 항목 없이는 판본이 영원히 불완전한 채로 남을 것이었다. 그는 선반 사이의 좁은 통로를 서성이며 패배감에 방을 떠나지 않으려고 관련 없는 책들의 등을 손으로 훑었다. 세 번째로 지나갈 때, 맨 아래 선반의 대형 지도책 페이지 사이에서 헐거운 종이 한 장이 미끄러져 바닥에 떨어졌다. 별다른 기대 없이 주웠다가 그대로 얼어붙었다. 필체, 바랜 잉크, 위쪽 모서리의 날짜 — 그것은 틀림없이 사라진 페이지였다. 손이 떨리기 시작했고, 훼손하기 전에 읽기 탁자 위에 내려놓아야 했다. 그 항목을 한 번, 두 번, 세 번 읽었고, 읽을 때마다 거의 믿기 어려운 것이 확인되었다. 느리고 믿을 수 없다는 듯한 웃음이 입술에서 새어 나왔고, 갑자기 자신에게 유리하게 기울어진 세상을 안정시키려는 듯 두 손바닥을 탁자 위에 꾹 눌렀다.\n\n[주요 어휘]\narchive box : 보관 상자, 기록물 상자\nsifted through : 꼼꼼히 뒤지다\nslumped back : 풀썩 주저앉다\nthreatening to collapse : 무너질 위험에 처한\ndefeat : 패배, 좌절\noversized atlas : 대형 지도책\nunmistakably : 틀림없이\ntrembled : 떨리다\nincredulous : 믿을 수 없다는 듯한\nscarcely : 거의 ~않는\n\n[해설]\n지문 전반부에서 Kang 박사는 마지막 페이지를 찾지 못해 의자에 주저앉고 패배감에 서성이는 등 깊은 걱정과 절망(worried/distressed)을 보여줍니다. 후반부에서 우연히 페이지를 발견한 후 얼어붙고, 손이 떨리며, 세 번 반복해서 읽고, 믿을 수 없다는 웃음을 터뜨리는 모습은 단순한 안도를 넘어선 감격(deeply moved/overwhelmed with joy)에 해당합니다. 따라서 정답은 ③번 '걱정스러운 → 감격스러운'입니다.\n\n[오답 해설]\n①번: 지문에서 Kang 박사는 6개월간 연구한 프로젝트의 성패가 걸려 있어 처음부터 매우 걱정하고 있으므로 '무관심한(indifferent)'이라는 초반 감정은 전혀 근거가 없습니다. 후반 감정 '짜증나는'도 감격의 웃음을 터뜨리는 장면과 모순됩니다.\n②번: 처음 심경을 '희망찬(hopeful)'으로 보았으나, 마지막 상자에서도 페이지를 찾지 못해 주저앉는 모습은 희망보다 절망에 가깝습니다. 후반의 '체념한'도 페이지 발견 후의 감격과 정반대입니다.\n④번: 초반 감정 '의심스러운(doubtful)'은 뭔가를 불신하는 것인데, Kang 박사는 불신이 아니라 페이지를 찾지 못해 걱정하는 상황입니다. 후반의 '확신에 찬'도 지문 말미의 'scarcely believe(거의 믿을 수 없는)'이라는 표현과 맞지 않습니다.\n⑤번: 초반 '불안한'은 부분적으로 맞지만 지문의 주요 감정인 절망적 걱정보다 약한 표현이며, 후반 '지친'은 감격과 기쁨의 반응과 전혀 부합하지 않습니다.",
@@ -5639,11 +5639,11 @@ const QUESTION_BANK = [
     "passage": "I had always assumed that restoring the old lighthouse would be a matter of following the original blueprints. When the county approved our preservation grant, I walked through the iron door with the confidence of someone who already knew every answer. The stone walls looked solid, the spiral staircase still held firm, and the lantern room at the top offered the same panoramic view that nineteenth-century keepers must have enjoyed. I told the crew we could finish ahead of schedule. Then the structural engineer arrived and pointed to a network of hairline cracks running behind the interior plaster. She explained that decades of salt air had corroded the iron bolts holding the walls together, and that the staircase I had climbed so casually was bearing twice the load it should. I stared at the cracks, feeling the certainty I had carried through the door begin to dissolve. Over the following days, I found myself asking questions I had never considered — about tidal erosion patterns, about the chemistry of limestone in coastal humidity, about how former keepers had patched problems I could no longer see. I still did not have a clear restoration plan, yet I noticed that my eagerness to learn had quietly replaced my need to be right.",
     "given_sentence": "",
     "choices": [
-      "① 자신만만한 → 겸허하고 탐구적인",
-      "② 무관심한 → 분노한",
-      "③ 감격스러운 → 체념한",
-      "④ 불안한 → 안도한",
-      "⑤ 의기양양한 → 좌절한"
+      "① confident → humble and inquisitive",
+      "② indifferent → furious",
+      "③ moved → resigned",
+      "④ anxious → relieved",
+      "⑤ triumphant → frustrated"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n나는 항상 오래된 등대를 복원하는 것이 원래 설계도를 따르기만 하면 되는 일이라고 생각했다. 군(郡)이 우리의 보존 보조금을 승인했을 때, 나는 이미 모든 답을 알고 있는 사람의 자신감으로 철문을 통과했다. 석벽은 튼튼해 보였고, 나선 계단은 여전히 단단했으며, 꼭대기의 등실은 19세기 등대지기들이 즐겼을 법한 같은 파노라마 전망을 제공했다. 나는 작업팀에게 예정보다 일찍 끝낼 수 있을 거라고 말했다. 그때 구조 엔지니어가 도착해 내부 석고 뒤로 뻗어 있는 미세 균열 네트워크를 가리켰다. 그녀는 수십 년간의 소금기 있는 공기가 벽을 고정하는 철 볼트를 부식시켰으며, 내가 아무렇지 않게 올랐던 계단이 감당해야 할 하중의 두 배를 지탱하고 있다고 설명했다. 나는 균열을 응시하며 문을 통과할 때 가지고 있던 확신이 녹아내리기 시작하는 것을 느꼈다. 이후 며칠 동안, 나는 한 번도 생각해 보지 않았던 질문들을 하고 있는 자신을 발견했다 — 조수 침식 패턴에 대해, 해안 습기 속 석회암의 화학작용에 대해, 이전 등대지기들이 더 이상 볼 수 없는 문제들을 어떻게 수리했는지에 대해. 나는 여전히 명확한 복원 계획이 없었지만, 배우고자 하는 열의가 옳아야 한다는 필요성을 조용히 대체한 것을 알아차렸다.\n\n[주요 어휘]\nlighthouse : 등대\nblueprint : 설계도\npreservation grant : 보존 보조금\nspiral staircase : 나선 계단\nlantern room : 등실, 등대 꼭대기 방\nhairline cracks : 미세 균열\ncorroded : 부식시키다\niron bolts : 철 볼트\ntidal erosion : 조수 침식\nlimestone : 석회암\neagerness : 열의, 간절함\n\n[해설]\n지문 초반에서 화자는 '이미 모든 답을 알고 있는 사람의 자신감'으로 등대에 들어가 예정보다 빨리 끝낼 수 있다고 말하는 등 자신만만한(confident/self-assured) 태도를 보입니다. 구조 엔지니어의 지적 이후 확신이 녹아내리고, 이전에 생각하지 못한 질문들을 탐구하면서 '배우려는 열의가 옳아야 한다는 필요를 대체했다'는 결말은 겸허하고 탐구적인(humble and inquisitive) 태도로의 변화를 나타냅니다. 따라서 정답은 ①번입니다.\n\n[오답 해설]\n②번: 화자는 처음부터 등대 복원에 큰 관심과 자신감을 가지고 있었으므로 '무관심한(indifferent)'이라는 초반 감정은 근거가 없습니다. 후반에도 분노가 아닌 성찰적 태도를 보이므로 '분노한' 역시 맞지 않습니다.\n③번: 초반에 '감격스러운(deeply moved)'이라는 감정은 보조금 승인 소식에 약간 해당될 수 있으나, 지문의 핵심 감정은 자신감입니다. 후반의 '체념한'도 적극적으로 질문하고 배우려는 모습과 반대됩니다.\n④번: 초반 감정 '불안한(anxious)'은 자신만만하게 예정보다 빨리 끝낼 수 있다고 말하는 화자의 태도와 모순되며, 후반 '안도한'도 여전히 명확한 계획이 없는 상태와 맞지 않습니다.\n⑤번: 초반 '의기양양한(elated)'은 자신감과 유사하지만 과한 표현이며, 후반 '좌절한(frustrated)'은 호기심과 배움의 태도로 전환한 화자와 맞지 않습니다.",
@@ -5801,11 +5801,11 @@ const QUESTION_BANK = [
     "passage": "When the head chef first proposed adding handwritten origin stories to every dish on the seasonal menu, I dismissed it as sentimental nonsense that would slow down service. I had spent fifteen years managing restaurants, and I believed that flavor alone determined whether a guest returned. The cards went out anyway — small cream-colored notes tucked beside each plate, describing the farmer who grew the heirloom tomatoes or the grandmother whose recipe inspired the sauce. On the first evening, I watched from the kitchen doorway, arms folded, waiting for complaints about the delay. Instead, I noticed a couple at table seven reading the card aloud to each other, then calling the server over to ask questions about the farm. A solo diner at the bar photographed her card and posted it online before she even tasted the soup. By the end of the week, reservation requests had doubled, and several guests specifically mentioned the stories in their reviews. I unfolded my arms, sat down at an empty table, and read every card myself for the first time. The words carried a warmth I had not expected, and I realized that my years of experience had made me efficient but also blind to the very thing that was turning strangers into loyal guests.",
     "given_sentence": "",
     "choices": [
-      "① 기대에 찬 → 실망한",
-      "② 회의적인 → 감탄하는",
-      "③ 긴장한 → 후회스러운",
-      "④ 즐거운 → 무관심한",
-      "⑤ 걱정스러운 → 안도한"
+      "① expectant → disappointed",
+      "② skeptical → admiring",
+      "③ nervous → regretful",
+      "④ delighted → indifferent",
+      "⑤ worried → relieved"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n수석 셰프가 계절 메뉴의 모든 요리에 손으로 쓴 유래 이야기를 추가하자고 처음 제안했을 때, 나는 그것을 서비스를 늦출 감상적인 헛소리라고 일축했다. 15년간 레스토랑을 운영하면서, 나는 맛만이 손님의 재방문을 결정한다고 믿었다. 카드는 어쨌든 나갔다 — 각 접시 옆에 끼워진 작은 크림색 메모로, 가보 토마토를 재배한 농부나 소스의 영감이 된 할머니의 레시피를 설명하고 있었다. 첫날 저녁, 나는 주방 출입구에서 팔짱을 끼고 서서 지연에 대한 불만을 기다렸다. 대신, 7번 테이블의 커플이 카드를 서로 소리 내어 읽고 직원을 불러 농장에 대해 질문하는 것을 보았다. 바의 혼자 온 손님은 수프를 맛보기도 전에 카드를 사진 찍어 온라인에 올렸다. 주가 끝날 무렵 예약 요청이 두 배로 늘었고, 여러 손님이 리뷰에서 특별히 이야기를 언급했다. 나는 팔짱을 풀고 빈 테이블에 앉아 처음으로 모든 카드를 직접 읽었다. 그 글에는 예상하지 못한 따뜻함이 담겨 있었고, 수년간의 경험이 나를 효율적으로 만들었지만 동시에 낯선 이들을 단골로 만드는 바로 그것에 대해 눈멀게 했다는 것을 깨달았다.\n\n[주요 어휘]\ndismissed : 일축하다, 무시하다\nsentimental : 감상적인\nheirloom tomatoes : 가보 토마토 (전통 품종)\ntucked beside : ~옆에 끼워진\nreservation : 예약\nunfolded my arms : 팔짱을 풀다\nloyal guests : 단골 손님\nefficient : 효율적인\nblind to : ~에 눈이 먼\n\n[해설]\n지문 초반에서 화자는 셰프의 제안을 '감상적인 헛소리'라고 일축하고 팔짱을 끼고 불만을 기다리는 등 뚜렷한 회의적(skeptical/dismissive) 태도를 보입니다. 그러나 손님들의 긍정적 반응과 예약 증가를 직접 목격한 후, 팔짱을 풀고 카드를 직접 읽으며 '예상하지 못한 따뜻함'을 느끼고 자신의 편견을 인정하는 모습은 감탄(impressed/admiring)으로의 전환을 나타냅니다. 따라서 정답은 ②번 '회의적인 → 감탄하는'입니다.\n\n[오답 해설]\n①번: 화자는 처음에 기대가 아니라 오히려 부정적으로 일축했으므로 '기대에 찬(expectant)'은 초반 감정과 반대입니다. 후반의 '실망한'도 예약이 두 배로 늘고 감동을 받는 장면과 모순됩니다.\n③번: 초반 감정 '긴장한(nervous)'은 자신 있게 반대 의견을 내놓는 화자의 태도와 맞지 않으며, 후반 '후회스러운'은 부분적으로 성찰의 요소가 있으나, 지문에서 화자가 느끼는 핵심 감정은 후회보다 셰프의 아이디어에 대한 감탄과 인정입니다.\n④번: 초반 '즐거운(cheerful)'은 제안을 헛소리라고 일축하는 부정적 태도와 거리가 멀고, 후반 '무관심한'은 카드를 직접 읽고 감동받는 모습과 완전히 반대됩니다.\n⑤번: 초반 '걱정스러운(worried)'은 회의적이고 단호한 화자의 태도와 다르며(걱정은 불확실성에서 오지만 화자는 확신에 차 있었음), 후반 '안도한'은 감탄과 성찰이라는 더 깊은 감정 변화를 담지 못합니다.",
@@ -5981,11 +5981,11 @@ const QUESTION_BANK = [
     "passage": "Sarah stood at the edge of the stage, her hands trembling as she clutched the violin case. The concert hall was enormous, far larger than any venue she had performed in before. Her breath came in short, shallow gasps, and her fingers felt ice-cold. When she opened the case, the familiar scent of rosin filled her nostrils, and she ran her thumb along the strings out of habit. As she stepped onto the stage, the blinding spotlight hit her face, and for a moment, she could not see anything beyond the first row. Then the orchestra began the opening bars, and something shifted inside her. Her bow found the strings with a certainty that surprised even herself. Each note rang out clear and bright, filling the vast space. By the final movement, her eyes were closed, and a wide smile spread across her face as the last note faded into thunderous applause.",
     "given_sentence": "",
     "choices": [
-      "① 불안한 → 황홀한",
-      "② 지루한 → 후회하는",
-      "③ 감동받은 → 실망한",
-      "④ 평온한 → 분노한",
-      "⑤ 자신만만한 → 슬픈"
+      "① anxious → ecstatic",
+      "② bored → regretful",
+      "③ touched → disappointed",
+      "④ calm → furious",
+      "⑤ confident → sad"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\nSarah는 무대 끝에 서서 바이올린 케이스를 쥔 채 손이 떨리고 있었다. 콘서트홀은 그녀가 전에 연주했던 어떤 공연장보다 훨씬 거대했다. 그녀의 호흡은 짧고 얕았으며, 손가락은 얼음처럼 차갑게 느껴졌다. 케이스를 열자 익숙한 송진 냄새가 코를 채웠고, 습관적으로 엄지로 현을 훑어보았다. 무대에 올라서자 눈부신 스포트라이트가 얼굴을 비추었고, 잠시 첫 번째 줄 너머로는 아무것도 볼 수 없었다. 그때 오케스트라가 서곡을 연주하기 시작했고, 그녀 안에서 무언가가 변했다. 활이 놀라울 만큼 확신에 찬 동작으로 현을 찾아갔다. 각 음표가 맑고 밝게 울려 퍼지며 넓은 공간을 채웠다. 마지막 악장에 이르러 그녀는 눈을 감고 있었고, 마지막 음이 우레 같은 박수 속으로 사라지자 넓은 미소가 얼굴에 퍼졌다.\n\n[주요 어휘]\ntrembling : 떨리는\nclutched : 꽉 움켜쥐다\nshallow gasps : 얕은 헐떡임\nrosin : 송진 (바이올린 활에 바르는)\nblinding spotlight : 눈부신 스포트라이트\nshifted : 변하다, 바뀌다\ncertainty : 확신, 확실함\nthunderous applause : 우레 같은 박수\n\n[해설]\nSarah는 처음에 큰 공연장에서의 연주에 손이 떨리고 호흡이 얕아지는 등 강한 불안감을 보입니다. 그러나 연주가 시작되면서 점차 자신감을 되찾고, 마지막에는 눈을 감은 채 미소 짓는 황홀한 상태에 이르므로, 심경 변화는 '불안한 → 황홀한'입니다.\n\n[오답 해설]\n② 지루한 → 후회하는: Sarah는 처음에 지루함이 아닌 긴장과 불안을 느끼고 있으며, 결말에서도 후회가 아닌 기쁨과 성취감을 보이므로 시작과 끝 모두 지문과 맞지 않습니다.\n③ 감동받은 → 실망한: 처음에 감동을 받은 것이 아니라 불안에 떨고 있었고, 마지막에 실망이 아닌 환희에 찬 미소를 짓고 있으므로 지문의 흐름과 정반대입니다.\n④ 평온한 → 분노한: 처음에 손이 떨리고 호흡이 가빠지는 등 평온과는 거리가 멀며, 결말에서도 분노의 감정은 전혀 나타나지 않습니다.\n⑤ 자신만만한 → 슬픈: 처음에 자신만만한 것이 아니라 오히려 긴장으로 손이 떨리고 있었고, 마지막에 슬픔이 아닌 황홀함과 기쁨을 느끼고 있으므로 지문과 일치하지 않습니다.",
@@ -6161,11 +6161,11 @@ const QUESTION_BANK = [
     "passage": "The moment the doctor called my name, my hands began to tremble. I had been waiting for the biopsy results for two weeks, and every possible outcome had played through my mind a thousand times. Walking down the sterile hallway, I noticed my own reflection in the glass doors — pale, with dark circles under my eyes. The doctor greeted me with a calm expression that I couldn't read. She opened the folder slowly and said, \"The results are benign. There's nothing to worry about.\" For a second, I couldn't process the words. Then a wave of warmth flooded through my chest, and I felt my shoulders drop as tension I didn't know I was carrying finally released. I covered my mouth with both hands, tears streaming down my cheeks — not from sadness, but from overwhelming relief. Walking out of the hospital, the autumn sunlight felt warmer than it had in weeks.",
     "given_sentence": "",
     "choices": [
-      "① 불안한 → 안도한",
-      "② 지루한 → 흥분된",
-      "③ 분노한 → 후회하는",
-      "④ 기대하는 → 실망한",
-      "⑤ 무관심한 → 걱정되는"
+      "① anxious → relieved",
+      "② bored → excited",
+      "③ angry → regretful",
+      "④ expectant → disappointed",
+      "⑤ indifferent → worried"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n의사가 내 이름을 부르는 순간, 손이 떨리기 시작했다. 나는 2주 동안 조직 검사 결과를 기다려왔고, 모든 가능한 결과가 머릿속을 수천 번 스쳐 지나갔다. 무균의 복도를 걸으며 유리문에 비친 내 모습을 보았다 — 창백하고 눈 밑에 다크서클이 있었다. 의사는 읽을 수 없는 차분한 표정으로 나를 맞이했다. 그녀는 천천히 폴더를 열고 말했다. \"결과는 양성입니다. 걱정할 것 없습니다.\" 잠시 그 말을 이해할 수 없었다. 그러다 따뜻한 물결이 가슴을 가득 채웠고, 내가 지고 있는 줄도 몰랐던 긴장이 마침내 풀리면서 어깨가 내려가는 것을 느꼈다. 나는 두 손으로 입을 가렸고, 슬픔이 아닌 벅찬 안도감에 뺨으로 눈물이 흘러내렸다. 병원을 나서니 가을 햇살이 몇 주 만에 가장 따뜻하게 느껴졌다.\n\n[주요 어휘]\nbiopsy : 조직 검사\nsterile : 무균의, 살균된\nbenign : 양성의 (암이 아닌)\nprocess : 처리하다, 이해하다\ntension : 긴장\nrelease : 풀리다, 해방되다\noverwhelming : 압도적인, 벅찬\nrelief : 안도, 안심\n\n[해설]\n화자는 조직 검사 결과를 기다리며 손이 떨리고 창백해진 모습에서 극심한 불안을 보였으나, 양성이라는 결과를 듣고 긴장이 풀리며 안도의 눈물을 흘리는 것으로 변화하여 '불안한 → 안도한'이 적절하다.\n\n[오답 해설]\n②번: 화자가 지루해했다는 묘사는 전혀 없으며, 2주간의 기다림은 불안과 초조함이었다. 결과를 듣고 나서도 흥분이 아닌 안도감이 주된 감정이므로 적절하지 않다.\n③번: 화자가 분노를 느꼈다는 근거가 지문에 없으며, 양성 결과를 듣고 후회가 아닌 안도감을 느꼈으므로 적절하지 않다.\n④번: 화자는 좋은 결과를 기대했다기보다 다양한 가능성에 불안해했으며, 최종 감정도 실망이 아닌 안도이므로 적절하지 않다.\n⑤번: 화자는 처음부터 깊이 걱정하고 있었으므로 무관심에서 출발했다는 것은 지문과 반대이며, 감정 변화의 방향이 완전히 잘못되었다.",
@@ -6341,11 +6341,11 @@ const QUESTION_BANK = [
     "passage": "Standing at the edge of the stage, Minjun could hear the murmur of hundreds of people settling into their seats. His violin felt heavier than usual in his sweating palms. He had practiced this concerto for six months, yet the memory of his disastrous performance at last year's competition haunted him. His breathing grew shallow as the stage manager signaled him to enter. Under the blinding spotlight, Minjun raised his bow with shaking hands. But the moment the first note resonated through the concert hall, something shifted inside him. The melody flowed naturally, each phrase more confident than the last. By the second movement, he had forgotten the audience entirely, lost in the music he loved. When the final note faded into silence, the eruption of applause brought him back, and he stood there with tears glistening in his eyes, bowing deeply to the standing crowd.",
     "given_sentence": "",
     "choices": [
-      "① 두려운 → 감격한",
-      "② 기대하는 → 허탈한",
-      "③ 지루한 → 긴장된",
-      "④ 편안한 → 좌절한",
-      "⑤ 무관심한 → 부러운"
+      "① fearful → deeply moved",
+      "② expectant → disappointed",
+      "③ bored → nervous",
+      "④ relaxed → frustrated",
+      "⑤ indifferent → envious"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n무대 가장자리에 서서, 민준은 수백 명의 사람들이 자리에 앉는 웅성거림을 들을 수 있었다. 바이올린이 땀에 젖은 손바닥에서 평소보다 무겁게 느껴졌다. 그는 이 협주곡을 6개월 동안 연습했지만, 작년 대회에서의 처참한 연주 기억이 그를 괴롭혔다. 무대 감독이 입장 신호를 보내자 그의 호흡이 얕아졌다. 눈부신 스포트라이트 아래서 민준은 떨리는 손으로 활을 들어 올렸다. 그러나 첫 음이 콘서트홀에 울려 퍼지는 순간, 내면에서 무언가 변했다. 선율이 자연스럽게 흘렀고, 각 악구는 이전보다 더 자신감 있었다. 2악장에 이르자 그는 청중을 완전히 잊고, 자신이 사랑하는 음악 속에 빠져들었다. 마지막 음이 고요 속으로 사라졌을 때, 터져 나오는 박수가 그를 현실로 돌아오게 했고, 그는 눈에 눈물이 빛나며 기립한 관객에게 깊이 인사했다.\n\n[주요 어휘]\nmurmur : 웅성거림, 속삭임\nconcerto : 협주곡\ndisastrous : 참담한, 처참한\nhaunt : 괴롭히다, 떠나지 않다\nshallow : 얕은\nresonate : 울려 퍼지다\nphrase : 악구, 프레이즈\neruption : 폭발, 터져 나옴\napplause : 박수\nglisten : 반짝이다, 빛나다\n\n[해설]\n민준은 과거 실패의 기억과 떨리는 손, 얕은 호흡 등 무대에 대한 극심한 두려움을 보였으나, 연주가 시작되면서 음악에 몰입하고 기립 박수를 받으며 눈물을 보이는 감격의 순간으로 변화하여 '두려운 → 감격한'이 적절하다.\n\n[오답 해설]\n②번: 민준은 기대가 아니라 두려움과 불안 속에서 무대에 올랐으며, 최종 감정도 허탈함이 아닌 감격이므로 적절하지 않다.\n③번: 민준은 지루함을 느끼지 않았고, 최종 감정은 긴장이 아닌 감격과 감동이므로 감정 변화의 방향이 모두 잘못되었다.\n④번: 민준은 처음에 편안하지 않았으며(떨리는 손, 얕은 호흡), 최종 감정도 좌절이 아닌 감격이므로 지문과 완전히 반대이다.\n⑤번: 민준은 자신의 연주에 대해 무관심하지 않았고, 부러움의 대상도 지문에 나타나지 않으므로 적절하지 않다.",
@@ -6521,11 +6521,11 @@ const QUESTION_BANK = [
     "passage": "Soyeon opened the front door to find her apartment exactly as she had left it — dark, silent, and cold. After three years of living abroad, she had imagined this moment would feel like a joyful homecoming. Instead, the familiar wallpaper looked faded, and the rooms felt smaller than she remembered. She dropped her suitcase in the hallway and sank onto the old sofa, staring at the dusty family photos on the shelf. A hollow ache spread through her chest. Then her phone buzzed. It was a video message from her younger brother: her entire family crowded around a table decorated with a banner reading \"Welcome Home, Soyeon!\" Her mother was waving excitedly, her father was lighting candles on a cake, and her niece was jumping up and down shouting her name. Soyeon pressed the phone against her heart, laughing through sudden tears as warmth replaced the emptiness she had felt only seconds before.",
     "given_sentence": "",
     "choices": [
-      "① 쓸쓸한 → 감동한",
-      "② 흥분된 → 지루한",
-      "③ 걱정되는 → 분노한",
-      "④ 편안한 → 불안한",
-      "⑤ 감사한 → 후회하는"
+      "① lonely → touched",
+      "② excited → bored",
+      "③ worried → angry",
+      "④ relaxed → anxious",
+      "⑤ grateful → regretful"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n소연이 현관문을 열자 아파트는 그녀가 떠날 때 그대로였다 — 어둡고, 조용하고, 차가웠다. 3년간의 해외 생활 후, 그녀는 이 순간이 기쁜 귀향이 될 것이라 상상했다. 대신, 익숙한 벽지는 바래 보였고, 방들은 기억보다 더 작게 느껴졌다. 그녀는 복도에 여행 가방을 내려놓고 오래된 소파에 주저앉아 선반 위 먼지 쌓인 가족 사진을 바라보았다. 텅 빈 아픔이 가슴 속으로 퍼졌다. 그때 전화기가 진동했다. 남동생이 보낸 영상 메시지였다: 온 가족이 \"소연아, 환영해!\"라고 적힌 현수막으로 장식된 테이블 주위에 모여 있었다. 어머니는 신나게 손을 흔들고, 아버지는 케이크에 촛불을 켜고 있었으며, 조카는 그녀의 이름을 부르며 뛰어다니고 있었다. 소연은 전화기를 가슴에 꼭 안고, 불과 몇 초 전에 느꼈던 공허함을 따뜻함이 채워주며 갑작스러운 눈물 속에 웃었다.\n\n[주요 어휘]\nabroad : 해외에서\nhomecoming : 귀향, 귀국\nfaded : 바랜, 색이 바랜\nhollow : 텅 빈, 공허한\nache : 아픔, 통증\nbanner : 현수막, 배너\nniece : 조카 (여자)\nemptiness : 공허함, 허전함\n\n[해설]\n소연은 귀국 후 차갑고 어두운 집에서 공허한 아픔을 느끼며 쓸쓸한 감정을 보였으나, 가족의 환영 영상 메시지를 보고 눈물 속에 웃으며 따뜻함을 느끼는 감동의 순간으로 변화하여 '쓸쓸한 → 감동한'이 적절하다.\n\n[오답 해설]\n②번: 소연은 귀국 후 기대와 달리 공허함을 느꼈으므로 초반에 흥분된 상태가 아니었으며, 가족 영상을 보고 감동했으므로 지루함과는 거리가 멀다.\n③번: 소연이 걱정했다는 묘사는 없으며, 주된 초반 감정은 쓸쓸함이다. 또한 가족 영상을 보고 분노가 아닌 감동을 느꼈으므로 적절하지 않다.\n④번: 소연은 처음에 편안하지 않았으며(차가운 집, 공허한 아픔), 최종 감정도 불안이 아닌 감동이므로 지문과 반대이다.\n⑤번: 소연은 처음에 감사한 상태가 아니었고(쓸쓸함), 최종 감정도 후회가 아닌 감동이므로 감정 변화의 양쪽 모두 지문과 맞지 않다.",
@@ -6665,11 +6665,11 @@ const QUESTION_BANK = [
     "passage": "Coach Park pinned the roster to the bulletin board and walked away without a word. Dohyun scanned the list three times, but his name was nowhere to be found. He had trained harder than anyone for the past year, waking at five every morning to run drills before school. His throat tightened as he backed away from the board, the chatter of celebrating teammates ringing painfully in his ears. He sat alone on the bench outside the gymnasium, staring blankly at his worn-out running shoes. Just then, Coach Park appeared beside him and placed a hand on his shoulder. \"I didn't put you on the team roster,\" the coach said quietly, \"because I'm moving you up to the varsity squad. You've earned it.\" Dohyun looked up, his eyes wide. A disbelieving laugh escaped his lips, and he leaped to his feet, pumping his fist in the air as an uncontrollable grin spread across his face.",
     "given_sentence": "",
     "choices": [
-      "① 절망한 → 환희에 찬",
-      "② 지루한 → 긴장된",
-      "③ 편안한 → 걱정되는",
-      "④ 감사한 → 허탈한",
-      "⑤ 부러운 → 무관심한"
+      "① desperate → elated",
+      "② bored → nervous",
+      "③ relaxed → worried",
+      "④ grateful → empty",
+      "⑤ envious → indifferent"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\n박 코치는 명단을 게시판에 고정하고 말없이 걸어갔다. 도현은 목록을 세 번이나 훑어보았지만, 그의 이름은 어디에도 없었다. 그는 지난 1년간 누구보다 열심히 훈련했고, 매일 아침 5시에 일어나 등교 전 훈련을 했다. 게시판에서 물러서면서 목이 조였고, 축하하는 팀 동료들의 수다가 귀에 아프게 울렸다. 그는 체육관 밖 벤치에 혼자 앉아 낡은 운동화를 멍하니 바라보았다. 바로 그때, 박 코치가 그의 옆에 나타나 어깨에 손을 올렸다. \"너를 팀 명단에 넣지 않은 건,\" 코치가 조용히 말했다, \"너를 대표팀으로 올리기 때문이야. 네가 자격을 얻은 거야.\" 도현은 고개를 들었고, 눈이 커졌다. 믿기지 않는 웃음이 입술에서 터져 나왔고, 그는 벌떡 일어나 주먹을 하늘로 치켜들며 억누를 수 없는 미소가 얼굴 가득 퍼졌다.\n\n[주요 어휘]\nroster : 명단, 선수 명부\nbulletin board : 게시판\nscan : 훑어보다, 살펴보다\ntighten : 조이다, 긴장되다\nchatter : 수다, 떠드는 소리\ngymnasium : 체육관\nvarsity squad : 대표팀, 정규팀\ndisbelieving : 믿을 수 없는\nleap : 뛰어오르다, 벌떡 일어나다\npump one's fist : 주먹을 치켜들다\n\n[해설]\n도현은 명단에 이름이 없어 목이 조이고 멍하니 앉아있는 등 절망적인 모습을 보였으나, 코치가 대표팀 승격 소식을 전하자 주먹을 치켜들며 환호하는 모습으로 변화하여 '절망한 → 환희에 찬'이 적절하다.\n\n[오답 해설]\n②번: 도현은 1년간 열심히 훈련했으므로 지루한 상태가 아니었으며, 최종 감정도 긴장이 아닌 환희이므로 적절하지 않다.\n③번: 도현은 처음에 편안하지 않았고(명단에서 이름을 찾지 못해 절망), 최종 감정도 걱정이 아닌 환희이므로 지문과 완전히 반대이다.\n④번: 도현은 처음에 감사한 상태가 아니었으며(절망), 최종 감정도 허탈이 아닌 기쁨이므로 적절하지 않다.\n⑤번: 도현이 축하하는 동료들에 대해 부러움을 느꼈을 수 있으나 그것이 주된 초반 감정은 아니며, 최종 감정은 무관심이 아닌 환희이므로 적절하지 않다.",
@@ -6827,11 +6827,11 @@ const QUESTION_BANK = [
     "passage": "David sat alone in his office, staring at the award certificate on the wall with a satisfied grin. For three consecutive years, his mathematical model had been the department's most cited work, and he had just been invited to present it at an international conference. He leaned back in his chair, fingers laced behind his head, feeling untouchable. Then his graduate student knocked and placed a printed email on the desk. A reviewer from a leading journal had identified a critical flaw: the model's core equation omitted a variable that dramatically altered outcomes in real-world conditions. David's smile faded. He read the email twice, his stomach tightening with each line. He pulled up his original data files and began cross-referencing, only to find discrepancies he had somehow overlooked for years. His hands hovered over the keyboard, motionless. That evening, instead of preparing his conference slides, David found himself sketching alternative equations on a notepad, crossing out lines and starting over. The frustration in his chest gradually gave way to something lighter — a quiet fascination with how much more complex the problem truly was. He stayed up past midnight, not to defend his old work, but to explore where the new questions might lead.",
     "given_sentence": "",
     "choices": [
-      "① 긴장한 → 편안한",
-      "② 무관심한 → 분노한",
-      "③ 확신에 찬 → 탐구적인",
-      "④ 슬픈 → 체념한",
-      "⑤ 의심스러운 → 만족한"
+      "① nervous → relaxed",
+      "② indifferent → furious",
+      "③ confident → inquisitive",
+      "④ sorrowful → resigned",
+      "⑤ doubtful → satisfied"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n데이비드는 사무실에 혼자 앉아 벽에 걸린 수상 증서를 흐뭇한 미소로 바라보았다. 3년 연속 그의 수학 모델이 학과에서 가장 많이 인용된 연구였고, 국제학회 발표 초청까지 받은 참이었다. 그는 의자에 기대앉아 양손을 머리 뒤로 깍지 끼고 무적이라는 기분을 느꼈다. 그때 대학원생이 노크를 하고 출력된 이메일을 책상 위에 놓았다. 한 저명 학술지의 심사위원이 치명적 결함을 발견한 것이다: 모델의 핵심 방정식에서 실제 조건에서 결과를 극적으로 바꾸는 변수가 빠져 있었다. 데이비드의 미소가 사라졌다. 이메일을 두 번 읽었고, 한 줄 한 줄 읽을 때마다 속이 조여 왔다. 원본 데이터 파일을 꺼내 교차 검증하기 시작했는데, 수년간 어떻게든 간과해 온 불일치들이 발견되었다. 그의 손이 키보드 위에 멈춘 채 움직이지 않았다. 그날 저녁, 학회 슬라이드를 준비하는 대신 데이비드는 메모장에 대안적 방정식들을 스케치하며 줄을 긋고 다시 시작하고 있었다. 가슴속의 좌절감이 점차 무언가 가벼운 것으로 바뀌었다 — 이 문제가 실제로 얼마나 복잡한지에 대한 조용한 매혹이었다. 그는 자정을 넘겨서까지 깨어 있었는데, 옛 연구를 방어하기 위해서가 아니라 새로운 질문들이 어디로 이끌지 탐구하기 위해서였다.\n\n[주요 어휘]\n1. satisfied grin : 흐뭇한 미소\n2. consecutive : 연속적인\n3. cited : 인용된\n4. untouchable : 무적의, 범접할 수 없는\n5. critical flaw : 치명적 결함\n6. omit : 생략하다, 빠뜨리다\n7. discrepancy : 불일치, 차이\n8. overlook : 간과하다, 놓치다\n9. hover : (손이) 멈춘 채 머물다\n10. fascination : 매혹, 강한 흥미\n11. cross-reference : 교차 검증하다\n12. give way to : ~으로 바뀌다, 양보하다\n\n[해설]\n데이비드는 처음에 수상 경력과 학회 초청에 자부심이 넘치며 확신에 차 있었다. 그러나 모델의 치명적 결함을 발견한 후 미소가 사라지고 속이 조여 오는 등 충격을 받는다. 하지만 저녁이 되자 좌절감이 점차 조용한 매혹으로 바뀌며, 옛 연구를 방어하기보다 새로운 질문을 탐구하려는 태도로 변화한다. 따라서 '확신에 찬 → 탐구적인'이 가장 적절하다.\n\n[오답 해설]\n① 긴장한 → 편안한: 데이비드는 초반에 긴장이 아닌 자신감과 만족감을 느끼고 있었으며(satisfied grin, feeling untouchable), 결말에서도 편안함이 아닌 탐구적 호기심을 보이므로 시작과 끝 모두 일치하지 않는다.\n② 무관심한 → 분노한: 데이비드는 처음에 무관심이 아닌 강한 자부심을 가지고 있었고, 결말에서도 분노가 아닌 매혹과 탐구 의지를 보이므로 감정의 흐름이 지문과 전혀 맞지 않는다.\n④ 슬픈 → 체념한: 지문에 슬픔이나 체념의 감정이 나타나지 않으며, 데이비드는 오히려 적극적으로 새로운 가능성을 탐색하고 있으므로 소극적 감정인 체념과는 정반대이다.\n⑤ 의심스러운 → 만족한: 데이비드는 처음에 의심이 아닌 확신을 가지고 있었고, 결말에서 만족감을 되찾은 것이 아니라 새로운 질문에 대한 탐구적 태도를 보이므로 감정 변화의 방향이 지문과 다르다.",
@@ -7007,11 +7007,11 @@ const QUESTION_BANK = [
     "passage": "David had been hiking alone for three hours when the trail markers suddenly disappeared. The forest grew denser, and the light filtering through the canopy dimmed to a gray haze. He checked his phone, but there was no signal. His water bottle was nearly empty, and his map showed only a tangle of unmarked paths. Every rustle in the undergrowth made his heart pound faster. He called out, but his voice was swallowed by the trees. Then, faintly, he heard the sound of running water. Following the sound, he pushed through a wall of ferns and stumbled onto a wide, sunlit clearing beside a crystal-clear stream. A wooden signpost stood at the edge, pointing toward the village just two kilometers away. He dropped to his knees by the stream, splashed cool water on his face, and laughed out loud with relief.",
     "given_sentence": "",
     "choices": [
-      "① 편안한 → 짜증나는",
-      "② 희망찬 → 절망적인",
-      "③ 두려운 → 안도하는",
-      "④ 흥분된 → 무관심한",
-      "⑤ 슬픈 → 분노한"
+      "① relaxed → irritated",
+      "② hopeful → desperate",
+      "③ fearful → relieved",
+      "④ excited → indifferent",
+      "⑤ sorrowful → angry"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\nDavid는 3시간째 혼자 등산을 하고 있었는데 갑자기 등산로 표시가 사라졌다. 숲은 더 울창해졌고, 나뭇잎 사이로 비치는 빛이 회색 안개처럼 흐려졌다. 휴대폰을 확인했지만 신호가 없었다. 물병은 거의 비어 있었고, 지도에는 표시 없는 길들만 얽혀 있었다. 덤불 속에서 나는 모든 바스락거림에 심장이 더 빠르게 뛰었다. 소리쳐 보았지만 목소리는 나무들에게 삼켜졌다. 그때, 희미하게 흐르는 물소리가 들렸다. 그 소리를 따라 고사리 벽을 헤치고 나아가자, 수정처럼 맑은 개울 옆의 넓고 햇빛 가득한 공터에 비틀거리며 도착했다. 공터 끝에 나무 표지판이 서 있었고, 불과 2킬로미터 거리의 마을을 가리키고 있었다. 그는 개울가에 무릎을 꿇고 시원한 물을 얼굴에 끼얹으며 안도감에 큰 소리로 웃었다.\n\n[주요 어휘]\ntrail markers : 등산로 표시\ncanopy : 숲의 나뭇잎 지붕\ntangle : 뒤엉킴, 얽힘\nundergrowth : 덤불, 하층 식생\npound : (심장이) 세차게 뛰다\nswallowed : 삼키다, 흡수하다\nstumbled onto : 우연히 발견하다, 비틀거리며 도달하다\nclearing : (숲 속의) 빈터, 공터\nrelief : 안도, 안심\n\n[해설]\nDavid는 등산로 표시가 사라지고 휴대폰 신호도 없는 상황에서 심장이 빠르게 뛰는 등 두려움을 느낍니다. 그러나 물소리를 따라가 마을 근처의 공터를 발견한 후 안도의 웃음을 터뜨리므로, 심경 변화는 '두려운 → 안도하는'입니다.\n\n[오답 해설]\n① 편안한 → 짜증나는: David는 처음에 길을 잃고 불안해하며 편안한 상태가 아니었고, 결말에서도 짜증이 아닌 안도감을 느끼므로 지문과 맞지 않습니다.\n② 희망찬 → 절망적인: 처음에 길을 잃어 두려워하고 있었으므로 희망찬 상태가 아니며, 마지막에 마을 표지판을 발견하고 웃었으므로 절망적이지도 않습니다.\n④ 흥분된 → 무관심한: 초반의 감정은 흥분이 아닌 공포와 불안이며, 결말에서 안도의 웃음을 터뜨리고 있으므로 무관심과는 거리가 멉니다.\n⑤ 슬픈 → 분노한: 지문에서 슬픔이나 분노의 감정은 어디에서도 나타나지 않으며, 두려움에서 안도로의 변화가 핵심입니다.",
@@ -7205,11 +7205,11 @@ const QUESTION_BANK = [
     "passage": "When Mrs. Park opened the box from her son in Canada, she expected the usual dried fruit and vitamins. Instead, she found a photo album she had never seen before. The first few pages showed her son as a toddler, images she recognized from her own collection. But as she turned the pages, she discovered photos from moments she had missed — his college graduation, his first apartment, the day he adopted a rescue dog. Her hands began to shake, and her vision blurred with tears. Near the back of the album, there was a recent family portrait: her son, his wife, and a baby girl she had only seen through video calls. A handwritten note on the last page read, \"We're coming home for Christmas, Mom. All three of us.\" She pressed the album against her chest and wept, overwhelmed by a happiness so intense it ached.",
     "given_sentence": "",
     "choices": [
-      "① 감동받은 → 배신감을 느끼는",
-      "② 기대하는 → 벅찬",
-      "③ 무관심한 → 불안한",
-      "④ 의심하는 → 화가 난",
-      "⑤ 외로운 → 질투하는"
+      "① touched → betrayed",
+      "② expectant → overwhelmed",
+      "③ indifferent → anxious",
+      "④ doubtful → angry",
+      "⑤ lonely → jealous"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n박 여사가 캐나다에 있는 아들이 보낸 상자를 열었을 때, 평소처럼 건과일과 비타민이 들어 있을 거라 예상했다. 그런데 한 번도 본 적 없는 사진 앨범이 들어 있었다. 처음 몇 페이지에는 자신의 소장품에서 알아볼 수 있는 어린 시절 아들의 사진이 있었다. 하지만 페이지를 넘기면서 자신이 놓쳤던 순간들의 사진을 발견했다 — 아들의 대학 졸업식, 첫 번째 아파트, 유기견을 입양한 날. 그녀의 손이 떨리기 시작했고, 눈물로 시야가 흐려졌다. 앨범 뒷부분 가까이에 최근 가족 초상 사진이 있었다: 아들, 며느리, 그리고 영상 통화로만 보았던 아기 딸. 마지막 페이지에 손으로 쓴 메모가 있었다. \"크리스마스에 집에 갈게요, 엄마. 셋이서 함께요.\" 그녀는 앨범을 가슴에 꼭 안고, 아플 만큼 강렬한 행복에 압도되어 울었다.\n\n[주요 어휘]\nexpected : 예상했다\ntoddler : 걸음마를 배우는 아이\nrescue dog : 유기견, 구조된 개\nblurred : 흐려지다\nhandwritten note : 손으로 쓴 메모\npressed : 꼭 눌러 안다\nwept : 울다 (weep의 과거형)\noverwhelmed : 압도된, 벅찬\nintense : 강렬한\nached : 아프다, 쓰리다\n\n[해설]\n박 여사는 처음에 평소와 같은 선물을 기대하며 상자를 엽니다. 그러나 사진 앨범을 발견하고, 놓쳤던 순간들과 가족이 함께 온다는 메모를 읽으면서 눈물을 흘리며 벅찬 감동에 압도됩니다. 따라서 심경 변화는 '기대하는 → 벅찬'입니다.\n\n[오답 해설]\n① 감동받은 → 배신감을 느끼는: 처음에는 평범한 기대감이었고 감동은 뒷부분에서 나타나며, 배신감은 지문 어디에서도 찾을 수 없으므로 적절하지 않습니다.\n③ 무관심한 → 불안한: 박 여사는 처음부터 아들의 소포에 무관심하지 않았고, 결말에서도 불안이 아닌 행복의 눈물을 흘리고 있으므로 맞지 않습니다.\n④ 의심하는 → 화가 난: 지문에서 의심이나 분노의 감정은 나타나지 않으며, 전체 흐름은 기대에서 감동으로의 긍정적 변화입니다.\n⑤ 외로운 → 질투하는: 외로움은 지문의 맥락과 어느 정도 연결될 수 있으나, 결말에서 질투가 아닌 행복에 압도되므로 종착점이 완전히 다릅니다.",
@@ -7403,11 +7403,11 @@ const QUESTION_BANK = [
     "passage": "Jake stared at the scoreboard in disbelief. His team was trailing by twelve points with only six minutes left in the championship game. The opposing fans were already chanting victory songs, and some of his teammates had slumped onto the bench, heads down. His coach grabbed him by the shoulders and said, \"Play like you've got nothing to lose.\" Something in those words ignited a fire. Jake drove to the basket and scored. Then he stole the ball and scored again. The crowd noise changed — the opposing chants faded, replaced by a stunned silence. With thirty seconds on the clock, Jake launched a three-pointer from beyond the arc. The ball hung in the air for what felt like an eternity. It dropped through the net with a clean swish, tying the game. The gymnasium erupted, and Jake's teammates rushed toward him, lifting him off his feet. He could barely breathe through the overwhelming rush of triumph.",
     "given_sentence": "",
     "choices": [
-      "① 좌절한 → 의기양양한",
-      "② 긴장한 → 지루한",
-      "③ 기쁜 → 후회하는",
-      "④ 평온한 → 슬픈",
-      "⑤ 자신만만한 → 체념한"
+      "① frustrated → triumphant",
+      "② nervous → bored",
+      "③ delighted → regretful",
+      "④ calm → sorrowful",
+      "⑤ confident → resigned"
     ],
     "answer": 0,
     "explanation": "[지문 해석]\nJake는 믿을 수 없다는 듯 전광판을 바라보았다. 챔피언십 경기에서 6분밖에 남지 않은 상황에서 그의 팀은 12점이나 뒤지고 있었다. 상대편 팬들은 이미 승리의 노래를 부르고 있었고, 몇몇 팀 동료들은 고개를 숙인 채 벤치에 주저앉아 있었다. 코치가 그의 어깨를 잡으며 말했다. \"잃을 것 없다는 마음으로 뛰어라.\" 그 말에 불이 붙었다. Jake는 바스켓으로 돌진해 득점했다. 이어서 공을 가로채 또 득점했다. 관중의 소리가 바뀌었다 — 상대편의 함성이 사라지고 충격의 침묵으로 대체되었다. 경기 종료 30초를 남기고, Jake는 3점 라인 너머에서 슛을 날렸다. 공이 영원처럼 느껴지는 시간 동안 공중에 머물렀다. 공은 깨끗한 소리와 함께 네트를 통과하며 동점을 만들었다. 체육관이 폭발했고, 팀 동료들이 그에게 달려와 그를 들어 올렸다. 그는 압도적인 승리감에 숨조차 쉴 수 없을 지경이었다.\n\n[주요 어휘]\nscoreboard : 전광판, 점수판\ntrailing : 뒤지고 있는\nchampionship : 챔피언십, 결승전\nslumped : 주저앉다, 풀썩 쓰러지다\nignited : 불을 붙이다, 점화하다\nstunned silence : 충격의 침묵\nlaunched : 발사하다, 쏘아 올리다\neternity : 영원\nswish : (농구공이 네트를 통과하는) 깨끗한 소리\nerupted : 폭발하다, 환호가 터지다\noverwhelming : 압도적인\ntriumph : 승리, 승리감\n\n[해설]\nJake는 큰 점수 차로 뒤지고 있는 상황에서 좌절감을 느낍니다. 팀 동료들도 포기한 듯한 모습입니다. 그러나 코치의 격려 후 연속 득점에 성공하고 극적인 동점 3점슛을 성공시키며 압도적인 승리감을 느끼게 됩니다. 따라서 심경 변화는 '좌절한 → 의기양양한'입니다.\n\n[오답 해설]\n② 긴장한 → 지루한: Jake의 초반 감정은 단순한 긴장이 아닌 패배에 대한 좌절감이며, 결말에서 지루함이 아닌 극적인 승리의 환희를 느끼므로 적절하지 않습니다.\n③ 기쁜 → 후회하는: 처음에 12점 차로 뒤지며 기쁨과는 거리가 먼 상태이고, 마지막에 후회가 아닌 승리감에 압도되므로 지문의 흐름과 정반대입니다.\n④ 평온한 → 슬픈: 경기 중 큰 점수 차로 뒤지는 상황에서 평온할 수 없으며, 결말에서 슬픔이 아닌 환희를 느끼므로 맞지 않습니다.\n⑤ 자신만만한 → 체념한: 처음에 자신만만한 것이 아니라 좌절하고 있었고, 마지막에 체념이 아니라 의기양양해하므로 시작과 끝 모두 지문과 일치하지 않습니다.",
@@ -7583,11 +7583,11 @@ const QUESTION_BANK = [
     "passage": "Emma wiped the flour off her hands and surveyed the kitchen with growing dread. The wedding cake she had spent two days preparing was leaning dangerously to one side, and the fondant was cracking along the edges. The bride's mother would arrive in less than an hour to pick it up. Emma's stomach tightened as she imagined the look of disappointment on the woman's face. She considered starting over, but there was no time. With a deep breath, she heated a small pot of ganache, carefully poured it over the tilting layers, and used a spatula to smooth the surface. She added fresh strawberries along the cracks, turned the imperfections into a cascade of red and white. When she stepped back to look at her work, the cake was transformed — rustic, elegant, and entirely intentional in its design. A slow smile crept across her face. When the bride's mother arrived and gasped, \"It's even more beautiful than I imagined,\" Emma felt a warm wave of pride wash over her.",
     "given_sentence": "",
     "choices": [
-      "① 기대하는 → 무관심한",
-      "② 당황한 → 뿌듯한",
-      "③ 즐거운 → 짜증나는",
-      "④ 감사하는 → 원망하는",
-      "⑤ 초조한 → 슬픈"
+      "① expectant → indifferent",
+      "② embarrassed → proud",
+      "③ pleasant → annoyed",
+      "④ grateful → resentful",
+      "⑤ anxious → sad"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\nEmma는 손에서 밀가루를 닦고 점점 커지는 두려움으로 부엌을 둘러보았다. 이틀 동안 준비한 웨딩 케이크가 한쪽으로 위험하게 기울어져 있었고, 퐁당이 가장자리를 따라 갈라지고 있었다. 신부의 어머니가 한 시간도 안 돼서 케이크를 가지러 올 예정이었다. 그 여성의 얼굴에 실망의 표정을 상상하자 Emma의 위가 조여 왔다. 처음부터 다시 만들까도 생각했지만 시간이 없었다. 깊은 숨을 쉬고 작은 냄비에 가나슈를 데워 기울어진 층 위에 조심스럽게 부은 후 주걱으로 표면을 매끄럽게 다듬었다. 갈라진 부분을 따라 신선한 딸기를 올려 불완전함을 빨간색과 흰색의 폭포로 바꾸었다. 한 발 뒤로 물러서서 자신의 작품을 바라보니, 케이크는 완전히 변모해 있었다 — 소박하고 우아하며 디자인 의도가 완벽히 담긴 모습이었다. 느린 미소가 얼굴에 번졌다. 신부의 어머니가 도착해서 \"제가 상상했던 것보다 훨씬 아름답네요\"라고 감탄했을 때, Emma는 따뜻한 자부심이 밀려오는 것을 느꼈다.\n\n[주요 어휘]\nsurveyed : 둘러보다, 살피다\ndread : 두려움, 공포\nleaning : 기울어진\nfondant : 퐁당 (케이크 장식용 설탕 반죽)\nstomach tightened : 위가 조여 오다 (긴장감)\nganache : 가나슈 (초콜릿 크림)\nspatula : 주걱\nimperfections : 불완전함, 결함\ncascade : 폭포, 연쇄\nrustic : 소박한, 시골풍의\nintentional : 의도적인\ngasped : 감탄하다, 헉 하고 말하다\npride : 자부심, 뿌듯함\n\n[해설]\nEmma는 웨딩 케이크가 기울어지고 갈라져 있는 것을 보고 당황하며 위가 조여 올 정도로 초조해합니다. 그러나 기지를 발휘해 케이크를 아름답게 살려내고, 신부 어머니의 감탄을 듣자 자부심과 뿌듯함을 느끼게 됩니다. 따라서 심경 변화는 '당황한 → 뿌듯한'입니다.\n\n[오답 해설]\n① 기대하는 → 무관심한: Emma는 처음에 기대감이 아닌 케이크 상태에 대한 두려움과 당황을 느끼고 있으며, 결말에서도 무관심이 아닌 자부심을 느끼므로 적절하지 않습니다.\n③ 즐거운 → 짜증나는: 처음에 케이크가 망가진 것을 보고 즐거운 상태가 아니었고, 마지막에 짜증이 아닌 뿌듯함을 느끼고 있으므로 지문과 맞지 않습니다.\n④ 감사하는 → 원망하는: 지문에서 감사나 원망의 감정은 나타나지 않으며, 당황에서 뿌듯함으로의 변화가 핵심이므로 감정의 종류가 다릅니다.\n⑤ 초조한 → 슬픈: 초반의 초조함은 지문과 일부 일치하나, 결말에서 슬픔이 아닌 자부심과 뿌듯함을 느끼고 있으므로 종착점이 맞지 않습니다.",
@@ -7745,11 +7745,11 @@ const QUESTION_BANK = [
     "passage": "Dr. Yoon had spent six months perfecting a rehabilitation program based on patients' daily step counts, confident that physical activity data alone could predict recovery outcomes. When the hospital board invited her to present the results, she strode into the conference room with her charts neatly arranged, her voice steady and assured as she explained the correlation between movement and wellbeing. The audience nodded along, and she felt a surge of professional pride. However, during the question period, a young clinician raised her hand and displayed a graph showing that on days patients reported high emotional distress, their step counts remained normal while their self-reported fatigue scores soared. Dr. Yoon's smile faded as she stared at the overlapping data lines. She flipped through her own notes, searching for an explanation she had somehow overlooked. The silence in the room pressed against her ears, and she became painfully aware that she had dismissed any evidence that contradicted her model. Walking back to her office afterward, she paused at the window overlooking the hospital garden. Instead of the defensiveness she expected to feel, a quiet curiosity began to stir inside her — a desire to revisit every assumption and understand what the numbers had truly been hiding.",
     "given_sentence": "",
     "choices": [
-      "① 자랑스러운 → 무관심한",
-      "② 의기양양한 → 분노한",
-      "③ 편안한 → 절망적인",
-      "④ 확신에 찬 → 성찰적인",
-      "⑤ 긴장한 → 후회하는"
+      "① proud → indifferent",
+      "② triumphant → furious",
+      "③ relaxed → desperate",
+      "④ confident → reflective",
+      "⑤ nervous → regretful"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n윤 박사는 환자들의 일일 걸음 수에 기반한 재활 프로그램을 6개월간 다듬어왔으며, 신체 활동 데이터만으로 회복 결과를 예측할 수 있다고 확신했다. 병원 이사회가 결과 발표를 요청했을 때, 그녀는 깔끔하게 정리된 차트를 들고 회의실에 성큼 들어갔고, 움직임과 웰빙의 상관관계를 설명하는 목소리는 안정적이고 자신감에 차 있었다. 청중이 고개를 끄덕이자 전문가로서의 자부심이 솟구쳤다. 그러나 질의응답 시간에 한 젊은 임상의가 손을 들고, 환자들이 높은 정서적 고통을 보고한 날에는 걸음 수는 정상이었지만 자가 보고 피로 점수가 급등했음을 보여주는 그래프를 제시했다. 겹쳐진 데이터 선을 응시하며 윤 박사의 미소가 사라졌다. 그녀는 어떻게든 간과했던 설명을 찾으며 자신의 메모를 넘겼다. 회의실의 침묵이 귀를 압박했고, 자신의 모델과 모순되는 증거를 무시해왔음을 고통스럽게 인식하게 되었다. 발표 후 사무실로 돌아가다가 그녀는 병원 정원이 내려다보이는 창가에 멈춰 섰다. 예상했던 방어적인 감정 대신, 조용한 호기심이 그녀 내면에서 일기 시작했다 — 모든 가정을 다시 살펴보고 숫자들이 진정 무엇을 숨기고 있었는지 이해하고 싶은 열망이었다.\n\n[주요 어휘]\n1. rehabilitation 재활\n2. stride 성큼 걷다\n3. assured 자신감 있는, 확신에 찬\n4. correlation 상관관계\n5. surge 솟구침, 급등\n6. distress 고통, 괴로움\n7. soar 급등하다\n8. fade 사라지다\n9. overlook 간과하다\n10. dismiss 무시하다, 일축하다\n11. contradict 모순되다\n12. stir 일다, 움직이다\n\n[해설]\n윤 박사는 발표 초반 자신의 연구 결과에 대한 강한 확신(confident, assured, professional pride)을 보인다. 그러나 예상치 못한 반론 데이터를 접한 후 자신의 가정에 대한 의문이 생기고, 결국 방어적 태도 대신 조용한 호기심과 재검토 의지(quiet curiosity, desire to revisit)로 변화한다. 따라서 '확신에 찬 → 성찰적인'이 심경 변화를 가장 정확히 나타낸다.\n\n[오답 해설]\n① 자랑스러운 → 무관심한: 초반에 자부심을 느낀 것은 맞지만, 반론을 접한 후 무관심해진 것이 아니라 오히려 적극적으로 성찰하려는 태도를 보인다.\n② 의기양양한 → 분노한: 초반의 자신감은 의기양양함과 유사할 수 있으나, 이후 분노가 아닌 호기심으로 전환되었으므로 적절하지 않다.\n③ 편안한 → 절망적인: 초반의 심경은 단순한 편안함이 아닌 적극적인 확신이었고, 이후에도 절망이 아닌 탐구적 호기심을 느꼈다.\n⑤ 긴장한 → 후회하는: 발표 초반에 윤 박사는 긴장한 것이 아니라 자신감에 차 있었으며, 결말의 감정도 후회보다는 성찰적 호기심에 가깝다.",
@@ -7943,11 +7943,11 @@ const QUESTION_BANK = [
     "passage": "Elena adjusted her glasses and ran her fingertip along the deep groove carved into the marble shoulder of the statue. For decades, she had believed these marks were simply the result of weather erosion, and she had written as much in her published catalog. The certainty of that explanation had always been a comfort. But this morning, the elderly museum guard had told her something that made her pause. He said his grandmother remembered a tradition: every bride in the village would touch the statue's shoulder on her wedding day for good luck. Elena looked at the groove again. It was too smooth, too precisely placed to be the work of wind and rain alone. She walked slowly around the pedestal, noticing similar worn patches on the statue's hand and knee — places a person might naturally reach out to touch. Her published explanation now felt incomplete, perhaps even careless. She sat down on the bench across from the statue and opened her notebook, but instead of writing corrections, she simply stared at the figure in front of her. How many other marks in this museum carried stories she had never thought to ask about? A strange sense of wonder replaced the discomfort in her chest, and she found herself eager to revisit every artifact she had once considered fully understood.",
     "given_sentence": "",
     "choices": [
-      "① 무관심한 → 짜증난",
-      "② 확신에 찬 → 탐구적인",
-      "③ 흥분한 → 실망한",
-      "④ 불안한 → 안도한",
-      "⑤ 감동받은 → 지루한"
+      "① indifferent → irritated",
+      "② confident → inquisitive",
+      "③ excited → disappointed",
+      "④ anxious → relieved",
+      "⑤ touched → bored"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n엘레나는 안경을 고쳐 쓰고 조각상의 대리석 어깨에 파인 깊은 홈을 따라 손끝을 움직였다. 수십 년간 그녀는 이 흔적들이 단순히 풍화 작용의 결과라고 믿어 왔고, 출판된 도록에도 그렇게 기록했다. 그 설명의 확실함은 항상 안심이 되었다. 하지만 이날 아침, 나이 든 박물관 경비원이 그녀를 멈칫하게 만드는 이야기를 했다. 그의 할머니는 마을의 한 전통을 기억했는데, 모든 신부가 결혼식 날 행운을 빌기 위해 조각상의 어깨를 만졌다는 것이었다. 엘레나는 홈을 다시 살펴보았다. 바람과 비만으로 만들어지기에는 너무 매끈하고, 위치가 너무 정확했다. 받침대를 천천히 돌며, 조각상의 손과 무릎에서도 비슷하게 닳은 부분을 발견했다 — 사람이 자연스럽게 손을 뻗어 만질 만한 곳이었다. 출판된 설명이 이제 불완전하게, 어쩌면 경솔하게까지 느껴졌다. 그녀는 조각상 맞은편 벤치에 앉아 노트를 펼쳤지만, 수정 사항을 적는 대신 그저 앞에 있는 형상을 바라보았다. 이 박물관의 다른 흔적들은 얼마나 많은 이야기를 품고 있을까 — 한 번도 물어볼 생각을 하지 못했던. 가슴속 불편함이 묘한 경이감으로 바뀌었고, 한때 완전히 이해했다고 여겼던 모든 유물을 다시 살펴보고 싶은 열망이 생겼다.\n\n[주요 어휘]\n1. groove : 홈, 파인 자국\n2. erosion : 침식, 풍화\n3. catalog : 도록, 목록\n4. certainty : 확실함, 확신\n5. pedestal : 받침대, 기단\n6. worn patches : 닳은 부분\n7. incomplete : 불완전한\n8. careless : 경솔한, 부주의한\n9. artifact : 유물, 인공물\n10. wonder : 경이감, 놀라움\n11. eager : 열망하는, 간절한\n12. revisit : 다시 살펴보다\n\n[해설]\n엘레나는 처음에 자신의 출판된 설명에 대한 확신을 가지고 있었다(certainty, comfort). 그러나 경비원의 이야기와 조각상의 흔적들을 관찰한 후, 자신의 설명이 불완전했음을 깨닫는다. 마지막에는 불편함이 경이감으로 바뀌며, 다른 유물들도 다시 살펴보고 싶어하는 탐구적 태도로 변화한다. 따라서 '확신에 찬 → 탐구적인'이 가장 적절하다.\n\n[오답 해설]\n① 무관심한 → 짜증난: 엘레나는 처음에 무관심한 것이 아니라 자신의 설명에 확신을 가지고 있었으며, 결말에서도 짜증이 아닌 경이감과 탐구 의지를 보이므로 시작과 끝 모두 지문과 맞지 않는다.\n③ 흥분한 → 실망한: 초반 감정은 흥분이 아닌 안정적 확신이며, 결말도 실망이 아닌 경이감과 열망이므로 감정 변화의 방향이 완전히 다르다.\n④ 불안한 → 안도한: 엘레나는 처음에 불안이 아닌 확신을 느꼈고, 결말에서는 안도가 아닌 탐구적 호기심을 보이므로 양쪽 감정 모두 일치하지 않는다.\n⑤ 감동받은 → 지루한: 지문에 초반의 감동이나 결말의 지루함이 나타나지 않으며, 오히려 결말에서 경이감과 열망이 커지므로 지문의 흐름과 정반대이다.",
@@ -8141,11 +8141,11 @@ const QUESTION_BANK = [
     "passage": "Professor Kim spread the satellite tracking data across his desk, feeling a quiet pride in the conclusion he was about to publish. The paper argued that urban foxes always chose the shortest route when crossing busy roads — a clean, elegant finding supported by two years of GPS data. He poured himself coffee and began drafting his abstract with the ease of someone who had already solved the puzzle. Then his field assistant, Jiwon, walked in holding a laptop. She had mapped the foxes' actual crossing points against vegetation corridors and discovered something unsettling. The animals consistently avoided the shortest paths, instead making longer detours to stay near continuous strips of bushes and trees. Professor Kim set down his coffee cup without drinking. He scrolled through her maps in silence, watching his elegant conclusion unravel crossing by crossing. His jaw tightened as he realized the data he had ignored — the vegetation variable — changed everything. He closed his draft file and stared at the blinking cursor on an empty document for a long while. Slowly, though, a different feeling crept in. The foxes were doing something far more interesting than he had imagined. He pulled his chair closer to the desk and began typing new questions into the document, one after another, each more curious than the last.",
     "given_sentence": "",
     "choices": [
-      "① 흥분한 → 슬픈",
-      "② 확신에 찬 → 탐구적인",
-      "③ 불안한 → 안도한",
-      "④ 감동받은 → 무관심한",
-      "⑤ 의심스러운 → 좌절한"
+      "① excited → sad",
+      "② confident → inquisitive",
+      "③ anxious → relieved",
+      "④ touched → indifferent",
+      "⑤ doubtful → frustrated"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n김 교수는 위성 추적 데이터를 책상 위에 펼치며, 곧 발표할 결론에 대해 조용한 자부심을 느꼈다. 그 논문은 도시 여우가 바쁜 도로를 건널 때 항상 최단 경로를 선택한다고 주장했다 — 2년간의 GPS 데이터가 뒷받침하는 깔끔하고 우아한 발견이었다. 그는 커피를 따르고 이미 퍼즐을 풀어낸 사람의 여유로움으로 초록을 작성하기 시작했다. 그때 현장 조수 지원이 노트북을 들고 들어왔다. 그녀는 여우들의 실제 횡단 지점을 식생 회랑과 대조하여 불안한 사실을 발견했다. 동물들은 일관되게 최단 경로를 피하고, 덤불과 나무의 연속된 띠 근처에 머물기 위해 더 먼 우회로를 택하고 있었다. 김 교수는 마시지 않은 채 커피잔을 내려놓았다. 그녀의 지도를 묵묵히 스크롤하며, 횡단 하나하나마다 자신의 우아한 결론이 허물어지는 것을 지켜보았다. 무시해 온 데이터 — 식생 변수 — 가 모든 것을 바꾼다는 사실을 깨달으며 턱에 힘이 들어갔다. 초안 파일을 닫고 빈 문서의 깜빡이는 커서를 한참 동안 바라보았다. 하지만 천천히 다른 감정이 스며들었다. 여우들은 그가 상상했던 것보다 훨씬 흥미로운 행동을 하고 있었다. 그는 의자를 책상 가까이 당기고 새로운 질문들을 문서에 하나씩 타이핑하기 시작했는데, 하나하나가 그 전보다 더 호기심 어린 것이었다.\n\n[주요 어휘]\n1. satellite tracking : 위성 추적\n2. elegant finding : 우아한 발견\n3. abstract : 초록, 논문 요약\n4. vegetation corridor : 식생 회랑\n5. unsettling : 불안한, 당혹스러운\n6. detour : 우회로, 돌아가는 길\n7. unravel : 풀리다, 허물어지다\n8. jaw tightened : 턱에 힘이 들어갔다\n9. blinking cursor : 깜빡이는 커서\n10. crept in : 스며들다, 살금살금 들어오다\n11. consecutive : 연속적인\n12. consistently : 일관되게\n\n[해설]\n김 교수는 처음에 자신의 연구 결론에 자부심과 확신을 느끼며 여유롭게 초록을 작성하고 있었다. 그러나 조수가 발견한 새로운 데이터로 인해 결론이 무너지면서 충격을 받는다. 하지만 점차 여우의 행동이 상상보다 훨씬 흥미롭다는 깨달음과 함께, 새로운 질문들을 타이핑하는 탐구적 태도로 변화한다. 따라서 '확신에 찬 → 탐구적인'이 가장 적절하다.\n\n[오답 해설]\n① 흥분한 → 슬픈: 김 교수의 초반 감정은 흥분이라기보다 조용한 자부심과 확신이며, 결말에서도 슬픔이 아닌 호기심과 탐구 의지를 보이므로 양쪽 감정 모두 부정확하다.\n③ 불안한 → 안도한: 초반에 김 교수는 불안이 아닌 확신과 여유를 느꼈고, 결말에서도 안도가 아닌 새로운 질문에 대한 호기심을 보이므로 감정의 흐름이 지문과 다르다.\n④ 감동받은 → 무관심한: 초반 감정이 감동이 아닌 자부심이며, 결말에서 김 교수는 무관심해진 것이 아니라 오히려 더 적극적으로 탐구하고 있으므로 지문과 정반대이다.\n⑤ 의심스러운 → 좌절한: 김 교수는 처음에 의심 없이 확신하고 있었고, 결말에서도 좌절이 아닌 호기심에 이끌려 새 질문들을 쏟아내고 있으므로 시작과 끝 모두 일치하지 않는다.",
@@ -8339,11 +8339,11 @@ const QUESTION_BANK = [
     "passage": "Dr. Park closed her laptop with a satisfied click after reading the final draft of the environmental report. The shellfish population near the restored shoreline had increased by forty percent — exactly the success story the restoration project needed. She had spent months defending this project in public hearings, and now the numbers proved her right. She allowed herself a rare moment of contentment, gazing out the window at the distant coastline. The next morning, however, her colleague Dr. Yoon placed a chart on her desk without a word. It showed the age distribution of the shellfish population: nearly every individual belonged to a single age group. There were almost no juveniles, no older specimens — just one generation, frozen in time. Dr. Park stared at the chart, her contentment draining away like water through sand. A population with no young meant no future recruitment; the impressive numbers could collapse within a few years. She felt her cheeks flush with embarrassment, remembering her confident voice at the public hearing. She spent the rest of the morning pulling old survey records from filing cabinets, comparing year by year, season by season. The patterns she found raised more questions than they answered. By lunchtime, she had filled three pages of her notebook with hypotheses she wanted to test. The embarrassment had not entirely faded, but it had been joined by something unexpected — a genuine eagerness to understand what had really happened beneath the surface of those encouraging numbers.",
     "given_sentence": "",
     "choices": [
-      "① 지루한 → 감동받은",
-      "② 불안한 → 편안한",
-      "③ 만족한 → 탐구적인",
-      "④ 화난 → 무관심한",
-      "⑤ 의심스러운 → 자신감 있는"
+      "① bored → touched",
+      "② anxious → relieved",
+      "③ satisfied → curious",
+      "④ angry → indifferent",
+      "⑤ doubtful → confident"
     ],
     "answer": 2,
     "explanation": "[지문 해석]\n박 박사는 환경 보고서의 최종 초안을 읽고 만족스럽게 노트북을 닫았다. 복원된 해안선 인근 조개류 개체수가 40% 증가했다 — 복원 프로젝트에 꼭 필요한 성공 사례였다. 몇 달간 공청회에서 이 프로젝트를 옹호해 왔고, 이제 숫자가 그녀의 말이 옳았음을 증명했다. 그녀는 먼 해안선을 창밖으로 바라보며 드문 만족의 순간을 허락했다. 그런데 다음 날 아침, 동료 윤 박사가 말없이 차트를 책상 위에 놓았다. 조개류 개체군의 연령 분포를 보여주는 차트였다: 거의 모든 개체가 단일 연령대에 속해 있었다. 치어도 없고, 노령 개체도 없었다 — 한 세대만이 시간에 멈춘 채 존재했다. 박 박사는 차트를 응시했고, 만족감이 모래를 빠져나가는 물처럼 사라졌다. 어린 개체가 없다는 것은 미래 보충이 없다는 뜻이었다; 인상적인 숫자가 몇 년 안에 붕괴할 수 있었다. 공청회에서의 자신 있는 목소리가 떠올라 볼이 창피함으로 붉어졌다. 오전 내내 서류함에서 과거 조사 기록을 꺼내 해마다, 계절마다 비교했다. 발견된 패턴들은 답보다 더 많은 질문을 불러일으켰다. 점심시간이 되자, 검증하고 싶은 가설들로 노트 세 페이지를 채워 놓았다. 창피함은 완전히 사라지지 않았지만, 예상치 못한 것이 함께 찾아왔다 — 그 고무적인 숫자 이면에서 실제로 무슨 일이 일어났는지 이해하려는 진정한 열의였다.\n\n[주요 어휘]\n1. satisfied : 만족한\n2. restoration project : 복원 프로젝트\n3. contentment : 만족감, 흡족함\n4. age distribution : 연령 분포\n5. juvenile : 치어, 어린 개체\n6. specimen : 표본, 개체\n7. recruitment : (생태학) 보충, 충원\n8. collapse : 붕괴하다\n9. flush with embarrassment : 창피함으로 붉어지다\n10. hypothesis : 가설 (복수: hypotheses)\n11. eagerness : 열의, 간절함\n12. beneath the surface : 표면 아래에\n\n[해설]\n박 박사는 처음에 개체수 증가 데이터에 만족하며 자신의 프로젝트가 성공했다고 확신하고 있었다. 그러나 단일 연령대 편중이라는 심각한 문제를 발견한 후 만족감이 사라지고 당혹감을 느낀다. 이후 과거 기록을 비교하며 가설을 세우는 등 탐구적 태도로 변화한다. 따라서 '만족한 → 탐구적인'이 가장 적절하다.\n\n[오답 해설]\n① 지루한 → 감동받은: 박 박사는 처음에 지루함이 아닌 만족감을 느꼈으며, 결말에서도 감동이 아닌 탐구적 열의를 보이므로 양쪽 감정 모두 지문과 맞지 않는다.\n② 불안한 → 편안한: 초반에 박 박사는 불안이 아닌 만족과 확신을 느꼈고, 결말에서도 편안함보다는 아직 창피함이 남아 있는 가운데 탐구 의지가 생긴 상태이므로 감정 묘사가 부정확하다.\n④ 화난 → 무관심한: 지문에 분노의 감정이 나타나지 않으며, 결말에서 박 박사는 무관심해진 것이 아니라 오히려 적극적으로 가설을 세우고 조사하고 있으므로 지문의 흐름과 정반대이다.\n⑤ 의심스러운 → 자신감 있는: 박 박사는 처음에 의심 없이 만족하고 있었고, 결말에서도 자신감을 회복한 것이 아니라 불확실성 속에서 탐구하려는 태도를 보이므로 감정 변화의 방향이 지문과 다르다.",
@@ -8519,11 +8519,11 @@ const QUESTION_BANK = [
     "passage": "Soyeon carefully arranged her presentation slides one last time before the board meeting. Her team's new battery recycling method had achieved a metal recovery rate of ninety-three percent, and the investors were expected to approve full-scale production within the week. Walking into the conference room, she felt her back straighten with confidence — months of work were about to pay off. She placed the prototype report on the polished table and smiled at her colleagues. Then the chief engineer, Mr. Han, cleared his throat and projected a thermal analysis onto the screen. The recovery process required temperatures exceeding eight hundred degrees Celsius for over six hours, consuming more energy than the metals themselves were worth on the open market. The smile vanished from Soyeon's face. She flipped through the thermal data, page after page of rising energy curves that she had somehow never examined closely. Her fingers gripped the edge of the report as the room fell silent. That evening, alone in the lab, Soyeon did not pack up her files. Instead, she pulled out a whiteboard marker and began sketching a low-temperature alternative process from scratch. Each failed sketch led to a new idea, and each new idea opened a path she had never considered. Hours passed without her noticing. The sting of the afternoon's revelation still lingered, but beneath it hummed a restless curiosity that kept her marker moving across the board.",
     "given_sentence": "",
     "choices": [
-      "① 긴장한 → 슬픈",
-      "② 편안한 → 화난",
-      "③ 무관심한 → 감동받은",
-      "④ 자신감 있는 → 탐구적인",
-      "⑤ 의심스러운 → 체념한"
+      "① nervous → sad",
+      "② relaxed → angry",
+      "③ indifferent → touched",
+      "④ confident → inquisitive",
+      "⑤ doubtful → resigned"
     ],
     "answer": 3,
     "explanation": "[지문 해석]\n소연은 이사회 회의 전 마지막으로 발표 슬라이드를 정돈했다. 팀의 새로운 배터리 재활용 방법은 93%의 금속 회수율을 달성했고, 투자자들은 일주일 안에 대규모 생산을 승인할 것으로 예상되었다. 회의실에 들어서며 등이 자신감으로 곧게 펴지는 것을 느꼈다 — 몇 달간의 작업이 결실을 맺으려 하고 있었다. 광택 나는 테이블 위에 시제품 보고서를 놓고 동료들에게 미소를 지었다. 그때 수석 엔지니어 한 과장이 헛기침을 하며 열분석 자료를 스크린에 띄웠다. 회수 공정은 800도 이상의 온도에서 6시간 이상을 요구했고, 이는 해당 금속의 시장 가치보다 더 많은 에너지를 소비하는 것이었다. 소연의 얼굴에서 미소가 사라졌다. 열 데이터를 한 장 한 장 넘겼는데, 한 번도 자세히 살펴본 적 없던 상승하는 에너지 곡선들이 이어졌다. 회의실이 침묵에 잠기자 보고서 가장자리를 손가락으로 꽉 쥐었다. 그날 저녁, 연구실에 혼자 남은 소연은 서류를 정리하지 않았다. 대신 화이트보드 마커를 꺼내 저온 대안 공정을 처음부터 스케치하기 시작했다. 실패한 스케치마다 새로운 아이디어가 떠올랐고, 새로운 아이디어마다 한 번도 고려하지 않았던 길이 열렸다. 시간이 흘러가는 것도 모른 채 몇 시간이 지났다. 오후의 폭로가 남긴 쓰라림은 아직 남아 있었지만, 그 아래에서 마커를 계속 움직이게 하는 쉼 없는 호기심이 웅웅거리고 있었다.\n\n[주요 어휘]\n1. board meeting : 이사회 회의\n2. metal recovery rate : 금속 회수율\n3. full-scale production : 대규모 생산\n4. prototype : 시제품, 원형\n5. thermal analysis : 열분석\n6. exceed : 초과하다\n7. consuming : 소비하는\n8. vanish : 사라지다\n9. grip : 꽉 쥐다\n10. from scratch : 처음부터, 밑바닥부터\n11. revelation : 폭로, 깨달음\n12. restless curiosity : 쉼 없는 호기심\n\n[해설]\n소연은 처음에 93%라는 높은 회수율에 자신감과 기대감이 넘쳤다(back straighten with confidence, smiled). 그러나 에너지 소비 문제를 알게 된 후 미소가 사라지고 충격을 받는다. 하지만 저녁에 연구실에서 새로운 대안 공정을 스케치하며, 실패한 스케치마다 새 아이디어를 얻고, 쉼 없는 호기심에 이끌려 탐구를 계속한다. 따라서 '자신감 있는 → 탐구적인'이 가장 적절하다.\n\n[오답 해설]\n① 긴장한 → 슬픈: 소연은 처음에 긴장이 아닌 자신감을 느꼈으며(등이 곧게 펴지고 미소를 지음), 결말에서도 슬픔이 아닌 호기심에 이끌려 새로운 공정을 탐구하고 있으므로 양쪽 감정 모두 지문과 맞지 않는다.\n② 편안한 → 화난: 초반 감정은 편안함보다는 적극적 자신감이며, 결말에서 소연은 화가 난 것이 아니라 호기심에 사로잡혀 연구에 몰두하고 있으므로 감정 변화의 방향이 지문과 다르다.\n③ 무관심한 → 감동받은: 소연은 처음에 무관심이 아닌 열정적 자신감을 보였고, 결말에서도 감동이 아닌 탐구적 호기심을 느끼고 있으므로 양쪽 모두 부정확하다.\n⑤ 의심스러운 → 체념한: 소연은 처음에 의심 없이 확신하고 있었고, 결말에서도 체념한 것이 아니라 오히려 새로운 아이디어에 이끌려 적극적으로 대안을 모색하고 있으므로 지문의 흐름과 정반대이다.",
