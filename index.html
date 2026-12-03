@@ -2346,8 +2346,8 @@ function updateCacheStatus() {
 // ═══════════════════════════════════════
 // 문제 풀기
 // ═══════════════════════════════════════
-const FREE_DAILY_LIMIT = 5;
-const PREMIUM_DAILY_LIMIT = 30;
+const FREE_DAILY_LIMIT = 3;
+const PREMIUM_DAILY_LIMIT = 9999;
 let quizQueue = [];
 
 function getTodayQuizCount() {
@@ -2366,6 +2366,14 @@ function requireLogin() {
 }
 
 function checkFreeLimit() {
+  if (!fbUser) return false;
+  if (isMaster) return true;
+  if (state.isPremium) return true;
+  const todayCount = getTodayQuizCount();
+  if (todayCount >= FREE_DAILY_LIMIT) {
+    document.getElementById('paymentModal').classList.add('active');
+    return false;
+  }
   return true;
 }
 
