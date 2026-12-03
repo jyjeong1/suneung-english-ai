@@ -2366,18 +2366,6 @@ function requireLogin() {
 }
 
 function checkFreeLimit() {
-  if (!fbUser) return false;
-  if (isMaster) return true;
-  const todayCount = getTodayQuizCount();
-  const limit = state.isPremium ? PREMIUM_DAILY_LIMIT : FREE_DAILY_LIMIT;
-  if (todayCount >= limit) {
-    if (state.isPremium) {
-      alert('오늘의 학습 한도(30문제)에 도달했습니다.\n내일 다시 도전하세요!');
-    } else {
-      document.getElementById('paymentModal').classList.add('active');
-    }
-    return false;
-  }
   return true;
 }
 
