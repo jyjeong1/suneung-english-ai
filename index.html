@@ -1712,7 +1712,7 @@ function switchPage(pageId) {
   document.querySelectorAll('.tab-bar button').forEach(b => b.classList.remove('active'));
   document.getElementById('page-' + pageId).classList.add('active');
   event.currentTarget.classList.add('active');
-  if (pageId === 'home') { updateWeakTypeCard(); updateFreeLimitStatus(); }
+  if (pageId === 'home') { state._typeTrainingMode = null; updateWeakTypeCard(); updateFreeLimitStatus(); }
   if (pageId === 'stats') { updateStatsDisplay(); renderBadges(); updateReferralUI(); }
   if (pageId === 'wrong') renderWrongNotes();
   if (pageId === 'rank') loadLeaderboard();
@@ -2424,7 +2424,8 @@ async function startDailyQuiz() {
 
 async function startTypeTraining(type) {
   if (requireLogin()) return;
-  quizQueue = [type, type, type, type, type];
+  state._typeTrainingMode = type;
+  quizQueue = [type];
   state.currentQuestionIndex = 0;
   switchToQuizPage();
   await loadQuestion(type);
@@ -2962,12 +2963,18 @@ function submitAnswer() {
   document.getElementById('submitBtn').style.display = 'none';
   document.getElementById('afterAnswerBtns').style.display = 'flex';
   document.getElementById('nextBtn').textContent =
+    state._typeTrainingMode ? '다음 문제 →' :
     state.currentQuestionIndex < quizQueue.length - 1 ? '다음 문제 →' : '완료 🎉';
 }
 
 async function nextQuestion() {
-  if (!state._diagMode && !checkFreeLimit()) return;
+  if (!state._diagMode && !state._typeTrainingMode && !checkFreeLimit()) return;
   state.currentQuestionIndex++;
+  // 단원학습: 무제한 계속
+  if (state._typeTrainingMode) {
+    await loadQuestion(state._typeTrainingMode);
+    return;
+  }
   if (state.currentQuestionIndex < quizQueue.length) {
     // 진단 모드: 다음 문제 전에 유형 인트로 표시
     if (state._diagMode) {
