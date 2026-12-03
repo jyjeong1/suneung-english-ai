@@ -8718,10 +8718,10 @@ const QUESTION_BANK = [
     "passage": "The history of science reveals a curious paradox: many of the most transformative discoveries were not the result of deliberately seeking what was eventually found. Alexander Fleming did not set out to discover penicillin; he stumbled upon it when a mold contaminated one of his bacterial cultures. Wilhelm Röntgen was investigating cathode rays when he accidentally observed a new form of radiation — what we now call X-rays. These cases illustrate that the controlled, hypothesis-driven model of scientific inquiry, while essential, does not fully capture how breakthroughs actually occur. The laboratory is not merely a place where predetermined questions receive predetermined categories of answers. It is an environment rich with anomalies, unexpected signals, and phenomena that fall outside the researcher's original framework. What distinguishes great scientists from competent ones is not necessarily superior planning or technical skill, but rather ________. Those who rigidly adhere to their initial hypotheses risk walking past the very observations that could reshape entire fields of knowledge.",
     "given_sentence": null,
     "choices": [
-      "① the ability to secure funding for long-term experimental projects",
-      "② a preference for working independently rather than in collaborative teams",
-      "③ the precision with which they replicate established experimental procedures",
-      "④ their commitment to__(to)__(proving) confirming predictions derived from existing theories",
+      "① the determination to pursue only hypotheses they had originally formulated",
+      "② the willingness to discard findings that deviated from their initial objectives",
+      "③ the ability to replicate experimental outcomes under controlled conditions",
+      "④ the tendency to attribute their breakthroughs to systematic methodology alone",
       "⑤ the capacity to recognize and embrace the significance of what they did not expect to find"
     ],
     "answer": 4,
@@ -9018,10 +9018,10 @@ const QUESTION_BANK = [
     "passage": "It is tempting to view sleep as a passive state in which the brain simply shuts down to conserve energy. However, decades of neuroscience research have revealed that sleep is, in fact, a period of intense neural activity dedicated to reorganizing the information acquired during waking hours. During deep sleep stages, the hippocampus replays patterns of neural firing that occurred while a person was learning new material, effectively transferring fragile short-term traces into more durable long-term representations stored across the cortex. Without this offline processing, newly encoded memories remain vulnerable to interference and decay. What makes this process particularly remarkable is that the sleeping brain does not merely duplicate what was experienced; rather, it selectively strengthens certain connections while pruning others, extracting underlying rules and patterns that may not have been apparent during the original experience. In this sense, sleep does not simply preserve the past — it ________. This is why individuals who sleep after studying often demonstrate not just better recall, but also enhanced problem-solving ability and deeper conceptual understanding compared to those who remain awake for an equivalent period.",
     "given_sentence": null,
     "choices": [
-      "① eliminates irrelevant emotions attached to memories",
-      "②__(triggers an__(immediate consolidation of motor skills",
-      "③__(provides the brain with a_(__(period of complete__(cognitive_(__(__(rest",
-      "④__(__(__(__(reduces the brain's overall demand_(for_(__(sensory stimulation",
+      "① merely conserves energy by reducing all brain functions",
+      "② passively records experiences without altering them",
+      "③ gradually erases unnecessary memories to free storage capacity",
+      "④ relies primarily on external stimuli to consolidate learning",
       "⑤ actively transforms raw experience into refined knowledge"
     ],
     "answer": 4,
@@ -9058,11 +9058,11 @@ const QUESTION_BANK = [
     "passage": "Statistics are often presented as objective, neutral descriptions of reality, yet the very act of collecting and interpreting data is shaped by human decisions at every stage. Researchers choose which questions to ask, which populations to sample, and which variables to measure — choices that inevitably reflect prior assumptions. For instance, a survey on public health that only samples urban populations may produce results that seem universally applicable but in fact systematically overlook rural communities. Even when data collection is carefully designed, the methods used to analyze the results can introduce further distortion. A mean average, for example, can mask extreme inequalities within a dataset, painting a misleadingly rosy picture of overall well-being. What makes statistical bias particularly dangerous is not that it produces obviously wrong numbers, but that it ________. People tend to trust figures more than narratives precisely because numbers carry an aura of precision and impartiality. This misplaced confidence means that biased statistics can shape policies, allocate resources, and influence public opinion in ways that go largely unquestioned.",
     "given_sentence": null,
     "choices": [
-      "① relies on sample sizes too small to be meaningful",
-      "② wraps distorted conclusions in an appearance of objectivity",
-      "③ prevents researchers from__(accessing)__(raw) data__(directly)",
-      "④ makes__(the__(__(__(__(__(__(__(population resist scientific__(__(__(__(findings",
-      "⑤ encourages__(__(__(__(__(__(analysts to__(__(__(__(abandon__(__(qualitative research"
+      "① eliminates researcher bias through rigorous methodology",
+      "② wraps distorted conclusions in a veneer of objectivity",
+      "③ provides a purely factual account of social phenomena",
+      "④ reveals hidden truths that qualitative methods overlook",
+      "⑤ becomes more reliable as the sample size increases"
     ],
     "answer": 1,
     "explanation": "[지문 해석]\n통계는 흔히 현실에 대한 객관적이고 중립적인 묘사로 제시되지만, 데이터를 수집하고 해석하는 행위 자체가 모든 단계에서 인간의 결정에 의해 형성된다. 연구자들은 어떤 질문을 할지, 어떤 인구 집단을 표본으로 삼을지, 어떤 변수를 측정할지를 선택하며, 이러한 선택은 불가피하게 사전 가정을 반영한다. 예를 들어, 도시 인구만을 표본으로 삼는 공중 보건 설문조사는 보편적으로 적용 가능해 보이지만 실제로는 농촌 지역사회를 체계적으로 간과하는 결과를 만들어낼 수 있다. 데이터 수집이 세심하게 설계되었더라도 결과를 분석하는 데 사용되는 방법이 추가적인 왜곡을 초래할 수 있다. 예컨대 평균값은 데이터 내의 극심한 불평등을 감추어 전반적 복지에 대해 오해를 불러일으키는 장밋빛 그림을 그릴 수 있다. 통계적 편향이 특히 위험한 이유는 명백히 틀린 숫자를 만들어내기 때문이 아니라, 왜곡된 결론을 객관성의 외관으로 포장하기 때문이다. 사람들은 숫자가 정밀성과 공정성의 아우라를 지니고 있기 때문에 서사보다 수치를 더 신뢰하는 경향이 있다. 이러한 잘못된 신뢰는 편향된 통계가 정책을 형성하고, 자원을 배분하며, 거의 의문 없이 여론에 영향을 미치게 한다.\n\n[주요 어휘]\nobjective : 객관적인\nneutral : 중립적인\ninevitably : 불가피하게\nsystematically : 체계적으로\noverlook : 간과하다\ndistortion : 왜곡\nmask : 감추다, 가리다\nmisleadingly : 오해를 불러일으킬 정도로\naura : 아우라, 분위기\nimpartiality : 공정성, 중립성\nmisplaced : 잘못된\n\n[해설]\n지문은 통계가 객관적으로 보이지만 실제로는 여러 단계에서 편향이 개입된다는 점을 설명한다. 빈칸 뒤 문장에서 \"사람들은 숫자가 정밀성과 공정성의 아우라를 지니기 때문에 수치를 더 신뢰한다\"고 했고, 이러한 \"잘못된 신뢰\" 때문에 편향된 통계가 의문 없이 받아들여진다고 했다. 따라서 통계적 편향이 위험한 핵심 이유는 '왜곡된 결론을 객관성의 외양으로 포장한다'는 것이므로 ②번이 정답이다.\n\n[오답 해설]\n①번: 표본 크기가 너무 작다는 것은 편향의 한 사례일 수 있으나, 지문이 강조하는 핵심 위험성(객관적으로 보이기 때문에 의심받지 않는다는 점)과 직접 연결되지 않는다.\n③번: 연구자가 원시 데이터에 접근하지 못한다는 내용은 지문에서 전혀 언급되지 않았다.\n④번: 대중이 과학적 발견에 저항하게 만든다는 것은 지문의 논지와 반대이다. 오히려 사람들이 통계를 쉽게 신뢰한다는 것이 문제라고 지문은 말하고 있다.\n⑤번: 분석가들이 질적 연구를 포기하도록 한다는 내용은 지문에서 다루어지지 않으며, 빈칸 전후 논리와 무관하다.",
