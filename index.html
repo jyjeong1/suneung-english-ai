@@ -2425,7 +2425,6 @@ async function startDailyQuiz() {
 
 async function startTypeTraining(type) {
   if (requireLogin()) return;
-  if (!checkFreeLimit()) return;
   quizQueue = [type, type, type, type, type];
   state.currentQuestionIndex = 0;
   switchToQuizPage();
