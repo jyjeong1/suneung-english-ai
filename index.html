@@ -2191,8 +2191,7 @@ function getDifficultyPrompt(type) {
 let solvedQuestions = JSON.parse(localStorage.getItem('solvedQ') || '[]');
 
 function getQuestionId(q) {
-  // passage 앞 80자로 고유 ID 생성
-  return (q.passage || '').substring(0, 80).replace(/\s+/g, ' ').trim();
+  return q._qid || '';
 }
 
 async function loadSolvedFromFirestore() {

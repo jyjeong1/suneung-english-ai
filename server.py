@@ -41,7 +41,7 @@ question_ids = {}  # {qid: index} 미리 계산
 question_by_type = {}  # {type: [questions]} 미리 분류
 
 def get_qid(q):
-    return (q.get('passage', '') or '')[:80].strip()
+    return q.get('_qid', '')
 
 def load_question_bank():
     global question_bank, question_ids, question_by_type
@@ -120,9 +120,6 @@ class AppHandler(http.server.SimpleHTTPRequestHandler):
             except:
                 exclude_list = []
             exclude_set = set(exclude_list)
-
-            def get_qid(q):
-                return (q.get('passage', '') or '')[:80].replace('  ', ' ').strip()
 
             available = [q for q in question_bank
                         if (not q_type or q.get('_type') == q_type_kr or q.get('_type') == q_type)
