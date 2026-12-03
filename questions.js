@@ -8530,5 +8530,1205 @@ const QUESTION_BANK = [
     "wrong_explanations": {},
     "_reviewed": false,
     "_type": "심경 추론"
+  },
+  {
+    "_qid": "R-0720",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "When people face complex decisions, they often believe they are carefully weighing all available options. However, research in cognitive psychology reveals that the mind relies heavily on mental shortcuts known as heuristics. One of the most well-documented examples is the anchoring effect, in which an initial piece of information — even if entirely irrelevant — disproportionately shapes subsequent judgments. In a classic experiment, participants who were first exposed to a random number on a spinning wheel gave significantly different estimates of the percentage of African nations in the United Nations, depending on what number the wheel had produced. What is particularly striking is that participants remained confident in the rationality of their answers, completely unaware that their reasoning had been hijacked by an arbitrary figure. This suggests that much of human decision-making is not a product of deliberate analysis but rather ________. The illusion of objectivity persists precisely because the cognitive machinery operating beneath conscious awareness is invisible to the very person it governs.",
+    "given_sentence": null,
+    "choices": [
+      "① a reflection of unconscious processes that override rational evaluation",
+      "② a consequence of emotional detachment from the decision at hand",
+      "③ an outcome of extensive deliberation over multiple sources of evidence",
+      "④ a demonstration of the mind's capacity to eliminate cognitive biases",
+      "⑤ a result of individuals consciously selecting the most reliable information"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n사람들은 복잡한 결정에 직면할 때, 자신이 가능한 모든 선택지를 신중하게 고려하고 있다고 믿는 경우가 많다. 그러나 인지심리학 연구에 따르면 인간의 마음은 '휴리스틱'이라고 알려진 정신적 지름길에 크게 의존한다. 가장 잘 문서화된 사례 중 하나는 '앵커링 효과'인데, 이는 처음 접한 정보가 — 설령 완전히 무관한 것이라 하더라도 — 이후의 판단에 불균형적으로 큰 영향을 미치는 현상이다. 고전적인 실험에서, 회전하는 원판 위의 임의의 숫자를 먼저 본 참가자들은 유엔에 속한 아프리카 국가의 비율을 추정할 때, 원판이 가리킨 숫자에 따라 현저히 다른 답을 내놓았다. 특히 주목할 만한 점은 참가자들이 자신의 답이 합리적이라고 확신했으며, 자신의 추론이 임의적 수치에 의해 좌우되었다는 사실을 전혀 인식하지 못했다는 것이다. 이는 인간의 의사결정 대부분이 신중한 분석의 산물이 아니라, 합리적 평가를 무시하는 무의식적 과정의 반영임을 시사한다. 객관성의 환상이 지속되는 이유는, 의식적 자각 아래에서 작동하는 인지 기제가 그것에 지배당하는 당사자에게는 보이지 않기 때문이다.\n\n[주요 어휘]\nheuristics : 휴리스틱, 경험에 기반한 간편 판단법\nanchoring effect : 앵커링 효과 (닻 내림 효과)\ndisproportionately : 불균형적으로, 과도하게\nsubsequent : 이후의, 뒤따르는\narbitrary : 임의적인, 자의적인\ndeliberate : 신중한, 의도적인\noverride : 무시하다, 우선하다\ncognitive machinery : 인지 기제\ngovern : 지배하다, 통제하다\n\n[해설]\n지문은 사람들이 합리적으로 판단한다고 스스로 믿지만, 실제로는 앵커링 효과와 같은 휴리스틱에 의해 무의식적으로 판단이 좌우된다는 내용이다. 빈칸 바로 앞에 'not a product of deliberate analysis but rather'라는 대조 구문이 있으므로, '신중한 분석'과 반대되는 개념이 와야 한다. 또한 뒤이어 나오는 문장에서 '의식적 자각 아래에서 작동하는 인지 기제'라고 부연하고 있다. 따라서 빈칸에는 '합리적 평가를 무시하는 무의식적 과정의 반영'이라는 ①번이 가장 적절하다.\n\n[오답 해설]\n①번: (정답) 지문의 핵심 논지와 정확히 일치한다.\n②번: 감정적 분리(emotional detachment)는 지문에서 다루지 않은 개념이며, 앵커링 효과는 감정과 무관하게 인지적 편향에 의해 작동하는 것이므로 적절하지 않다.\n③번: 광범위한 숙고(extensive deliberation)는 오히려 빈칸 앞의 'deliberate analysis'와 유사한 의미로, 대조 구문(not A but rather B)에서 B자리에 올 수 없다.\n④번: 인지 편향을 제거하는 능력(capacity to eliminate cognitive biases)은 지문의 논지와 정반대이다. 지문은 사람들이 편향을 인식하지 못한다고 말하고 있다.\n⑤번: 가장 신뢰할 만한 정보를 의식적으로 선택하는 것(consciously selecting the most reliable information)은 지문이 부정하는 내용이다. 사람들은 무관한 임의적 수치에 영향을 받았으므로 의식적이고 합리적인 정보 선택이 이루어지지 않았다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0721",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Ecosystems are often praised for their remarkable ability to maintain balance through self-regulating mechanisms. When a predator population grows too large, prey numbers decline, which in turn limits the predators — a classic feedback loop. However, this apparent resilience has led many to assume that ecosystems can absorb any level of human disturbance and simply bounce back. What this assumption dangerously overlooks is the concept of ecological thresholds. Once environmental degradation pushes a system beyond a critical tipping point, the very feedback mechanisms that previously maintained stability can begin to ________. For instance, in a coral reef ecosystem, moderate increases in water temperature may be counteracted by the reef's natural adaptive processes. But when temperatures exceed a certain limit, coral bleaching triggers a cascade: algae overgrow the dead coral, fish populations collapse, and the reef loses the biological complexity needed to restore itself. The system does not gradually decline — it shifts abruptly into an entirely different, often impoverished state. This is why conservation efforts must focus not merely on reducing harm but on identifying and respecting the boundaries beyond which recovery becomes virtually impossible.",
+    "given_sentence": null,
+    "choices": [
+      "① strengthen themselves to protect the entire system",
+      "② accelerate the collapse rather than prevent it",
+      "③ create new species that replace the lost ones",
+      "④ slow down the process of natural evolution",
+      "⑤ shift the ecosystem toward greater biodiversity"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n생태계는 자기 조절 메커니즘을 통해 균형을 유지하는 놀라운 능력으로 종종 칭송받는다. 포식자 개체수가 너무 많아지면 먹이 개체수가 줄어들고, 이는 다시 포식자를 제한한다 — 이는 고전적인 피드백 루프이다. 그러나 이러한 겉보기 회복력 때문에 많은 사람들은 생태계가 어떤 수준의 인간 교란도 흡수하고 단순히 회복할 수 있다고 가정하게 되었다. 이 가정이 위험하게 간과하는 것은 생태학적 임계점의 개념이다. 환경 파괴가 시스템을 결정적인 전환점 너머로 밀어붙이면, 이전에 안정성을 유지하던 바로 그 피드백 메커니즘이 붕괴를 방지하기보다는 오히려 가속하기 시작할 수 있다. 예를 들어, 산호초 생태계에서 수온의 적당한 상승은 산호초의 자연적 적응 과정으로 상쇄될 수 있다. 그러나 수온이 특정 한계를 초과하면 산호 백화 현상이 연쇄 반응을 촉발한다: 조류가 죽은 산호 위에 과도하게 자라고, 어류 개체수가 붕괴하며, 산호초는 스스로 회복하는 데 필요한 생물학적 복잡성을 잃는다. 시스템은 점진적으로 쇠퇴하는 것이 아니라 — 완전히 다른, 흔히 황폐한 상태로 갑작스럽게 전환된다. 이것이 바로 보전 노력이 단순히 피해를 줄이는 데 집중하는 것이 아니라 회복이 사실상 불가능해지는 경계를 파악하고 존중하는 데 초점을 맞추어야 하는 이유이다.\n\n[주요 어휘]\nself-regulating mechanisms : 자기 조절 메커니즘\nresilience : 회복력\necological thresholds : 생태학적 임계점\ntipping point : 전환점, 티핑 포인트\nfeedback loop : 피드백 루프(되먹임 고리)\ncoral bleaching : 산호 백화 현상\ncascade : 연쇄 반응\nimpoverished : 황폐한, 빈약한\ndegradation : 파괴, 악화\n\n[해설]\n지문은 생태계의 자기 조절 피드백 메커니즘이 평소에는 안정성을 유지하지만, 임계점을 넘으면 그 동일한 메커니즘이 오히려 시스템의 붕괴를 가속화한다는 역설적 논리를 전개하고 있다. 산호초의 예시에서도 적응 과정이 한계를 넘으면 연쇄적 붕괴로 이어짐을 보여준다. 따라서 빈칸에는 '붕괴를 방지하기보다 오히려 가속한다'는 의미의 ②번이 적절하다.\n\n[오답 해설]\n①번: 시스템 전체를 보호하기 위해 스스로 강화된다는 내용은 지문에서 임계점을 넘으면 보호 기능이 무너진다는 논지와 정면으로 모순된다.\n②번: (정답)\n③번: 잃어버린 종을 대체하는 새로운 종을 만든다는 내용은 지문에서 전혀 언급되지 않으며, 오히려 생물학적 복잡성이 상실된다고 했으므로 맞지 않는다.\n④번: 자연 진화 과정을 늦춘다는 내용은 지문의 핵심 논점인 피드백 메커니즘의 역전과 관련이 없다.\n⑤번: 더 큰 생물다양성 쪽으로 전환한다는 내용은 지문에서 '황폐한 상태로의 급격한 전환'이라고 명시한 것과 정반대이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0722",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Many educators assume that the most effective way to help struggling students is to simplify the material, breaking it down into smaller, more digestible pieces. While this approach may produce short-term gains in comprehension, it often comes at a significant cost. When content is excessively simplified, students are denied the opportunity to engage with the kind of cognitive complexity that fosters deep understanding. They learn to follow steps without grasping the underlying logic, and they become dependent on structured guidance rather than developing their own problem-solving capacities. Paradoxically, the more we attempt to smooth the path for learners, the less equipped they become to navigate unfamiliar intellectual terrain on their own. What research increasingly suggests is that productive struggle — the experience of wrestling with challenging problems before receiving direct instruction — is not an obstacle to learning but a catalyst for it. In other words, effective teaching requires ________, allowing students to confront difficulty as a meaningful part of the learning process rather than something to be eliminated.",
+    "given_sentence": null,
+    "choices": [
+      "① reinforcing foundational skills through constant repetition",
+      "② integrating technology to streamline instructional delivery",
+      "③ a deliberate tolerance for confusion and challenge in the classroom",
+      "④ reducing the emotional burden associated with academic failure",
+      "⑤ providing immediate corrective feedback at every stage of learning"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n많은 교육자들은 어려움을 겪는 학생들을 돕는 가장 효과적인 방법이 자료를 단순화하여 더 작고 소화하기 쉬운 조각으로 나누는 것이라고 가정한다. 이러한 접근법이 이해도에서 단기적 향상을 가져올 수는 있지만, 종종 상당한 대가를 치르게 된다. 내용이 지나치게 단순화되면, 학생들은 깊은 이해를 촉진하는 인지적 복잡성에 참여할 기회를 빼앗기게 된다. 그들은 근본적인 논리를 파악하지 못한 채 단계를 따르는 것을 배우게 되고, 스스로의 문제 해결 능력을 개발하기보다 구조화된 안내에 의존하게 된다. 역설적이게도, 학습자를 위해 길을 매끄럽게 하려 할수록, 그들은 낯선 지적 영역을 스스로 탐색할 준비가 덜 되게 된다. 연구가 점점 더 시사하는 바는, 생산적 고군분투 — 직접적 교수를 받기 전에 도전적인 문제와 씨름하는 경험 — 가 학습의 장애물이 아니라 촉매제라는 것이다. 다시 말해, 효과적인 교수는 교실에서 혼란과 도전에 대한 의도적인 허용을 필요로 하며, 학생들이 어려움을 제거해야 할 것이 아니라 학습 과정의 의미 있는 부분으로 직면하도록 해야 한다.\n\n[주요 어휘]\ndigestible : 소화하기 쉬운, 이해하기 쉬운\ncognitive complexity : 인지적 복잡성\nunderlying logic : 근본적인 논리\nparadoxically : 역설적이게도\nproductive struggle : 생산적 고군분투\ncatalyst : 촉매제\ndeliberate : 의도적인\ntolerance : 허용, 관용\nnavigate : 탐색하다, 항해하다\nterrain : 영역, 지형\n\n[해설]\n지문은 학습 내용을 지나치게 단순화하면 학생들의 깊은 이해와 자기주도적 문제 해결 능력이 약화된다고 주장한다. 핵심 논거는 '생산적 고군분투(productive struggle)'가 학습의 촉매제라는 것이며, 마지막 문장에서 효과적인 교수란 어려움을 제거하는 것이 아니라 학습의 의미 있는 부분으로 받아들이게 하는 것이라고 결론짓는다. 따라서 빈칸에는 '교실에서 혼란과 도전을 의도적으로 허용하는 것'이라는 의미의 ③번이 가장 적절하다.\n\n[오답 해설]\n①번: 끊임없는 반복을 통해 기초 기술을 강화하는 것은 오히려 지문이 비판하는 단순화·구조화된 접근에 가까우므로 지문의 논리와 반대된다.\n②번: 교수 전달을 간소화하기 위해 기술을 통합하는 것은 지문의 핵심인 '인지적 도전의 허용'과 무관하며, 오히려 학습 과정을 쉽게 만드는 방향이다.\n④번: 학업 실패와 관련된 정서적 부담을 줄이는 것은 정서적 측면에 초점을 맞추고 있어, 인지적 복잡성과 생산적 고군분투라는 지문의 핵심 논점과 거리가 멀다.\n⑤번: 학습의 모든 단계에서 즉각적인 교정 피드백을 제공하는 것은 학생이 스스로 문제와 씨름할 기회를 빼앗는 것이므로 지문이 강조하는 '직접 교수 전의 고군분투'와 모순된다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0723",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Throughout history, societies have consistently believed that new technologies would liberate individuals from tedious labor and grant them unprecedented leisure. Yet what we observe in practice tells a remarkably different story. The introduction of email, for instance, was supposed to reduce the volume of communication and streamline workplace interactions. Instead, it multiplied the number of messages workers had to process each day by an order of magnitude. Similarly, smartphones promised to free people from their desks, but in reality they extended the reach of professional obligations into every waking hour. This recurring pattern suggests that technology does not simply fulfill the purposes for which it was designed; rather, it ________. Each tool that promises efficiency ends up generating new categories of tasks, new expectations of responsiveness, and new standards of productivity that consume the very time they were meant to save. The result is a paradox in which the most technologically advanced societies often report the highest levels of time pressure and burnout among their citizens.",
+    "given_sentence": null,
+    "choices": [
+      "① eliminates existing social hierarchies by democratizing access to information",
+      "② replaces human creativity with automated processes that require less effort",
+      "③ strengthens traditional institutions by reinforcing established patterns of behavior",
+      "④ reshapes the demands placed on individuals so that the anticipated freedom never materializes",
+      "⑤ creates a digital divide that separates technologically literate groups from the rest of society"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n역사를 통틀어 사회는 새로운 기술이 개인을 지루한 노동에서 해방시키고 전례 없는 여가를 부여할 것이라고 꾸준히 믿어 왔다. 그러나 실제로 우리가 관찰하는 것은 현저히 다른 이야기를 보여준다. 예를 들어, 이메일의 도입은 의사소통의 양을 줄이고 직장 내 상호작용을 간소화할 것으로 예상되었다. 그러나 그 대신 직장인들이 매일 처리해야 하는 메시지 수를 수십 배로 늘렸다. 마찬가지로 스마트폰은 사람들을 책상에서 자유롭게 해 줄 것이라고 약속했지만, 실제로는 직업적 의무의 범위를 깨어 있는 모든 시간으로 확장시켰다. 이 반복되는 패턴은 기술이 단순히 설계된 목적을 충족시키는 것이 아니라, 오히려 개인에게 부과되는 요구를 재편하여 기대했던 자유가 결코 실현되지 않게 한다는 것을 시사한다. 효율성을 약속하는 각각의 도구는 새로운 범주의 업무, 새로운 반응성에 대한 기대, 그리고 절약하려 했던 바로 그 시간을 소모하는 새로운 생산성 기준을 만들어 낸다. 그 결과, 기술적으로 가장 진보한 사회가 종종 시민들 사이에서 가장 높은 수준의 시간 압박과 번아웃을 보고하는 역설이 생긴다.\n\n[주요 어휘]\nliberate : 해방시키다\ntedious : 지루한, 따분한\nunprecedented : 전례 없는\nstreamline : 간소화하다, 능률화하다\nby an order of magnitude : 수십 배로, 큰 규모로\nobligations : 의무, 책임\nrecurring : 반복되는\nanticipated : 기대된, 예상된\nmaterialize : 실현되다, 구체화되다\nresponsiveness : 반응성, 응답성\nburnout : 탈진, 번아웃\n\n[해설]\n지문은 기술이 여가와 자유를 가져다줄 것이라는 기대와 달리, 실제로는 새로운 업무와 요구를 만들어 내어 오히려 시간 압박이 증가한다는 역설적 패턴을 설명하고 있다. 빈칸 앞에서 '기술은 단순히 설계된 목적을 충족시키는 것이 아니라'라는 대조 구문이 나오고, 빈칸 뒤에서는 새로운 업무 범주, 새로운 기대, 새로운 생산성 기준이 시간을 소모한다고 부연한다. 따라서 빈칸에는 '개인에게 부과되는 요구를 재편하여 기대했던 자유가 결코 실현되지 않게 한다'는 ④번이 가장 적절하다.\n\n[오답 해설]\n①번: 정보 접근의 민주화로 기존 사회적 위계를 제거한다는 내용은 지문에서 다루지 않으며, 지문의 핵심인 '자유의 미실현'이라는 역설과 무관하다.\n②번: 인간의 창의성을 자동화된 과정으로 대체한다는 내용은 지문의 논점(시간 절약의 역설)과 관련이 없다.\n③번: 전통적 제도를 강화한다는 내용은 지문에서 언급되지 않으며, 오히려 지문은 기술이 새로운 요구와 기준을 '만들어 낸다'고 설명하므로 기존 패턴의 강화와는 방향이 다르다.\n⑤번: 디지털 격차(digital divide)는 지문에서 전혀 논의되지 않은 주제이며, 지문은 기술 사용자 모두에게 나타나는 보편적 역설을 다루고 있다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0724",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "When we communicate, we often assume that words carry fixed meanings that transfer neatly from one mind to another, much like packages delivered to a doorstep. However, this assumption overlooks the fact that meaning is not simply encoded and decoded but actively constructed by both speaker and listener. Each individual brings a unique set of experiences, cultural backgrounds, and emotional states to every conversation, which inevitably shapes how a message is interpreted. A simple phrase like \"That's interesting\" can convey genuine curiosity in one context and thinly veiled disrespect in another. Even within the same language community, misunderstandings arise not because people fail to hear the words but because they ________.  This is why skilled communicators pay close attention not only to what they say but also to how their audience is likely to reconstruct the message. True communication, therefore, is less about transmitting information and more about negotiating shared understanding between parties who may never fully occupy the same interpretive ground.",
+    "given_sentence": null,
+    "choices": [
+      "① lack sufficient vocabulary to express complex ideas",
+      "② rely too heavily on nonverbal cues rather than speech",
+      "③ deliberately distort the speaker's original intention",
+      "④ prefer ambiguity as a strategy to avoid social conflict",
+      "⑤ assign different meanings to the same words based on their own frameworks"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n우리가 소통할 때, 우리는 흔히 단어가 고정된 의미를 지니고 있으며 그 의미가 마치 현관 앞에 배달되는 택배처럼 한 사람의 마음에서 다른 사람의 마음으로 깔끔하게 전달된다고 가정한다. 그러나 이러한 가정은 의미가 단순히 부호화되고 해독되는 것이 아니라 화자와 청자 모두에 의해 능동적으로 구성된다는 사실을 간과한다. 각 개인은 모든 대화에 고유한 경험, 문화적 배경, 감정 상태를 가져오며, 이는 필연적으로 메시지가 해석되는 방식에 영향을 미친다. \"흥미롭군요\"와 같은 단순한 표현도 한 맥락에서는 진정한 호기심을 전달할 수 있고 다른 맥락에서는 얇게 가려진 무례함을 전달할 수 있다. 같은 언어 공동체 내에서도 오해가 발생하는 것은 사람들이 단어를 듣지 못해서가 아니라, 각자의 틀에 기반하여 같은 단어에 다른 의미를 부여하기 때문이다. 이것이 바로 능숙한 소통자가 자신이 말하는 것뿐만 아니라 청중이 메시지를 어떻게 재구성할 것인지에도 세심한 주의를 기울이는 이유이다. 따라서 진정한 소통은 정보를 전달하는 것이라기보다 같은 해석적 기반을 완전히 공유하지 못할 수 있는 당사자들 간에 공유된 이해를 협상하는 것에 가깝다.\n\n[주요 어휘]\nassume : 가정하다\nencode : 부호화하다\ndecode : 해독하다\ninterpret : 해석하다\nthinly veiled : 얇게 가려진, 거의 숨기지 못한\nreconstruct : 재구성하다\nnegotiate : 협상하다\ninterpretive : 해석적인\nframework : 틀, 체계\n\n[해설]\n지문은 의미가 화자로부터 청자에게 그대로 전달되는 것이 아니라, 각 개인이 자신의 경험·문화·감정 상태에 따라 능동적으로 의미를 구성한다는 점을 강조하고 있다. 빈칸 앞에서 \"사람들이 단어를 듣지 못해서가 아니라\"라고 했으므로 빈칸에는 오해의 진짜 원인이 와야 한다. 지문의 핵심 논리에 따르면, 같은 단어라도 각자의 해석 틀(경험, 배경 등)에 따라 다른 의미를 부여하기 때문에 오해가 발생한다. 따라서 ⑤ \"각자의 틀에 기반하여 같은 단어에 다른 의미를 부여한다\"가 정답이다.\n\n[오답 해설]\n①번: 어휘력 부족이 오해의 원인이라는 내용은 지문에 없다. 지문은 같은 단어를 알고 있어도 해석이 달라진다는 점을 강조한다.\n②번: 비언어적 단서에 과도하게 의존한다는 내용은 지문의 논지와 무관하다. 지문은 언어 자체의 의미 해석 차이를 다루고 있다.\n③번: 화자의 의도를 의도적으로 왜곡한다는 것은 지문의 핵심과 다르다. 지문은 의도적 왜곡이 아니라 자연스러운 해석 차이를 설명하고 있다.\n④번: 사회적 갈등을 피하기 위해 모호성을 선호한다는 것은 오해의 원인에 대한 지문의 설명과 맞지 않는다. 지문은 모호성 전략이 아니라 해석 틀의 차이를 다룬다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0725",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "What distinguishes a truly creative work of art from a merely competent one is not technical mastery alone. Many artists possess extraordinary skill, yet their work fails to resonate deeply with audiences. The reason lies in the nature of creativity itself. Genuine creativity requires the artist to venture beyond the familiar territory of established conventions and embrace uncertainty. When an artist follows a well-known formula, the result may be polished, but it rarely surprises or moves us. In contrast, when an artist ________, the work acquires an authenticity that viewers instinctively recognize. This is why some of the most celebrated masterpieces in history were initially met with confusion or even hostility — they defied the expectations of their time. The audience had no existing framework through which to interpret them. It was only later, when cultural perception caught up, that the depth of these works was fully appreciated. Creativity, in this sense, is not about producing what people already want to see, but about revealing what they did not yet know they needed.",
+    "given_sentence": null,
+    "choices": [
+      "① surrenders to the discomfort of not knowing where the process will lead",
+      "② refines existing techniques to achieve a higher degree of precision",
+      "③ consciously adapts the work to align with popular aesthetic trends",
+      "④ draws primarily on the successful methods of earlier masters",
+      "⑤ seeks immediate approval from critics and audiences alike"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n진정으로 창의적인 예술 작품을 단순히 능숙한 작품과 구별하는 것은 기술적 숙련도만이 아니다. 많은 예술가들이 뛰어난 기술을 보유하고 있지만, 그들의 작품은 관객에게 깊은 울림을 주지 못한다. 그 이유는 창의성 자체의 본질에 있다. 진정한 창의성은 예술가가 확립된 관습의 익숙한 영역을 넘어 불확실성을 수용할 것을 요구한다. 예술가가 잘 알려진 공식을 따르면 결과물은 세련될 수 있지만, 좀처럼 우리를 놀라게 하거나 감동시키지 못한다. 반면에 예술가가 그 과정이 어디로 이끌지 모르는 불편함에 자신을 내맡길 때, 그 작품은 보는 이들이 본능적으로 알아채는 진정성을 획득한다. 이것이 역사상 가장 유명한 걸작 중 일부가 처음에는 혼란이나 심지어 적대감으로 맞이한 이유이다 — 그 작품들은 당대의 기대를 거스른 것이다. 관객에게는 그것을 해석할 기존의 틀이 없었다. 문화적 인식이 따라잡은 후에야 비로소 이러한 작품들의 깊이가 충분히 인정받았다. 이런 의미에서 창의성이란 사람들이 이미 보고 싶어하는 것을 만들어 내는 것이 아니라, 그들이 아직 필요한 줄 몰랐던 것을 드러내는 것이다.\n\n[주요 어휘]\ndistinguish : 구별하다\ncompetent : 능숙한, 유능한\nresonate : 울림을 주다, 공명하다\nventure : 과감히 나아가다\nconvention : 관습, 관례\nembrace : 수용하다, 받아들이다\nauthenticity : 진정성\ninstinctively : 본능적으로\nhostility : 적대감\ndefy : 거스르다, 거부하다\nframework : 틀, 체계\nperception : 인식\n\n[해설]\n지문은 진정한 창의성이 익숙한 관습을 넘어 '불확실성을 수용하는 것'에서 온다고 설명한다. 빈칸 앞의 'In contrast'는 잘 알려진 공식을 따르는 것과 대비되는 행위를 요구하며, 빈칸 뒤에서는 그러한 행위의 결과로 '진정성'이 생긴다고 한다. 또한 뒤이어 걸작들이 처음에 혼란과 적대감을 불러일으켰다는 내용은 예술가가 결과를 예측할 수 없는 과정에 자신을 내맡겼음을 뒷받침한다. 따라서 ①번 '그 과정이 어디로 이끌지 모르는 불편함에 자신을 내맡기다'가 정답이다.\n\n[오답 해설]\n①번: 정답\n②번: '기존 기법을 더 높은 정밀도로 다듬는 것'은 기술적 숙련도의 연장이며, 지문이 말하는 불확실성의 수용과 반대되는 개념이다.\n③번: '대중적 미적 트렌드에 맞추는 것'은 기존 관습을 따르는 것에 해당하므로 'In contrast' 이후에 올 수 없다.\n④번: '이전 거장들의 성공적 방법에 주로 의존하는 것'은 확립된 관습의 영역에 머무르는 것으로, 지문의 논지와 반대된다.\n⑤번: '비평가와 관객의 즉각적 승인을 구하는 것'은 지문 후반부에서 걸작이 처음에 혼란과 적대감을 받았다는 내용과 직접적으로 모순된다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0726",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In classical economics, the price of a good is often assumed to reflect its inherent value. However, a closer examination reveals that price is largely a product of contextual forces rather than intrinsic worth. Consider the case of water and diamonds — water is essential for survival, yet its market price remains remarkably low compared to that of diamonds, which serve primarily decorative purposes. This so-called 'paradox of value' illustrates that market prices are not determined by total utility but by marginal utility, the additional satisfaction gained from consuming one more unit. Because water is abundant, the marginal benefit of an extra unit is minimal, driving its price down. Diamonds, being scarce, yield high marginal utility per unit, thus commanding a premium. This principle extends far beyond simple commodities. In labor markets, financial instruments, and even digital goods, the price people are willing to pay depends not on how useful something is in absolute terms, but on ________. Understanding this mechanism helps explain why societies may undervalue necessities while lavishing resources on luxuries.",
+    "given_sentence": null,
+    "choices": [
+      "① the total amount of labor required to produce the good",
+      "② how much additional benefit the last unit provides relative to its availability",
+      "③ the government regulations that set a ceiling on market transactions",
+      "④ the emotional attachment consumers develop toward familiar brands",
+      "⑤ the degree to which producers can monopolize the supply chain"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n고전 경제학에서 재화의 가격은 흔히 그 재화의 내재적 가치를 반영한다고 가정된다. 그러나 면밀히 살펴보면, 가격은 본질적 가치보다는 맥락적 요인의 산물이라는 것을 알 수 있다. 물과 다이아몬드의 사례를 생각해 보자 — 물은 생존에 필수적이지만, 주로 장식 목적으로 사용되는 다이아몬드에 비해 시장 가격이 현저히 낮다. 이른바 '가치의 역설'은 시장 가격이 총효용이 아니라 한계효용, 즉 한 단위를 더 소비함으로써 얻는 추가적 만족에 의해 결정된다는 것을 보여준다. 물은 풍부하기 때문에 추가 한 단위의 한계편익이 미미하여 가격이 낮아진다. 다이아몬드는 희소하여 단위당 한계효용이 높아 높은 가격이 매겨진다. 이 원리는 단순한 상품을 넘어 광범위하게 적용된다. 노동 시장, 금융 상품, 심지어 디지털 재화에서도 사람들이 기꺼이 지불하려는 가격은 무언가가 절대적 의미에서 얼마나 유용한지가 아니라, ________에 달려 있다. 이 메커니즘을 이해하면 왜 사회가 필수품은 과소평가하면서 사치품에는 자원을 쏟아붓는지를 설명할 수 있다.\n\n[주요 어휘]\ninherent : 내재적인, 본질적인\ncontextual : 맥락적인\nmarginal utility : 한계효용\nabundant : 풍부한\nscarce : 희소한\ncommand a premium : 높은 가격이 매겨지다\nnecessities : 필수품\nlavish : 아낌없이 쓰다\n\n[해설]\n지문은 '가치의 역설(paradox of value)'을 통해 재화의 가격이 총효용(total utility)이 아닌 한계효용(marginal utility)에 의해 결정된다는 경제학 원리를 설명하고 있다. 물은 풍부하여 추가 한 단위의 편익이 작고, 다이아몬드는 희소하여 추가 한 단위의 편익이 크다는 논리가 핵심이다. 따라서 빈칸에는 '마지막 한 단위가 그 가용성에 비해 얼마나 많은 추가적 편익을 제공하는가'라는 ②번이 들어가야 지문의 논리와 일치한다.\n\n[오답 해설]\n①번: 노동가치설(labor theory of value)에 해당하는 내용으로, 지문은 이를 주장하지 않으며 오히려 한계효용 개념으로 가격을 설명하고 있으므로 적절하지 않다.\n③번: 정부 규제는 지문에서 전혀 언급되지 않았으며, 가격 결정의 핵심 원리로 제시된 한계효용과 무관하다.\n④번: 소비자의 감정적 애착이나 브랜드 충성도는 지문의 논지와 관련이 없다. 지문은 희소성과 한계효용을 중심으로 논의하고 있다.\n⑤번: 공급망 독점은 가격에 영향을 줄 수 있지만, 지문이 설명하는 핵심 원리인 한계효용과 희소성의 관계와는 직접적으로 맞지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0727",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Many people assume that the key to better health lies in adding more — more supplements, more exercise routines, more superfoods to their diet. However, research in behavioral medicine increasingly suggests that sustainable well-being is not achieved by accumulating healthy habits but by ________. When individuals try to overhaul their entire lifestyle at once, they often experience decision fatigue and eventually abandon all of their new commitments. In contrast, those who identify and remove one or two detrimental behaviors — such as late-night snacking or prolonged sedentary periods — tend to experience a cascading positive effect on their overall health. This subtractive approach works because it reduces the cognitive burden of self-regulation. Rather than constantly monitoring a growing list of dos, people find it far more manageable to focus on a short list of don'ts. The energy saved from not having to maintain numerous new habits can then be redirected toward deepening one's commitment to the few changes that truly matter. In this sense, well-being is less about what we build into our lives and more about what we thoughtfully strip away.",
+    "given_sentence": null,
+    "choices": [
+      "① adopting as many wellness practices as possible",
+      "② relying on external accountability systems",
+      "③ strategically eliminating harmful patterns from one's life",
+      "④ following a strict schedule designed by health professionals",
+      "⑤ tracking daily progress through digital health applications"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n많은 사람들은 더 나은 건강의 핵심이 더 많은 것을 추가하는 데 있다고 가정한다 — 더 많은 보충제, 더 많은 운동 루틴, 더 많은 슈퍼푸드를 식단에 추가하는 것 말이다. 그러나 행동의학 연구는 지속 가능한 웰빙이 건강한 습관을 축적하는 것이 아니라, 자신의 삶에서 해로운 패턴을 전략적으로 제거함으로써 달성된다고 점점 더 많이 시사하고 있다. 개인이 한꺼번에 생활 방식 전체를 개편하려 할 때, 결정 피로를 경험하고 결국 새로운 모든 다짐을 포기하는 경우가 많다. 반면, 야식이나 장시간의 좌식 생활과 같은 한두 가지 해로운 행동을 파악하고 제거하는 사람들은 전반적인 건강에 연쇄적인 긍정적 효과를 경험하는 경향이 있다. 이 빼기 접근법은 자기 조절의 인지적 부담을 줄여주기 때문에 효과가 있다. 늘어나는 해야 할 것 목록을 끊임없이 모니터링하는 대신, 사람들은 짧은 하지 말아야 할 것 목록에 집중하는 것이 훨씬 관리하기 쉽다고 느낀다. 수많은 새 습관을 유지하지 않아도 되어 절약된 에너지는 정말 중요한 소수의 변화에 대한 헌신을 깊게 하는 데 재투입될 수 있다. 이런 의미에서 웰빙은 우리가 삶에 무엇을 쌓아 넣느냐보다 무엇을 사려 깊게 걷어내느냐에 더 가깝다.\n\n[주요 어휘]\nsupplement : 보충제\noverhaul : 전면적으로 개편하다\ndecision fatigue : 결정 피로\ndetrimental : 해로운\nsedentary : 좌식의, 앉아서 하는\ncascading : 연쇄적인\nsubtractive : 빼기의, 감산의\ncognitive burden : 인지적 부담\nself-regulation : 자기 조절\nstrip away : 걷어내다, 제거하다\n\n[해설]\n지문은 건강한 습관을 '추가'하는 것이 아니라 해로운 행동을 '제거'하는 것이 지속 가능한 웰빙의 핵심이라는 주장을 펼치고 있다. 빈칸 뒤에서 한꺼번에 많은 것을 추가하면 결정 피로로 실패하고, 한두 가지 해로운 행동을 제거하면 긍정적 연쇄 효과가 나타난다고 설명하며, 마지막 문장에서도 '쌓아 넣는 것이 아니라 걷어내는 것'이라고 결론짓고 있다. 따라서 빈칸에는 ③ '자신의 삶에서 해로운 패턴을 전략적으로 제거하는 것'이 가장 적절하다.\n\n[오답 해설]\n①번: '가능한 한 많은 웰빙 실천법을 채택하는 것'은 지문이 비판하는 '추가' 접근법과 동일하므로 오답이다.\n②번: '외부 책임 시스템에 의존하는 것'은 지문에서 전혀 언급되지 않는 개념이며, 지문의 핵심 논리인 빼기 접근과 무관하다.\n④번: '건강 전문가가 설계한 엄격한 일정을 따르는 것'은 오히려 인지적 부담을 늘리는 방식으로, 지문의 주장과 반대된다.\n⑤번: '디지털 건강 애플리케이션을 통해 일일 진행 상황을 추적하는 것'은 지문에서 논의하지 않는 도구적 방법이며, 핵심 메시지인 해로운 패턴 제거와 관련이 없다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0728",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "One of the most recurring patterns in history is that societies often rise to greatness not in times of comfort but in times of severe hardship. Ancient Rome forged its republican virtues during centuries of external threat, and the Greek city-states produced their most enduring cultural achievements while facing the constant danger of Persian invasion. However, once these civilizations secured dominance and entered periods of prolonged stability, a subtle decay began from within. Citizens who had once sacrificed personal gain for collective survival gradually turned inward, prioritizing private luxury over public responsibility. The very prosperity that their ancestors had fought to establish became the soil in which complacency took root. This paradox suggests that history's most critical lesson is not about how civilizations fall to outside forces, but about how ________. In other words, the conditions that signal a society's triumph frequently carry within them the invisible seeds of its eventual decline, making vigilance against internal erosion as important as defense against external enemies.",
+    "given_sentence": null,
+    "choices": [
+      "① technological innovation accelerates during periods of political unity",
+      "② cultural exchange between rival civilizations prevents mutual destruction",
+      "③ military expansion inevitably leads to conflicts with neighboring powers",
+      "④ the achievements of a civilization quietly cultivate the causes of its undoing",
+      "⑤ strong leadership alone determines whether a society endures or collapses"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n역사에서 가장 반복적으로 나타나는 패턴 중 하나는, 사회가 안락한 시기가 아니라 극심한 고난의 시기에 위대함에 도달하는 경우가 많다는 것이다. 고대 로마는 수세기에 걸친 외부 위협 속에서 공화정의 덕목을 단련했고, 그리스 도시 국가들은 페르시아 침략의 끊임없는 위험에 직면하면서 가장 오래 지속될 문화적 업적을 이루어냈다. 그러나 이 문명들이 패권을 확보하고 장기적인 안정기에 접어들자, 내부로부터 미묘한 쇠퇴가 시작되었다. 한때 집단의 생존을 위해 개인적 이익을 희생했던 시민들은 점차 내면으로 향하며, 공적 책임보다 사적 사치를 우선시하게 되었다. 조상들이 싸워 이룩한 바로 그 번영이 안일함이 뿌리내리는 토양이 되었다. 이 역설은 역사의 가장 중요한 교훈이 문명이 외부의 힘에 의해 어떻게 무너지는가에 관한 것이 아니라, 문명의 성취가 조용히 그 몰락의 원인을 키워낸다는 것에 관한 것임을 시사한다. 다시 말해, 한 사회의 승리를 알리는 조건들은 흔히 그 안에 궁극적 쇠퇴의 보이지 않는 씨앗을 품고 있으며, 이는 내부적 침식에 대한 경계가 외부 적에 대한 방어만큼이나 중요하다는 것을 뜻한다.\n\n[주요 어휘]\nrecurring : 반복되는\nforge : 단련하다, 형성하다\nenduring : 오래 지속되는\nprolonged : 장기적인\ndecay : 쇠퇴, 부패\ncomplacency : 안일함, 자기만족\nparadox : 역설\nerosion : 침식, 약화\nvigilance : 경계, 경각심\nundoing : 몰락, 파멸\n\n[해설]\n지문은 문명이 고난 속에서 위대해지지만, 번영을 이룬 후 바로 그 번영이 안일함을 낳아 내부로부터 쇠퇴한다는 역설적 패턴을 설명하고 있다. 빈칸 뒤의 'In other words' 문장이 핵심 단서로, '승리의 조건이 쇠퇴의 보이지 않는 씨앗을 품고 있다'고 부연하고 있다. 따라서 빈칸에는 '문명의 성취가 조용히 그 몰락의 원인을 키워낸다'는 내용이 들어가야 하므로 ④번이 정답이다.\n\n[오답 해설]\n①번: 기술 혁신과 정치적 통합의 관계는 지문에서 다루지 않은 내용이다.\n②번: 경쟁 문명 간의 문화 교류가 상호 파괴를 방지한다는 내용은 지문의 논지와 무관하다.\n③번: 군사적 팽창이 이웃 세력과의 갈등을 초래한다는 내용은 외부 갈등에 초점을 맞추고 있어, 내부적 쇠퇴를 강조하는 지문의 핵심과 어긋난다.\n⑤번: 강력한 리더십만이 사회의 존속을 결정한다는 내용은 지문이 강조하는 번영과 안일함의 역설적 관계와 맞지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0729",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "The history of science reveals a curious paradox: many of the most transformative discoveries were not the result of deliberately seeking what was eventually found. Alexander Fleming did not set out to discover penicillin; he stumbled upon it when a mold contaminated one of his bacterial cultures. Wilhelm Röntgen was investigating cathode rays when he accidentally observed a new form of radiation — what we now call X-rays. These cases illustrate that the controlled, hypothesis-driven model of scientific inquiry, while essential, does not fully capture how breakthroughs actually occur. The laboratory is not merely a place where predetermined questions receive predetermined categories of answers. It is an environment rich with anomalies, unexpected signals, and phenomena that fall outside the researcher's original framework. What distinguishes great scientists from competent ones is not necessarily superior planning or technical skill, but rather ________. Those who rigidly adhere to their initial hypotheses risk walking past the very observations that could reshape entire fields of knowledge.",
+    "given_sentence": null,
+    "choices": [
+      "① the ability to secure funding for long-term experimental projects",
+      "② a preference for working independently rather than in collaborative teams",
+      "③ the precision with which they replicate established experimental procedures",
+      "④ their commitment to__(to)__(proving) confirming predictions derived from existing theories",
+      "⑤ the capacity to recognize and embrace the significance of what they did not expect to find"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n과학의 역사는 흥미로운 역설을 보여준다: 가장 혁신적인 발견들 중 다수는 결국 발견된 것을 의도적으로 추구한 결과가 아니었다. 알렉산더 플레밍은 페니실린을 발견하려고 한 것이 아니었다; 그는 곰팡이가 세균 배양균 중 하나를 오염시켰을 때 우연히 그것을 발견했다. 빌헬름 뢴트겐은 음극선을 연구하던 중 우연히 새로운 형태의 방사선, 즉 우리가 현재 X선이라 부르는 것을 관찰했다. 이러한 사례들은 통제된 가설 주도 과학 탐구 모형이 필수적이긴 하지만, 돌파구가 실제로 어떻게 일어나는지를 완전히 포착하지는 못한다는 것을 보여준다. 실험실은 단지 미리 정해진 질문이 미리 정해진 범주의 답을 받는 장소가 아니다. 그것은 변칙적 현상, 예상치 못한 신호, 그리고 연구자의 원래 틀 밖에 있는 현상들로 가득한 환경이다. 위대한 과학자와 유능한 과학자를 구별하는 것은 반드시 뛰어난 계획이나 기술적 능력이 아니라, 오히려 예상하지 못했던 것의 중요성을 인식하고 받아들이는 능력이다. 최초의 가설에 경직되게 집착하는 사람들은 전체 학문 분야를 재편할 수 있는 바로 그 관찰을 지나칠 위험이 있다.\n\n[주요 어휘]\nparadox : 역설\ntransformative : 혁신적인, 변혁적인\ndeliberately : 의도적으로\nstumble upon : 우연히 발견하다\ncontaminate : 오염시키다\nhypothesis-driven : 가설 주도의\nbreakthrough : 돌파구\nanomaly : 변칙, 이례적 현상\nframework : 틀, 체계\nrigidly : 경직되게\nadhere to : 고수하다, 집착하다\n\n[해설]\n지문은 과학사에서 가장 중요한 발견들이 의도적 탐구가 아니라 우연한 관찰에서 비롯되었음을 강조한다. 플레밍과 뢴트겐의 사례를 통해 예상 밖의 현상이 중요한 발견으로 이어졌음을 보여주며, 마지막 문장에서 '최초의 가설에 경직되게 집착하면 중요한 관찰을 놓칠 위험이 있다'고 경고한다. 따라서 빈칸에는 '예상하지 못한 것의 중요성을 인식하고 받아들이는 능력'이 들어가야 논리적으로 완결된다.\n\n[오답 해설]\n①번: 연구 자금 확보 능력은 지문에서 전혀 언급되지 않으며, 우연한 발견과 관련이 없다.\n②번: 독립적 작업 선호는 지문의 주제인 예상 밖의 발견을 인식하는 것과 무관하다.\n③번: 기존 실험 절차를 정밀하게 재현하는 것은 오히려 지문이 비판하는 경직된 접근 방식에 가깝다.\n④번: 기존 이론에서 도출된 예측을 확인하려는 헌신은 지문의 논지와 정반대이다. 지문은 가설에 집착하는 것의 위험을 경고한다.\n⑤번: 예상하지 못한 것의 중요성을 인식하고 받아들이는 능력은 지문의 모든 사례와 논리적 흐름에 정확히 부합하므로 정답이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0730",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Urban planners often assume that the physical layout of a city directly determines how its residents behave and interact. However, decades of observation have revealed a more nuanced reality. When cities are redesigned with wide boulevards and open plazas intended to encourage social gathering, residents do not always respond as expected. In many cases, people gravitate instead toward narrow side streets, informal markets, and spaces that were never officially designated for public use. This suggests that the vitality of urban space depends less on the architect's grand vision than on ________. The most vibrant neighborhoods tend to emerge not from top-down master plans but from the accumulated, spontaneous decisions of ordinary people who adapt spaces to suit their daily needs. A bench placed by a municipality may sit empty, while a low wall built for no social purpose becomes a beloved meeting point. In this sense, the city is not a static artifact shaped solely by designers; it is a living organism continuously rewritten by the people who inhabit it.",
+    "given_sentence": null,
+    "choices": [
+      "① the unplanned ways inhabitants organically reshape their surroundings",
+      "② the financial investment allocated to large-scale infrastructure projects",
+      "③ the aesthetic harmony between modern and traditional architectural styles",
+      "④ the government's ability to enforce regulations on public space usage",
+      "⑤ the technological tools available for simulating pedestrian traffic flow"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n도시계획가들은 종종 도시의 물리적 배치가 주민들의 행동과 상호작용을 직접적으로 결정한다고 가정한다. 그러나 수십 년간의 관찰은 더 미묘한 현실을 드러냈다. 사회적 모임을 장려하기 위해 넓은 대로와 개방된 광장으로 도시를 재설계할 때, 주민들이 항상 기대한 대로 반응하는 것은 아니다. 많은 경우 사람들은 오히려 좁은 골목길, 비공식적인 시장, 공공 용도로 공식 지정된 적이 없는 공간으로 모여든다. 이는 도시 공간의 활력이 건축가의 거창한 비전보다는 ________에 더 많이 달려 있음을 시사한다. 가장 활기찬 동네는 하향식 마스터플랜이 아니라, 일상적 필요에 맞게 공간을 적응시키는 보통 사람들의 축적된 자발적 결정에서 나오는 경향이 있다. 지자체가 설치한 벤치는 비어 있을 수 있지만, 사회적 목적 없이 지어진 낮은 담벼락이 사랑받는 만남의 장소가 된다. 이런 의미에서 도시는 설계자에 의해서만 형성된 정적인 인공물이 아니라, 그곳에 사는 사람들에 의해 끊임없이 다시 쓰여지는 살아있는 유기체이다.\n\n[주요 어휘]\nlayout : 배치, 설계\nboulevard : 대로, 큰 길\nplaza : 광장\ngravitate toward : ~로 끌리다, 모여들다\ndesignate : 지정하다\nvitality : 활력, 생기\ngrand vision : 거창한 비전\nvibrant : 활기찬\ntop-down : 하향식의\naccumulated : 축적된\nspontaneous : 자발적인\nartifact : 인공물\norganism : 유기체\ninhabit : 거주하다\n\n[해설]\n지문은 도시의 활력이 건축가나 계획가의 의도적 설계보다는 주민들이 자발적이고 비공식적으로 공간을 변형하고 활용하는 방식에서 비롯된다는 논지를 전개하고 있다. 빈칸 뒤에 '가장 활기찬 동네는 하향식 마스터플랜이 아니라 보통 사람들의 자발적 결정에서 나온다'는 내용과, 공식 벤치는 비어 있고 비공식 담벼락이 만남의 장소가 된다는 예시가 빈칸의 내용을 뒷받침한다. 따라서 ①번 '주민들이 유기적으로 주변 환경을 재구성하는 계획되지 않은 방식'이 정답이다.\n\n[오답 해설]\n①번: 정답\n②번: 대규모 기반시설 프로젝트에 대한 재정 투자는 지문에서 전혀 언급되지 않으며, 지문의 핵심 논지인 '자발적·비공식적 공간 활용'과 무관하다.\n③번: 현대적 양식과 전통적 건축 양식 간의 미적 조화는 지문에서 다루지 않는 내용이며, 지문의 논지와 관련이 없다.\n④번: 정부의 공공 공간 사용 규제 집행 능력은 지문이 오히려 반대로 비공식적이고 자발적인 공간 활용의 중요성을 강조하고 있으므로 논리에 어긋난다.\n⑤번: 보행자 교통 흐름을 시뮬레이션하는 기술적 도구는 지문에서 언급되지 않았고, 지문의 핵심인 주민의 자발적 행동과 무관한 기술적 접근이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0731",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In the age of digital media, people often assume that greater access to information naturally leads to a better-informed public. However, research in media studies suggests the opposite may be true. When individuals are exposed to an overwhelming volume of news and data, they tend to engage in selective filtering, gravitating toward content that reinforces their pre-existing beliefs while dismissing contradictory evidence. Social media algorithms further amplify this tendency by curating personalized feeds that prioritize engagement over accuracy. As a result, the very abundance of information, rather than broadening perspectives, can ________. This paradox reveals a fundamental challenge of the information age: the problem is no longer scarcity of knowledge but the inability to navigate its excess in a critically meaningful way. Without deliberate efforts to cultivate media literacy, consumers risk mistaking the comfort of familiar narratives for genuine understanding, thereby deepening the gap between being informed and merely feeling informed.",
+    "given_sentence": null,
+    "choices": [
+      "① eliminate the need for traditional journalism entirely",
+      "② create an illusion of knowledge while narrowing one's worldview",
+      "③ encourage individuals to seek out more diverse sources of news",
+      "④ reduce emotional responses to politically sensitive topics",
+      "⑤ make people more skeptical of all forms of digital content"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n디지털 미디어 시대에 사람들은 정보에 대한 더 많은 접근이 자연스럽게 더 잘 알고 있는 대중으로 이어진다고 흔히 가정한다. 그러나 미디어 연구는 그 반대가 사실일 수 있음을 시사한다. 개인이 압도적인 양의 뉴스와 데이터에 노출되면, 그들은 선택적 필터링에 관여하는 경향이 있으며, 기존의 믿음을 강화하는 콘텐츠로 끌리는 반면 모순되는 증거는 무시한다. 소셜 미디어 알고리즘은 정확성보다 참여를 우선시하는 개인화된 피드를 큐레이션함으로써 이러한 경향을 더욱 증폭시킨다. 그 결과, 정보의 풍요 그 자체가 관점을 넓히기보다는 오히려 ________할 수 있다. 이 역설은 정보화 시대의 근본적인 도전을 드러낸다: 문제는 더 이상 지식의 부족이 아니라 비판적으로 의미 있는 방식으로 그 과잉을 탐색할 수 없다는 것이다. 미디어 리터러시를 함양하려는 의도적인 노력 없이는 소비자들은 익숙한 서사의 안락함을 진정한 이해로 착각할 위험이 있으며, 이로써 정보를 아는 것과 단지 안다고 느끼는 것 사이의 격차를 심화시킨다.\n\n[주요 어휘]\nselective filtering : 선택적 필터링\ngravitate toward : ~로 끌리다, ~에 이끌리다\npre-existing beliefs : 기존의 믿음\ndismiss : 무시하다, 일축하다\namplify : 증폭시키다\ncurate : 큐레이션하다, 선별하다\nprioritize : 우선시하다\nabundance : 풍요, 풍부함\nparadox : 역설\nscarcity : 부족, 희소성\nmedia literacy : 미디어 리터러시 (미디어 해독 능력)\nnarrative : 서사, 이야기\n\n[해설]\n지문은 정보의 풍요가 오히려 사람들의 시야를 좁히는 역설적 현상을 설명하고 있다. 선택적 필터링과 알고리즘의 편향성으로 인해 사람들은 기존 신념을 강화하는 정보만 소비하게 되고, 뒤에서는 '안다고 느끼는 것(feeling informed)'과 '실제로 아는 것(being informed)'의 괴리를 언급한다. 따라서 빈칸에는 '지식의 환상을 만들면서 세계관을 좁히다'라는 의미의 ②번이 적절하다.\n\n[오답 해설]\n①번: 전통 저널리즘의 필요성 제거는 지문에서 다루는 주제가 아니며, 지문의 핵심 논리인 '정보 과잉의 역설'과 관련이 없다.\n②번: (정답)\n③번: 지문의 논리와 정반대이다. 지문은 사람들이 더 다양한 정보원을 찾기보다 오히려 기존 믿음을 강화하는 콘텐츠로 편향된다고 주장한다.\n④번: 감정적 반응의 감소는 지문에서 언급되지 않으며, 선택적 필터링과 확증 편향의 결과와 무관하다.\n⑤번: 모든 디지털 콘텐츠에 대해 더 회의적으로 만든다는 것은 지문의 논지와 반대이다. 지문은 사람들이 오히려 익숙한 서사를 무비판적으로 수용한다고 말하고 있다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0732",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "One of the most common misconceptions about effective leadership is that it requires maintaining firm control over every aspect of an organization. In reality, leaders who attempt to micromanage every decision often find that their organizations become sluggish and unresponsive to change. When employees are constantly waiting for approval from above, they lose the capacity to think independently and adapt to unexpected challenges. The most successful leaders understand that their role is not to serve as the sole source of authority but to cultivate an environment in which others feel empowered to take initiative. This means that a leader's true strength is measured not by how much power they hold, but by ________. A team that collapses the moment its leader steps away reveals a fundamental failure of leadership, whereas a team that continues to thrive in the leader's absence demonstrates that the leader has successfully built a self-sustaining culture of competence and shared responsibility.",
+    "given_sentence": null,
+    "choices": [
+      "① how quickly they can respond to organizational crises",
+      "② how effectively they communicate their vision to outsiders",
+      "③ how well their organization functions without them",
+      "④ how many strategic decisions they make on a daily basis",
+      "⑤ how strictly they enforce rules across all departments"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n효과적인 리더십에 대한 가장 흔한 오해 중 하나는 조직의 모든 측면을 확고하게 통제해야 한다는 것이다. 실제로는, 모든 결정을 세세하게 관리하려는 리더들은 그들의 조직이 느려지고 변화에 둔감해진다는 것을 종종 발견하게 된다. 직원들이 끊임없이 위로부터의 승인을 기다릴 때, 그들은 독립적으로 사고하고 예상치 못한 도전에 적응하는 능력을 잃게 된다. 가장 성공적인 리더들은 자신의 역할이 유일한 권위의 원천이 되는 것이 아니라, 다른 사람들이 주도적으로 행동할 수 있다고 느끼는 환경을 조성하는 것임을 이해한다. 이는 리더의 진정한 강점이 그들이 얼마나 많은 권력을 보유하고 있는지가 아니라, ________에 의해 측정된다는 것을 의미한다. 리더가 자리를 비우는 순간 무너지는 팀은 리더십의 근본적인 실패를 드러내는 반면, 리더의 부재 속에서도 계속 번성하는 팀은 리더가 역량과 공유된 책임의 자생적 문화를 성공적으로 구축했음을 보여준다.\n\n[주요 어휘]\nmisconception : 오해\nmicromanage : 세세하게 관리하다\nsluggish : 느린, 둔한\nunresponsive : 반응하지 않는\nempowered : 권한을 부여받은\ntake initiative : 주도적으로 행동하다\nself-sustaining : 자생적인, 자립적인\ncompetence : 역량, 능력\n\n[해설]\n지문은 리더가 모든 것을 통제하려 하면 오히려 조직이 약해진다는 논리를 전개하고 있다. 빈칸 뒤의 문장에서 '리더가 자리를 비웠을 때 무너지는 팀은 리더십의 실패'이고 '리더 없이도 번성하는 팀이 성공적인 리더십'이라고 설명하고 있으므로, 리더의 진정한 강점은 '리더 없이도 조직이 얼마나 잘 기능하는가'로 측정된다는 ③번이 정답이다.\n\n[오답 해설]\n①번: 위기 대응 속도는 지문에서 다루는 핵심 논지(리더 부재 시 조직의 자생력)와 관련이 없다.\n②번: 외부에 비전을 전달하는 능력은 지문의 핵심인 조직 내부의 자율성과 권한 위임이라는 주제와 맞지 않는다.\n④번: 매일 얼마나 많은 전략적 결정을 내리는지는 오히려 지문이 비판하는 '세세한 관리(micromanagement)'에 가까운 개념이므로 지문의 논리와 반대된다.\n⑤번: 모든 부서에 규칙을 엄격히 적용하는 것은 통제 중심의 리더십을 의미하며, 지문이 강조하는 자율성과 권한 위임의 메시지와 상충한다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0733",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "When people encounter cultural practices different from their own, they often instinctively evaluate them through the lens of their native customs, labeling unfamiliar behaviors as strange or inferior. However, anthropologists have long argued that no single cultural framework can serve as a universal standard by which all others should be measured. Each culture has developed its own coherent set of values, rituals, and social norms in response to particular historical and environmental circumstances. What may appear irrational from an outsider's perspective frequently turns out to serve a vital function within its original context. This does not mean that all practices are beyond criticism, but it does suggest that genuine understanding requires stepping outside one's own cultural assumptions before passing judgment. In other words, meaningful engagement with cultural diversity demands that we ________. Only then can cross-cultural dialogue move beyond superficial tolerance toward a deeper, more productive exchange of ideas.",
+    "given_sentence": null,
+    "choices": [
+      "① impose a shared set of moral principles across different societies",
+      "② prioritize the preservation of our own cultural identity above all else",
+      "③ classify other cultures according to their level of technological advancement",
+      "④ suspend our habitual frame of reference and interpret practices on their own terms",
+      "⑤ seek to unify diverse traditions into a single global cultural standard"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n사람들은 자신과 다른 문화적 관행을 접할 때, 본능적으로 자기 고유의 관습이라는 렌즈를 통해 그것을 평가하며, 익숙하지 않은 행동을 이상하거나 열등한 것으로 규정하곤 한다. 그러나 인류학자들은 오랫동안 어떤 단일한 문화적 틀도 다른 모든 문화를 측정하는 보편적 기준이 될 수 없다고 주장해 왔다. 각 문화는 특정한 역사적·환경적 상황에 대응하여 나름의 일관된 가치관, 의례, 사회 규범을 발전시켜 왔다. 외부인의 관점에서 비합리적으로 보이는 것도, 본래의 맥락 안에서는 중요한 기능을 수행하는 경우가 많다. 이는 모든 관행이 비판을 넘어선다는 뜻이 아니라, 진정한 이해를 위해서는 판단을 내리기 전에 자신의 문화적 전제로부터 벗어나야 한다는 것을 시사한다. 다시 말해, 문화다양성과의 의미 있는 교류를 위해서는 우리의 습관적인 준거 틀을 보류하고 각 관행을 그 자체의 맥락에서 해석해야 한다. 그래야만 문화 간 대화가 피상적인 관용을 넘어 더 깊고 생산적인 사상 교류로 나아갈 수 있다.\n\n[주요 어휘]\ninstinctively : 본능적으로\nevaluate : 평가하다\nframework : 틀, 체계\ncoherent : 일관된\nritual : 의례, 의식\nirrational : 비합리적인\nassumption : 가정, 전제\nsuspend : 보류하다, 유보하다\nframe of reference : 준거 틀, 기준 체계\ntolerance : 관용\n\n[해설]\n지문은 사람들이 타 문화를 자신의 문화적 기준으로 판단하는 경향이 있지만, 진정한 이해를 위해서는 자신의 문화적 전제에서 벗어나야 한다고 주장한다. 빈칸 바로 앞 문장에서 'stepping outside one's own cultural assumptions before passing judgment'라는 핵심 논지가 제시되며, 'In other words'로 이를 다시 바꿔 말하고 있으므로, 빈칸에는 '자신의 습관적 준거 틀을 유보하고 각 관행을 그 자체의 맥락에서 해석해야 한다'는 ④번이 들어가야 한다.\n\n[오답 해설]\n①번: '공유된 도덕 원칙을 부과하라'는 내용은 단일 기준의 보편적 적용을 의미하므로, 단일 문화 틀이 보편적 기준이 될 수 없다는 지문 논지와 정반대이다.\n②번: '자기 문화 정체성 보존을 최우선시하라'는 내용은 자문화 중심적 태도로, 자신의 문화적 전제에서 벗어나야 한다는 지문의 주장과 상충한다.\n③번: '기술 발전 수준에 따라 분류하라'는 내용은 위계적 서열화를 뜻하며, 지문이 비판하는 외부 기준에 의한 평가 방식에 해당한다.\n⑤번: '다양한 전통을 하나의 세계 문화 기준으로 통합하라'는 내용은 문화 획일화를 의미하므로, 문화다양성을 존중해야 한다는 지문의 취지에 어긋난다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0734",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "When individuals face ethical dilemmas, they often assume that arriving at the 'right' answer is simply a matter of applying a universal moral principle consistently. However, the true difficulty of ethical reasoning lies not in the absence of principles but in their abundance. In most genuine dilemmas, multiple legitimate moral values — justice, compassion, loyalty, honesty — compete with one another, each pointing toward a different course of action. A doctor who must decide whether to disclose a terminal diagnosis to a fragile patient, for example, finds that the duty of truthfulness directly collides with the duty of care. What makes such situations genuinely agonizing is that no higher-order rule exists to rank these competing obligations once and for all. This means that ethical maturity does not consist in discovering a single supreme principle that settles every conflict, but rather in ________. It is this capacity, uncomfortable as it may be, that separates thoughtful moral agents from those who merely follow rules mechanically.",
+    "given_sentence": null,
+    "choices": [
+      "① eliminating emotional responses that cloud rational judgment",
+      "② identifying the one value that should always take priority over others",
+      "③ relying on established social conventions to resolve moral conflicts",
+      "④ avoiding situations in which moral principles come into tension",
+      "⑤ accepting the tension among values and exercising judgment case by case"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n개인이 윤리적 딜레마에 직면할 때, 그들은 흔히 '옳은' 답에 도달하는 것이 단지 보편적인 도덕 원칙을 일관되게 적용하는 문제라고 가정한다. 그러나 윤리적 추론의 진정한 어려움은 원칙의 부재가 아니라 그 과잉에 있다. 대부분의 진정한 딜레마에서는, 정의·연민·충성·정직 등 여러 정당한 도덕적 가치들이 서로 경쟁하며, 각각이 서로 다른 행동 방침을 가리킨다. 예를 들어, 연약한 환자에게 말기 진단을 알릴지 결정해야 하는 의사는 진실을 말할 의무와 돌봄의 의무가 정면으로 충돌함을 발견한다. 이러한 상황을 진정으로 고통스럽게 만드는 것은, 이 경쟁하는 의무들에 영구적으로 순위를 매길 상위 규칙이 존재하지 않는다는 것이다. 이는 윤리적 성숙함이 모든 갈등을 해결해 주는 하나의 최고 원칙을 발견하는 것이 아니라, 가치들 간의 긴장을 받아들이고 사안별로 판단력을 행사하는 것에 있음을 의미한다. 불편할 수 있지만, 바로 이 역량이 사려 깊은 도덕적 행위자를 단지 기계적으로 규칙을 따르는 사람들과 구별해 준다.\n\n[주요 어휘]\nethical dilemma : 윤리적 딜레마\nuniversal moral principle : 보편적 도덕 원칙\nabundance : 풍부함, 과잉\nlegitimate : 정당한\ncompete : 경쟁하다\nterminal diagnosis : 말기 진단\ntruthfulness : 진실성\ncollide : 충돌하다\nhigher-order rule : 상위 규칙\nobligation : 의무\nmoral agent : 도덕적 행위자\nmechanically : 기계적으로\n\n[해설]\n지문은 윤리적 딜레마의 본질이 원칙의 부재가 아니라 여러 정당한 가치들 사이의 '충돌'에 있다고 설명한다. 하나의 최고 원칙으로 모든 갈등을 해결할 수 없다고 명시한 뒤, 'not A but rather B' 구문을 통해 빈칸에는 A(단일 최고 원칙 발견)와 대조되는 내용이 와야 한다. 따라서 가치들 간의 긴장을 인정하고 상황에 맞게 판단력을 행사하는 것(⑤)이 논리적으로 가장 적합하다.\n\n[오답 해설]\n①번: 지문은 감정적 반응 제거에 대해 언급하지 않으며, 오히려 'agonizing(고통스러운)' 경험 자체를 윤리적 성숙의 일부로 보고 있으므로 감정 제거는 지문 논리와 맞지 않는다.\n②번: 지문은 하나의 가치가 항상 우선해야 한다는 상위 규칙이 존재하지 않는다고 명시적으로 부정하고 있으므로, 이는 지문 논리와 정면으로 모순된다.\n③번: 지문은 사회적 관습에 의존하는 것을 논의하지 않으며, '기계적으로 규칙을 따르는 것'과 대비되는 사려 깊은 판단을 강조하고 있으므로 관습 의존은 부적절하다.\n④번: 지문은 도덕적 긴장 상황을 회피하라는 것이 아니라 그러한 긴장 속에서 판단력을 발휘하는 것이 성숙함이라고 주장하므로, 회피는 지문의 취지와 반대된다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0735",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Modern agriculture has achieved remarkable increases in crop yields by relying on monoculture — the practice of growing a single crop species over vast areas of land. While this approach maximizes short-term efficiency, it simultaneously creates a dangerous paradox: the more we standardize what we grow, the more we ________. When a farm cultivates only one genetic variety of wheat or rice, it may produce impressive harvests under favorable conditions. However, this genetic uniformity means that a single disease, pest, or climate shift can devastate an entire region's food supply in one stroke. History has demonstrated this vulnerability repeatedly, most notably during the Irish Potato Famine, when reliance on a single potato variety left millions without sustenance. Ecosystems, by contrast, thrive on diversity precisely because varied organisms respond differently to threats, ensuring that some always survive. The lesson for agriculture is clear: our pursuit of maximum productivity through uniformity has come at the cost of the very resilience that natural systems depend upon for long-term survival.",
+    "given_sentence": null,
+    "choices": [
+      "① expose our food systems to catastrophic risk",
+      "② guarantee stable food prices in global markets",
+      "③ reduce the environmental footprint of farming",
+      "④ strengthen the genetic pool of domesticated crops",
+      "⑤ diminish consumer demand for diverse food products"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n현대 농업은 단일경작, 즉 넓은 토지에 단일 작물 종을 재배하는 방식에 의존하여 작물 수확량에서 놀라운 증가를 이루어냈다. 이 접근법은 단기적 효율성을 극대화하지만, 동시에 위험한 역설을 만들어낸다: 우리가 재배하는 것을 표준화할수록, 우리는 식량 체계를 재앙적 위험에 더 많이 노출시키게 된다. 한 농장이 밀이나 쌀의 단일 유전 품종만을 재배할 때, 유리한 조건에서는 인상적인 수확을 낼 수 있다. 그러나 이러한 유전적 균일성은 하나의 질병, 해충, 또는 기후 변화가 한 번에 전 지역의 식량 공급을 황폐화할 수 있음을 의미한다. 역사는 이러한 취약성을 반복적으로 보여주었는데, 가장 대표적으로 아일랜드 감자 대기근 때 단일 감자 품종에 대한 의존이 수백만 명을 굶주리게 했다. 반면 생태계는 다양한 유기체들이 위협에 다르게 반응하여 항상 일부가 살아남기 때문에 다양성 덕분에 번성한다. 농업에 대한 교훈은 명확하다: 균일성을 통한 최대 생산성 추구는 자연 체계가 장기적 생존을 위해 의존하는 바로 그 회복력을 대가로 치른 것이다.\n\n[주요 어휘]\nmonoculture : 단일경작\nyield : 수확량\nparadox : 역설\ngenetic uniformity : 유전적 균일성\ndevastating : 파괴적인\nvulnerability : 취약성\nsubstenance : 생계, 식량\nresilience : 회복력\n\n[해설]\n지문은 단일경작이 단기 효율성은 높이지만, 유전적 다양성을 잃음으로써 질병·해충·기후변화에 한꺼번에 무너질 수 있는 위험을 초래한다는 역설적 구조를 설명하고 있다. 빈칸 뒤에 질병 하나로 전 지역 식량이 황폐화될 수 있다는 내용, 아일랜드 감자 대기근 사례, 그리고 자연 생태계의 다양성이 회복력을 제공한다는 대조가 이어지므로, 빈칸에는 '식량 체계를 재앙적 위험에 노출시킨다'는 ①이 가장 적절하다.\n\n[오답 해설]\n①번: 정답 — 지문의 핵심 논리(단일경작 → 취약성 증가 → 재앙적 위험)와 일치한다.\n②번: 안정적 식량 가격 보장은 지문에서 논의되지 않으며, 오히려 단일경작의 위험성을 강조하는 논리 흐름과 반대된다.\n③번: 환경 발자국 감소는 지문의 주제인 유전적 다양성과 식량 안보 문제와 관련이 없다.\n④번: 유전자 풀 강화는 지문 내용과 정반대이다. 단일경작은 유전적 균일성을 초래하여 유전자 풀을 약화시킨다.\n⑤번: 소비자 수요 감소는 지문에서 다루는 생산 측면의 위험성과 무관한 내용이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0736",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "The ocean is often described as the planet's thermostat, absorbing vast quantities of solar energy and redistributing it across the globe through complex current systems. What is less commonly appreciated, however, is the degree to which this thermal regulation depends on a delicate feedback loop between ocean surface temperatures and atmospheric circulation patterns. When sea surface temperatures rise in a particular region, the warmer water increases evaporation rates, which in turn generates greater cloud cover. This additional cloud cover can reflect incoming solar radiation back into space, temporarily cooling the surface below. Yet this cooling effect does not simply restore equilibrium. The cooled surface suppresses evaporation, reducing cloud formation and once again exposing the ocean to direct solar heating. This cyclical process reveals that the ocean-climate relationship is not a simple one-directional influence but rather ________. Understanding this dynamic is critical for climate scientists, as even small disruptions in one phase of this loop can cascade into significant and often unpredictable shifts in regional and global weather systems.",
+    "given_sentence": null,
+    "choices": [
+      "① a stable mechanism that consistently prevents extreme temperature changes",
+      "② an intricate oscillation in which each component alternately amplifies and dampens the other",
+      "③ a linear chain of cause and effect driven primarily by atmospheric forces",
+      "④ a process entirely controlled by the volume of solar radiation reaching the Earth",
+      "⑤ a secondary factor that has minimal influence on long-term climate trends"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n해양은 흔히 지구의 온도 조절 장치로 묘사되며, 막대한 양의 태양 에너지를 흡수하고 복잡한 해류 시스템을 통해 전 지구적으로 재분배한다. 그러나 덜 알려진 사실은 이러한 열 조절이 해양 표면 온도와 대기 순환 패턴 사이의 섬세한 피드백 루프에 얼마나 크게 의존하는지이다. 특정 지역의 해수면 온도가 상승하면, 따뜻해진 물은 증발률을 높이고, 이는 더 많은 구름을 생성한다. 이 추가적인 구름은 들어오는 태양 복사를 우주로 반사하여 아래의 해수면을 일시적으로 냉각시킨다. 그러나 이 냉각 효과는 단순히 평형을 회복시키지 않는다. 냉각된 표면은 증발을 억제하고, 구름 형성을 줄여 해양을 다시 직접적인 태양 가열에 노출시킨다. 이 순환적 과정은 해양-기후 관계가 단순한 일방향적 영향이 아니라 ________임을 보여준다. 이 역학을 이해하는 것은 기후 과학자들에게 매우 중요한데, 이 루프의 한 단계에서 작은 교란이라도 지역적, 전 지구적 기상 시스템에 심대하고 종종 예측 불가능한 변화로 이어질 수 있기 때문이다.\n\n[주요 어휘]\nthermostat : 온도 조절 장치\nredistribute : 재분배하다\nfeedback loop : 피드백 루프, 되먹임 고리\nevaporation : 증발\nsuppress : 억제하다\noscillation : 진동, 순환적 변동\namplify : 증폭시키다\ndampen : 약화시키다, 억제하다\ncascade : 연쇄적으로 퍼지다\nequilibrium : 평형, 균형\n\n[해설]\n지문은 해수면 온도 상승 → 증발 증가 → 구름 증가 → 태양 복사 반사 → 해수면 냉각 → 증발 감소 → 구름 감소 → 다시 해수면 가열이라는 순환적 과정을 설명한다. 빈칸 바로 앞에서 '단순한 일방향적 영향이 아니라(not a simple one-directional influence but rather)'라고 했으므로, 빈칸에는 이 순환적·상호적 성격을 나타내는 표현이 와야 한다. ②번 '각 구성 요소가 번갈아 가며 서로를 증폭시키고 약화시키는 복잡한 진동'은 온난화와 냉각이 번갈아 나타나는 피드백 루프의 본질을 정확히 포착하므로 정답이다.\n\n[오답 해설]\n①번: 지문은 이 과정이 평형을 단순히 회복시키지 않으며 예측 불가능한 변화를 초래할 수 있다고 했으므로, '극단적 온도 변화를 일관되게 막는 안정적 메커니즘'이라는 설명은 지문의 논리와 맞지 않는다.\n③번: 지문은 대기와 해양이 상호작용하는 양방향적 관계를 강조하고 있으므로, '대기의 힘에 의해 주로 추동되는 선형적 인과 사슬'이라는 설명은 일방향적이고 선형적이라 지문의 핵심과 모순된다.\n④번: 지문은 태양 복사뿐 아니라 증발, 구름 형성, 해수면 온도 등 여러 요소의 상호작용을 설명하고 있으므로, '태양 복사량에 의해 전적으로 통제되는 과정'이라는 표현은 지나치게 단순화된 설명이다.\n⑤번: 지문은 이 피드백 루프가 지역적·전 지구적 기상 시스템에 심대한 영향을 미칠 수 있다고 명시하고 있으므로, '장기적 기후 추세에 최소한의 영향만 미치는 부차적 요인'이라는 설명은 지문의 주장과 정면으로 배치된다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0737",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In a classic psychological experiment, researchers asked participants to watch a video of two teams passing a basketball and count the number of passes made by one team. During the video, a person in a gorilla suit walked through the scene, stopped in the middle, beat their chest, and walked off. Remarkably, about half of the participants failed to notice the gorilla entirely. This phenomenon, known as inattentional blindness, reveals something profound about human perception: our awareness is not a passive recording of the world but an active, selective process shaped by our goals and expectations. What we see — or fail to see — is largely determined by where we direct our mental resources. The experiment powerfully demonstrates that ________. In other words, the mere presence of a stimulus in our visual field does not guarantee that it will be consciously perceived. Our brains, constrained by limited processing capacity, must constantly choose what to bring into awareness, leaving vast amounts of sensory information unprocessed and invisible to the conscious mind.",
+    "given_sentence": null,
+    "choices": [
+      "① repetitive tasks gradually reduce our overall visual accuracy",
+      "② emotional arousal enhances our ability to detect unexpected stimuli",
+      "③ focused attention on one task can render even striking events invisible",
+      "④ group settings significantly alter individual perceptual thresholds",
+      "⑤ visual memory tends to distort the details of previously observed scenes"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n고전적인 심리학 실험에서 연구자들은 참가자들에게 두 팀이 농구공을 패스하는 영상을 보면서 한 팀의 패스 횟수를 세도록 요청했다. 영상 도중 고릴라 옷을 입은 사람이 화면을 가로질러 걸어 들어와 한가운데서 멈춰 가슴을 두드리고는 걸어 나갔다. 놀랍게도 참가자의 약 절반이 고릴라를 전혀 알아채지 못했다. '무주의 맹시(inattentional blindness)'로 알려진 이 현상은 인간의 지각에 관해 심오한 사실을 드러낸다. 즉, 우리의 인식은 세상을 수동적으로 기록하는 것이 아니라 목표와 기대에 의해 형성되는 능동적이고 선택적인 과정이라는 것이다. 우리가 무엇을 보는지 — 혹은 보지 못하는지 — 는 우리가 정신적 자원을 어디에 집중하느냐에 의해 크게 결정된다. 이 실험은 ________을(를) 강력하게 보여준다. 다시 말해, 자극이 단순히 시야 안에 존재한다는 것만으로 의식적으로 지각된다는 보장은 없다. 제한된 처리 용량의 제약을 받는 우리 뇌는 끊임없이 무엇을 인식에 가져올지 선택해야 하며, 방대한 양의 감각 정보가 처리되지 않은 채 의식에서 보이지 않는 상태로 남겨진다.\n\n[주요 어휘]\ninattentional blindness : 무주의 맹시\nperception : 지각, 인식\nstimulus : 자극\nprocessing capacity : 처리 용량\nrender : ~하게 만들다\nconsciously : 의식적으로\nsensory : 감각의\nawareness : 인식, 자각\n\n[해설]\n지문은 고릴라 실험을 통해 '무주의 맹시' 현상을 설명하고 있다. 참가자들이 패스 횟수를 세는 과제에 집중한 나머지 눈에 띄는 고릴라조차 인지하지 못했다는 내용이다. 빈칸 뒤의 'In other words' 이하에서 '시야에 자극이 존재한다고 해서 의식적으로 지각되는 것은 아니다'라고 부연하고 있으므로, 빈칸에는 '하나의 과제에 집중된 주의가 눈에 띄는 사건조차 보이지 않게 만들 수 있다'는 ③번이 가장 적절하다.\n\n[오답 해설]\n①번: 반복적 과제가 시각적 정확성을 떨어뜨린다는 내용은 지문에서 다루지 않는다. 지문의 핵심은 반복이 아니라 주의의 선택적 집중이다.\n②번: 감정적 각성이 예상치 못한 자극 탐지를 향상시킨다는 내용은 지문의 논지와 정반대이다. 오히려 주의가 집중되면 예상 밖의 자극을 놓친다는 것이 요점이다.\n④번: 집단 환경이 개인의 지각 역치를 바꾼다는 내용은 지문에서 전혀 언급되지 않는다. 실험은 개인의 주의 집중에 관한 것이다.\n⑤번: 시각적 기억이 관찰된 장면의 세부 사항을 왜곡한다는 것은 기억 왜곡에 관한 내용으로, 지문이 다루는 지각 단계에서의 맹시 현상과 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0738",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In sports science, the traditional approach to improving athletic performance has long emphasized increasing training volume and intensity. However, recent research reveals that the most significant gains often come not from pushing the body harder but from ________. Studies on elite marathon runners have shown that those who strategically incorporate rest periods and monitor physiological markers such as heart rate variability and cortisol levels consistently outperform peers who simply accumulate more miles. The body's adaptive mechanisms — muscle repair, neural pathway consolidation, and hormonal rebalancing — operate most effectively during periods of carefully managed recovery. Without sufficient attention to these processes, athletes frequently reach a plateau or, worse, experience overtraining syndrome, where performance declines despite increasing effort. This insight has prompted a paradigm shift in coaching philosophy: the quality of recovery is now considered as critical as the quality of training itself. What distinguishes world-class athletes from merely good ones is not necessarily superior physical talent, but rather a disciplined understanding that growth occurs in the space between exertion and rest.",
+    "given_sentence": null,
+    "choices": [
+      "① adopting sport-specific technical drills at an early age",
+      "② competing more frequently to build mental toughness",
+      "③ replicating the training regimens of historically dominant athletes",
+      "④ optimizing the recovery process through scientifically guided strategies",
+      "⑤ focusing primarily on psychological motivation during intense sessions"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n스포츠 과학에서 운동 수행 능력을 향상시키기 위한 전통적인 접근법은 오랫동안 훈련의 양과 강도를 높이는 것을 강조해 왔다. 그러나 최근 연구에 따르면 가장 의미 있는 향상은 신체를 더 세게 밀어붙이는 것이 아니라 과학적으로 안내된 전략을 통해 회복 과정을 최적화하는 것에서 비롯되는 경우가 많다고 한다. 엘리트 마라톤 선수들에 대한 연구에서는 전략적으로 휴식 기간을 포함하고 심박 변이도 및 코르티솔 수치와 같은 생리적 지표를 모니터링하는 선수들이 단순히 더 많은 거리를 달리는 동료들보다 지속적으로 더 나은 성과를 보이는 것으로 나타났다. 근육 회복, 신경 경로 강화, 호르몬 재균형 등 신체의 적응 메커니즘은 신중하게 관리된 회복 기간 동안 가장 효과적으로 작동한다. 이러한 과정에 충분한 주의를 기울이지 않으면 선수들은 자주 정체기에 도달하거나, 더 심하면 노력을 늘려도 오히려 성과가 떨어지는 과잉 훈련 증후군을 경험하게 된다. 이러한 통찰은 코칭 철학의 패러다임 전환을 촉발했다: 회복의 질이 이제 훈련의 질만큼 중요하게 여겨지게 된 것이다. 세계적인 선수들을 단순히 우수한 선수들로부터 구별하는 것은 반드시 뛰어난 신체적 재능이 아니라, 성장이 노력과 휴식 사이의 공간에서 일어난다는 훈련된 이해이다.\n\n[주요 어휘]\ntraining volume : 훈련량\nheart rate variability : 심박 변이도\ncortisol : 코르티솔 (스트레스 호르몬)\nadaptive mechanisms : 적응 메커니즘\nneural pathway consolidation : 신경 경로 강화\novertraining syndrome : 과잉 훈련 증후군\nparadigm shift : 패러다임 전환\nexertion : 노력, 힘의 발휘\nplateau : 정체기\nrebalancing : 재균형\n\n[해설]\n지문은 전통적인 훈련 방식(양과 강도 증가)과 대비하여, 실제 성과 향상의 핵심이 '과학적으로 관리된 회복 과정의 최적화'에 있다는 논지를 전개하고 있다. 빈칸 뒤에 이어지는 내용에서 휴식 기간의 전략적 활용, 생리적 지표 모니터링, 신체의 적응 메커니즘이 회복 기간에 작동한다는 점, 회복의 질이 훈련의 질만큼 중요하다는 결론이 모두 '과학적 전략을 통한 회복 과정 최적화'를 뒷받침하므로 ④번이 정답이다.\n\n[오답 해설]\n①번: 어린 나이에 종목 특화 기술 훈련을 도입하는 것은 지문에서 언급되지 않으며, 회복과 관련이 없다.\n②번: 더 자주 시합에 참가하여 정신적 강인함을 기르는 것은 오히려 지문이 비판하는 '더 많이, 더 세게' 접근법에 가깝고, 회복 중심 논지와 상반된다.\n③번: 역대 지배적 선수들의 훈련 요법을 그대로 모방하는 것은 지문의 핵심인 '과학적 근거에 기반한 개인 맞춤형 회복 전략'과 거리가 멀다.\n⑤번: 고강도 훈련 중 심리적 동기 부여에 집중하는 것은 정신적 측면을 다루지만, 지문이 강조하는 생리적 회복 과정 및 과학적 모니터링과는 직접적 관련이 없다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0739",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Reading is often perceived as a simple act of decoding words on a page, yet true literacy extends far beyond the mere recognition of letters and sentences. When readers engage deeply with a text, they do not passively absorb information; rather, they actively construct meaning by drawing upon their prior knowledge, cultural experiences, and emotional responses. This process of meaning-making is inherently personal, which explains why two individuals reading the same novel may arrive at vastly different interpretations. However, this subjective dimension of reading does not imply that all interpretations are equally valid. The text itself provides constraints — its structure, vocabulary, and internal logic set boundaries within which reasonable interpretations must fall. In this sense, skilled reading requires a delicate negotiation between what the reader brings to the text and what the text demands of the reader. Literacy, therefore, is not merely the ability to decode symbols but the capacity to ________. Those who lack this capacity may read every word yet still fail to grasp the deeper significance of what they have read.",
+    "given_sentence": null,
+    "choices": [
+      "① memorize and recall factual details with precision",
+      "② replicate the author's original intentions accurately",
+      "③ process written language at an increasingly rapid pace",
+      "④ separate emotional responses from analytical reasoning",
+      "⑤ engage in a dialogue between oneself and the text"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n독서는 흔히 페이지 위의 단어를 해독하는 단순한 행위로 인식되지만, 진정한 문해력은 글자와 문장의 단순한 인식을 훨씬 넘어선다. 독자가 텍스트에 깊이 관여할 때, 그들은 수동적으로 정보를 흡수하는 것이 아니라 자신의 사전 지식, 문화적 경험, 감정적 반응을 활용하여 능동적으로 의미를 구성한다. 이러한 의미 만들기 과정은 본질적으로 개인적이며, 이것이 같은 소설을 읽는 두 사람이 매우 다른 해석에 도달할 수 있는 이유를 설명해 준다. 그러나 독서의 이러한 주관적 차원이 모든 해석이 동등하게 타당하다는 것을 의미하지는 않는다. 텍스트 자체가 제약을 제공하는데, 그 구조, 어휘, 내적 논리가 합리적인 해석이 속해야 할 경계를 설정한다. 이런 의미에서, 숙련된 독서는 독자가 텍스트에 가져오는 것과 텍스트가 독자에게 요구하는 것 사이의 섬세한 협상을 필요로 한다. 따라서 문해력은 단순히 기호를 해독하는 능력이 아니라 ________하는 역량이다. 이러한 역량이 부족한 사람들은 모든 단어를 읽으면서도 읽은 것의 더 깊은 의미를 파악하지 못할 수 있다.\n\n[주요 어휘]\ndecode : 해독하다\nliteracy : 문해력\nconstruct meaning : 의미를 구성하다\nprior knowledge : 사전 지식\ninterpretation : 해석\nsubjective : 주관적인\nconstraint : 제약\nnegotiation : 협상\nsignificance : 의미, 중요성\n\n[해설]\n지문은 독서가 단순한 해독이 아니라 독자의 경험과 텍스트의 요구 사이의 '섬세한 협상(delicate negotiation)'이라고 설명하고 있다. 빈칸 앞에서 문해력이 '단순히 기호를 해독하는 능력이 아니라'라고 했으므로, 빈칸에는 독자와 텍스트 사이의 능동적 상호작용을 나타내는 표현이 와야 한다. ⑤ '자신과 텍스트 사이의 대화에 참여하다'는 이 핵심 논리를 정확히 반영한다.\n\n[오답 해설]\n①번: 사실적 세부 사항을 정확히 기억하고 회상하는 것은 단순 암기에 해당하며, 지문이 강조하는 능동적 의미 구성과는 거리가 멀다.\n②번: 저자의 원래 의도를 정확히 복제하는 것은 지문에서 해석이 개인적이라고 한 내용과 모순되며, 텍스트와의 쌍방향 협상이라는 핵심 논지와 맞지 않는다.\n③번: 점점 빠른 속도로 문어를 처리하는 것은 읽기 속도에 관한 것으로, 지문이 논의하는 의미 구성의 깊이와는 무관하다.\n④번: 감정적 반응을 분석적 추론에서 분리하는 것은 지문의 논지와 반대된다. 지문은 감정적 반응이 의미 구성의 일부라고 설명하고 있다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0740",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In many species of social insects and vertebrates, individuals appear to act against their own immediate interests by issuing alarm calls, sharing food, or even sacrificing themselves for the group. Early ethologists struggled to reconcile such behaviors with the principle of natural selection, which seemingly favors traits that maximize an individual's own survival. The resolution came when researchers shifted focus from the individual organism to the gene. When a ground squirrel emits a warning cry upon spotting a predator, it increases its own risk of being detected, yet the cry saves nearby relatives who share a significant proportion of its genes. In other words, the apparent selflessness is, at the genetic level, a form of self-interest: the genes that code for the alarm call propagate themselves through the survival of kin. This insight reveals that what looks like genuine altruism in the animal kingdom is more accurately understood as ________. The behavior persists not because groups with altruists outcompete other groups, but because the genes underlying the behavior secure their own transmission through relatives who carry copies of those same genes.",
+    "given_sentence": null,
+    "choices": [
+      "① a strategy that serves the reproductive success of shared genes",
+      "② a learned cultural tradition passed down through social groups",
+      "③ a random behavioral mutation with no adaptive significance",
+      "④ an emotional response driven by conscious moral reasoning",
+      "⑤ a mechanism designed to strengthen bonds between unrelated individuals"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n많은 사회성 곤충과 척추동물 종에서, 개체들은 경고음을 내거나, 먹이를 나누거나, 심지어 집단을 위해 자신을 희생함으로써 자신의 즉각적인 이익에 반하는 것처럼 보이는 행동을 한다. 초기 동물행동학자들은 이러한 행동을 개체 자신의 생존을 극대화하는 형질을 선호하는 것처럼 보이는 자연선택의 원리와 조화시키는 데 어려움을 겪었다. 연구자들이 개체 유기체에서 유전자로 초점을 전환하면서 해결책이 나왔다. 땅다람쥐가 포식자를 발견하고 경고음을 낼 때, 자신이 발각될 위험은 높아지지만, 그 울음소리는 자신의 유전자를 상당 부분 공유하는 근처의 친족을 구한다. 다시 말해, 겉보기에 이타적인 행동은 유전자 수준에서 보면 일종의 자기 이익이다: 경고음을 암호화하는 유전자는 친족의 생존을 통해 스스로를 전파한다. 이 통찰은 동물 왕국에서 진정한 이타주의처럼 보이는 것이 실제로는 ________로 더 정확하게 이해된다는 것을 보여준다. 이 행동이 지속되는 것은 이타적 개체가 있는 집단이 다른 집단을 이기기 때문이 아니라, 그 행동의 기저에 있는 유전자가 동일한 유전자 사본을 가진 친족을 통해 자신의 전달을 확보하기 때문이다.\n\n[주요 어휘]\nethologist : 동물행동학자\nreconcile : 조화시키다, 일치시키다\nnatural selection : 자연선택\npropagate : 전파하다, 퍼뜨리다\nkin : 친족, 혈연관계인 개체\naltruism : 이타주의\nunderlying : 기저에 있는, 근본적인\ntransmission : 전달, 전파\nalarm call : 경고음\n\n[해설]\n지문은 동물의 이타적 행동이 겉보기에는 자기희생처럼 보이지만, 유전자 수준에서 분석하면 자신과 같은 유전자를 공유하는 친족의 생존을 통해 해당 유전자가 전파되는 전략임을 설명하고 있다. 빈칸 뒤의 문장에서도 '그 행동의 기저에 있는 유전자가 동일한 유전자 사본을 가진 친족을 통해 자신의 전달을 확보한다'고 명시하므로, 빈칸에는 '공유된 유전자의 번식 성공에 기여하는 전략'이라는 ①번이 가장 적절하다.\n\n[오답 해설]\n①번: (정답) 지문의 핵심 논리와 일치한다.\n②번: 지문은 학습된 문화적 전통이 아니라 유전자 수준의 선택을 논하고 있으므로 틀리다.\n③번: 지문은 해당 행동이 적응적 의미(친족 선택을 통한 유전자 전파)를 가진다고 명확히 설명하므로 '적응적 의미가 없는 무작위 돌연변이'는 지문 논리에 반한다.\n④번: 지문은 의식적 도덕 추론이 아닌 유전자 수준의 메커니즘을 설명하고 있으며, 동물의 행동을 인간의 의식적 도덕 판단과 동일시하지 않는다.\n⑤번: 지문은 혈연관계가 없는 개체 간의 유대가 아니라, 유전자를 공유하는 '친족(kin)' 간의 관계를 핵심으로 다루고 있으므로 틀리다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0741",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Social norms operate as invisible guidelines that shape human behavior in collective settings. People often assume that these norms exist primarily to restrict individual freedom, but a closer examination reveals a more nuanced picture. When individuals enter unfamiliar social environments, they instinctively look to others for cues on how to act, what to say, and even what to feel. This process of social referencing demonstrates that norms function not merely as constraints but as cognitive shortcuts that reduce the overwhelming complexity of social interaction. Without such shared expectations, every encounter would demand exhaustive negotiation over basic conduct, leaving individuals paralyzed by uncertainty. In this sense, social norms ________. Consider how traffic flows smoothly not because drivers are forced to comply, but because a mutual understanding of rules eliminates the need for constant decision-making at every intersection. Similarly, in everyday life, greeting customs, turn-taking in conversation, and queuing behavior all serve to minimize friction and allow people to direct their mental energy toward higher-order goals rather than routine social calculations.",
+    "given_sentence": null,
+    "choices": [
+      "① impose uniform values on diverse communities",
+      "② serve as a framework that enables rather than limits autonomy",
+      "③ reflect the dominant group's desire to maintain control",
+      "④ gradually lose their influence as societies become more complex",
+      "⑤ emerge only when individuals consciously agree to follow them"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n사회적 규범은 집단적 환경에서 인간의 행동을 형성하는 보이지 않는 지침으로 작용한다. 사람들은 흔히 이러한 규범이 주로 개인의 자유를 제한하기 위해 존재한다고 가정하지만, 면밀히 살펴보면 더 미묘한 그림이 드러난다. 개인이 낯선 사회적 환경에 들어가면, 본능적으로 어떻게 행동하고, 무엇을 말하고, 심지어 무엇을 느껴야 하는지에 대한 단서를 다른 사람들에게서 찾는다. 이러한 사회적 참조 과정은 규범이 단순한 제약이 아니라 사회적 상호작용의 압도적인 복잡성을 줄여주는 인지적 지름길로 기능함을 보여준다. 그러한 공유된 기대 없이는, 모든 만남이 기본적인 행동에 대한 소모적인 협상을 요구하게 되어 개인은 불확실성에 의해 마비될 것이다. 이런 의미에서, 사회적 규범은 ________. 교통이 원활하게 흐르는 것은 운전자들이 준수하도록 강요받기 때문이 아니라, 규칙에 대한 상호 이해가 모든 교차로에서 끊임없는 의사결정의 필요를 없애주기 때문인 것을 생각해 보라. 마찬가지로 일상생활에서 인사 관습, 대화에서의 순서 지키기, 줄서기 행동은 모두 마찰을 최소화하고 사람들이 일상적인 사회적 계산보다는 더 높은 차원의 목표에 정신적 에너지를 쏟을 수 있게 해준다.\n\n[주요 어휘]\nnorm : 규범\ncognitive shortcut : 인지적 지름길\nsocial referencing : 사회적 참조\nexhaustive : 소모적인, 철저한\nnegotiation : 협상\nparalyzed : 마비된\nfriction : 마찰\nautonomy : 자율성\nhigher-order : 더 높은 차원의\ncue : 단서, 신호\n\n[해설]\n지문은 사회적 규범이 단순히 개인의 자유를 '제한(restrict)'하는 것이 아니라, 사회적 상호작용의 복잡성을 줄여주는 '인지적 지름길(cognitive shortcuts)'로 기능한다고 설명한다. 규범이 없으면 매 순간 소모적인 협상이 필요해 개인이 마비된다고 하며, 교통 흐름의 예시를 통해 규범이 오히려 개인이 더 중요한 목표에 에너지를 쏟을 수 있게 해준다고 강조한다. 따라서 빈칸에는 규범이 자율성을 제한하는 것이 아니라 오히려 가능하게 하는 틀이라는 ②번이 가장 적절하다.\n\n[오답 해설]\n①번: 지문은 규범이 다양한 공동체에 획일적인 가치를 부과한다는 내용을 다루고 있지 않으며, 오히려 규범의 기능적·촉진적 역할을 강조하고 있으므로 맞지 않는다.\n③번: 지문에서 지배 집단의 통제 욕구에 대한 언급은 전혀 없으며, 규범을 권력 관계가 아닌 상호 이해(mutual understanding)의 관점에서 설명하고 있으므로 적절하지 않다.\n④번: 지문은 사회가 복잡해질수록 규범의 영향력이 줄어든다는 내용을 담고 있지 않으며, 오히려 복잡성을 줄여주는 규범의 필요성을 강조하고 있으므로 맞지 않는다.\n⑤번: 지문은 사람들이 '본능적으로(instinctively)' 사회적 단서를 찾는다고 서술하고 있어, 규범이 의식적인 합의에 의해서만 나타난다는 주장과 모순된다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0742",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Many organizations claim to value innovation, yet they systematically punish employees who take risks that do not yield immediate success. This creates a paradox: the very culture that demands breakthrough ideas simultaneously discourages the experimentation necessary to produce them. Historical evidence shows that most transformative inventions — from the light bulb to the smartphone — emerged only after countless failed prototypes and abandoned approaches. What distinguishes genuinely innovative companies from those that merely talk about innovation is not the brilliance of their initial ideas but rather ________. When people operate in environments where unsuccessful attempts are treated as evidence of incompetence, they naturally gravitate toward safe, incremental improvements rather than bold experimentation. In contrast, organizations that frame setbacks as valuable data points create a psychological space in which employees feel free to explore uncharted territory. Thus, the path to groundbreaking innovation is not paved with guaranteed successes but with a willingness to extract lessons from what did not work.",
+    "given_sentence": null,
+    "choices": [
+      "① their ability to predict which ideas will succeed in the market",
+      "② their emphasis on recruiting individuals with exceptional talent",
+      "③ their institutional tolerance for failure as a necessary step toward discovery",
+      "④ their strategy of minimizing risks by relying on proven methods",
+      "⑤ their commitment to completing every project regardless of obstacles"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n많은 조직들이 혁신을 중시한다고 주장하면서도 즉각적인 성과를 내지 못하는 위험을 감수한 직원들을 체계적으로 처벌한다. 이는 역설을 만들어 낸다: 획기적인 아이디어를 요구하는 바로 그 문화가, 그것을 만들어 내는 데 필요한 실험을 동시에 억제하는 것이다. 역사적 증거에 따르면, 전구에서 스마트폰에 이르기까지 대부분의 혁신적 발명품은 수많은 실패한 시제품과 포기된 접근법을 거친 후에야 등장했다. 진정으로 혁신적인 기업과 혁신에 대해 말만 하는 기업을 구별하는 것은 초기 아이디어의 탁월함이 아니라, 발견을 향한 필수적인 단계로서 실패를 용인하는 조직적 관용이다. 사람들이 실패한 시도를 무능의 증거로 취급하는 환경에서 일할 때, 그들은 자연스럽게 대담한 실험보다는 안전하고 점진적인 개선으로 향하게 된다. 반면에, 좌절을 귀중한 데이터 포인트로 프레이밍하는 조직은 직원들이 미지의 영역을 자유롭게 탐색할 수 있는 심리적 공간을 만든다. 따라서 획기적인 혁신으로 가는 길은 보장된 성공이 아니라, 효과가 없었던 것에서 교훈을 끌어내려는 의지로 포장되어 있다.\n\n[주요 어휘]\nsystematically : 체계적으로\nparadox : 역설\nbreakthrough : 획기적인\nexperimentation : 실험\ntransformative : 혁신적인, 변혁적인\nprototype : 시제품\nincompetence : 무능\ngravitate toward : ~로 향하다, 끌리다\nincremental : 점진적인\nsetback : 좌절, 실패\nuncharted territory : 미지의 영역\n\n[해설]\n빈칸 앞에서 \"혁신적인 기업을 구별하는 것은 초기 아이디어의 탁월함이 아니라\"라고 했으므로, 빈칸에는 진정한 혁신 기업의 핵심 특징이 들어가야 한다. 빈칸 뒤 문장들에서 실패를 무능의 증거로 취급하면 안전한 선택만 하게 되고, 반대로 좌절을 귀중한 데이터로 보는 조직은 자유로운 탐색이 가능하다고 설명하고 있다. 마지막 문장에서도 \"효과가 없었던 것에서 교훈을 끌어내려는 의지\"를 강조한다. 따라서 빈칸에는 ③ '발견을 향한 필수적인 단계로서 실패를 용인하는 조직적 관용'이 가장 적절하다.\n\n[오답 해설]\n①번: 어떤 아이디어가 시장에서 성공할지 예측하는 능력 — 지문은 성공을 예측하는 능력이 아니라 실패를 수용하는 태도를 핵심으로 다루고 있으므로 적절하지 않다.\n②번: 뛰어난 재능을 가진 개인을 채용하는 것에 대한 강조 — 지문은 개인의 재능이 아니라 조직 문화(실패에 대한 태도)를 논하고 있으므로 맞지 않는다.\n④번: 검증된 방법에 의존하여 위험을 최소화하는 전략 — 이는 오히려 지문에서 비판하는 태도(안전하고 점진적인 개선)에 해당하므로 지문의 논지와 반대된다.\n⑤번: 장애물에 관계없이 모든 프로젝트를 완수하겠다는 의지 — 지문은 모든 프로젝트를 끝까지 밀어붙이는 것이 아니라 실패한 시도에서 교훈을 얻는 것을 강조하므로 적절하지 않다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0743",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Music has long been regarded as a universal language of emotion, yet the mechanism by which it moves us remains a subject of debate. One influential account suggests that music evokes emotion because it sets up patterns of expectation and then either fulfills or violates them. When a melody follows a predictable harmonic progression, listeners experience a sense of comfort; when it deviates unexpectedly, they may feel tension, surprise, or even chills. However, this explanation alone cannot account for the full depth of musical emotion. After all, a listener who already knows a piece by heart — who can anticipate every note before it sounds — often reports being moved just as deeply, if not more so, upon repeated hearings. This suggests that the emotional power of music does not depend solely on the element of surprise but also on ________. In other words, the gap between what we know will happen and the felt immediacy of its unfolding creates a space in which emotion can arise again and again, as though for the first time.",
+    "given_sentence": null,
+    "choices": [
+      "① the complexity of the harmonic structure a composer employs",
+      "② the listener's inability to remember previous musical experiences",
+      "③ the symbolic meanings that lyrics assign to particular melodies",
+      "④ the difference between cognitive anticipation and bodily experience",
+      "⑤ the social context in which a piece of music is performed"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n음악은 오랫동안 감정의 보편적 언어로 여겨져 왔지만, 음악이 우리를 감동시키는 메커니즘은 여전히 논쟁의 대상이다. 한 가지 영향력 있는 설명에 따르면, 음악은 기대의 패턴을 설정한 뒤 이를 충족하거나 위반함으로써 감정을 불러일으킨다고 한다. 선율이 예측 가능한 화성 진행을 따르면 청취자는 편안함을 느끼고, 예기치 않게 벗어나면 긴장감, 놀라움, 심지어 전율을 느낄 수 있다. 그러나 이 설명만으로는 음악적 감정의 온전한 깊이를 설명할 수 없다. 결국, 이미 곡을 완전히 외워서 소리가 나기 전에 모든 음을 예상할 수 있는 청취자도 반복 청취 시 그만큼, 혹은 더 깊이 감동받는다고 보고하는 경우가 많기 때문이다. 이는 음악의 감정적 힘이 단순히 놀라움의 요소에만 의존하는 것이 아니라 인지적 예상과 신체적 경험 사이의 차이에도 의존한다는 것을 시사한다. 다시 말해, 무엇이 일어날지 알고 있는 것과 그것이 펼쳐지는 순간의 생생한 체감 사이의 간극이 감정이 마치 처음인 것처럼 계속해서 다시 일어날 수 있는 공간을 만들어 낸다.\n\n[주요 어휘]\nmechanism : 메커니즘, 기제\nexpectation : 기대\nharmonic progression : 화성 진행\ndeviate : 벗어나다\ntension : 긴장\nanticipate : 예상하다\ncognitive anticipation : 인지적 예상\nbodily experience : 신체적 경험\nunfolding : 전개, 펼쳐짐\nimmediacy : 즉각성, 생생함\n\n[해설]\n지문은 '기대의 충족/위반'이라는 기존 이론이 반복 청취 시에도 감동이 유지되는 현상을 설명하지 못한다고 지적한다. 빈칸 뒤의 문장(In other words)에서 '무엇이 일어날지 아는 것(cognitive anticipation)'과 '그것이 펼쳐지는 순간의 체감(bodily experience)' 사이의 간극(gap)이 감정을 반복적으로 일으킨다고 부연한다. 따라서 빈칸에는 '인지적 예상과 신체적 경험 사이의 차이'라는 ④번이 들어가야 논리가 완성된다.\n\n[오답 해설]\n①번: 화성 구조의 복잡성은 반복 청취 시 감동이 유지되는 이유를 설명하지 못하며, 빈칸 뒤 문장의 '아는 것과 느끼는 것의 간극'이라는 부연과 연결되지 않는다.\n②번: 지문은 오히려 청취자가 곡을 완벽히 기억하고 있음에도 감동받는다고 말하고 있으므로, '이전 경험을 기억하지 못하는 것'은 지문 내용과 정면으로 모순된다.\n③번: 지문은 가사(lyrics)에 대해 전혀 언급하지 않으며, 선율과 화성 자체의 감정적 효과에 초점을 맞추고 있으므로 논리적으로 부합하지 않는다.\n⑤번: 사회적 맥락은 지문에서 다루지 않는 외적 요인이며, 빈칸 뒤 문장이 설명하는 개인 내부의 인지-체감 간극과 관련이 없다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0744",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "It is tempting to view sleep as a passive state in which the brain simply shuts down to conserve energy. However, decades of neuroscience research have revealed that sleep is, in fact, a period of intense neural activity dedicated to reorganizing the information acquired during waking hours. During deep sleep stages, the hippocampus replays patterns of neural firing that occurred while a person was learning new material, effectively transferring fragile short-term traces into more durable long-term representations stored across the cortex. Without this offline processing, newly encoded memories remain vulnerable to interference and decay. What makes this process particularly remarkable is that the sleeping brain does not merely duplicate what was experienced; rather, it selectively strengthens certain connections while pruning others, extracting underlying rules and patterns that may not have been apparent during the original experience. In this sense, sleep does not simply preserve the past — it ________. This is why individuals who sleep after studying often demonstrate not just better recall, but also enhanced problem-solving ability and deeper conceptual understanding compared to those who remain awake for an equivalent period.",
+    "given_sentence": null,
+    "choices": [
+      "① eliminates irrelevant emotions attached to memories",
+      "②__(triggers an__(immediate consolidation of motor skills",
+      "③__(provides the brain with a_(__(period of complete__(cognitive_(__(__(rest",
+      "④__(__(__(__(reduces the brain's overall demand_(for_(__(sensory stimulation",
+      "⑤ actively transforms raw experience into refined knowledge"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n수면을 뇌가 단순히 에너지를 절약하기 위해 멈추는 수동적 상태로 보고 싶은 유혹이 있다. 그러나 수십 년간의 신경과학 연구는 수면이 사실상 깨어 있는 동안 습득한 정보를 재조직하는 데 전념하는 강렬한 신경 활동의 시기임을 밝혀냈다. 깊은 수면 단계에서 해마는 사람이 새로운 내용을 학습하는 동안 발생했던 신경 발화 패턴을 재생하여, 취약한 단기 흔적들을 피질 전반에 저장되는 더 견고한 장기 표상으로 효과적으로 전환한다. 이러한 오프라인 처리가 없으면 새로 부호화된 기억은 간섭과 소멸에 취약한 채로 남는다. 이 과정을 특히 주목할 만하게 만드는 것은, 잠자는 뇌가 단순히 경험한 것을 복제하는 것이 아니라, 특정 연결은 선택적으로 강화하고 다른 연결은 제거하면서, 원래 경험 중에는 분명하지 않았을 수 있는 기저의 규칙과 패턴을 추출한다는 것이다. 이런 의미에서 수면은 단순히 과거를 보존하는 것이 아니라, ________. 이것이 바로 공부 후 수면을 취한 사람들이 동일한 시간 동안 깨어 있는 사람들에 비해 단순히 더 나은 회상뿐 아니라 향상된 문제 해결 능력과 더 깊은 개념적 이해를 보여주는 이유이다.\n\n[주요 어휘]\npassive : 수동적인\nneural : 신경의\nhippocampus : 해마\nreplay : 재생하다\nfragile : 취약한, 연약한\ntrace : 흔적\ndurable : 견고한, 지속적인\nrepresentation : 표상\ncortex : (대뇌) 피질\ninterference : 간섭\ndecay : 소멸, 쇠퇴\nprune : 가지치기하다, 제거하다\nextract : 추출하다\nconsolidation : 강화, 통합\nrefined : 정제된, 세련된\n\n[해설]\n지문은 수면 중 뇌가 단순히 정보를 복제·보존하는 것이 아니라, 선택적으로 연결을 강화하고 불필요한 것은 제거하며 기저의 규칙과 패턴을 추출한다고 설명한다. 빈칸 바로 앞에 'sleep does not simply preserve the past'라는 대조 구문이 있으므로, 빈칸에는 '단순 보존'을 넘어서는 능동적 변환의 개념이 와야 한다. 또한 빈칸 뒤 문장에서 수면 후 더 나은 회상뿐 아니라 문제 해결 능력과 깊은 개념적 이해가 향상된다고 했으므로, 원래 경험(raw experience)이 정제된 지식(refined knowledge)으로 능동적으로 변환된다는 ⑤번이 정답이다.\n\n[오답 해설]\n①번: 기억에 붙은 무관한 감정을 제거한다 — 감정 제거는 지문에서 다루지 않는 내용이며, 지문의 핵심인 '지식의 변환과 정교화'와 무관하다.\n②번: 운동 기술의 즉각적 통합을 촉발한다 — 지문은 운동 기술이 아닌 학습 내용의 기억 통합과 개념적 이해를 다루며, '즉각적'이라는 표현도 수면의 점진적 처리 과정과 맞지 않는다.\n③번: 뇌에 완전한 인지적 휴식 기간을 제공한다 — 지문 초반에서 수면이 '수동적 상태'가 아닌 '강렬한 신경 활동의 시기'라고 명시적으로 반박하고 있으므로 정반대의 내용이다.\n④번: 감각 자극에 대한 뇌의 전반적 수요를 줄인다 — 감각 자극 수요 감소는 지문에서 논의되지 않으며, 기억 재조직과 패턴 추출이라는 핵심 논지와 관련이 없다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0745",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In plant ecology, the fruit colors we observe in nature are not arbitrary decorations but outcomes of long evolutionary negotiations between plants and their seed dispersers. Birds, for instance, tend to favor red and black fruits, which stand out against green foliage, whereas mammals, many of which have limited color vision, rely more on olfactory cues such as strong scents emitted by ripe fruits. What is particularly striking is that plants in the same habitat often converge on similar fruit traits, not because they share a common ancestor, but because they depend on the same group of dispersers. This phenomenon reveals that ________. A plant species introduced into a new environment where its usual dispersal partners are absent frequently fails to reproduce, even if the climate and soil conditions are otherwise favorable. The relationship between fruit characteristics and disperser identity thus functions as an invisible contract, one that shapes not only the appearance of individual species but also the overall composition of plant communities across different ecosystems.",
+    "given_sentence": null,
+    "choices": [
+      "① the survival of a plant is governed less by physical habitat than by its biotic partnerships",
+      "② fruit color variation is primarily determined by the genetic heritage of the plant lineage",
+      "③ plants actively modify their environment to attract a wider range of animal species",
+      "④ the nutritional content of fruits matters more than their external appearance to dispersers",
+      "⑤ competitive exclusion among plants is the main driver of fruit trait diversification"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n식물생태학에서, 자연에서 관찰되는 열매의 색깔은 임의적인 장식이 아니라 식물과 종자 산포자(씨앗을 퍼뜨리는 동물) 사이의 오랜 진화적 협상의 결과이다. 예를 들어, 새는 녹색 잎을 배경으로 눈에 띄는 붉은색과 검은색 열매를 선호하는 경향이 있는 반면, 색각이 제한적인 많은 포유류는 익은 열매가 내뿜는 강한 냄새와 같은 후각 단서에 더 의존한다. 특히 주목할 점은, 같은 서식지에 있는 식물들이 공통 조상을 공유하기 때문이 아니라 같은 산포자 집단에 의존하기 때문에 유사한 열매 특성으로 수렴한다는 것이다. 이 현상은 ________을(를) 보여준다. 기존의 산포 파트너가 없는 새로운 환경에 도입된 식물 종은 기후와 토양 조건이 적합하더라도 번식에 실패하는 경우가 빈번하다. 따라서 열매 특성과 산포자 정체성 사이의 관계는 보이지 않는 계약처럼 기능하며, 개별 종의 외양뿐 아니라 여러 생태계에 걸친 식물 군집의 전체적인 구성까지 형성한다.\n\n[주요 어휘]\narbitrary : 임의적인\nseed disperser : 종자 산포자\nfoliage : 잎, 잎사귀\nolfactory : 후각의\nconverge : 수렴하다\ntrait : 특성, 형질\nreproduce : 번식하다\ncomposition : 구성\n\n[해설]\n지문은 식물의 열매 특성이 종자 산포자(새, 포유류 등)와의 생물학적 관계에 의해 결정된다고 설명한다. 같은 서식지의 식물들이 같은 산포자에 맞추어 수렴 진화하며, 산포자가 없는 새 환경에서는 기후·토양이 좋아도 번식에 실패한다는 사례가 이를 뒷받침한다. 따라서 빈칸에는 '식물의 생존이 물리적 서식 환경보다 생물적 파트너십에 더 좌우된다'는 ①번이 적절하다.\n\n[오답 해설]\n①번: (정답) 지문의 핵심 논지와 일치한다.\n②번: 지문은 열매 색깔이 유전적 계보가 아니라 산포자와의 관계에 의해 수렴한다고 명시하므로 오답이다.\n③번: 지문은 식물이 환경을 적극적으로 변형한다는 내용이 아니라 산포자에 맞추어 특성이 형성된다는 내용이므로 오답이다.\n④번: 지문은 열매의 외적 특성(색깔, 냄새)이 산포자 유인에 핵심적이라고 설명하며, 영양 성분이 외양보다 중요하다는 내용은 없으므로 오답이다.\n⑤번: 지문은 식물 간 경쟁적 배제가 아니라 동일 산포자에 대한 수렴을 다루므로 오답이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0746",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Statistics are often presented as objective, neutral descriptions of reality, yet the very act of collecting and interpreting data is shaped by human decisions at every stage. Researchers choose which questions to ask, which populations to sample, and which variables to measure — choices that inevitably reflect prior assumptions. For instance, a survey on public health that only samples urban populations may produce results that seem universally applicable but in fact systematically overlook rural communities. Even when data collection is carefully designed, the methods used to analyze the results can introduce further distortion. A mean average, for example, can mask extreme inequalities within a dataset, painting a misleadingly rosy picture of overall well-being. What makes statistical bias particularly dangerous is not that it produces obviously wrong numbers, but that it ________. People tend to trust figures more than narratives precisely because numbers carry an aura of precision and impartiality. This misplaced confidence means that biased statistics can shape policies, allocate resources, and influence public opinion in ways that go largely unquestioned.",
+    "given_sentence": null,
+    "choices": [
+      "① relies on sample sizes too small to be meaningful",
+      "② wraps distorted conclusions in an appearance of objectivity",
+      "③ prevents researchers from__(accessing)__(raw) data__(directly)",
+      "④ makes__(the__(__(__(__(__(__(__(population resist scientific__(__(__(__(findings",
+      "⑤ encourages__(__(__(__(__(__(analysts to__(__(__(__(abandon__(__(qualitative research"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n통계는 흔히 현실에 대한 객관적이고 중립적인 묘사로 제시되지만, 데이터를 수집하고 해석하는 행위 자체가 모든 단계에서 인간의 결정에 의해 형성된다. 연구자들은 어떤 질문을 할지, 어떤 인구 집단을 표본으로 삼을지, 어떤 변수를 측정할지를 선택하며, 이러한 선택은 불가피하게 사전 가정을 반영한다. 예를 들어, 도시 인구만을 표본으로 삼는 공중 보건 설문조사는 보편적으로 적용 가능해 보이지만 실제로는 농촌 지역사회를 체계적으로 간과하는 결과를 만들어낼 수 있다. 데이터 수집이 세심하게 설계되었더라도 결과를 분석하는 데 사용되는 방법이 추가적인 왜곡을 초래할 수 있다. 예컨대 평균값은 데이터 내의 극심한 불평등을 감추어 전반적 복지에 대해 오해를 불러일으키는 장밋빛 그림을 그릴 수 있다. 통계적 편향이 특히 위험한 이유는 명백히 틀린 숫자를 만들어내기 때문이 아니라, 왜곡된 결론을 객관성의 외관으로 포장하기 때문이다. 사람들은 숫자가 정밀성과 공정성의 아우라를 지니고 있기 때문에 서사보다 수치를 더 신뢰하는 경향이 있다. 이러한 잘못된 신뢰는 편향된 통계가 정책을 형성하고, 자원을 배분하며, 거의 의문 없이 여론에 영향을 미치게 한다.\n\n[주요 어휘]\nobjective : 객관적인\nneutral : 중립적인\ninevitably : 불가피하게\nsystematically : 체계적으로\noverlook : 간과하다\ndistortion : 왜곡\nmask : 감추다, 가리다\nmisleadingly : 오해를 불러일으킬 정도로\naura : 아우라, 분위기\nimpartiality : 공정성, 중립성\nmisplaced : 잘못된\n\n[해설]\n지문은 통계가 객관적으로 보이지만 실제로는 여러 단계에서 편향이 개입된다는 점을 설명한다. 빈칸 뒤 문장에서 \"사람들은 숫자가 정밀성과 공정성의 아우라를 지니기 때문에 수치를 더 신뢰한다\"고 했고, 이러한 \"잘못된 신뢰\" 때문에 편향된 통계가 의문 없이 받아들여진다고 했다. 따라서 통계적 편향이 위험한 핵심 이유는 '왜곡된 결론을 객관성의 외양으로 포장한다'는 것이므로 ②번이 정답이다.\n\n[오답 해설]\n①번: 표본 크기가 너무 작다는 것은 편향의 한 사례일 수 있으나, 지문이 강조하는 핵심 위험성(객관적으로 보이기 때문에 의심받지 않는다는 점)과 직접 연결되지 않는다.\n③번: 연구자가 원시 데이터에 접근하지 못한다는 내용은 지문에서 전혀 언급되지 않았다.\n④번: 대중이 과학적 발견에 저항하게 만든다는 것은 지문의 논지와 반대이다. 오히려 사람들이 통계를 쉽게 신뢰한다는 것이 문제라고 지문은 말하고 있다.\n⑤번: 분석가들이 질적 연구를 포기하도록 한다는 내용은 지문에서 다루어지지 않으며, 빈칸 전후 논리와 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0747",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Buildings are often conceived as static objects designed to resist the forces of nature — wind, rain, temperature shifts — rather than respond to them. However, a growing number of architects argue that this adversarial stance toward the environment is precisely what makes conventional structures so energy-intensive. When a building is sealed off from its surroundings, it must rely entirely on mechanical systems to regulate interior conditions, consuming vast amounts of energy in the process. In contrast, structures that are designed to ________ can significantly reduce their environmental footprint. For instance, facades that adjust their porosity in response to wind patterns allow natural ventilation to replace air conditioning, while roofs that channel rainwater into cooling systems turn a potential threat into a functional resource. In this framework, the boundary between inside and outside is not a barrier but a membrane, selectively permitting environmental forces to participate in the building's daily operation. The most sustainable architecture, therefore, does not fight the climate but collaborates with it.",
+    "given_sentence": null,
+    "choices": [
+      "① impose uniform conditions regardless of external changes",
+      "② prioritize aesthetic innovation over structural stability",
+      "③ interact dynamically with their surrounding environment",
+      "④ minimize the number of openings in the building envelope",
+      "⑤ replace natural materials with synthetic alternatives"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n건물은 흔히 바람, 비, 온도 변화 등 자연의 힘에 반응하기보다는 저항하도록 설계된 정적인 물체로 인식된다. 그러나 점점 더 많은 건축가들이 환경에 대한 이러한 적대적 자세가 바로 기존 구조물을 에너지 집약적으로 만드는 원인이라고 주장한다. 건물이 주변 환경으로부터 밀폐되면, 실내 조건을 조절하기 위해 전적으로 기계 시스템에 의존해야 하며, 그 과정에서 막대한 에너지를 소비한다. 이와 대조적으로, ________하도록 설계된 구조물은 환경 발자국을 크게 줄일 수 있다. 예를 들어, 바람 패턴에 반응하여 다공성을 조절하는 외벽은 자연 환기로 에어컨을 대체할 수 있게 하며, 빗물을 냉각 시스템으로 유도하는 지붕은 잠재적 위협을 기능적 자원으로 전환한다. 이 틀에서 내부와 외부의 경계는 장벽이 아니라 막으로서, 환경의 힘이 건물의 일상적 작동에 선택적으로 참여하도록 허용한다. 따라서 가장 지속 가능한 건축은 기후와 싸우는 것이 아니라 기후와 협력한다.\n\n[주요 어휘]\nstatic : 정적인\nadversarial : 적대적인\nenergy-intensive : 에너지 집약적인\nsealed off : 밀폐된\nporosity : 다공성, 투과성\nfacade : (건물의) 외벽, 정면\nmembrane : 막, 얇은 층\nenvironmental footprint : 환경 발자국\nchannel : 유도하다, 흘려보내다\n\n[해설]\n지문은 기존 건물이 환경에 '저항'하는 방식을 비판하고, 그 대안으로 환경의 힘을 적극적으로 활용하는 건축을 제시하고 있다. 빈칸 뒤에 바람 패턴에 반응하는 외벽, 빗물을 활용하는 지붕 등의 예시가 나오고, 마지막 문장에서 '기후와 협력한다'고 결론짓는다. 따라서 빈칸에는 '주변 환경과 역동적으로 상호작용하다'라는 의미의 ③번이 가장 적절하다.\n\n[오답 해설]\n①번: '외부 변화와 관계없이 균일한 조건을 부과하다'는 지문이 비판하는 기존 밀폐형 건물의 특성이므로 빈칸에 들어가면 논리가 모순된다.\n②번: '구조적 안정성보다 미적 혁신을 우선시하다'는 지문에서 다루는 에너지 효율이나 환경 반응과 무관한 내용이다.\n④번: '건물 외피의 개구부 수를 최소화하다'는 오히려 밀폐를 강화하는 것으로, 자연 환기나 빗물 활용 등의 예시와 정반대이다.\n⑤번: '자연 재료를 합성 대체재로 교체하다'는 재료에 관한 이야기로, 지문의 핵심인 환경과의 상호작용이라는 논점과 관련이 없다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0748",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Consumers often believe that their purchasing decisions are driven by rational evaluation of price, quality, and utility. However, research in behavioral economics reveals a more complex picture. When people encounter a product priced at $100 next to a nearly identical one priced at $200, they tend not simply to choose the cheaper option. Instead, the presence of the expensive alternative subtly shifts their perception, making the $100 product seem like a bargain rather than merely an adequate choice. This phenomenon extends beyond pricing. Retailers strategically place premium items alongside standard ones, not necessarily expecting the premium versions to sell in large quantities, but because ________. The so-called 'decoy' product reshapes the evaluative framework within which consumers operate. What consumers perceive as a free and rational choice is, in reality, a response carefully engineered by the architecture of options presented to them. The context surrounding a product, rather than the product itself, frequently determines how desirable it appears.",
+    "given_sentence": null,
+    "choices": [
+      "① their presence makes consumers delay purchasing decisions indefinitely",
+      "② consumers are likely to buy both versions to compare them directly",
+      "③ premium products generate higher profit margins regardless of sales volume",
+      "④ their mere presence redefines the perceived value of the standard options",
+      "⑤ consumers tend to distrust retailers who offer only a limited selection"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n소비자들은 자신의 구매 결정이 가격, 품질, 효용에 대한 합리적 평가에 의해 이루어진다고 흔히 믿는다. 그러나 행동경제학 연구는 더 복잡한 양상을 보여준다. 사람들이 100달러짜리 제품을 거의 동일한 200달러짜리 제품 옆에서 마주하면, 단순히 더 저렴한 선택지를 고르지 않는다. 대신, 비싼 대안의 존재가 그들의 인식을 미묘하게 변화시켜, 100달러 제품이 단지 적당한 선택이 아니라 '좋은 거래'처럼 보이게 만든다. 이 현상은 가격 책정을 넘어 확장된다. 소매업자들은 프리미엄 제품을 일반 제품 옆에 전략적으로 배치하는데, 반드시 프리미엄 버전이 대량으로 팔릴 것을 기대해서가 아니라, 그것들의 단순한 존재가 일반 제품의 인지된 가치를 재정의하기 때문이다. 소위 '미끼' 제품은 소비자가 작동하는 평가 체계를 재구성한다. 소비자가 자유롭고 합리적인 선택이라고 인식하는 것은 사실 그들에게 제시된 선택지의 구조에 의해 세심하게 설계된 반응이다. 제품 자체보다 제품을 둘러싼 맥락이 그 제품이 얼마나 매력적으로 보이는지를 종종 결정한다.\n\n[주요 어휘]\npurchasing decision : 구매 결정\nrational evaluation : 합리적 평가\nbehavioral economics : 행동경제학\nalternative : 대안\nperception : 인식, 지각\npremium : 고급의, 프리미엄\ndecoy : 미끼, 유인책\nevaluative framework : 평가 체계\nengineer : 설계하다, 조작하다\narchitecture of options : 선택지의 구조\n\n[해설]\n지문은 소비자가 합리적으로 선택한다고 믿지만, 실제로는 제품 옆에 배치된 고가 제품(미끼)이 일반 제품의 '인지된 가치'를 변화시킨다는 논리를 전개한다. 빈칸 앞에서 소매업자가 프리미엄 제품을 반드시 많이 팔기 위해 배치하는 것이 아니라고 했고, 빈칸 뒤에서는 '미끼 제품'이 소비자의 평가 체계를 재구성한다고 설명한다. 따라서 빈칸에는 프리미엄 제품의 존재 자체가 일반 제품의 인지된 가치를 재정의한다는 ④번이 들어가야 문맥이 자연스럽다.\n\n[오답 해설]\n①번: 프리미엄 제품의 존재가 구매를 무기한 지연시킨다는 내용은 지문의 논리와 반대된다. 지문은 오히려 소비자가 구매를 하되 인식이 바뀐다고 설명한다.\n②번: 소비자가 두 버전을 모두 구매한다는 내용은 지문에서 전혀 언급되지 않으며, '미끼' 제품 전략의 핵심과도 맞지 않는다.\n③번: 프리미엄 제품의 높은 이윤율은 지문의 핵심 논점이 아니다. 지문은 프리미엄 제품이 많이 팔리는 것을 기대하지 않는다고 명시하므로, 이윤율이 배치의 이유가 될 수 없다.\n⑤번: 소비자가 제한된 선택지를 제공하는 소매업자를 불신한다는 내용은 지문에서 다루는 주제와 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0749",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Public policies are often designed with the assumption that citizens will respond to incentives in a straightforward, rational manner. However, decades of behavioral research have demonstrated that people frequently act in ways that deviate from what policymakers expect. For instance, when governments impose small fines for undesirable behavior — such as being late to pick up children from daycare — the punishment can paradoxically increase the very behavior it was meant to discourage. This occurs because the fine transforms a social obligation into a market transaction: parents no longer feel guilty about being late; instead, they perceive the fine as a price they are willing to pay. This example illustrates a broader principle in public policy: the introduction of formal regulatory mechanisms can ________. Policymakers must therefore recognize that the social context in which a policy operates is not merely a backdrop but an active force that shapes how individuals interpret and respond to rules. Ignoring this dynamic often leads to outcomes that are the exact opposite of what was intended.",
+    "given_sentence": null,
+    "choices": [
+      "① reinforce existing social norms by adding legal authority to them",
+      "② guarantee equitable outcomes across diverse communities",
+      "③ simplify the decision-making process for ordinary citizens",
+      "④ reduce administrative costs by replacing informal agreements",
+      "⑤ undermine the informal moral pressures that previously governed behavior"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n공공정책은 흔히 시민들이 인센티브에 직접적이고 합리적인 방식으로 반응할 것이라는 가정 하에 설계된다. 그러나 수십 년간의 행동 연구는 사람들이 정책 입안자들이 예상하는 것과 다르게 행동하는 경우가 많다는 것을 보여주었다. 예를 들어, 정부가 바람직하지 않은 행동(예: 어린이집에 아이를 늦게 데리러 오는 것)에 소액의 벌금을 부과하면, 그 처벌은 역설적으로 억제하려던 바로 그 행동을 오히려 증가시킬 수 있다. 이는 벌금이 사회적 의무를 시장 거래로 전환시키기 때문이다. 부모들은 더 이상 늦는 것에 죄책감을 느끼지 않고, 대신 벌금을 기꺼이 지불할 수 있는 가격으로 인식한다. 이 사례는 공공정책의 더 넓은 원칙을 보여준다: 공식적인 규제 메커니즘의 도입이 ________할 수 있다는 것이다. 따라서 정책 입안자들은 정책이 작동하는 사회적 맥락이 단순한 배경이 아니라 개인이 규칙을 해석하고 반응하는 방식을 형성하는 능동적인 힘이라는 것을 인식해야 한다. 이러한 역학을 무시하면 의도했던 것과 정반대의 결과를 초래하는 경우가 많다.\n\n[주요 어휘]\nassumption : 가정\nstraightforward : 직접적인, 간단한\ndeviate : 벗어나다\nparadoxically : 역설적으로\ntransform : 전환시키다\nobligation : 의무\ntransaction : 거래\nregulatory mechanism : 규제 메커니즘\nundermine : 약화시키다, 훼손하다\nbackdrop : 배경\n\n[해설]\n지문은 소액 벌금 부과 사례를 통해, 공식적 규제가 도입되면 기존에 행동을 억제하던 비공식적인 도덕적 압력(죄책감, 사회적 의무감)이 오히려 사라질 수 있다는 역설을 설명하고 있다. 벌금이라는 공식적 장치가 사회적 의무를 시장 거래로 바꿔버려 죄책감이 사라졌다는 내용이 핵심이므로, 빈칸에는 '이전에 행동을 지배하던 비공식적 도덕적 압력을 약화시킬 수 있다'는 ⑤번이 가장 적절하다.\n\n[오답 해설]\n①번: 지문은 공식적 규제가 기존 사회적 규범을 '강화'하는 것이 아니라 오히려 '약화'시킨다는 내용이므로 지문의 논리와 정반대이다.\n②번: 공평한 결과 보장에 대한 내용은 지문에서 전혀 다루고 있지 않다.\n③번: 지문은 의사결정 과정의 단순화가 아니라 사회적 의무가 시장 거래로 전환되는 문제를 다루고 있으므로 적절하지 않다.\n④번: 행정 비용 절감이나 비공식적 합의의 대체는 지문의 논지와 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0750",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "One of the most compelling insights from modern genetics is that evolution does not operate by designing organisms from scratch. Rather, it works by modifying what already exists — repurposing old structures for new functions in a process sometimes called 'tinkering.' The same set of genes that guides the development of a fly's body segments, for instance, also orchestrates the formation of a human embryo's spinal organization. This deep conservation of genetic toolkits across vastly different species reveals that natural selection rarely invents novel molecular machinery when existing components can be rearranged to meet new demands. What changes most dramatically over evolutionary time is not the genes themselves but the regulatory networks that determine when, where, and how intensely those genes are expressed. A small shift in a regulatory sequence can redirect an ancient protein to a completely new tissue, producing dramatic morphological change without altering the protein's original code. In this sense, evolution can be best understood as a process that ________.",
+    "given_sentence": null,
+    "choices": [
+      "① rewrites the instructions for reading a shared blueprint rather than composing an entirely new one",
+      "② eliminates outdated genetic material to make room for more advanced molecular structures",
+      "③ favors the spontaneous generation of novel genes over the recycling of ancestral ones",
+      "④ preserves the physical appearance of organisms while constantly replacing their underlying genomes",
+      "⑤ accelerates mutation rates in complex organisms to maximize their adaptive potential"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n현대 유전학에서 얻은 가장 설득력 있는 통찰 중 하나는, 진화가 유기체를 처음부터 새로 설계하는 방식으로 작동하지 않는다는 것이다. 오히려 진화는 이미 존재하는 것을 변형하여 — 오래된 구조를 새로운 기능에 맞게 재활용하는 — '땜질(tinkering)'이라 불리는 과정을 통해 작동한다. 예를 들어, 파리의 체절 발달을 이끄는 동일한 유전자 세트가 인간 배아의 척추 구조 형성도 관장한다. 이처럼 매우 다른 종들 사이에서 유전적 도구 세트가 깊이 보존되어 있다는 사실은, 기존 구성 요소를 재배열하여 새로운 요구를 충족할 수 있을 때 자연선택이 새로운 분자 기계를 만들어내는 경우가 드물다는 것을 보여준다. 진화의 시간에 걸쳐 가장 극적으로 변하는 것은 유전자 자체가 아니라, 그 유전자가 언제, 어디서, 얼마나 강하게 발현될지를 결정하는 조절 네트워크이다. 조절 서열의 작은 변화가 오래된 단백질을 완전히 새로운 조직으로 방향 전환시켜, 단백질의 원래 코드를 바꾸지 않고도 극적인 형태적 변화를 일으킬 수 있다. 이런 의미에서, 진화는 완전히 새로운 청사진을 작성하기보다 공유된 청사진을 읽는 방식(지시 사항)을 다시 쓰는 과정으로 가장 잘 이해할 수 있다.\n\n[주요 어휘]\ncompelling : 설득력 있는\nfrom scratch : 처음부터, 맨 처음부터\nrepurpose : 용도를 변경하다, 재활용하다\ntinkering : 땜질, 이것저것 손보기\nconservation : 보존\ntoolkit : 도구 세트\nregulatory network : 조절 네트워크\nmorphological : 형태학적인\nblueprint : 청사진, 설계도\norchestrate : 조직하다, 관장하다\n\n[해설]\n지문은 진화가 완전히 새로운 유전자를 만들어내는 것이 아니라, 기존에 존재하는 유전자의 '조절 방식'을 변형함으로써 새로운 형태와 기능을 만들어낸다는 핵심 논리를 전개하고 있다. 유전자 자체(blueprint)는 종 간에 공유되며 보존되지만, 그 유전자가 발현되는 방식(instructions for reading)이 바뀌는 것이 진화의 본질이라는 결론에 해당하는 ①번이 정답이다.\n\n[오답 해설]\n①번: 정답 — 공유된 청사진(유전자)을 읽는 지시 사항(조절 네트워크)을 다시 쓴다는 내용으로, 지문의 핵심 논리와 정확히 일치한다.\n②번: 지문은 오래된 유전 물질이 '제거'되는 것이 아니라 '재활용'된다고 강조하므로 지문 논리에 반한다.\n③번: 지문은 새로운 유전자의 자발적 생성보다 조상 유전자의 재활용을 강조하므로, 이 선지는 지문의 주장과 정반대이다.\n④번: 지문은 외형(physical appearance)이 보존되는 것이 아니라 오히려 조절 변화로 형태가 극적으로 변한다고 했고, 기저 유전체가 끊임없이 교체된다는 내용도 없으므로 틀렸다.\n⑤번: 지문은 돌연변이 속도의 가속을 언급하지 않으며, 진화의 핵심은 조절 네트워크의 변화라고 했으므로 지문과 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0751",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "We often assume that taking photographs helps us preserve our experiences, capturing moments so that we can revisit them later with clarity. However, research suggests that the act of photographing an event can actually ________. In one study, participants who took photos of objects in a museum remembered fewer details about those objects than participants who simply observed them. This phenomenon, sometimes called the \"photo-taking impairment effect,\" occurs because the camera becomes a cognitive crutch — when we rely on an external device to record information, our brains invest less effort in encoding that information internally. In other words, the lens substitutes for the mind's eye. What we gain in digital pixels, we lose in mental depth. The photograph may faithfully reproduce the visual surface of a moment, but the rich sensory and emotional textures that constitute genuine memory gradually fade. Ironically, the very tool we trust to safeguard our memories may be quietly hollowing them out, leaving us with an archive of images but a poverty of authentic recollection.",
+    "given_sentence": null,
+    "choices": [
+      "① strengthen the emotional bond we feel toward past events",
+      "② undermine our ability to remember what we witnessed",
+      "③ encourage us to revisit places we have already been to",
+      "④ sharpen our awareness of details in the present moment",
+      "⑤ replace verbal communication with visual representation"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n우리는 흔히 사진을 찍는 것이 경험을 보존하고, 순간을 포착하여 나중에 선명하게 되돌아볼 수 있게 해 준다고 가정한다. 그러나 연구에 따르면, 어떤 사건을 촬영하는 행위는 실제로 우리가 목격한 것을 기억하는 능력을 약화시킬 수 있다. 한 연구에서, 박물관의 물건을 사진으로 찍은 참가자들은 단순히 관찰만 한 참가자들보다 그 물건에 대한 세부 사항을 더 적게 기억했다. '사진 촬영 기억 손상 효과'라고 불리는 이 현상은 카메라가 인지적 보조 도구가 되기 때문에 발생한다 — 정보를 기록하기 위해 외부 장치에 의존하면 우리의 뇌는 그 정보를 내부적으로 부호화하는 데 더 적은 노력을 기울인다. 다시 말해, 렌즈가 마음의 눈을 대체하는 것이다. 디지털 픽셀로 얻는 것을, 정신적 깊이로는 잃게 된다. 사진은 어떤 순간의 시각적 표면을 충실히 재현할 수 있지만, 진정한 기억을 구성하는 풍부한 감각적·감정적 질감은 점차 사라진다. 아이러니하게도, 우리의 기억을 지켜 줄 것이라 믿었던 바로 그 도구가 조용히 기억을 비워 내고 있을 수 있으며, 이미지의 보관소만 남기고 진정한 회상의 빈곤을 초래할 수 있다.\n\n[주요 어휘]\npreserve : 보존하다\nclarity : 선명함, 명료함\nimpairment : 손상, 약화\ncognitive crutch : 인지적 보조 도구(지팡이)\nencode : 부호화하다, 기억에 저장하다\nsubstitute : 대체하다\ntexture : 질감, 결\nhollow out : 속을 비우다\narchive : 보관소, 기록물\nrecollection : 회상, 기억\n\n[해설]\n지문은 사진을 찍는 행위가 기억 보존에 도움이 될 것이라는 일반적 가정과 달리, 실제로는 기억력을 약화시킨다는 역설을 다루고 있다. 빈칸 뒤에 박물관 실험 결과(사진을 찍은 사람이 세부 사항을 더 적게 기억함), '사진 촬영 기억 손상 효과', 카메라가 인지적 보조 도구가 되어 뇌의 부호화 노력을 줄인다는 설명이 이어지므로, 빈칸에는 '목격한 것을 기억하는 능력을 약화시킨다'는 내용이 들어가야 논리적으로 자연스럽다. 따라서 정답은 ②번이다.\n\n[오답 해설]\n①번: 지문은 사진이 감정적 유대를 강화한다는 내용이 아니라, 오히려 감정적·감각적 질감이 사라진다고 서술하므로 지문의 논지와 반대된다.\n②번: (정답)\n③번: 장소를 다시 방문하도록 격려한다는 내용은 지문에서 전혀 언급되지 않으며, 기억과 촬영의 관계라는 핵심 논지와 무관하다.\n④번: 현재 순간의 세부 사항에 대한 인식을 날카롭게 한다는 것은 지문의 논지와 정반대이다. 지문은 촬영이 세부 기억을 오히려 줄인다고 말한다.\n⑤번: 언어적 소통을 시각적 표현으로 대체한다는 내용은 지문의 주제(사진과 기억의 관계)와 관련이 없다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0752",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Urban planners have long assumed that widening roads and adding lanes would alleviate traffic congestion. However, decades of evidence have consistently shown the opposite: expanding road capacity tends to generate additional vehicle trips that quickly fill the new space, a phenomenon known as 'induced demand.' When a new highway opens or an existing one is widened, commuters who previously took alternative routes, traveled at off-peak hours, or used public transit shift their behavior to take advantage of the seemingly improved conditions. The result is that congestion returns to its original level — or even worsens — within just a few years. This paradox reveals a fundamental truth about the relationship between transportation infrastructure and urban mobility: ________. Cities that have recognized this principle, such as Seoul and San Francisco, have actually removed highways and invested in public transit, cycling networks, and walkable neighborhoods, often witnessing reduced congestion and improved quality of life as a consequence.",
+    "given_sentence": null,
+    "choices": [
+      "① the number of private vehicles must be legally restricted to reduce congestion",
+      "② traffic congestion is an unavoidable outcome of population growth in cities",
+      "③ building more roads does not solve congestion but rather perpetuates it",
+      "④ public transportation systems are too costly to replace road infrastructure",
+      "⑤ urban highways should be redesigned to accommodate autonomous vehicles"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n도시 계획가들은 오랫동안 도로를 넓히고 차선을 추가하면 교통 혼잡이 완화될 것이라고 가정해 왔다. 그러나 수십 년간의 증거는 일관되게 그 반대를 보여 주었다: 도로 용량을 확장하면 새로운 공간을 빠르게 채우는 추가적인 차량 통행이 발생하는 경향이 있으며, 이는 '유발 수요'로 알려진 현상이다. 새로운 고속도로가 개통되거나 기존 도로가 확장되면, 이전에 대안 경로를 이용하거나, 비혼잡 시간대에 이동하거나, 대중교통을 이용하던 통근자들이 개선된 것처럼 보이는 조건을 활용하기 위해 행동을 바꾼다. 그 결과 혼잡은 불과 몇 년 만에 원래 수준으로 돌아가거나, 심지어 악화되기도 한다. 이 역설은 교통 인프라와 도시 이동성 사이의 관계에 대한 근본적인 진실을 드러낸다: ________. 서울과 샌프란시스코처럼 이 원리를 인식한 도시들은 실제로 고속도로를 철거하고 대중교통, 자전거 네트워크, 보행 친화적 지역에 투자하여, 그 결과 혼잡이 줄어들고 삶의 질이 향상되는 것을 목격하기도 했다.\n\n[주요 어휘]\nalleviate : 완화하다\ncongestion : 혼잡, 정체\ninduced demand : 유발 수요\ncommuter : 통근자\noff-peak hours : 비혼잡 시간대\nparadox : 역설\nperpetuate : 영속시키다, 지속시키다\ninfrastructure : 기반 시설\n\n[해설]\n지문은 도로를 확장하면 오히려 '유발 수요'로 인해 교통 혼잡이 해소되지 않고 되돌아오거나 악화된다는 역설을 설명하고 있다. 빈칸은 이 역설이 드러내는 '근본적인 진실'에 해당하므로, 도로를 더 건설하는 것이 혼잡을 해결하지 못하고 오히려 영속시킨다는 ③번이 지문의 핵심 논리와 정확히 일치한다.\n\n[오답 해설]\n①번: 사적 차량의 법적 제한은 지문에서 언급되지 않았으며, 지문의 핵심인 '유발 수요' 현상과 직접적인 관련이 없다.\n②번: 인구 증가를 혼잡의 불가피한 원인으로 보는 것은 지문의 논지와 다르다. 지문은 인구 증가가 아닌 도로 확장 자체가 혼잡을 유발한다고 설명한다.\n④번: 대중교통의 비용 문제는 지문에서 다루지 않으며, 오히려 지문 후반부에서 대중교통 투자가 긍정적 결과를 가져왔다고 서술하고 있어 지문의 논지와 모순된다.\n⑤번: 자율주행 차량은 지문에서 전혀 언급되지 않은 주제이며, 도로 확장의 역설이라는 핵심 논지와 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0753",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "The transition from fossil fuels to renewable energy sources is often framed as a straightforward substitution — replacing one type of fuel with another while keeping everything else constant. However, this view overlooks a fundamental reality: energy systems are deeply embedded in the social, economic, and political structures of a society. When a nation shifts from coal-powered electricity to solar and wind, it does not merely swap out a technical component. It restructures labor markets, alters geopolitical relationships, and redefines who holds power — both literally and figuratively. Communities built around coal mining face economic displacement, while new industries emerge in regions with abundant sunlight or wind. International alliances once forged over oil pipelines give way to competition over critical minerals like lithium and cobalt. In this sense, an energy transition is never just about energy; it is fundamentally ________. Those who treat it as a simple engineering challenge risk ignoring the resistance, inequality, and upheaval that inevitably accompany such a profound shift in how societies organize themselves around the resources they depend on.",
+    "given_sentence": null,
+    "choices": [
+      "① a technological upgrade that improves overall efficiency",
+      "② an environmental strategy aimed at reducing carbon emissions",
+      "③ a scientific endeavor requiring advanced research and innovation",
+      "④ a reorganization of the social and political order itself",
+      "⑤ an economic policy designed to promote industrial competitiveness"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n화석 연료에서 재생 에너지원으로의 전환은 흔히 단순한 대체 — 다른 모든 것은 그대로 둔 채 한 종류의 연료를 다른 것으로 교체하는 것 — 로 묘사된다. 그러나 이러한 관점은 근본적인 현실을 간과한다: 에너지 시스템은 사회의 사회적, 경제적, 정치적 구조에 깊이 내재되어 있다. 한 국가가 석탄 발전에서 태양광과 풍력으로 전환할 때, 그것은 단순히 기술적 구성 요소를 바꾸는 것이 아니다. 그것은 노동 시장을 재편하고, 지정학적 관계를 변화시키며, 누가 권력을 쥐는지를 — 문자 그대로든 비유적으로든 — 재정의한다. 석탄 채굴을 중심으로 형성된 지역 사회는 경제적 전치를 겪고, 풍부한 햇빛이나 바람이 있는 지역에서 새로운 산업이 등장한다. 한때 석유 파이프라인을 둘러싸고 형성된 국제 동맹은 리튬과 코발트 같은 핵심 광물을 둘러싼 경쟁으로 대체된다. 이러한 의미에서, 에너지 전환은 결코 단순히 에너지에 관한 것이 아니다; 그것은 근본적으로 ________이다. 이를 단순한 공학적 과제로 취급하는 사람들은 사회가 의존하는 자원을 중심으로 스스로를 조직하는 방식에서의 이토록 심대한 변화에 필연적으로 수반되는 저항, 불평등, 격변을 무시할 위험이 있다.\n\n[주요 어휘]\nsubstitution : 대체, 교체\nembedded : 내재된, 깊이 뿌리박힌\nrestructure : 재편하다\ngeopolitical : 지정학적인\ndisplacement : 전치, 이탈\nforge : 구축하다, 형성하다\nupheaval : 격변, 대변동\nprofound : 심대한, 근본적인\n\n[해설]\n지문은 에너지 전환이 단순한 기술적 연료 교체가 아니라, 노동 시장 재편, 지정학적 관계 변화, 권력 구조의 재정의 등 사회적·정치적 질서 전반의 재조직임을 일관되게 주장하고 있다. 빈칸 바로 앞에서 \"에너지 전환은 결코 단순히 에너지에 관한 것이 아니다\"라고 말하며, 빈칸 뒤에서도 \"단순한 공학적 과제로 취급하면 저항, 불평등, 격변을 무시하게 된다\"고 경고한다. 따라서 빈칸에는 에너지 전환의 본질이 사회적·정치적 질서의 재조직이라는 내용이 들어가야 하므로 ④번이 정답이다.\n\n[오답 해설]\n①번: '전반적 효율성을 향상시키는 기술적 업그레이드'는 지문이 명시적으로 부정하는 '단순한 기술적 구성 요소 교체'라는 관점과 일치하므로 오답이다.\n②번: '탄소 배출을 줄이기 위한 환경 전략'은 에너지 전환의 한 가지 목적일 수 있으나, 지문의 핵심 논지는 환경적 측면이 아니라 사회·정치적 구조 변화이므로 오답이다.\n③번: '첨단 연구와 혁신을 필요로 하는 과학적 노력'은 기술·과학적 측면만 강조하며, 지문이 강조하는 사회적·정치적 재편이라는 핵심 논지를 반영하지 못하므로 오답이다.\n⑤번: '산업 경쟁력 촉진을 위한 경제 정책'은 경제적 측면 하나에만 초점을 맞추고 있으며, 지문이 강조하는 노동, 권력, 지정학, 불평등 등 포괄적인 사회·정치적 질서 재편을 담아내지 못하므로 오답이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0754",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "One of the most profound lessons archaeology teaches us is that the objects buried beneath the earth do not simply confirm what historical texts have already told us. In many cases, they radically contradict written records or reveal entire civilizations that no document ever mentioned. When Heinrich Schliemann excavated Troy, he did not merely verify Homer's epic — he dismantled long-held assumptions about the boundary between myth and history. Similarly, the discovery of the Rosetta Stone did not just decode Egyptian hieroglyphs; it exposed how much of Egypt's intellectual legacy had been distorted through centuries of secondhand interpretation. In this sense, archaeological findings function not as passive illustrations of known history but as ________. They force historians to revise timelines, question dominant narratives, and acknowledge that the absence of written evidence never equaled the absence of complex human activity. Every artifact pulled from the ground carries the potential to destabilize the very framework through which we understand the past.",
+    "given_sentence": null,
+    "choices": [
+      "① tools for preserving cultural traditions across generations",
+      "② evidence supporting the reliability of ancient literary sources",
+      "③ symbols that unify conflicting accounts into a single coherent story",
+      "④ decorative remnants that reflect the aesthetic values of lost societies",
+      "⑤ active challenges to the established understanding of human history"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n고고학이 우리에게 가르쳐주는 가장 심오한 교훈 중 하나는, 땅속에 묻힌 유물들이 단순히 역사 문헌이 이미 말해준 것을 확인해주는 것이 아니라는 점이다. 많은 경우, 그것들은 기록된 역사를 근본적으로 반박하거나, 어떤 문헌에서도 언급된 적 없는 문명 전체를 드러낸다. 하인리히 슐리만이 트로이를 발굴했을 때, 그는 단지 호메로스의 서사시를 검증한 것이 아니라 신화와 역사 사이의 경계에 대한 오랜 가정을 무너뜨렸다. 마찬가지로, 로제타석의 발견은 이집트 상형문자를 해독한 것에 그치지 않고, 이집트의 지적 유산이 수세기에 걸친 간접적 해석을 통해 얼마나 왜곡되었는지를 드러냈다. 이런 의미에서, 고고학적 발견물은 알려진 역사의 수동적 삽화가 아니라 ________로 기능한다. 그것들은 역사가들로 하여금 시간표를 수정하고, 지배적 서사에 의문을 제기하며, 기록된 증거의 부재가 결코 복잡한 인간 활동의 부재와 같지 않았음을 인정하도록 강제한다. 땅에서 꺼낸 모든 유물은 우리가 과거를 이해하는 바로 그 틀을 불안정하게 만들 잠재력을 지니고 있다.\n\n[주요 어휘]\nprofound : 심오한\nexcavate : 발굴하다\ndismantle : 해체하다, 무너뜨리다\nhieroglyphs : 상형문자\ndistort : 왜곡하다\nsecondhand : 간접적인\nnarrative : 서사, 이야기\nartifact : 유물\ndestabilize : 불안정하게 만들다\nframework : 틀, 체계\n\n[해설]\n지문은 고고학적 발견이 기존의 문헌 기록을 단순히 '확인'하는 것이 아니라, 오히려 기존 역사 이해를 '반박'하고 '수정'하게 만든다는 논지를 전개하고 있다. 빈칸 앞의 'not as passive illustrations of known history but as'라는 대조 구문과, 빈칸 뒤에서 역사가들이 시간표를 수정하고, 지배적 서사에 의문을 제기하며, 기존 틀을 불안정하게 만든다는 내용을 종합하면, 빈칸에는 '확립된 역사 이해에 대한 능동적 도전'이라는 의미가 들어가야 한다. 따라서 정답은 ⑤번이다.\n\n[오답 해설]\n①번: '세대를 넘어 문화적 전통을 보존하는 도구'는 고고학 유물의 보존 기능에 초점을 맞추고 있으나, 지문은 보존이 아니라 기존 이해에 대한 '도전과 수정'을 논하고 있으므로 적절하지 않다.\n②번: '고대 문학 자료의 신뢰성을 뒷받침하는 증거'는 지문의 논지와 정반대이다. 지문은 고고학적 발견이 기존 기록을 확인하기보다 반박한다고 명시적으로 서술하고 있다.\n③번: '상충하는 설명들을 하나의 일관된 이야기로 통합하는 상징'은 지문에서 언급되지 않은 '통합'의 개념을 도입하며, 오히려 지문은 기존 서사를 해체하는 방향을 강조하고 있다.\n④번: '잃어버린 사회의 미적 가치를 반영하는 장식적 잔재'는 유물의 미학적 측면에만 한정되어 있으며, 지문이 강조하는 역사적 이해의 근본적 재검토라는 핵심 논지와 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0755",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In food science, the concept of 'hurdle technology' illustrates how multiple mild preservation factors can work together to ensure microbial safety. Rather than relying on a single extreme measure — such as heavy salting or intense heat treatment — food scientists strategically combine several moderate barriers, including slight acidity, reduced water activity, and mild refrigeration. Each individual hurdle may be insufficient to prevent microbial growth on its own, yet their combined effect creates an environment in which harmful microorganisms cannot survive or reproduce. What makes this approach particularly valuable is that it allows manufacturers to ________. When salt concentration is lowered, for example, a modest decrease in pH or a gentle thermal process can compensate, maintaining safety while preserving the food's natural taste and texture. In this way, hurdle technology resolves the long-standing tension between safety and sensory appeal, enabling the production of minimally processed foods that meet both regulatory standards and consumer expectations for freshness.",
+    "given_sentence": null,
+    "choices": [
+      "① reduce the intensity of each individual factor without compromising overall safety",
+      "② eliminate the need for any form of temperature control during storage",
+      "③ increase the concentration of chemical preservatives to maximize shelf life",
+      "④ apply a single dominant preservation method more efficiently than before",
+      "⑤ prioritize production speed over the nutritional value of the final product"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n식품과학에서 '허들 기술(장벽 기술)'이라는 개념은 여러 가지 온건한 보존 요인들이 함께 작용하여 미생물 안전성을 확보하는 방법을 보여준다. 과도한 염장이나 강렬한 열처리와 같은 단일 극단적 조치에 의존하기보다, 식품과학자들은 약간의 산도, 감소된 수분 활성도, 완만한 냉장 등 여러 온건한 장벽을 전략적으로 결합한다. 각각의 개별 장벽은 그 자체로는 미생물 성장을 막기에 불충분할 수 있지만, 그 결합된 효과는 유해 미생물이 생존하거나 번식할 수 없는 환경을 만든다. 이 접근법이 특히 가치 있는 이유는 제조업체가 전반적인 안전성을 훼손하지 않으면서 각 개별 요인의 강도를 줄일 수 있게 해주기 때문이다. 예를 들어 염분 농도를 낮추더라도 pH의 소폭 감소나 완만한 열처리 공정이 이를 보완하여 식품의 자연스러운 맛과 질감을 보존하면서 안전성을 유지할 수 있다. 이런 방식으로 허들 기술은 안전성과 감각적 매력 사이의 오랜 긴장을 해결하여, 규제 기준과 신선함에 대한 소비자 기대를 모두 충족하는 최소 가공 식품의 생산을 가능하게 한다.\n\n[주요 어휘]\nhurdle technology : 허들 기술 (복합 보존 기술)\npreservation : 보존\nmicrobial : 미생물의\nwater activity : 수분 활성도\nacidity : 산도\ncompensate : 보상하다, 보완하다\nsensory appeal : 감각적 매력\nminimally processed : 최소 가공된\nshelf life : 유통기한\nregulatory standards : 규제 기준\n\n[해설]\n지문은 허들 기술이 여러 온건한 보존 요인을 결합하여 하나의 극단적 조치 없이도 안전성을 확보한다고 설명한다. 빈칸 뒤의 예시에서 염분 농도를 낮추더라도 다른 요인(pH 감소, 완만한 열처리)이 보완한다고 했으므로, 핵심은 '각 개별 요인의 강도를 줄이면서도 전체적 안전성을 유지할 수 있다'는 것이다. 따라서 ①번이 정답이다.\n\n[오답 해설]\n①번: 정답 — 지문의 핵심 논리와 일치\n②번: 온도 관리의 필요성을 완전히 제거한다는 내용은 지문에서 '완만한 냉장(mild refrigeration)'을 장벽 중 하나로 언급하고 있으므로 모순된다.\n③번: 화학 보존제의 농도를 높인다는 내용은 허들 기술의 핵심인 '각 요인의 강도를 줄이는 것'과 정반대이다.\n④번: 단일 지배적 보존 방법을 적용한다는 것은 여러 요인의 결합을 강조하는 지문의 논지와 직접적으로 모순된다.\n⑤번: 생산 속도를 영양가보다 우선시한다는 내용은 지문에서 전혀 다루지 않는 주제이며, 지문의 논리적 흐름과 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0756",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "One of the most profound paradoxes of space exploration is that the farther we venture into the cosmos, the more we are compelled to confront the finite nature of our own existence. When the Voyager probes were launched in 1977, scientists attached golden records containing sounds and images of Earth — not because they genuinely expected an alien civilization to find them, but because the act of curating humanity's essence forced us to ask what truly defines us. Similarly, when astronauts aboard the International Space Station look down at Earth, they frequently report a cognitive shift known as the 'overview effect,' a sudden awareness that national borders and political conflicts appear meaningless against the vast blackness of space. In this sense, the primary value of space exploration may not lie in the resources we discover or the technological breakthroughs we achieve, but rather in the fact that it ________. The universe, in its incomprehensible scale, becomes a mirror that reflects not what is out there, but what has always been within us.",
+    "given_sentence": null,
+    "choices": [
+      "① enables us to exploit extraterrestrial materials for industrial purposes",
+      "② serves as a catalyst for redefining our understanding of ourselves",
+      "③ proves that human technology can overcome any natural limitation",
+      "④ demonstrates the superiority of scientific knowledge over philosophical inquiry",
+      "⑤ provides conclusive evidence of intelligent life beyond our planet"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n우주 탐사의 가장 심오한 역설 중 하나는, 우리가 우주 더 깊이 나아갈수록 우리 자신의 유한한 존재의 본질과 더욱 마주할 수밖에 없다는 것이다. 1977년 보이저 탐사선이 발사되었을 때, 과학자들은 지구의 소리와 이미지가 담긴 황금 레코드를 부착했는데, 이는 외계 문명이 그것을 발견할 것이라고 진심으로 기대해서가 아니라, 인류의 본질을 선별하는 행위가 우리에게 진정으로 우리를 정의하는 것이 무엇인지 묻도록 했기 때문이다. 마찬가지로, 국제우주정거장에 탑승한 우주비행사들이 지구를 내려다볼 때, 그들은 '조망 효과'로 알려진 인지적 전환을 자주 보고하는데, 이는 국경과 정치적 갈등이 우주의 광활한 어둠 속에서 무의미하게 보인다는 갑작스러운 자각이다. 이러한 의미에서, 우주 탐사의 주된 가치는 우리가 발견하는 자원이나 우리가 이루는 기술적 돌파구에 있는 것이 아니라, 오히려 그것이 우리 자신에 대한 이해를 재정의하는 촉매 역할을 한다는 사실에 있을 수 있다. 헤아릴 수 없는 규모의 우주는 저 밖에 무엇이 있는지를 비추는 것이 아니라, 항상 우리 안에 있어 온 것을 비추는 거울이 된다.\n\n[주요 어휘]\nprofound : 심오한\nparadox : 역설\nventure : 모험하다, 나아가다\ncosmos : 우주\ncompel : ~하도록 강요하다, ~할 수밖에 없게 하다\nfinite : 유한한\ncurate : 선별하다, 기획하다\ncognitive : 인지적인\noverview effect : 조망 효과\nincomprehensible : 이해할 수 없는, 헤아릴 수 없는\ncatalyst : 촉매\n\n[해설]\n지문은 우주 탐사의 진정한 가치가 외부 자원이나 기술이 아니라 '인류 자신에 대한 성찰과 재정의'에 있다는 논지를 전개하고 있다. 보이저의 황금 레코드가 '우리를 정의하는 것이 무엇인지' 묻게 했다는 점, 조망 효과가 기존 관점의 '인지적 전환'을 일으킨다는 점, 그리고 마지막 문장에서 우주가 '우리 안에 있어 온 것을 비추는 거울'이라는 비유 모두, 우주 탐사가 자기 이해를 재정의하는 계기가 된다는 ②번 선지와 정확히 일치한다.\n\n[오답 해설]\n①번: 외계 자원의 산업적 활용은 지문에서 오히려 우주 탐사의 주된 가치가 아닌 것으로 언급되었으므로 논지와 반대된다.\n②번: (정답)\n③번: 인간 기술이 모든 자연적 한계를 극복할 수 있다는 내용은 지문에서 다루지 않으며, 오히려 지문은 '유한한 존재'에 대한 자각을 강조한다.\n④번: 과학적 지식이 철학적 탐구보다 우월하다는 주장은 지문에 없으며, 지문은 오히려 철학적·존재론적 성찰의 가치를 부각하고 있다.\n⑤번: 외계 지적 생명체의 결정적 증거를 제공한다는 내용은 지문과 무관하며, 보이저 레코드 역시 외계인의 발견을 기대한 것이 아니라고 명시되어 있다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0757",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Translation is never a simple act of converting words from one language into another. It is, at its core, an act of cultural interpretation. When a translator encounters a term deeply rooted in the source culture — a concept for which no direct equivalent exists in the target language — the translator must make a critical decision: either preserve the foreign term and risk confusion, or substitute a familiar concept and risk distortion. This dilemma reveals that languages are not neutral containers of meaning but are shaped by the histories, values, and worldviews of their speakers. A word like the Japanese 'wabi-sabi,' which captures an entire aesthetic philosophy centered on the beauty of imperfection, resists straightforward translation into English not because English lacks vocabulary, but because the cultural framework that gives the word its full resonance is absent. Thus, the real challenge of translation lies not in bridging linguistic gaps but in ________. No matter how skilled the translator, something is inevitably reshaped when meaning travels across cultural boundaries, and the translated text becomes a new creation rather than a mirror of the original.",
+    "given_sentence": null,
+    "choices": [
+      "① finding the most accurate grammatical structure in the target language",
+      "② ensuring that the original author's intentions remain commercially viable",
+      "③ negotiating the space between two fundamentally different ways of experiencing the world",
+      "④ preserving the phonetic qualities of words from the source language",
+      "⑤ eliminating cultural references that might confuse the target audience"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n번역은 한 언어의 단어를 다른 언어로 단순히 변환하는 행위가 결코 아니다. 번역은 본질적으로 문화적 해석 행위이다. 번역가가 원천 문화에 깊이 뿌리박힌 용어 — 목표 언어에 직접적인 대응어가 존재하지 않는 개념 — 를 만났을 때, 번역가는 중대한 결정을 내려야 한다: 외래 용어를 그대로 보존하여 혼란을 감수할 것인지, 아니면 익숙한 개념으로 대체하여 왜곡을 감수할 것인지. 이 딜레마는 언어가 의미의 중립적인 그릇이 아니라 화자들의 역사, 가치관, 세계관에 의해 형성된다는 것을 보여준다. 일본어 '와비사비(wabi-sabi)'라는 단어는 불완전함의 아름다움을 중심으로 한 미학 철학 전체를 담고 있는데, 이 단어가 영어로 쉽게 번역되지 않는 것은 영어에 어휘가 부족해서가 아니라, 그 단어에 온전한 울림을 부여하는 문화적 틀이 부재하기 때문이다. 따라서 번역의 진정한 도전은 언어적 차이를 메우는 것이 아니라, 근본적으로 다른 두 가지 세계 경험 방식 사이의 공간을 협상하는 것에 있다. 아무리 숙련된 번역가라 할지라도 의미가 문화적 경계를 넘어 이동할 때 무언가는 불가피하게 재형성되며, 번역된 텍스트는 원본의 거울이 아닌 새로운 창작물이 된다.\n\n[주요 어휘]\nconvert : 변환하다\ninterpretation : 해석\nequivalent : 대응어, 동등한 것\nsubstitute : 대체하다\ndistortion : 왜곡\nneutral : 중립적인\nresonance : 울림, 반향\nnegotiate : 협상하다\ninevitably : 불가피하게\nboundary : 경계\n\n[해설]\n지문은 번역이 단순한 언어 변환이 아니라 '문화적 해석'이라는 점을 핵심 논지로 삼고 있다. 'wabi-sabi'의 예시를 통해 번역의 어려움이 어휘 부족이 아니라 '문화적 틀의 부재'에서 비롯됨을 강조하며, 빈칸 직전에 'not in bridging linguistic gaps but in'이라는 대비 구조가 나온다. 따라서 빈칸에는 '언어적 차이'가 아닌 '문화적·세계관적 차이'를 다루는 내용이 와야 한다. ③번 '근본적으로 다른 두 가지 세계 경험 방식 사이의 공간을 협상하는 것'이 이 논리에 정확히 부합한다.\n\n[오답 해설]\n①번: 문법 구조의 정확성은 언어적(linguistic) 차원의 문제로, 지문이 'not in bridging linguistic gaps'라고 명시적으로 배제한 영역에 해당하므로 오답이다.\n②번: 상업적 가치(commercially viable)는 지문에서 전혀 다루지 않은 내용이며, 번역의 본질적 도전과 무관하다.\n③번: (정답) 지문의 핵심 논지인 문화적 세계관의 차이를 협상한다는 내용과 정확히 일치한다.\n④번: 음성적 특질(phonetic qualities) 보존은 언어학적 세부 사항에 불과하며, 지문이 강조하는 문화적 해석의 차원과 거리가 멀다.\n⑤번: 문화적 참조를 제거(eliminating)하는 것은 지문의 논지와 반대된다. 지문은 문화적 차이를 '협상'해야 한다고 주장하지, 제거해야 한다고 주장하지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0758",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Design thinking is often celebrated for its emphasis on empathy and user-centered innovation. However, what truly distinguishes it from conventional problem-solving approaches is not merely the act of understanding users but the willingness to ________. Traditional methods tend to treat the initial problem statement as fixed, channeling all efforts toward generating efficient solutions within that predefined frame. Design thinking, by contrast, recognizes that the problem as first presented is frequently a symptom rather than the root cause. Designers immerse themselves in observation and dialogue not to confirm what they already assume but to discover dimensions of the situation that were previously invisible. This often leads them to discard their original assumptions and redefine the challenge altogether. A hospital, for example, may seek to reduce patient wait times, only to find through design thinking that the real issue is patients' anxiety stemming from a lack of information. The solution then shifts from operational speed to communication transparency — a fundamentally different direction that emerges only when practitioners resist the temptation to solve the problem as initially given.",
+    "given_sentence": null,
+    "choices": [
+      "① prioritize aesthetic value over functional efficiency",
+      "② rely on data-driven analysis rather than intuitive judgment",
+      "③ implement solutions rapidly before competitors do",
+      "④ reframe the problem itself before rushing to solve it",
+      "⑤ maintain the original goal despite changing circumstances"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n디자인 사고는 공감과 사용자 중심 혁신에 대한 강조로 흔히 칭송받는다. 그러나 디자인 사고를 기존의 문제 해결 접근법과 진정으로 구별 짓는 것은 단순히 사용자를 이해하는 행위가 아니라, 문제 자체를 해결하기에 앞서 재정의하려는 의지이다. 전통적 방법은 초기 문제 진술을 고정된 것으로 취급하여 그 사전에 정해진 틀 안에서 효율적인 해결책을 만드는 데 모든 노력을 쏟는 경향이 있다. 이와 대조적으로 디자인 사고는 처음 제시된 문제가 근본 원인이라기보다 증상인 경우가 많다는 것을 인식한다. 디자이너들은 이미 가정하고 있는 것을 확인하기 위해서가 아니라 이전에 보이지 않았던 상황의 차원을 발견하기 위해 관찰과 대화에 몰입한다. 이는 종종 원래의 가정을 버리고 도전 과제를 완전히 재정의하는 것으로 이어진다. 예를 들어, 한 병원이 환자 대기 시간을 줄이려 했으나, 디자인 사고를 통해 실제 문제는 정보 부족에서 비롯된 환자의 불안이라는 것을 발견할 수 있다. 그러면 해결책은 운영 속도에서 소통의 투명성으로 전환되는데, 이는 실무자들이 처음 주어진 대로 문제를 해결하려는 유혹에 저항할 때에만 나타나는 근본적으로 다른 방향이다.\n\n[주요 어휘]\nempathy : 공감\nuser-centered : 사용자 중심의\npredefined : 사전에 정해진\nsymptom : 증상\nroot cause : 근본 원인\nimmerse : 몰입하다\ndiscard : 버리다\nredefine : 재정의하다\ntransparency : 투명성\npractitioner : 실무자, 실행자\nreframe : 재구성하다, 재정의하다\n\n[해설]\n지문은 디자인 사고가 기존 문제 해결과 다른 점을 설명하고 있다. 전통적 방법은 문제를 고정된 것으로 보고 그 안에서 해결책을 찾지만, 디자인 사고는 처음 제시된 문제가 증상일 수 있음을 인식하고 문제 자체를 재정의한다는 것이 핵심이다. 병원 사례에서도 '대기 시간 단축'이라는 원래 문제를 '환자 불안 해소'로 재정의하는 과정을 보여준다. 따라서 빈칸에는 '문제를 급히 풀기 전에 문제 자체를 재구성하려는 의지'를 뜻하는 ④번이 정답이다.\n\n[오답 해설]\n①번: 미적 가치를 기능적 효율성보다 우선시한다는 것은 디자인의 외형적 측면에 대한 이야기로, 지문에서 논의하는 문제 재정의와는 무관하다.\n②번: 직관적 판단보다 데이터 기반 분석에 의존한다는 것은 오히려 전통적·분석적 방법론에 가까우며, 지문에서 강조하는 공감과 관찰을 통한 재정의와 거리가 멀다.\n③번: 경쟁자보다 빨리 해결책을 실행한다는 것은 속도와 경쟁에 초점을 둔 것으로, 지문은 오히려 급히 해결하려는 유혹에 저항해야 한다고 말하므로 정반대이다.\n⑤번: 상황이 변해도 원래 목표를 유지한다는 것은 전통적 접근법의 특징(초기 문제를 고정된 것으로 취급)에 해당하며, 디자인 사고의 핵심인 문제 재정의와 모순된다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0759",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In many contemporary societies, aging is predominantly framed as a process of decline — a gradual loss of productivity, relevance, and social utility. This perception, however, is not a universal truth but rather a cultural construction shaped by the values of industrial economies that prioritize efficiency and output. In societies where worth is measured primarily by one's capacity to produce and consume, older individuals inevitably come to be seen as burdensome. Yet anthropological evidence reveals that in numerous traditional cultures, the elderly occupy positions of profound authority and respect, serving as custodians of collective memory and mediators of social conflict. The critical difference lies not in the biological realities of aging, which are relatively constant across cultures, but in the frameworks through which societies assign meaning to those realities. Thus, the so-called \"problem\" of an aging population is less a matter of demographic inevitability than it is ________. When a society redefines what it considers valuable, the place of the aged within it is fundamentally transformed.",
+    "given_sentence": null,
+    "choices": [
+      "① a consequence of medical advances that prolong life beyond its natural limits",
+      "② an indication that traditional cultures are more ethical than modern ones",
+      "③ a reflection of the biological deterioration that accompanies old age",
+      "④ a result of insufficient economic resources allocated to elderly welfare programs",
+      "⑤ a product of the value systems a society chooses to embrace"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n많은 현대 사회에서 노화는 주로 쇠퇴의 과정, 즉 생산성, 관련성, 사회적 유용성이 점진적으로 상실되는 것으로 틀지어진다. 그러나 이러한 인식은 보편적 진실이 아니라 효율성과 산출을 우선시하는 산업 경제의 가치관에 의해 형성된 문화적 구성물이다. 개인의 가치를 주로 생산하고 소비하는 능력으로 측정하는 사회에서, 고령자들은 필연적으로 부담스러운 존재로 여겨지게 된다. 그러나 인류학적 증거에 따르면, 수많은 전통 문화에서 노인들은 집단적 기억의 수호자이자 사회적 갈등의 중재자로서 깊은 권위와 존경의 위치를 차지한다. 결정적 차이는 문화 간에 비교적 일정한 노화의 생물학적 현실에 있는 것이 아니라, 사회가 그 현실에 의미를 부여하는 틀에 있다. 따라서 소위 고령화 인구의 \"문제\"는 인구학적 필연성의 문제라기보다는 ________이다. 사회가 가치 있다고 여기는 것을 재정의하면, 그 안에서 노인의 위치는 근본적으로 변화한다.\n\n[주요 어휘]\npredominantly : 주로, 압도적으로\nframe : 틀지우다, 구성하다\ncultural construction : 문화적 구성물\nprioritize : 우선시하다\nburdensome : 부담스러운\nanthropological : 인류학적인\ncustodian : 수호자, 관리인\nmediator : 중재자\ndemographic : 인구통계학적\ninevitability : 필연성\n\n[해설]\n지문은 노화에 대한 부정적 인식이 생물학적 사실이 아니라 '문화적 구성물'이며, 사회가 어떤 가치 체계를 채택하느냐에 따라 노인의 위치가 달라진다고 주장한다. 빈칸 바로 앞에서 '인구학적 필연성의 문제가 아니다'라고 했고, 빈칸 바로 뒤에서 '사회가 가치 있다고 여기는 것을 재정의하면 노인의 위치가 변한다'고 했으므로, 빈칸에는 '사회가 선택하는 가치 체계의 산물'이라는 내용이 들어가야 논리적으로 완결된다. 따라서 정답은 ⑤이다.\n\n[오답 해설]\n①번: 의학 발전으로 수명이 자연적 한계를 넘어 연장된 결과라는 내용은 지문에서 다루지 않으며, 지문의 핵심 논지인 '가치 체계'와 무관하다.\n②번: 전통 문화가 현대 문화보다 더 윤리적이라는 판단은 지문에서 하지 않는다. 지문은 비교를 통해 차이를 보여줄 뿐 우열을 가리지 않는다.\n③번: 노화에 수반되는 생물학적 쇠퇴의 반영이라는 내용은 지문이 명시적으로 부정하는 주장이다. 생물학적 현실은 문화 간에 비교적 일정하며 핵심 차이가 아니라고 했다.\n④번: 노인 복지 프로그램에 할당된 경제적 자원이 불충분한 결과라는 내용은 지문에서 전혀 언급되지 않으며, 지문의 논지는 자원 배분이 아니라 가치 체계에 관한 것이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0760",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In game theory, a key insight emerges when players face repeated interactions rather than a single encounter. In a one-shot prisoner's dilemma, the rational choice for each player is to defect, since betraying the other yields a higher payoff regardless of what the opponent does. However, when the same players know they will meet again and again, the calculus shifts dramatically. The threat of future retaliation makes cooperation a viable strategy, as the short-term gain from defection is outweighed by the long-term cost of losing a cooperative partner. Robert Axelrod's famous tournaments demonstrated that 'tit for tat' — a strategy that begins with cooperation and then mirrors the opponent's previous move — consistently outperformed more aggressive or more forgiving strategies. What makes repeated games fundamentally different, then, is that ________. Players no longer evaluate each decision in isolation; instead, every choice becomes a signal that shapes the trajectory of future interactions, turning self-interest itself into a foundation for mutual benefit.",
+    "given_sentence": null,
+    "choices": [
+      "① the shadow of the future transforms the incentive structure of the present",
+      "② players eventually abandon rational calculation in favor of emotional bonding",
+      "③ the dominant strategy always converges toward unconditional cooperation",
+      "④ external enforcement mechanisms become unnecessary in any social context",
+      "⑤ individual payoffs cease to matter once the game is repeated sufficiently"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n게임이론에서, 플레이어들이 일회성 만남이 아닌 반복적인 상호작용에 직면할 때 핵심적인 통찰이 나타난다. 일회성 죄수의 딜레마에서 각 플레이어의 합리적 선택은 배신이다. 상대방이 무엇을 하든 배신이 더 높은 보상을 가져다주기 때문이다. 그러나 같은 플레이어들이 반복적으로 만날 것임을 알게 되면, 계산 방식이 극적으로 변한다. 미래의 보복 위협이 협력을 실행 가능한 전략으로 만드는데, 배신으로 인한 단기적 이득이 협력적 파트너를 잃는 장기적 비용에 의해 상쇄되기 때문이다. 로버트 액셀로드의 유명한 토너먼트는 '팃포탯(tit for tat)' — 협력으로 시작한 뒤 상대방의 이전 행동을 따라 하는 전략 — 이 더 공격적이거나 더 관대한 전략들을 꾸준히 능가했음을 보여주었다. 그렇다면 반복 게임을 근본적으로 다르게 만드는 것은 ________이라는 점이다. 플레이어들은 더 이상 각 결정을 고립적으로 평가하지 않으며, 대신 모든 선택이 미래 상호작용의 궤적을 형성하는 신호가 되어 자기 이익 자체를 상호 이익의 토대로 변환시킨다.\n\n[주요 어휘]\nrepeated interactions : 반복적 상호작용\nprisoner's dilemma : 죄수의 딜레마\ndefect : 배신하다\npayoff : 보상, 이득\nretaliation : 보복\nviable : 실행 가능한\ntit for tat : 팃포탯 (맞대응 전략)\nmirror : 따라 하다, 반영하다\nincentive structure : 유인 구조\ntrajectory : 궤적\nmutual benefit : 상호 이익\n\n[해설]\n지문은 일회성 게임과 반복 게임의 차이를 설명하고 있다. 일회성 게임에서는 배신이 합리적이지만, 반복 게임에서는 '미래의 보복 위협'과 '장기적 비용'이 현재의 선택을 바꾼다고 서술한다. 빈칸 뒤 문장에서도 '모든 선택이 미래 상호작용의 궤적을 형성하는 신호가 된다'고 부연하고 있다. 따라서 빈칸에는 '미래의 그림자가 현재의 유인 구조를 변환시킨다'는 ①번이 가장 적절하다. 이는 게임이론에서 'the shadow of the future'라는 핵심 개념과도 정확히 일치한다.\n\n[오답 해설]\n①번: (정답) 미래의 그림자가 현재의 유인 구조를 변환시킨다 — 지문의 핵심 논리와 정확히 일치함.\n②번: 플레이어들이 결국 합리적 계산을 버리고 감정적 유대를 선택한다 — 지문은 합리적 계산이 '변화'하는 것이지 '포기'되는 것이 아니며, 감정적 유대에 대한 언급은 없다.\n③번: 지배 전략이 항상 무조건적 협력으로 수렴한다 — 'tit for tat'은 무조건적 협력이 아니라 조건부 협력이므로 지문 내용과 모순된다.\n④번: 외부 강제 메커니즘이 어떤 사회적 맥락에서든 불필요해진다 — 지문은 반복 게임의 특정 조건을 말할 뿐, 모든 사회적 맥락에서 외부 강제가 불필요하다고 일반화하지 않는다.\n⑤번: 게임이 충분히 반복되면 개별 보상이 더 이상 중요하지 않게 된다 — 지문은 보상의 '계산 방식'이 달라진다고 했지, 보상 자체가 무의미해진다고 말하지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0761",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Maps are often perceived as neutral, objective representations of the world, yet they inevitably reflect the mapmaker's choices about what to include, emphasize, or omit. Every map projection, for instance, distorts some aspect of reality — whether it be the size, shape, or relative position of landmasses — in order to translate a three-dimensional sphere onto a two-dimensional surface. The Mercator projection, long dominant in classrooms worldwide, dramatically inflates the size of regions near the poles, making Greenland appear comparable in area to Africa, when in fact Africa is roughly fourteen times larger. Such distortions are not merely technical inconveniences; they actively shape how people conceptualize geographic and political relationships. When students grow up seeing Europe positioned at the center of the world and visually enlarged relative to equatorial regions, they may unconsciously internalize a skewed sense of global proportion and importance. In this sense, maps do not simply mirror spatial reality but ________. The act of representation, far from being passive, constitutes a subtle yet powerful form of persuasion that structures our spatial imagination before we are even aware of it.",
+    "given_sentence": null,
+    "choices": [
+      "① eliminate cultural biases through scientific precision",
+      "② construct a framework through which people perceive and value space",
+      "③ provide travelers with the most accurate route to their destination",
+      "④ replace direct experience of landscapes with artistic interpretation",
+      "⑤ encourage individuals to question every geographic assumption they hold"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n지도는 흔히 세계에 대한 중립적이고 객관적인 표현으로 인식되지만, 불가피하게 무엇을 포함하고, 강조하고, 생략할 것인지에 대한 지도 제작자의 선택을 반영한다. 예를 들어, 모든 지도 투영법은 3차원 구체를 2차원 평면으로 변환하기 위해 현실의 어떤 측면 — 크기, 형태, 또는 대륙의 상대적 위치 — 을 왜곡한다. 전 세계 교실에서 오랫동안 지배적이었던 메르카토르 도법은 극지방 부근의 지역 크기를 극적으로 부풀려, 그린란드가 아프리카와 면적이 비슷해 보이게 만드는데, 실제로 아프리카는 대략 14배 더 크다. 이러한 왜곡은 단순한 기술적 불편이 아니라, 사람들이 지리적·정치적 관계를 개념화하는 방식을 적극적으로 형성한다. 학생들이 유럽이 세계의 중심에 위치하고 적도 지역에 비해 시각적으로 확대된 지도를 보며 성장하면, 무의식적으로 왜곡된 세계적 비율감과 중요도를 내면화할 수 있다. 이런 의미에서 지도는 단순히 공간적 현실을 반영하는 것이 아니라, 사람들이 공간을 인식하고 가치 판단하는 틀을 구성한다. 표현 행위는 수동적이기는커녕, 우리가 인식하기도 전에 공간적 상상력을 구조화하는 미묘하지만 강력한 설득의 형태를 구성한다.\n\n[주요 어휘]\nneutral : 중립적인\nprojection : 투영법\ndistort : 왜곡하다\ninflate : 부풀리다\nlandmass : 대륙, 큰 땅덩어리\nconceptualize : 개념화하다\ninternalize : 내면화하다\nskewed : 왜곡된, 치우친\nrepresentation : 표현, 재현\npersuasion : 설득\n\n[해설]\n지문은 지도가 객관적 표현이 아니라 제작자의 선택과 왜곡을 통해 사람들의 공간 인식과 가치 판단에 영향을 미친다는 논지를 전개한다. 빈칸 앞의 'maps do not simply mirror spatial reality but'이라는 대조 구문은, 지도가 현실을 '단순히 반영'하는 것이 아니라 그 이상의 역할을 한다는 내용을 요구한다. 뒤이어 '표현 행위가 공간적 상상력을 구조화하는 설득의 형태'라고 설명하므로, 빈칸에는 '사람들이 공간을 인식하고 가치 판단하는 틀을 구성한다'는 ②번이 가장 적절하다.\n\n[오답 해설]\n①번: 지문은 오히려 지도가 과학적 정밀성을 통해서도 문화적 편향을 제거하지 못한다는 점을 강조하므로, 지문의 논지와 정반대이다.\n③번: 여행자에게 정확한 경로를 제공한다는 것은 지도의 실용적 기능에 해당하며, 지문이 논의하는 인식 틀 형성이라는 핵심 주제와 무관하다.\n④번: 지도가 직접 경험을 '예술적 해석'으로 대체한다는 내용은 지문에서 언급되지 않았으며, 지도의 인식론적 영향력이라는 논점에서 벗어난다.\n⑤번: 지문은 오히려 사람들이 지도의 왜곡을 무의식적으로 내면화한다고 설명하고 있으므로, 개인이 모든 지리적 가정에 의문을 품도록 장려한다는 내용은 지문의 논리와 맞지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0762",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Many people assume that recycling alone can solve the problem of resource depletion. However, the conventional recycling process often degrades the quality of materials with each cycle, eventually rendering them unusable — a phenomenon known as 'downcycling.' In a true circular economy, the goal is not merely to reuse waste but to design products and systems so that materials retain their highest value throughout multiple life cycles. This requires a fundamental shift in how we think about production: manufacturers must consider the end of a product's life at the very beginning of its design. In other words, the circular economy demands that we ________. Simply collecting and reprocessing discarded items without rethinking their original design perpetuates a linear model disguised as a sustainable one. When products are engineered from the outset for disassembly, repair, and high-quality material recovery, the loop genuinely closes, and the economic system begins to function more like a natural ecosystem where nothing is truly wasted.",
+    "given_sentence": null,
+    "choices": [
+      "① increase the volume of materials entering the recycling stream",
+      "② replace natural resources with synthetic alternatives at every stage",
+      "③ move the point of environmental responsibility from disposal to design",
+      "④ prioritize consumer convenience over long-term material durability",
+      "⑤ separate economic growth from industrial manufacturing processes"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n많은 사람들은 재활용만으로 자원 고갈 문제를 해결할 수 있다고 가정한다. 그러나 기존의 재활용 과정은 매 순환마다 재료의 질을 떨어뜨려 결국 사용할 수 없게 만드는데, 이를 '다운사이클링'이라 한다. 진정한 순환경제에서 목표는 단순히 폐기물을 재사용하는 것이 아니라, 재료가 여러 생애주기에 걸쳐 최고의 가치를 유지하도록 제품과 시스템을 설계하는 것이다. 이를 위해서는 생산에 대한 사고방식의 근본적인 전환이 필요하다. 제조업체는 제품 설계의 맨 처음 단계에서부터 제품 수명의 끝을 고려해야 한다. 즉, 순환경제는 환경적 책임의 시점을 폐기 단계에서 설계 단계로 옮길 것을 요구한다. 단순히 버려진 물건을 수거하여 재가공하는 것만으로는, 본래의 설계를 재고하지 않는 한, 지속가능한 모델로 위장한 선형 모델을 영속시킬 뿐이다. 제품이 처음부터 분해, 수리, 고품질 재료 회수를 위해 설계되면 순환 고리가 진정으로 닫히며, 경제 시스템은 아무것도 낭비되지 않는 자연 생태계처럼 기능하기 시작한다.\n\n[주요 어휘]\nresource depletion : 자원 고갈\ndowncycling : 다운사이클링 (재활용 시 재료 품질이 저하되는 현상)\ncircular economy : 순환경제\nretain : 유지하다\nlife cycle : 생애주기, 수명주기\nperpetuate : 영속시키다\nlinear model : 선형 모델\ndisassembly : 분해\nfrom the outset : 처음부터\nmaterial recovery : 재료 회수\n\n[해설]\n지문은 순환경제의 핵심이 단순한 재활용이 아니라 '설계 단계에서부터' 제품 수명의 끝을 고려하는 것이라고 주장한다. 'manufacturers must consider the end of a product's life at the very beginning of its design'이라는 문장이 빈칸 직전에 등장하며, 빈칸 직후에는 '원래 설계를 재고하지 않으면 선형 모델을 영속시킨다'고 부연한다. 따라서 빈칸에는 환경적 책임의 시점을 '폐기(disposal)'에서 '설계(design)'로 옮겨야 한다는 ③번이 들어가야 문맥이 자연스럽다.\n\n[오답 해설]\n①번: 재활용 흐름에 투입되는 재료의 양을 늘리는 것은 지문이 비판하는 '기존 재활용'의 양적 확대에 불과하며, 설계 단계의 전환이라는 핵심 논지와 맞지 않는다.\n②번: 천연자원을 합성 대체재로 교체하는 것은 지문에서 전혀 언급되지 않은 내용이며, 순환경제의 '설계 중심 사고'와 무관하다.\n④번: 소비자 편의를 장기적 내구성보다 우선시하는 것은 지문의 논지와 정반대이다. 지문은 오히려 제품의 수명과 재료 가치 유지를 강조한다.\n⑤번: 경제 성장과 산업 제조를 분리하는 것은 '탈동조화(decoupling)' 개념에 해당하며, 지문의 핵심인 설계 단계 책임 이전과는 초점이 다르다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0763",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Emotional intelligence is often praised for its role in fostering empathy and building strong relationships. However, what is frequently overlooked is that the capacity to read and interpret others' emotions can serve purposes that go beyond prosocial behavior. A person who is highly attuned to the emotional states of those around them can just as easily use that awareness to manipulate or exploit others. For instance, a skilled negotiator may detect subtle signs of insecurity in a counterpart and strategically leverage that vulnerability to gain an upper hand. Similarly, charismatic leaders throughout history have demonstrated a remarkable ability to sense collective fears and desires, channeling them not necessarily toward the common good but toward their own ambitions. This suggests that emotional intelligence, in and of itself, is not a moral virtue but rather ________. Its ethical value depends entirely on the intentions and character of the individual who wields it, much like a tool that can be used to build a shelter or to cause harm.",
+    "given_sentence": null,
+    "choices": [
+      "① a reliable indicator of one's psychological well-being",
+      "② an innate trait that cannot be developed through practice",
+      "③ a skill that guarantees harmonious interpersonal outcomes",
+      "④ a morally neutral instrument that can be directed toward any end",
+      "⑤ a cognitive ability that diminishes under emotional pressure"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n감정지능은 공감을 촉진하고 강한 관계를 구축하는 데 있어서의 역할로 종종 칭찬받는다. 그러나 흔히 간과되는 것은, 타인의 감정을 읽고 해석하는 능력이 친사회적 행동을 넘어서는 목적에도 사용될 수 있다는 점이다. 주변 사람들의 감정 상태에 매우 민감한 사람은 그 인식을 타인을 조종하거나 이용하는 데에도 똑같이 쉽게 활용할 수 있다. 예를 들어, 숙련된 협상가는 상대방의 미묘한 불안감의 징후를 감지하고 그 취약성을 전략적으로 이용하여 우위를 점할 수 있다. 마찬가지로, 역사 속 카리스마 있는 지도자들은 집단적 두려움과 욕망을 감지하는 놀라운 능력을 보여주었으며, 그것을 반드시 공익이 아니라 자신의 야망을 향해 활용했다. 이는 감정지능이 그 자체로는 도덕적 미덕이 아니라 어떤 목적으로든 사용될 수 있는 도덕적으로 중립적인 도구임을 시사한다. 그것의 윤리적 가치는 전적으로 그것을 휘두르는 개인의 의도와 성품에 달려 있으며, 이는 마치 집을 짓는 데에도, 해를 끼치는 데에도 사용될 수 있는 도구와 같다.\n\n[주요 어휘]\nemotional intelligence : 감정지능\nprosocial : 친사회적인\nattuned to : ~에 민감한, 잘 맞춰진\nmanipulate : 조종하다\nexploit : 이용하다, 착취하다\nleverage : 이용하다, 활용하다\nvulnerability : 취약성\nchannel : (특정 방향으로) 돌리다, 유도하다\nmorally neutral : 도덕적으로 중립적인\nwield : (도구·권력 등을) 휘두르다, 행사하다\n\n[해설]\n지문은 감정지능이 공감과 좋은 관계 형성뿐 아니라 조종이나 착취에도 사용될 수 있다는 점을 여러 사례를 통해 설명하고 있다. 빈칸 뒤의 문장에서 '그것의 윤리적 가치는 전적으로 그것을 사용하는 개인의 의도와 성품에 달려 있다'고 하며, '집을 짓는 데에도 해를 끼치는 데에도 쓸 수 있는 도구'에 비유하고 있다. 따라서 빈칸에는 감정지능이 도덕적으로 중립적인 도구라는 내용이 들어가야 하므로 정답은 ④번이다.\n\n[오답 해설]\n①번: 심리적 안녕의 신뢰할 수 있는 지표라는 내용은 지문에서 다루지 않으며, 지문의 핵심 논지인 도덕적 중립성과 무관하다.\n②번: 연습을 통해 개발할 수 없는 타고난 특성이라는 내용은 지문에서 전혀 언급되지 않았으며, 논지의 방향과 다르다.\n③번: 조화로운 대인관계 결과를 보장한다는 내용은 오히려 지문이 반박하고 있는 주장이다. 지문은 감정지능이 부정적 목적으로도 사용될 수 있음을 강조한다.\n④번: (정답) 어떤 목적으로든 사용될 수 있는 도덕적으로 중립적인 도구 — 지문의 논리와 정확히 일치한다.\n⑤번: 감정적 압박 하에서 감소하는 인지 능력이라는 내용은 지문의 주제와 무관하며, 지문에서 그러한 논의를 하지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0764",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "When individuals come together to form a team, they often assume that combining talents will naturally produce superior results. However, research in organizational psychology reveals a more nuanced picture. Teams frequently fall into the trap of 'social loafing,' where members unconsciously reduce their effort, relying on others to carry the workload. Moreover, when a team is composed entirely of high-performing individuals, internal competition can overshadow the collective goal, leading to fragmentation rather than unity. What distinguishes truly effective teams from mere groups of talented people is not the sum of individual abilities but ________. Studies of surgical teams, orchestra ensembles, and software development groups consistently show that performance peaks when members develop shared mental models — a common understanding of who knows what, who does what, and how each person's contribution fits into the larger whole. Without this invisible architecture of mutual awareness, even the most skilled individuals operate as isolated parts rather than an integrated system.",
+    "given_sentence": null,
+    "choices": [
+      "① the degree to which each member's individual talent is maximized",
+      "② the competitive drive that pushes members to outperform one another",
+      "③ the hierarchical structure that assigns clear authority to a single leader",
+      "④ the frequency with which team members communicate their personal goals",
+      "⑤ the quality of coordination that aligns each member's role with a shared purpose"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n개인들이 모여 팀을 구성할 때, 그들은 흔히 재능을 합치면 자연스럽게 우수한 결과가 나올 것이라고 가정한다. 그러나 조직심리학 연구는 보다 미묘한 그림을 보여준다. 팀은 종종 '사회적 태만'의 함정에 빠지는데, 이는 구성원들이 무의식적으로 노력을 줄이고 다른 사람들이 업무를 수행할 것에 의존하는 것이다. 게다가 팀이 전적으로 고성과 개인들로만 구성될 경우, 내부 경쟁이 집단적 목표를 가려 통합이 아닌 분열로 이어질 수 있다. 진정으로 효과적인 팀을 단순한 재능 있는 개인들의 모임과 구별하는 것은 개인 능력의 합이 아니라, 각 구성원의 역할을 공유된 목적에 맞추는 조율의 질이다. 수술 팀, 오케스트라 앙상블, 소프트웨어 개발 그룹에 대한 연구들은 구성원들이 공유된 정신 모델 — 누가 무엇을 알고, 누가 무엇을 하며, 각자의 기여가 더 큰 전체에 어떻게 맞는지에 대한 공통된 이해 — 을 발전시킬 때 성과가 정점에 달한다는 것을 일관되게 보여준다. 이러한 상호 인식의 보이지 않는 구조 없이는, 아무리 뛰어난 개인들도 통합된 체계가 아닌 고립된 부분으로 작동한다.\n\n[주요 어휘]\nnuanced : 미묘한, 뉘앙스가 있는\nsocial loafing : 사회적 태만\nfragmentation : 분열, 파편화\nshared mental models : 공유된 정신 모델\nmutual awareness : 상호 인식\ncoordination : 조율, 조정\novershadow : 가리다, 무색하게 하다\nintegrated : 통합된\n\n[해설]\n지문은 팀의 효과성이 개인 재능의 단순한 합산이 아니라 'shared mental models', 즉 각자의 역할이 전체 목적에 어떻게 맞는지에 대한 공통된 이해와 조율에 달려 있다고 주장한다. 빈칸 뒤에 이어지는 내용이 '공유된 정신 모델'과 '각자의 기여가 더 큰 전체에 맞는 방식'을 설명하므로, 빈칸에는 각 구성원의 역할을 공유된 목적에 맞추는 '조율의 질'이라는 ⑤번이 가장 적절하다.\n\n[오답 해설]\n①번: 개인 재능의 극대화는 지문이 경계하는 '개인 능력의 합'에 해당하며, 지문의 핵심 논지인 집단적 조율과 대립된다.\n②번: 내부 경쟁은 지문에서 오히려 분열(fragmentation)을 초래하는 부정적 요소로 제시되어 있으므로 적절하지 않다.\n③번: 위계적 구조와 단일 리더의 권한은 지문에서 전혀 언급되지 않으며, 지문이 강조하는 상호 인식(mutual awareness)과 방향이 다르다.\n④번: 개인적 목표의 소통 빈도는 지문이 강조하는 '공유된 목적(shared purpose)'과 반대되는 개인적 목표에 초점을 맞추고 있어 부적절하다.\n⑤번: (정답) 지문의 핵심 논지와 정확히 일치한다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0765",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Many people assume that effective time management means fitting as many tasks as possible into every available hour. However, research in cognitive psychology suggests that this approach often backfires. When individuals pack their schedules too tightly, they leave no room for unexpected disruptions, which inevitably occur. More importantly, the constant switching between tasks drains mental energy and reduces the quality of attention devoted to each activity. Paradoxically, those who appear to \"waste\" time by leaving gaps in their schedules frequently accomplish more meaningful work than those who optimize every minute. The key insight is that productivity is not a function of time filled but of ________. A surgeon who spends twenty focused minutes on a critical procedure achieves far more than one who rushes through three procedures in the same period. Likewise, a student who studies one subject deeply for an hour retains more than one who skims four subjects in fragmented ten-minute blocks. True time management, therefore, is less about quantity of hours spent and more about the deliberate cultivation of conditions under which deep, undistracted engagement becomes possible.",
+    "given_sentence": null,
+    "choices": [
+      "① energy strategically preserved and concentrated",
+      "② strict routines repeated without variation",
+      "③ the total number of tasks completed per day",
+      "④ external pressure imposed by tight deadlines",
+      "⑤ collaborative effort distributed among team members"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n많은 사람들은 효과적인 시간 관리가 가용한 매 시간마다 가능한 한 많은 과업을 채워 넣는 것이라고 가정한다. 그러나 인지심리학 연구에 따르면 이러한 접근법은 종종 역효과를 낸다. 개인이 일정을 너무 빡빡하게 짜면 불가피하게 발생하는 예기치 못한 방해에 대한 여유를 남기지 못한다. 더 중요한 것은, 과업 간의 끊임없는 전환이 정신적 에너지를 소모하고 각 활동에 쏟는 주의의 질을 떨어뜨린다는 것이다. 역설적이게도, 일정에 여백을 남겨 시간을 '낭비'하는 것처럼 보이는 사람들이 매 분을 최적화하는 사람들보다 더 의미 있는 작업을 완수하는 경우가 많다. 핵심 통찰은 생산성이 채워진 시간의 함수가 아니라 ________의 함수라는 것이다. 중요한 시술에 집중된 20분을 보내는 외과의사는 같은 시간에 세 건의 시술을 서둘러 끝내는 외과의사보다 훨씬 많은 것을 성취한다. 마찬가지로, 한 과목을 한 시간 동안 깊이 공부하는 학생은 네 과목을 10분씩 단편적으로 훑는 학생보다 더 많이 기억한다. 따라서 진정한 시간 관리는 투입한 시간의 양보다 깊고 방해받지 않는 몰입이 가능한 조건을 의도적으로 조성하는 것에 더 가깝다.\n\n[주요 어휘]\nbackfire : 역효과를 내다\ndisruption : 방해, 중단\ncognitive : 인지적인\ndevote : 쏟다, 바치다\nparadoxically : 역설적이게도\ndeliberate : 의도적인, 신중한\ncultivation : 조성, 배양\nfragmented : 단편적인, 조각난\nretain : 기억하다, 유지하다\nskim : 대충 훑다\n\n[해설]\n지문은 시간을 빼곡히 채우는 것이 오히려 역효과를 내며, 과업 전환이 정신적 에너지를 소모하고 주의의 질을 떨어뜨린다고 설명한다. 외과의사와 학생의 예시 모두 '집중된 에너지의 투입'이 양적 시간 투입보다 중요하다는 점을 보여준다. 따라서 빈칸에는 에너지를 전략적으로 보존하고 집중시키는 것(① energy strategically preserved and concentrated)이 들어가야 문맥상 자연스럽다.\n\n[오답 해설]\n①번: 정답. 지문 전체의 논리(에너지 소모 방지, 집중의 질 강조)와 정확히 부합한다.\n②번: 변화 없이 반복하는 엄격한 루틴은 지문에서 언급되지 않았으며, 오히려 유연한 여백을 강조하는 지문의 논지와 상충한다.\n③번: 하루에 완수한 과업의 총 수는 지문이 비판하는 '양적 접근'에 해당하므로 지문의 주장과 정반대이다.\n④번: 빡빡한 마감에 의한 외부 압박은 지문에서 긍정적으로 다루어지지 않았으며, 오히려 빡빡한 일정의 부작용을 경고하는 맥락과 맞지 않는다.\n⑤번: 팀원 간에 분배된 협업 노력은 지문의 주제(개인의 시간 관리와 집중)와 무관한 내용이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0766",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Many companies assume that a strong brand is built primarily through advertising — by repeating a message until it sticks in the consumer's mind. However, in today's marketplace, where consumers are constantly bombarded with promotional content, mere repetition often leads to indifference rather than loyalty. What truly distinguishes a powerful brand from a forgettable one is not how loudly it speaks but how deeply it ________. When a company aligns its actions with the values it claims to uphold — by treating employees fairly, sourcing materials responsibly, or responding to customer complaints with genuine care — it creates a narrative that consumers feel compelled to support. This behavioral consistency functions as a form of proof that no advertisement can replicate. Consumers do not simply buy products; they invest in stories they believe to be authentic. A brand that says one thing in its commercials yet does another in its operations will inevitably face a credibility gap that no amount of marketing expenditure can bridge. In this sense, branding is less about crafting a perfect image and more about living up to a promise that people can verify through experience.",
+    "given_sentence": null,
+    "choices": [
+      "① diversifies its product lines across global markets",
+      "② embeds its proclaimed values into everyday practice",
+      "③ increases the frequency of its promotional campaigns",
+      "④ adjusts its messaging to match current market trends",
+      "⑤ distinguishes its visual identity from that of competitors"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n많은 기업들은 강력한 브랜드가 주로 광고를 통해, 즉 메시지가 소비자의 머릿속에 각인될 때까지 반복함으로써 구축된다고 가정한다. 그러나 소비자들이 끊임없이 홍보 콘텐츠에 노출되는 오늘날의 시장에서, 단순한 반복은 충성도보다는 무관심을 초래하는 경우가 많다. 진정으로 강력한 브랜드를 잊히는 브랜드와 구별하는 것은 얼마나 크게 말하느냐가 아니라 얼마나 깊이 ________하느냐이다. 기업이 직원을 공정하게 대우하고, 재료를 책임감 있게 조달하며, 고객 불만에 진심 어린 관심으로 대응하는 등 자신이 지지한다고 주장하는 가치에 부합하는 행동을 할 때, 소비자들이 지지하고 싶다는 충동을 느끼는 서사가 만들어진다. 이러한 행동적 일관성은 어떤 광고도 복제할 수 없는 일종의 증거로 기능한다. 소비자는 단순히 제품을 구매하는 것이 아니라 진정성 있다고 믿는 이야기에 투자한다. 광고에서는 한 가지를 말하면서 운영에서는 다른 행동을 하는 브랜드는 아무리 많은 마케팅 비용을 투입해도 메울 수 없는 신뢰의 격차에 필연적으로 직면하게 될 것이다. 이런 의미에서 브랜딩은 완벽한 이미지를 만드는 것이 아니라 사람들이 경험을 통해 확인할 수 있는 약속을 실천하는 것에 가깝다.\n\n[주요 어휘]\nbombard : 폭격하다, (정보 등을) 퍼붓다\nindifference : 무관심\nloyalty : 충성도\nuphold : 지지하다, 옹호하다\nsource : 조달하다\ncompelled : ~하지 않을 수 없는\nbehavioral consistency : 행동적 일관성\nreplicate : 복제하다, 재현하다\ncredibility gap : 신뢰의 격차\nbridge : 메우다, 연결하다\nlive up to : ~에 부응하다, 실천하다\n\n[해설]\n지문은 광고를 통한 단순 반복이 아니라 기업이 선언한 가치를 실제 행동으로 실천할 때 진정한 브랜드가 구축된다는 논지를 전개하고 있다. 빈칸 뒤에 이어지는 문장들에서 직원을 공정하게 대우하고, 재료를 책임감 있게 조달하며, 고객 불만에 진심으로 대응하는 등의 구체적 행동 사례가 제시되며, 이를 'behavioral consistency(행동적 일관성)'라고 명명하고 있다. 따라서 빈칸에는 '선언한 가치를 일상적 실천에 녹여 넣다'라는 의미의 ②번이 가장 적절하다.\n\n[오답 해설]\n①번: 글로벌 시장에서 제품 라인을 다양화하는 것은 사업 확장 전략에 해당하며, 지문이 강조하는 '가치의 실천'이라는 핵심 논지와 무관하다.\n②번: (정답)\n③번: 홍보 캠페인의 빈도를 높이는 것은 지문 첫 부분에서 비판하고 있는 '단순 반복' 전략에 해당하므로 오히려 지문의 논지에 반한다.\n④번: 현재 시장 트렌드에 맞게 메시지를 조정하는 것은 마케팅 적응 전략에 해당하지만, 지문이 강조하는 가치 실천 및 행동적 일관성과는 거리가 멀다.\n⑤번: 경쟁사와의 시각적 정체성 차별화는 디자인·CI 전략에 해당하며, 지문이 논하는 행동과 가치의 일치라는 핵심 주제와 맞지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0767",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Many people assume that the primary value of volunteering lies in the tangible outcomes it produces — meals served, houses built, or trees planted. While these results are certainly meaningful, they often overshadow a more profound dimension of volunteer work. When individuals step into unfamiliar environments and engage with people whose lives differ drastically from their own, they are confronted with perspectives that challenge their existing assumptions about the world. A college student tutoring children in an underprivileged neighborhood, for instance, may begin to question the meritocratic narratives she has long taken for granted. A retired executive helping refugees navigate bureaucratic systems may come to recognize privileges he never knew he possessed. In this sense, volunteering does not simply transfer resources from those who have to those who lack; rather, it ________. This internal shift, though invisible and difficult to measure, is arguably what sustains a volunteer's commitment over time and ultimately reshapes the broader social fabric in ways that material contributions alone cannot.",
+    "given_sentence": null,
+    "choices": [
+      "① reinforces the volunteer's pre-existing worldview through repeated exposure",
+      "② replaces institutional responsibility with individual moral obligation",
+      "③ fundamentally restructures the volunteer's understanding of social reality",
+      "④ diminishes the significance of professional expertise in community development",
+      "⑤ provides emotional rewards that compensate for the lack of financial incentives"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n많은 사람들은 자원봉사의 주된 가치가 그것이 만들어 내는 가시적인 결과 — 제공된 식사, 지어진 집, 심어진 나무 — 에 있다고 가정한다. 이러한 결과물이 분명히 의미 있기는 하지만, 그것들은 자원봉사의 더 심오한 차원을 가리는 경우가 많다. 개인이 낯선 환경에 발을 들이고 자신의 삶과 크게 다른 삶을 사는 사람들과 교류할 때, 그들은 세상에 대한 기존의 가정에 도전하는 관점과 마주하게 된다. 예를 들어, 소외 지역의 아이들을 가르치는 대학생은 오랫동안 당연시해 온 능력주의적 서사에 의문을 품기 시작할 수 있다. 난민들이 관료 체계를 헤쳐 나가도록 돕는 은퇴한 경영자는 자신이 가지고 있는지도 몰랐던 특권을 인식하게 될 수 있다. 이런 의미에서, 자원봉사는 단순히 가진 자로부터 없는 자에게 자원을 이전하는 것이 아니라, 오히려 자원봉사자의 사회적 현실에 대한 이해를 근본적으로 재구성한다. 이러한 내면의 변화는 눈에 보이지 않고 측정하기 어렵지만, 자원봉사자의 헌신을 시간이 지나도 지속시키고 궁극적으로 물질적 기여만으로는 불가능한 방식으로 더 넓은 사회 구조를 재형성하는 것은 바로 이 변화라고 할 수 있다.\n\n[주요 어휘]\ntangible : 가시적인, 실체가 있는\novershadow : 가리다, 무색하게 하다\nprofound : 심오한\nconfront : 마주하게 하다, 직면시키다\nmeritocratic : 능력주의적인\nnarrative : 서사, 이야기\nprivilege : 특권\nbureaucratic : 관료적인\nrestructure : 재구성하다\nsocial fabric : 사회 구조\n\n[해설]\n지문은 자원봉사의 가치가 가시적 결과물(식사 제공, 집 건축 등)에만 있는 것이 아니라, 봉사자가 낯선 환경과 다른 삶을 사는 사람들을 만나면서 기존의 세계관과 가정에 도전받게 되는 '내면의 변화'에 있다고 논증한다. 대학생이 능력주의 서사를 의심하게 되고, 은퇴 경영자가 자신의 특권을 인식하게 되는 구체적 사례가 이를 뒷받침한다. 따라서 빈칸에는 '자원봉사자의 사회적 현실에 대한 이해를 근본적으로 재구성한다'는 ③이 적절하다.\n\n[오답 해설]\n①번: 지문은 기존 세계관이 '강화(reinforce)'되는 것이 아니라 '도전받고 변화한다'고 서술하므로 지문 논리와 정반대이다.\n②번: 제도적 책임과 개인의 도덕적 의무 간의 대체 관계는 지문에서 전혀 다루지 않는 내용이다.\n④번: 전문적 역량의 중요성을 약화시킨다는 내용은 지문의 논지(내면적 인식 변화)와 무관하다.\n⑤번: 감정적 보상이나 금전적 보상의 부재는 지문에서 논의되지 않으며, 지문의 핵심인 '인식의 전환'과는 다른 차원의 이야기이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0768",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Legal systems are often praised for their commitment to treating all individuals equally under the law. However, the mere existence of uniform rules does not guarantee that justice is served. A law that applies identically to every citizen may still produce profoundly unequal outcomes when the citizens themselves occupy vastly different social and economic positions. For instance, a fixed monetary fine carries a negligible burden for a wealthy individual, yet it can be devastating for someone living in poverty. In this sense, formal equality — the principle that the same rule applies to everyone — can paradoxically become a vehicle for injustice. True justice, therefore, requires more than consistency in the application of rules; it demands that the law ________. This is why many modern legal theorists argue that equity, rather than mere uniformity, should be the guiding principle of a just legal system. Without acknowledging the diverse circumstances of those subject to the law, a legal system risks perpetuating the very inequalities it claims to resolve.",
+    "given_sentence": null,
+    "choices": [
+      "① impose identical penalties regardless of individual circumstances",
+      "② prioritize procedural efficiency over substantive fairness",
+      "③ maintain strict neutrality by ignoring socioeconomic factors",
+      "④ take into account the real conditions of the people it governs",
+      "⑤ eliminate judicial discretion to ensure predictable outcomes"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n법 체계는 흔히 법 앞에 모든 개인을 평등하게 대우한다는 점에서 칭찬받는다. 그러나 획일적인 규칙이 존재한다는 것만으로 정의가 실현된다고 보장할 수는 없다. 모든 시민에게 동일하게 적용되는 법이라 하더라도, 시민들 자체가 매우 다른 사회적·경제적 위치를 점하고 있을 때에는 심각하게 불평등한 결과를 낳을 수 있다. 예를 들어, 고정된 금전적 벌금은 부유한 개인에게는 무시할 만한 부담이지만, 빈곤 속에 사는 사람에게는 치명적일 수 있다. 이러한 의미에서 형식적 평등 — 같은 규칙이 모든 사람에게 적용된다는 원칙 — 은 역설적으로 불의의 수단이 될 수 있다. 따라서 진정한 정의는 규칙 적용의 일관성 이상을 요구한다. 즉, 법이 ________할 것을 요구한다. 이것이 바로 많은 현대 법학 이론가들이 단순한 균일성이 아니라 형평성이 정의로운 법 체계의 지도 원리가 되어야 한다고 주장하는 이유이다. 법의 적용을 받는 사람들의 다양한 상황을 인정하지 않으면, 법 체계는 자신이 해결하겠다고 주장하는 바로 그 불평등을 영속시킬 위험이 있다.\n\n[주요 어휘]\nuniform : 획일적인, 동일한\nnegligible : 무시할 만한\ndevastating : 치명적인, 파괴적인\nformal equality : 형식적 평등\nparadoxically : 역설적으로\nvehicle : 수단, 매개체\nequity : 형평성\nsubstantive : 실질적인\njudicial discretion : 사법 재량\nperpetuate : 영속시키다\n\n[해설]\n지문은 형식적 평등(모든 사람에게 동일한 규칙 적용)이 오히려 불의를 초래할 수 있다고 주장하며, 진정한 정의를 위해서는 법이 사람들의 실제 조건과 상황을 고려해야 한다고 논증한다. 빈칸 앞에서 '규칙 적용의 일관성 이상을 요구한다'고 했고, 빈칸 뒤에서는 '형평성(equity)'과 '다양한 상황의 인정'을 강조하므로, 빈칸에는 '법이 적용 대상인 사람들의 실제 조건을 고려해야 한다'는 ④번이 들어가야 한다.\n\n[오답 해설]\n①번: '개인의 상황에 관계없이 동일한 처벌을 부과해야 한다'는 지문이 비판하는 형식적 평등과 같은 입장이므로 지문의 논지와 정반대이다.\n②번: '실질적 공정성보다 절차적 효율성을 우선시해야 한다'는 지문에서 다루는 내용과 무관하며, 오히려 실질적 공정성을 강조하는 지문의 논지에 반한다.\n③번: '사회경제적 요인을 무시함으로써 엄격한 중립성을 유지해야 한다'는 지문이 비판하는 형식적 평등의 또 다른 표현이므로 지문 논지와 반대이다.\n⑤번: '예측 가능한 결과를 보장하기 위해 사법 재량을 없애야 한다'는 지문에서 논의되지 않은 내용이며, 개별 상황을 고려해야 한다는 지문의 주장과 오히려 충돌한다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0769",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Memory is often compared to a storage system, a mental warehouse where experiences are filed away for later retrieval. However, this metaphor is fundamentally misleading. Unlike a warehouse, the human mind does not preserve experiences in their original form; rather, it continuously reconstructs them. Each time we recall an event, we unknowingly reshape it, blending fragments of the original experience with our current beliefs, emotions, and contextual cues. What we remember, then, is not so much a faithful record as an evolving narrative. Forgetting, in this light, is not merely a failure of the system but a vital cognitive function. By discarding details that no longer serve our present needs, the brain prevents an overwhelming flood of irrelevant information from paralyzing our decision-making. In other words, the selective erosion of memory ________. Without this process, we would be trapped in an ever-expanding archive of trivial details, unable to extract the general patterns and lessons that allow us to adapt to new situations and act with clarity.",
+    "given_sentence": null,
+    "choices": [
+      "① distorts our understanding of past experiences beyond repair",
+      "② demonstrates the brain's inability to process complex information",
+      "③ reflects a gradual decline in cognitive performance over time",
+      "④ interferes with our capacity to form meaningful new memories",
+      "⑤ enables us to think and respond more efficiently in the present"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n기억은 흔히 저장 시스템, 즉 경험들이 나중에 꺼내 쓸 수 있도록 보관되는 정신적 창고에 비유된다. 그러나 이 비유는 근본적으로 오해의 소지가 있다. 창고와 달리, 인간의 마음은 경험을 원래 형태 그대로 보존하지 않으며, 오히려 끊임없이 재구성한다. 우리가 어떤 사건을 떠올릴 때마다, 우리는 무의식적으로 그것을 재형성하며, 원래 경험의 단편들을 현재의 믿음, 감정, 맥락적 단서와 혼합한다. 따라서 우리가 기억하는 것은 충실한 기록이라기보다 진화하는 서사에 가깝다. 이런 관점에서 망각은 단순히 시스템의 실패가 아니라 중요한 인지 기능이다. 현재의 필요에 더 이상 부합하지 않는 세부 사항을 버림으로써, 뇌는 무관한 정보의 압도적인 홍수가 우리의 의사결정을 마비시키는 것을 방지한다. 다시 말해, 기억의 선택적 소멸은 우리가 현재에 더 효율적으로 사고하고 반응할 수 있게 해준다. 이 과정이 없다면, 우리는 사소한 세부 사항들로 끊임없이 팽창하는 기록에 갇혀, 새로운 상황에 적응하고 명확하게 행동할 수 있게 해주는 일반적 패턴과 교훈을 추출하지 못할 것이다.\n\n[주요 어휘]\nretrieval : 검색, 인출\nreconstruct : 재구성하다\nreshape : 재형성하다\ncontextual cues : 맥락적 단서\nfaithful record : 충실한 기록\nevolving narrative : 진화하는 서사\ncognitive function : 인지 기능\ndiscard : 버리다\nparalyze : 마비시키다\nselective erosion : 선택적 소멸\narchive : 기록 보관소\ntrivial : 사소한\nextract : 추출하다\n\n[해설]\n지문은 망각이 단순한 결함이 아니라 '중요한 인지 기능(a vital cognitive function)'이라고 주장한다. 불필요한 정보를 버림으로써 뇌가 의사결정의 마비를 방지한다고 설명하고, 빈칸 뒤 문장에서 이 과정이 없으면 사소한 세부 사항에 갇혀 일반적 패턴을 추출하지 못한다고 부연한다. 따라서 빈칸에는 '기억의 선택적 소멸이 현재 시점에서 더 효율적으로 사고하고 반응할 수 있게 해준다'는 ⑤가 가장 적절하다.\n\n[오답 해설]\n①번: '과거 경험에 대한 이해를 회복 불가능하게 왜곡한다'는 내용은 지문이 망각을 긍정적 기능으로 보는 논지와 정반대이다.\n②번: '뇌가 복잡한 정보를 처리하지 못함을 보여준다'는 것은 지문이 망각을 뇌의 적응적·기능적 과정으로 설명하는 것과 모순된다.\n③번: '시간에 따른 인지 능력의 점진적 쇠퇴를 반영한다'는 노화나 퇴행에 초점을 맞춘 것으로, 지문에서 망각을 적응적 기능으로 보는 논지와 맞지 않는다.\n④번: '의미 있는 새로운 기억을 형성하는 능력을 방해한다'는 것은 망각을 부정적으로 보는 관점이므로 지문의 논지와 반대이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0770",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Social media platforms are often praised for connecting people across the globe, yet a growing body of research suggests that their most profound effect lies not in bridging distances but in reshaping how individuals perceive themselves. When users scroll through curated feeds filled with idealized images and carefully crafted narratives, they unconsciously begin to measure their own lives against these polished representations. Over time, this constant comparison does not simply produce momentary dissatisfaction; it fundamentally ________. People gradually internalize the metrics of likes, shares, and follower counts as legitimate indicators of personal worth, replacing more stable sources of self-evaluation such as lived experience, close relationships, and intrinsic values. What makes this shift particularly insidious is that users rarely recognize it is happening. The platform interface feels neutral — a simple mirror reflecting the social world — when in reality it functions as a lens that distorts the criteria by which people judge both themselves and others. In this way, social media does not merely influence mood; it reconstructs the very framework through which identity is understood.",
+    "given_sentence": null,
+    "choices": [
+      "① alters the internal standards by which people define their own value",
+      "② encourages users to build stronger offline communities for support",
+      "③ provides individuals with more accurate information about social norms",
+      "④ diminishes the amount of time people spend engaging with digital content",
+      "⑤ strengthens the ability to distinguish authentic experiences from fabricated ones"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n소셜 미디어 플랫폼은 전 세계 사람들을 연결해 준다는 점에서 종종 칭찬을 받지만, 점점 늘어나는 연구들은 소셜 미디어의 가장 심대한 효과가 거리를 좁히는 데 있는 것이 아니라 개인이 자기 자신을 인식하는 방식을 재구성하는 데 있다고 시사한다. 사용자들이 이상화된 이미지와 정교하게 가공된 서사로 가득한 큐레이션된 피드를 스크롤할 때, 그들은 무의식적으로 자신의 삶을 이러한 세련된 표현들과 비교하기 시작한다. 시간이 지남에 따라, 이러한 끊임없는 비교는 단순히 일시적인 불만족을 낳는 데 그치지 않고, 근본적으로 사람들이 자신의 가치를 규정하는 내적 기준 자체를 변화시킨다. 사람들은 점차 '좋아요', '공유', '팔로워 수'와 같은 지표를 개인적 가치의 정당한 척도로 내면화하며, 실제 경험, 친밀한 관계, 내재적 가치관 등 보다 안정적인 자기 평가의 원천을 대체하게 된다. 이러한 변화가 특히 교활한 이유는 사용자들이 그것이 일어나고 있다는 사실을 거의 인식하지 못한다는 점이다. 플랫폼의 인터페이스는 사회적 세계를 반영하는 단순한 거울처럼 중립적으로 느껴지지만, 실제로는 사람들이 자신과 타인을 판단하는 기준을 왜곡하는 렌즈로 기능한다. 이런 식으로 소셜 미디어는 단순히 기분에 영향을 미치는 것이 아니라, 정체성을 이해하는 바로 그 틀 자체를 재구성한다.\n\n[주요 어휘]\nprofound : 심오한, 심대한\ncurated : 큐레이션된, 선별된\nidealized : 이상화된\ncrafted : 정교하게 만든\nrepresentation : 표현, 묘사\ninternalize : 내면화하다\nmetric : 지표, 척도\nlegitimate : 정당한\nintrinsic : 내재적인, 본질적인\ninsidious : 교활한, 서서히 퍼지는\nneutral : 중립적인\ndistort : 왜곡하다\nframework : 틀, 체계\n\n[해설]\n지문은 소셜 미디어의 지속적인 비교 행위가 일시적 불만족을 넘어 보다 근본적인 변화를 초래한다는 논리를 전개하고 있다. 빈칸 뒤의 문장에서 사람들이 '좋아요'와 '팔로워 수' 같은 외적 지표를 개인 가치의 척도로 내면화하고, 기존의 안정적인 자기 평가 기준을 대체한다고 구체적으로 설명하고 있으므로, 빈칸에는 '사람들이 자신의 가치를 규정하는 내적 기준 자체를 변화시킨다'는 ①번이 가장 적절하다.\n\n[오답 해설]\n①번: (정답) 지문의 핵심 논지와 정확히 부합한다.\n②번: 오프라인 커뮤니티 구축을 장려한다는 내용은 지문에서 전혀 언급되지 않으며, 오히려 지문은 소셜 미디어의 부정적 영향에 초점을 맞추고 있다.\n③번: 소셜 미디어가 사회적 규범에 대해 더 정확한 정보를 제공한다는 것은 지문의 논지와 반대된다. 지문은 소셜 미디어가 현실을 왜곡하는 렌즈로 기능한다고 주장한다.\n④번: 디지털 콘텐츠에 소비하는 시간의 감소는 지문이 다루는 내용과 무관하다. 지문은 사용 시간이 아니라 자기 인식의 변화를 논하고 있다.\n⑤번: 진짜 경험과 가짜 경험을 구별하는 능력이 강화된다는 것은 지문의 논지와 정반대이다. 지문은 사용자들이 왜곡을 인식하지 못한다고 명시하고 있다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0771",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Professionals often assume that technical competence alone is sufficient to fulfill their occupational responsibilities. However, the essence of professional ethics extends far beyond the mastery of specific skills. A surgeon who performs a flawless operation but conceals a critical risk from the patient, or a lawyer who wins a case through deliberate manipulation of evidence, may appear successful on the surface, yet both fundamentally betray the trust placed in them. What distinguishes a true professional from a mere practitioner is not the ability to produce favorable outcomes, but ________. This is because professions, by their very nature, involve an asymmetry of knowledge between the professional and the client. The client, unable to fully evaluate the quality or integrity of the service provided, must rely on the professional's commitment to ethical standards. When this commitment erodes, the entire framework of professional practice collapses, regardless of how impressive the results may seem. In this sense, professional ethics is not an external constraint imposed upon one's work but the very foundation upon which professional legitimacy rests.",
+    "given_sentence": null,
+    "choices": [
+      "① the capacity to adapt to rapidly changing industry standards",
+      "② the willingness to uphold moral principles even at the cost of success",
+      "③ the pursuit of personal excellence through continuous self-improvement",
+      "④ the talent for balancing competing interests of multiple stakeholders",
+      "⑤ the courage to challenge institutional authority when outcomes are uncertain"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n전문가들은 흔히 기술적 역량만으로 직업적 책임을 다할 수 있다고 가정한다. 그러나 직업윤리의 본질은 특정 기술의 숙달을 훨씬 넘어선다. 완벽한 수술을 집도하면서도 환자에게 중대한 위험을 숨기는 외과의사나, 증거를 의도적으로 조작하여 소송에서 이기는 변호사는 표면적으로는 성공한 것처럼 보일 수 있지만, 둘 다 자신에게 부여된 신뢰를 근본적으로 배반하는 것이다. 진정한 전문가를 단순한 기술자와 구별하는 것은 유리한 결과를 만들어내는 능력이 아니라, 성공을 희생하더라도 도덕적 원칙을 지키려는 의지이다. 이는 전문직이 본질적으로 전문가와 의뢰인 사이의 지식 비대칭을 수반하기 때문이다. 의뢰인은 제공되는 서비스의 질이나 진실성을 충분히 평가할 수 없으므로, 전문가의 윤리적 기준에 대한 헌신에 의존할 수밖에 없다. 이 헌신이 약해지면, 결과가 아무리 인상적으로 보이더라도 전문직 실천의 전체 체계가 붕괴된다. 이런 의미에서 직업윤리는 업무에 외부적으로 부과된 제약이 아니라 전문직의 정당성이 놓이는 바로 그 토대이다.\n\n[주요 어휘]\ntechnical competence : 기술적 역량\noccupational responsibilities : 직업적 책임\nconceal : 숨기다\nmanipulation : 조작\nbetray : 배반하다\nasymmetry : 비대칭\nintegrity : 진실성, 도덕적 완전성\nerode : 약해지다, 침식되다\nconstraint : 제약\nlegitimacy : 정당성\n\n[해설]\n지문은 기술적으로 뛰어난 결과를 내더라도 윤리적 원칙을 저버리면 진정한 전문가가 아니라는 논리를 전개하고 있다. 외과의사와 변호사의 사례에서 '성공적 결과'에도 불구하고 신뢰를 배반한 경우를 제시하며, 빈칸 뒤에서도 지식 비대칭 상황에서 윤리적 기준에 대한 헌신이 핵심임을 강조한다. 따라서 빈칸에는 '성공을 희생하더라도 도덕적 원칙을 지키려는 의지'가 들어가야 문맥상 자연스럽다.\n\n[오답 해설]\n①번: 변화하는 산업 기준에 적응하는 능력은 지문에서 논의하는 윤리적 원칙 준수와 무관하며, 지문의 핵심 대립 구도(결과 vs. 도덕적 원칙)와 맞지 않는다.\n②번: (정답) 성공을 희생하더라도 도덕적 원칙을 지키려는 의지 — 지문의 논리 흐름과 정확히 일치한다.\n③번: 지속적 자기계발을 통한 개인적 탁월성 추구는 기술적 역량의 연장선에 해당하며, 지문은 오히려 기술적 역량만으로는 부족하다고 주장하므로 적절하지 않다.\n④번: 다양한 이해관계자의 이익 균형은 지문에서 다루는 주제가 아니며, 핵심 논점인 도덕적 원칙 준수와 직접적 관련이 없다.\n⑤번: 제도적 권위에 도전하는 용기는 지문의 논점과 다르다. 지문은 외부 권위가 아닌 전문가 자신의 내적 윤리적 헌신을 강조하고 있다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0772",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Biodiversity is often celebrated for the sheer richness of species it encompasses, yet its true significance lies in something far more functional. Each species in an ecosystem does not exist in isolation; rather, it participates in a web of interactions — predation, pollination, decomposition, nutrient cycling — that collectively sustain the conditions life depends on. When a single species disappears, the immediate effect may seem negligible, much like removing one rivet from an airplane wing. However, as more species are lost, the cumulative damage weakens the entire structure until a critical threshold is crossed and the system collapses. What makes biodiversity irreplaceable, therefore, is not merely the number of species present but ________. A forest with a hundred tree species that perform overlapping ecological roles can withstand disturbances that would devastate a monoculture plantation of far greater density. In this sense, the value of biodiversity is best understood not as a catalog of living forms but as an insurance policy written in the language of ecological interdependence.",
+    "given_sentence": null,
+    "choices": [
+      "① the aesthetic and cultural value each organism provides to human societies",
+      "② the genetic uniformity that allows species to adapt to rapid environmental shifts",
+      "③ the complex network of functional relationships those species maintain",
+      "④ the total population size of dominant species within a given habitat",
+      "⑤ the geographical distribution of organisms across diverse climate zones"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n생물다양성은 흔히 그것이 포괄하는 종의 풍부함 자체로 칭송받지만, 그 진정한 중요성은 훨씬 더 기능적인 것에 있다. 생태계의 각 종은 고립되어 존재하지 않으며, 오히려 포식, 수분(꽃가루 매개), 분해, 영양소 순환 등 생명이 의존하는 조건을 총체적으로 유지하는 상호작용의 그물망에 참여한다. 하나의 종이 사라질 때 즉각적인 영향은 미미해 보일 수 있는데, 이는 마치 비행기 날개에서 리벳 하나를 제거하는 것과 같다. 그러나 더 많은 종이 사라지면 누적된 피해가 전체 구조를 약화시키고, 결국 임계점을 넘어 시스템이 붕괴한다. 따라서 생물다양성을 대체 불가능하게 만드는 것은 단순히 존재하는 종의 수가 아니라 ________이다. 겹치는 생태적 역할을 수행하는 백 가지 나무 종이 있는 숲은 훨씬 더 높은 밀도의 단일 경작 농장을 황폐화시킬 교란도 견딜 수 있다. 이런 의미에서 생물다양성의 가치는 생물 형태의 목록이 아니라 생태적 상호의존성의 언어로 쓰인 보험 증서로 이해하는 것이 가장 적절하다.\n\n[주요 어휘]\nsheer : 순전한, 엄청난\nencompass : 포괄하다, 아우르다\npredation : 포식\npollination : 수분, 꽃가루 매개\ndecomposition : 분해\nnutrient cycling : 영양소 순환\nnegligible : 무시할 수 있는, 미미한\nrivet : 리벳(금속 고정 장치)\ncumulative : 누적되는\nthreshold : 임계점, 한계점\nirreplaceable : 대체 불가능한\noverlapping : 겹치는\nmonoculture : 단일 경작\ndevastating : 황폐화시키는\ninterdependence : 상호의존성\n\n[해설]\n지문은 생물다양성의 진정한 가치가 단순한 종의 수(number)가 아니라 종들 사이의 기능적 상호작용 관계에 있다고 주장한다. 빈칸 앞에 'not merely the number of species present but'이라는 대조 구문이 있으므로, 빈칸에는 '종의 수'와 대비되는 개념이 와야 한다. 지문 전반에서 포식·수분·분해·영양소 순환 등 종 간 상호작용의 그물망을 강조하고, 마지막에 'ecological interdependence(생태적 상호의존성)'라는 표현으로 마무리하므로, 정답은 ③ '그 종들이 유지하는 기능적 관계의 복잡한 네트워크'이다.\n\n[오답 해설]\n①번: 심미적·문화적 가치는 지문에서 전혀 언급되지 않으며, 지문의 핵심인 생태적 기능과 무관하다.\n②번: 유전적 균일성(genetic uniformity)은 오히려 생물다양성의 반대 개념이며, 지문은 다양성과 기능적 중복을 강조한다.\n④번: 우점종의 총 개체 수는 지문의 논지와 반대된다. 지문은 개체 수나 밀도가 아닌 종 간 관계의 중요성을 강조한다.\n⑤번: 지리적 분포는 지문에서 다루는 주제가 아니며, 생태적 상호작용 네트워크라는 핵심 논지와 맞지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0773",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "As artificial intelligence systems become increasingly autonomous in their decision-making, a fundamental ethical challenge arises: these systems often operate as 'black boxes,' producing outcomes whose underlying reasoning remains opaque even to their designers. This opacity is particularly troubling when AI is deployed in high-stakes domains such as criminal sentencing, medical diagnosis, or loan approval, where individuals' lives may be profoundly affected. Some argue that as long as an AI system produces statistically accurate results, its internal logic need not be fully transparent. However, this view neglects a crucial dimension of ethical responsibility. When a human judge delivers a verdict, the reasoning must be articulated and subject to scrutiny, appeal, and public debate. Accountability, in other words, depends not merely on the correctness of an outcome but on the ability to trace and challenge the process by which it was reached. Therefore, the central ethical imperative in AI governance is not simply to ensure that algorithms perform well, but to guarantee that ________. Without this, the very foundation of justice — the right to understand and contest decisions that affect one's fate — is eroded beyond repair.",
+    "given_sentence": null,
+    "choices": [
+      "① AI developers prioritize commercial efficiency over social impact",
+      "② algorithmic outputs reflect the statistical norms of existing datasets",
+      "③ human oversight is replaced by more sophisticated machine learning models",
+      "④ the path from data to decision remains open to meaningful human examination",
+      "⑤ technological innovation continues to accelerate without regulatory constraints"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n인공지능 시스템이 의사결정에서 점점 더 자율적으로 되어감에 따라, 근본적인 윤리적 과제가 발생한다. 이러한 시스템은 흔히 '블랙박스'로 작동하여, 설계자조차 그 근본적인 추론 과정을 알 수 없는 결과물을 산출한다. 이러한 불투명성은 AI가 형사 선고, 의료 진단, 대출 승인과 같이 개인의 삶에 심대한 영향을 미칠 수 있는 고위험 영역에 배치될 때 특히 우려된다. 일부는 AI 시스템이 통계적으로 정확한 결과를 산출하는 한, 내부 논리가 완전히 투명할 필요는 없다고 주장한다. 그러나 이러한 견해는 윤리적 책임의 중요한 차원을 간과한다. 인간 판사가 판결을 내릴 때, 그 추론은 명확히 표현되어야 하며 검토, 항소, 공적 토론의 대상이 되어야 한다. 즉, 책임이란 결과의 정확성뿐 아니라 그 결과에 도달한 과정을 추적하고 이의를 제기할 수 있는 능력에 달려 있다. 따라서 AI 거버넌스에서 핵심적인 윤리적 명령은 단순히 알고리즘이 잘 작동하도록 보장하는 것이 아니라, 데이터에서 결정에 이르는 경로가 의미 있는 인간의 검토에 열려 있도록 보장하는 것이다. 이것이 없다면, 정의의 근간 — 자신의 운명에 영향을 미치는 결정을 이해하고 이의를 제기할 권리 — 이 회복 불가능하게 훼손된다.\n\n[주요 어휘]\nautonomous : 자율적인\nopaque : 불투명한\nhigh-stakes : 위험부담이 큰\nscrutiny : 면밀한 검토\naccountability : 책임(성)\nimperative : 명령, 필수 사항\nerode : 침식하다, 훼손하다\narticulate : 명확히 표현하다\ngovernance : 거버넌스, 관리 체계\ncontest : 이의를 제기하다\n\n[해설]\n지문은 AI의 '블랙박스' 문제를 다루면서, 결과의 정확성만으로는 충분하지 않으며 그 결정 과정이 추적 가능하고 검토 가능해야 한다는 논리를 전개하고 있다. 인간 판사의 예시를 통해 '과정의 투명성과 검토 가능성'이 핵심임을 강조하고, 마지막 문장에서도 '결정을 이해하고 이의를 제기할 권리'를 언급하므로, 빈칸에는 '데이터에서 결정까지의 경로가 의미 있는 인간의 검토에 열려 있어야 한다'는 ④번이 가장 적절하다.\n\n[오답 해설]\n①번: AI 개발자가 사회적 영향보다 상업적 효율성을 우선시해야 한다는 내용은 지문의 윤리적 책임 강조와 정반대이므로 오답이다.\n②번: 알고리즘 결과가 기존 데이터셋의 통계적 규범을 반영해야 한다는 것은 지문이 비판하는 '결과의 정확성만으로 충분하다'는 입장과 유사하며, 과정의 투명성이라는 핵심 논지와 무관하다.\n③번: 인간의 감독을 더 정교한 기계학습 모델로 대체해야 한다는 것은 지문이 강조하는 인간의 검토와 이의 제기 권리에 정면으로 반하므로 오답이다.\n⑤번: 규제 없이 기술 혁신이 계속 가속화되어야 한다는 것은 지문이 주장하는 AI 거버넌스와 윤리적 책임의 필요성에 모순되므로 오답이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0774",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "In classical mechanics, Newton's third law states that every action has an equal and opposite reaction. While this principle seems straightforward in everyday experience — a swimmer pushes water backward and moves forward — its deeper implications reveal something profound about the nature of physical interactions. Forces never exist in isolation; they always emerge as mutual exchanges between two bodies. A common misconception is that the action and reaction forces cancel each other out, thereby preventing any motion from occurring. However, this overlooks a critical detail: the two forces act on different objects. When a person stands on the ground, gravity pulls the person downward while the ground exerts a normal force upward on the person. These forces balance on the person's body, but the reaction to the person's weight — the gravitational pull the person exerts on the Earth — acts on the Earth itself. This distinction clarifies that Newton's third law does not imply a universe frozen in equilibrium, but rather guarantees that ________.",
+    "given_sentence": null,
+    "choices": [
+      "① forces within a single body always reach a state of balance",
+      "② motion is impossible unless external energy is continuously supplied",
+      "③ gravitational attraction only operates between objects of similar mass",
+      "④ the total force in any interaction is distributed equally among all objects",
+      "⑤ every interaction is reciprocal, with each participant both exerting and experiencing force"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n고전 역학에서 뉴턴의 제3법칙은 모든 작용에는 크기가 같고 방향이 반대인 반작용이 있다고 명시한다. 이 원리는 일상적인 경험에서 단순해 보이지만 — 수영하는 사람이 물을 뒤로 밀면 앞으로 나아가는 것처럼 — 그 깊은 함의는 물리적 상호작용의 본질에 대해 심오한 것을 보여준다. 힘은 결코 단독으로 존재하지 않으며, 항상 두 물체 사이의 상호 교환으로 나타난다. 흔한 오해는 작용과 반작용 힘이 서로 상쇄되어 어떠한 운동도 일어나지 못하게 한다는 것이다. 그러나 이는 중요한 세부 사항을 간과한 것이다: 두 힘은 서로 다른 물체에 작용한다. 사람이 땅 위에 서 있을 때, 중력은 사람을 아래로 당기고 지면은 사람에게 위쪽으로 수직항력을 가한다. 이 힘들은 사람의 몸에서 균형을 이루지만, 사람의 무게에 대한 반작용 — 사람이 지구에 가하는 중력적 당김 — 은 지구 자체에 작용한다. 이 구분은 뉴턴의 제3법칙이 평형 상태로 얼어붙은 우주를 의미하는 것이 아니라, 모든 상호작용이 상호적이며 각 참여자가 힘을 가하는 동시에 힘을 받는다는 것을 보장한다는 점을 명확히 한다.\n\n[주요 어휘]\nclassical mechanics : 고전 역학\naction and reaction : 작용과 반작용\nmutual exchange : 상호 교환\nmisconception : 오해, 잘못된 개념\ncancel out : 상쇄하다\nnormal force : 수직항력(법선력)\nequilibrium : 평형, 균형\nreciprocal : 상호적인\nexert : (힘을) 가하다\n\n[해설]\n지문은 뉴턴의 제3법칙(작용-반작용의 법칙)의 핵심 의미를 설명하고 있다. 지문에서 힘은 항상 두 물체 사이의 '상호 교환(mutual exchange)'으로 나타나며, 작용과 반작용이 서로 다른 물체에 작용한다는 점을 강조한다. 빈칸 앞에서 '평형 상태로 얼어붙은 우주가 아니라(not a universe frozen in equilibrium)'라고 했으므로, 빈칸에는 뉴턴 제3법칙이 실제로 보장하는 바가 들어가야 한다. ⑤번 '모든 상호작용은 상호적이며, 각 참여자가 힘을 가하는 동시에 힘을 경험한다'가 지문의 핵심 논리와 정확히 부합한다.\n\n[오답 해설]\n①번: '단일 물체 내의 힘이 항상 균형 상태에 도달한다'는 내용은 지문의 핵심이 아니다. 지문은 두 물체 간의 상호작용을 논하고 있으며, 단일 물체 내부의 힘 균형은 주제와 무관하다.\n②번: '외부 에너지가 지속적으로 공급되지 않으면 운동이 불가능하다'는 뉴턴 제3법칙과 관련이 없으며, 에너지 공급에 대한 언급은 지문에 전혀 없다.\n③번: '중력적 인력은 비슷한 질량의 물체 사이에서만 작용한다'는 물리학적으로 틀린 진술이며, 지문에서도 사람과 지구(질량이 크게 다른 물체)의 상호 중력을 예로 들고 있으므로 지문 논리에 반한다.\n④번: '모든 상호작용에서 전체 힘이 모든 물체에 균등하게 분배된다'는 뉴턴 제3법칙의 의미를 왜곡한 것이다. 힘이 '균등 분배'되는 것이 아니라 두 물체 사이에서 크기가 같고 방향이 반대인 쌍으로 존재하는 것이다.\n⑤번(정답): 지문 전체의 논지 — 힘은 상호 교환이며, 작용과 반작용은 서로 다른 물체에 작용한다는 점 — 를 정확히 요약한 선지이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0775",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "One of the most persistent illusions in human thought is the belief that we arrive at our deepest convictions through purely rational deliberation. We like to imagine ourselves as impartial judges, weighing evidence and following arguments wherever they lead. Yet philosophers from Hume to Nietzsche have observed that reason often operates not as the master of our beliefs but as their servant. We feel drawn to a conclusion first — through temperament, upbringing, or emotional inclination — and only then construct an elaborate chain of logic to justify what we already hold to be true. This does not necessarily render our beliefs false, but it does reveal something humbling about the architecture of human understanding: that ________. The arguments we present to others, and even to ourselves, may be less like foundations supporting a building and more like scaffolding erected after the structure is already standing. Recognizing this tendency is not a cause for despair but rather the first step toward genuine intellectual honesty, for only by acknowledging the hidden springs of conviction can we begin to examine them critically.",
+    "given_sentence": null,
+    "choices": [
+      "① the reasons we give for our beliefs are often consequences rather than causes of them",
+      "② rational thinking is entirely incapable of leading us to any meaningful truth",
+      "③ emotional responses should always take priority over logical analysis",
+      "④ philosophical arguments are designed primarily to deceive others",
+      "⑤ the structure of human cognition makes objective knowledge permanently impossible"
+    ],
+    "answer": 0,
+    "explanation": "[지문 해석]\n인간 사고에서 가장 끈질기게 나타나는 환상 중 하나는, 우리가 가장 깊은 확신에 순전히 이성적 숙고를 통해 도달한다는 믿음이다. 우리는 스스로를 공정한 판관으로, 증거를 저울질하고 논증이 이끄는 곳 어디든 따라가는 존재로 상상하고 싶어 한다. 그러나 흄에서 니체에 이르는 철학자들은, 이성이 우리 믿음의 주인이 아니라 하인으로 작동하는 경우가 많다고 관찰해 왔다. 우리는 먼저 기질, 양육 환경, 또는 감정적 성향을 통해 어떤 결론에 끌리고, 그런 다음에야 이미 참이라고 여기는 것을 정당화하기 위해 정교한 논리 사슬을 구성한다. 이것이 반드시 우리의 믿음을 거짓으로 만드는 것은 아니지만, 인간 이해의 구조에 대해 겸허한 사실을 드러내 준다: 즉, 우리가 믿음에 대해 제시하는 이유는 그 믿음의 원인이라기보다 결과인 경우가 많다는 것이다. 우리가 타인에게, 그리고 심지어 자기 자신에게 제시하는 논증은 건물을 지탱하는 기초라기보다 건물이 이미 서 있은 후에 세워진 비계(발판)에 더 가까울 수 있다. 이러한 경향을 인식하는 것은 절망의 원인이 아니라 진정한 지적 정직함을 향한 첫걸음이다. 왜냐하면 확신의 숨겨진 원천을 인정해야만 비로소 그것을 비판적으로 검토할 수 있기 때문이다.\n\n[주요 어휘]\npersistent : 끈질긴, 지속적인\nconviction : 확신, 신념\ndeliberation : 숙고, 심사숙고\nimpartial : 공정한, 편견 없는\ntemperament : 기질, 성격\ninclination : 성향, 경향\nelaborate : 정교한, 정밀한\nrender : ~하게 만들다\nhumbling : 겸허하게 하는\nscaffolding : 비계, 발판\nintellectual honesty : 지적 정직함\n\n[해설]\n지문은 인간이 먼저 감정이나 기질에 의해 결론에 도달한 뒤, 이성을 사용해 그 결론을 사후적으로 정당화한다는 주장을 전개하고 있다. 빈칸 뒤에 나오는 비유(논증은 기초가 아니라 건물이 이미 선 뒤에 세워진 비계)가 이를 직접적으로 뒷받침한다. 따라서 빈칸에는 '우리가 믿음에 대해 제시하는 이유가 원인이 아니라 결과'라는 내용이 들어가야 하므로 ①번이 정답이다.\n\n[오답 해설]\n①번: 정답 — 지문의 핵심 논지와 정확히 일치한다.\n②번: 이성적 사고가 '전적으로(entirely)' 의미 있는 진리에 도달할 수 없다는 극단적 주장으로, 지문은 이성의 한계를 지적할 뿐 이성 자체를 완전히 부정하지 않는다.\n③번: 감정적 반응이 '항상(always)' 논리적 분석보다 우선해야 한다는 당위적 주장인데, 지문은 감정이 선행한다는 사실을 기술할 뿐 그것이 바람직하다고 주장하지 않는다.\n④번: 철학적 논증이 '주로 타인을 기만하기 위해' 설계되었다는 것은 지문의 논지를 왜곡한 것이다. 지문은 자기 기만의 가능성을 언급하지, 의도적 기만을 주장하지 않는다.\n⑤번: 객관적 지식이 '영구적으로 불가능하다'는 극단적 회의론으로, 지문 마지막에서 비판적 검토를 통한 지적 정직함의 가능성을 긍정하고 있으므로 맞지 않는다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0776",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Museums have long been regarded as repositories of knowledge, preserving artifacts and presenting them to the public. However, the traditional model of museum education — in which visitors passively absorb information from labels and guided tours — has increasingly been called into question. Contemporary educational theorists argue that genuine learning occurs not when individuals merely receive facts, but when they actively construct meaning through personal engagement with the material. In this light, progressive museums have begun redesigning their exhibits to encourage visitors to touch, manipulate, and experiment with objects rather than simply observe them behind glass. This shift reflects a deeper philosophical change: the recognition that a museum's educational value lies not in the volume of information it transmits, but in ________. When visitors are invited to ask their own questions, form hypotheses, and draw connections to their prior experiences, the museum transforms from a static archive into a dynamic space where knowledge is not delivered but co-created. Such participatory approaches have proven especially effective with younger audiences, who often struggle to engage with conventional display formats.",
+    "given_sentence": null,
+    "choices": [
+      "① the historical accuracy of the artifacts it houses",
+      "② the degree to which it empowers visitors to become active meaning-makers",
+      "③ the number of interactive technologies it incorporates into exhibitions",
+      "④ the authority of the curators who design its educational programs",
+      "⑤ the aesthetic quality of the space in which objects are displayed"
+    ],
+    "answer": 1,
+    "explanation": "[지문 해석]\n박물관은 오랫동안 지식의 보고(寶庫)로 여겨져 왔으며, 유물을 보존하고 이를 대중에게 제시해 왔다. 그러나 방문객이 안내문과 가이드 투어를 통해 수동적으로 정보를 흡수하는 전통적인 박물관 교육 모델은 점점 더 의문시되고 있다. 현대 교육 이론가들은 진정한 학습은 개인이 단순히 사실을 받아들일 때가 아니라, 자료와의 개인적인 참여를 통해 능동적으로 의미를 구성할 때 일어난다고 주장한다. 이러한 관점에서, 진보적인 박물관들은 방문객이 유리 너머로 단순히 관찰하는 것이 아니라 물체를 만지고, 조작하고, 실험해 보도록 장려하는 방향으로 전시를 재설계하기 시작했다. 이러한 변화는 더 깊은 철학적 변화를 반영한다. 즉, 박물관의 교육적 가치는 전달하는 정보의 양이 아니라 ________에 있다는 인식이다. 방문객이 스스로 질문하고, 가설을 세우며, 이전 경험과의 연결 고리를 만들도록 초대받을 때, 박물관은 정적인 보관소에서 지식이 전달되는 것이 아니라 공동으로 창출되는 역동적인 공간으로 변모한다. 이러한 참여적 접근 방식은 기존의 전시 형식에 몰입하기 어려운 어린 관람객에게 특히 효과적인 것으로 입증되었다.\n\n[주요 어휘]\nrepository : 보관소, 저장소\nartifact : 유물, 인공물\npassively : 수동적으로\nconstruct meaning : 의미를 구성하다\nmanipulate : 조작하다, 다루다\nco-create : 공동으로 창출하다\nparticipatory : 참여적인\nhypothesis : 가설\nstatic : 정적인, 고정된\nempower : 권한을 부여하다, 역량을 강화하다\n\n[해설]\n지문은 박물관 교육이 '정보의 수동적 전달'에서 '방문객의 능동적 의미 구성'으로 패러다임이 전환되고 있음을 논하고 있다. 빈칸 바로 앞에서 '전달하는 정보의 양이 아니라'라는 대조 구문이 제시되며, 빈칸 뒤에서는 방문객이 스스로 질문하고 가설을 세우며 경험과 연결 짓는 능동적 활동을 강조한다. 따라서 빈칸에는 방문객이 능동적으로 의미를 만들어가는 주체가 되도록 하는 정도, 즉 ②번 'the degree to which it empowers visitors to become active meaning-makers(방문객이 능동적 의미 창출자가 되도록 역량을 부여하는 정도)'가 들어가야 논리적으로 완결된다.\n\n[오답 해설]\n①번: 유물의 역사적 정확성은 지문의 핵심 논지인 '능동적 학습과 참여'와 관련이 없으며, 전통적 박물관 모델에 가까운 개념이다.\n③번: 인터랙티브 기술의 수는 수단에 불과하며, 지문이 강조하는 것은 기술 자체가 아니라 방문객의 능동적 의미 구성이라는 교육 철학적 전환이다.\n④번: 큐레이터의 권위는 오히려 지문이 비판하는 하향식(top-down) 교육 모델에 해당하므로 지문 논지와 반대된다.\n⑤번: 전시 공간의 미적 품질은 지문에서 전혀 다루지 않는 내용이며, 교육적 가치의 핵심 논점과 무관하다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0777",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Adolescence is often characterized as a period of heightened emotional turbulence, yet this very instability serves a crucial developmental function. As teenagers navigate unfamiliar social landscapes and encounter increasingly complex moral dilemmas, the emotional fluctuations they experience are not mere by-products of hormonal changes but active signals that guide their decision-making processes. When an adolescent feels intense shame after a social misstep, for instance, that discomfort encodes vital information about community norms and expectations. Similarly, the anxiety felt before a significant choice reflects the brain's attempt to weigh competing values that have not yet been fully integrated into a coherent identity. Researchers have found that adolescents who are encouraged to reflect on their emotional responses, rather than suppress them, tend to develop stronger capacities for empathy and moral reasoning in adulthood. In this sense, the emotional chaos of adolescence functions as ________, allowing young people to calibrate their internal moral compass through direct, often painful, engagement with the social world.",
+    "given_sentence": null,
+    "choices": [
+      "① a defensive mechanism that shields teenagers from lasting psychological harm",
+      "② a byproduct of incomplete neural development that fades with physical maturity",
+      "③ a necessary feedback system that shapes the formation of identity and values",
+      "④ an evolutionary remnant that no longer serves a purpose in modern society",
+      "⑤ a social construct largely influenced by cultural expectations of youth"
+    ],
+    "answer": 2,
+    "explanation": "[지문 해석]\n청소년기는 흔히 감정적 격동이 고조되는 시기로 묘사되지만, 바로 이 불안정성이 중요한 발달적 기능을 수행한다. 십 대들이 낯선 사회적 환경을 탐색하고 점점 더 복잡한 도덕적 딜레마에 직면할 때, 그들이 경험하는 감정적 변동은 단순히 호르몬 변화의 부산물이 아니라 의사결정 과정을 안내하는 능동적 신호이다. 예를 들어, 사회적 실수를 한 후 강한 수치심을 느끼는 청소년의 경우, 그 불편함은 공동체의 규범과 기대에 대한 중요한 정보를 담고 있다. 마찬가지로, 중요한 선택 앞에서 느끼는 불안감은 아직 일관된 정체성으로 완전히 통합되지 않은 경쟁하는 가치들을 뇌가 저울질하려는 시도를 반영한다. 연구자들은 감정적 반응을 억제하기보다 성찰하도록 격려받은 청소년들이 성인기에 더 강한 공감 능력과 도덕적 추론 능력을 발달시키는 경향이 있음을 발견했다. 이러한 의미에서, 청소년기의 감정적 혼란은 ________로서 기능하며, 젊은이들이 사회적 세계와의 직접적이고 종종 고통스러운 관여를 통해 내면의 도덕적 나침반을 조정할 수 있게 해 준다.\n\n[주요 어휘]\nturbulence : 격동, 혼란\nby-product : 부산물\nencode : (정보를) 담다, 부호화하다\ncompeting values : 경쟁하는 가치들\ncoherent : 일관된\ncalibrate : 조정하다, 보정하다\nmoral compass : 도덕적 나침반\nempathy : 공감\nmoral reasoning : 도덕적 추론\n\n[해설]\n지문은 청소년기의 감정적 불안정이 단순한 호르몬 부산물이 아니라 의사결정을 안내하는 '능동적 신호'라고 설명하며, 수치심·불안 등의 감정이 사회적 규범과 가치에 대한 정보를 제공한다고 논증한다. 또한 이러한 감정을 성찰하면 공감 능력과 도덕적 추론이 발달한다고 밝힌다. 따라서 빈칸에는 감정적 혼란이 정체성과 가치관 형성을 돕는 '필수적 피드백 체계'라는 ③번이 가장 적절하다.\n\n[오답 해설]\n①번: 지문은 감정적 혼란이 심리적 피해로부터 '보호'하는 방어 기제라고 말하지 않는다. 오히려 고통스러운 감정 경험 자체가 발달에 기여한다고 설명한다.\n②번: 지문은 감정적 변동이 미완성 신경 발달의 부산물이라는 견해를 명시적으로 반박하며, 그것이 능동적이고 기능적인 역할을 한다고 주장한다.\n④번: 지문은 감정적 혼란이 현대 사회에서도 사회적 세계와의 관여를 통해 도덕적 나침반을 조정하는 역할을 한다고 강조하므로, '더 이상 목적이 없는 진화적 잔재'라는 설명과 모순된다.\n⑤번: 지문은 문화적 기대에 의해 형성된 사회적 구성물이라는 관점을 다루지 않으며, 감정 반응의 생물학적·인지적 기능에 초점을 맞추고 있다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0778",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "When governments design disaster preparedness programs, they often focus on providing citizens with detailed technical information — evacuation routes, emergency supply lists, and survival protocols. The assumption is that well-informed individuals will act rationally when a crisis strikes. However, decades of research in disaster psychology reveal a strikingly different picture. During actual emergencies, people frequently ignore official warnings, refuse to evacuate, or fail to use the supplies they have stored. The problem is not a lack of knowledge but a lack of emotional rehearsal. Unless individuals have mentally and emotionally simulated the experience of being in danger, the information they possess remains abstract and disconnected from action. In other words, effective disaster preparedness requires not merely distributing information but ________. Communities that conduct realistic drills, encourage residents to visualize worst-case scenarios, and create shared narratives of past disasters consistently show higher survival rates — not because their members know more, but because their members have already felt the urgency before the ground begins to shake.",
+    "given_sentence": null,
+    "choices": [
+      "① eliminating the psychological fear associated with disasters",
+      "② replacing technical guidelines with simplified instructions",
+      "③ ensuring equal access to emergency resources for all citizens",
+      "④ bridging the gap between cognitive awareness and emotional readiness",
+      "⑤ increasing the frequency of official warning announcements"
+    ],
+    "answer": 3,
+    "explanation": "[지문 해석]\n정부가 재난 대비 프로그램을 설계할 때, 대피 경로, 비상 물자 목록, 생존 수칙 등 시민들에게 상세한 기술적 정보를 제공하는 데 초점을 맞추는 경우가 많다. 위기가 닥치면 충분한 정보를 가진 개인이 합리적으로 행동할 것이라는 가정이 깔려 있다. 그러나 수십 년간의 재난 심리학 연구는 놀랍도록 다른 그림을 보여준다. 실제 비상 상황에서 사람들은 공식 경고를 무시하거나, 대피를 거부하거나, 비축해 둔 물자를 사용하지 못하는 경우가 빈번하다. 문제는 지식의 부족이 아니라 감정적 리허설의 부족이다. 개인이 위험에 처한 경험을 정신적으로, 감정적으로 시뮬레이션하지 않는 한, 그들이 보유한 정보는 추상적이고 행동과 단절된 채로 남는다. 즉, 효과적인 재난 대비는 단순히 정보를 배포하는 것이 아니라 인지적 인식과 감정적 준비 태세 사이의 간극을 메우는 것을 필요로 한다. 현실적인 훈련을 실시하고, 주민들에게 최악의 시나리오를 시각화하도록 독려하며, 과거 재난에 대한 공유된 서사를 만드는 공동체는 일관되게 더 높은 생존율을 보이는데, 이는 그 구성원들이 더 많이 알아서가 아니라 땅이 흔들리기 전에 이미 그 절박함을 느껴 보았기 때문이다.\n\n[주요 어휘]\nevacuation route : 대피 경로\nprotocol : 수칙, 절차\nstrikingly : 놀랍도록, 현저히\nemotional rehearsal : 감정적 리허설\nsimulate : 시뮬레이션하다, 모의 체험하다\nabstract : 추상적인\ndrill : 훈련, 모의 훈련\nvisualize : 시각화하다\nurgency : 절박함, 긴박감\ncognitive awareness : 인지적 인식\n\n[해설]\n지문은 재난 대비에서 '정보 제공'만으로는 충분하지 않으며, 사람들이 실제로 행동으로 옮기려면 '감정적 리허설'이 수반되어야 한다는 논지를 펼치고 있다. 빈칸 바로 앞에 'not merely distributing information but'이라는 구문이 있으므로, 빈칸에는 정보 배포를 넘어서 필요한 것이 와야 한다. 지문의 핵심은 지식(인지적 인식)과 감정적 준비 태세 사이의 괴리가 문제라는 것이므로, ④ '인지적 인식과 감정적 준비 태세 사이의 간극을 메우는 것'이 정답이다.\n\n[오답 해설]\n①번: 지문은 심리적 두려움을 '제거'하라는 것이 아니라, 오히려 위험의 감정을 사전에 '경험'하도록 해야 한다고 주장하므로 지문의 논리와 반대된다.\n②번: 지문은 기술적 지침 자체가 문제가 아니라 그것이 감정적 체험과 연결되지 않는 것이 문제라고 말하므로, 지침을 단순화하는 것은 핵심 논지와 무관하다.\n③번: 비상 자원에 대한 평등한 접근은 사회 정의의 문제이지, 지문이 다루는 인지-감정 간극의 문제와는 관련이 없다.\n⑤번: 공식 경고 발표의 빈도를 높이는 것은 여전히 '정보 제공'의 범주에 해당하며, 지문은 정보의 양이 아니라 감정적 연결이 부족한 것이 문제라고 명시하고 있으므로 오답이다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
+  },
+  {
+    "_qid": "R-0779",
+    "type": "빈칸 추론",
+    "_type": "빈칸 추론",
+    "passage": "Social capital refers to the networks of relationships among people who live and work in a particular society, enabling that society to function effectively. Unlike physical or human capital, social capital is not owned by any single individual but exists in the connections between people. When members of a community trust one another and engage in reciprocal exchanges of favors, information, and support, they create a shared resource that benefits everyone involved. However, what makes social capital truly distinctive is that it ________. A factory machine depreciates with use, and a worker's skills may fade without practice, but the bonds of trust and cooperation within a group tend to deepen the more they are exercised. Each successful interaction reinforces the expectation of future cooperation, which in turn encourages further engagement. Conversely, when people withdraw from social participation, the networks they once relied upon begin to dissolve, making collective action increasingly difficult. In this sense, social capital behaves less like a stockpile of goods and more like a living ecosystem that must be continuously nourished through active participation.",
+    "given_sentence": null,
+    "choices": [
+      "① can be measured in purely economic terms",
+      "② depends primarily on formal institutional structures",
+      "③ tends to diminish when shared across diverse groups",
+      "④ functions independently of individual intentions or motivations",
+      "⑤ grows with use rather than being depleted by it"
+    ],
+    "answer": 4,
+    "explanation": "[지문 해석]\n사회적 자본은 특정 사회에서 살고 일하는 사람들 사이의 관계 네트워크를 의미하며, 그 사회가 효과적으로 기능할 수 있게 해준다. 물리적 자본이나 인적 자본과 달리, 사회적 자본은 어떤 한 개인이 소유하는 것이 아니라 사람들 사이의 연결 속에 존재한다. 공동체 구성원들이 서로를 신뢰하고 호의, 정보, 지원을 상호 교환할 때, 그들은 관련된 모든 사람에게 이익이 되는 공유 자원을 만들어 낸다. 그러나 사회적 자본을 진정으로 독특하게 만드는 것은 그것이 ________라는 점이다. 공장 기계는 사용하면 마모되고, 근로자의 기술은 연습하지 않으면 퇴화할 수 있지만, 집단 내의 신뢰와 협력의 유대는 행사될수록 깊어지는 경향이 있다. 각각의 성공적인 상호작용은 미래 협력에 대한 기대를 강화하며, 이는 다시 추가적인 참여를 촉진한다. 반대로, 사람들이 사회적 참여에서 물러나면, 그들이 한때 의존했던 네트워크는 해체되기 시작하여 집단행동이 점점 더 어려워진다. 이런 의미에서 사회적 자본은 재화의 비축물이라기보다는 적극적인 참여를 통해 지속적으로 양분을 공급받아야 하는 살아있는 생태계에 더 가깝게 행동한다.\n\n[주요 어휘]\nsocial capital : 사회적 자본\nreciprocalv : 상호적인\ndepreciate : 가치가 떨어지다, 마모되다\ndeplete : 고갈시키다\ncollective action : 집단행동\nstockpile : 비축물\nnourish : 양분을 공급하다, 기르다\nengage in : ~에 참여하다\nreinforce : 강화하다\ndissolve : 해체되다, 녹다\n\n[해설]\n빈칸 뒤에서 공장 기계는 사용하면 마모되고 기술은 연습하지 않으면 퇴화하지만, 신뢰와 협력의 유대는 '행사될수록 깊어진다(deepen the more they are exercised)'고 대조하고 있다. 또한 성공적인 상호작용이 미래 협력 기대를 강화하고 추가 참여를 촉진한다고 하므로, 사회적 자본은 사용할수록 소모되는 것이 아니라 오히려 성장한다는 내용이 빈칸에 들어가야 한다. 따라서 정답은 ⑤ 'grows with use rather than being depleted by it(사용에 의해 고갈되기보다는 사용할수록 성장한다)'이다.\n\n[오답 해설]\n①번: 순전히 경제적 용어로 측정될 수 있다는 내용은 지문에서 전혀 언급되지 않으며, 오히려 사회적 자본은 관계와 신뢰 속에 존재한다고 하여 비경제적 특성을 강조하고 있으므로 적절하지 않다.\n②번: 공식적 제도 구조에 주로 의존한다는 내용은 지문의 논지와 맞지 않는다. 지문은 사람들 사이의 비공식적 신뢰와 상호 교환을 강조하고 있다.\n③번: 다양한 집단 간에 공유될 때 감소하는 경향이 있다는 내용은 지문의 핵심 논리(사용할수록 강화된다)와 정반대이므로 오답이다.\n④번: 개인의 의도나 동기와 무관하게 작동한다는 내용은 지문에서 적극적인 참여와 의도적 상호작용의 중요성을 강조하는 것과 모순된다.",
+    "wrong_explanations": {},
+    "difficulty": "lv2",
+    "_reviewed": false,
+    "_source": "AI"
   }
 ];
