@@ -2921,11 +2921,12 @@ function submitAnswer() {
   if (state.answered || state.selectedChoice < 0) return;
   state.answered = true;
   stopTimer();
-  // 푼 문제 이력 저장
-  if (state.currentQuiz) saveSolvedQuestion(state.currentQuiz);
 
   const q = state.currentQuiz;
   const correct = state.selectedChoice === q.answer;
+
+  // 정답인 경우만 푼 문제 이력 저장 (틀린 문제는 다시 출제)
+  if (correct && q) saveSolvedQuestion(q);
 
   // 선택지 표시
   document.querySelectorAll('.choice-btn').forEach((btn, i) => {
