@@ -2396,8 +2396,8 @@ function updateFreeLimitStatus() {
   const limit = state.isPremium ? PREMIUM_DAILY_LIMIT : FREE_DAILY_LIMIT;
   const remain = Math.max(0, limit - getTodayQuizCount());
   if (state.isPremium) {
-    el.textContent = `💎 프리미엄 | 오늘 남은 문제: ${remain}/${PREMIUM_DAILY_LIMIT}`;
-    el.style.color = remain > 0 ? 'var(--correct)' : 'var(--accent)';
+    el.textContent = `💎 프리미엄 | 무제한`;
+    el.style.color = 'var(--correct)';
   } else {
     el.textContent = `무료버전 | 오늘 남은 문제: ${remain}/${FREE_DAILY_LIMIT}`;
     el.style.color = remain > 0 ? 'var(--accent)' : 'var(--wrong)';
@@ -4147,7 +4147,7 @@ function updateMembershipUI() {
     badge.style.color = 'var(--sub)';
     info.innerHTML = `
       <div style="background:var(--bg); border-radius:10px; padding:14px; font-size:13px; line-height:1.7;">
-        <div style="margin-bottom:8px;">무료 회원은 하루 <strong>5문제</strong>까지 풀 수 있습니다.</div>
+        <div style="margin-bottom:8px;">무료 회원은 하루 <strong>3문제</strong>까지 풀 수 있습니다.</div>
         <button class="submit-btn primary" style="font-size:14px; padding:12px;" onclick="showPaymentInfo()">💎 통합 구독 — 월 ₩5,500 (영어+수학2)</button>
       </div>`;
   }
