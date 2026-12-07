@@ -290,7 +290,9 @@ auth.onAuthStateChanged(async (user) => {
 
 async function handleLogin() {
   try {
-    await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());
+    const provider = new firebase.auth.GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: 'select_account' });
+    await auth.signInWithPopup(provider);
   } catch(e) {
     if (e.code !== 'auth/popup-closed-by-user') alert('로그인 실패: ' + e.message);
   }
