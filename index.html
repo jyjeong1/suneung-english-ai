@@ -2978,8 +2978,7 @@ function submitAnswer() {
   document.getElementById('submitBtn').style.display = 'none';
   document.getElementById('afterAnswerBtns').style.display = 'flex';
   document.getElementById('nextBtn').textContent =
-    state._typeTrainingMode ? '다음 문제 →' :
-    state.currentQuestionIndex < quizQueue.length - 1 ? '다음 문제 →' : '완료 🎉';
+    '다음 문제 →';
 }
 
 async function nextQuestion() {
@@ -3000,7 +2999,14 @@ async function nextQuestion() {
   } else {
     // 진단 모드: 라운드 완료 체크
     if (state._diagMode && checkDiagRoundEnd()) return;
-    // 일반 완료
+    // 수능대비 모드: 유형 순환하며 계속 출제
+    if (!state._diagMode && !state._typeTrainingMode) {
+      const allTypes = ['blank', 'insert', 'grammar', 'vocab', 'main_idea', 'order', 'purpose', 'mood', 'claim', 'title', 'irrelevant', 'summary'];
+      const nextType = allTypes[state.currentQuestionIndex % allTypes.length];
+      quizQueue.push(nextType);
+      await loadQuestion(nextType);
+      return;
+    }
     switchPage('home');
     document.querySelectorAll('.tab-bar button')[0].classList.add('active');
   }
