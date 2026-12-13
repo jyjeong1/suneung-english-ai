@@ -1,0 +1,15 @@
+add_translations.py
+add_vocabulary.py
+add_wrong_explanations.py
+expand_passages.py
+verify_uniqueness.py
+verify_answers_opus.py
+verify_answers_opus.json
+verify_all_opus.json
+gen_blank_questions.py
+gen_blank_progress.json
+fix_*.py
+reclassify_progress.json
+uniqueness_*.csv
+blank_*.html
+*.DS_Store
