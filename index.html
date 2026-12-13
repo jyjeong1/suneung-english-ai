@@ -2305,9 +2305,8 @@ async function saveToBank(q) {
 
 
 
-// 백그라운드에서 캐시 채우기
+// 백그라운드에서 캐시 채우기 (문제은행에서만)
 async function prefetchForType(type) {
-  if (!state.hasServerKey && !state.apiKey) return;
   if (prefetchInProgress[type]) return;
   if (!prefetchCache[type]) prefetchCache[type] = [];
   if (prefetchCache[type].length >= CACHE_SIZE) return;
@@ -2317,12 +2316,11 @@ async function prefetchForType(type) {
 
   for (let i = 0; i < needed; i++) {
     try {
-      const q = await generateOneQuestion(type);
+      const q = await getFromBank(type);
+      if (!q) break;
       prefetchCache[type].push(q);
       updateCacheStatus();
-      console.log(`✅ 캐시: ${TYPE_NAMES[type]} (${prefetchCache[type].length}/${CACHE_SIZE})`);
     } catch (e) {
-      console.log(`⚠️ 캐시 실패: ${TYPE_NAMES[type]} — ${e.message}`);
       break;
     }
   }
@@ -2814,8 +2812,11 @@ async function loadQuestion(type) {
     return;
   }
 
-  // 3. 문제은행 부족 → AI로 해당 유형 문제 생성
-  await generateQuestion(type);
+  // 3. 문제은행에 해당 유형 문제 없음
+  document.getElementById('quizLoading').innerHTML = `
+    <p style="color:var(--sub); font-weight:700;">이 유형의 문제를 모두 풀었습니다</p>
+    <button class="submit-btn" style="background:var(--border); color:var(--text); margin-top:16px;" onclick="switchPage('home'); document.querySelectorAll('.tab-bar button')[0].classList.add('active');">홈으로</button>
+  `;
 }
 
 async function loadBankQuestion(type) {
@@ -2835,39 +2836,20 @@ async function loadBankQuestion(type) {
 }
 
 async function generateQuestion(type) {
+  // AI 생성 대신 문제은행에서 출제
   document.getElementById('quizLoading').style.display = 'block';
-  document.getElementById('quizLoading').innerHTML = `
-    <div class="spinner"></div>
-    <p>AI가 문제를 생성하고 있습니다...</p>
-  `;
   document.getElementById('quizContent').style.display = 'none';
-
-  try {
-    const q = await generateOneQuestion(type);
-    state.currentQuiz = q;
+  const bankQ = await getFromBank(type);
+  if (bankQ) {
+    state.currentQuiz = bankQ;
     state.selectedChoice = -1;
     state.answered = false;
     renderQuestion();
-    // 다음 문제 미리 생성 (백그라운드)
-    prefetchForType(type);
     updateCacheStatus();
-  } catch (err) {
-    // 유료회원: API 제한 초과 시 선택지 제공
-    if (state.isPremium) {
-      const wrongCount = getWrongNotes().length;
-      document.getElementById('quizLoading').innerHTML = `
-        <p style="font-size:15px; font-weight:700; color:var(--accent); margin-bottom:8px;">오늘의 AI 문제 생성 한도에 도달했습니다</p>
-        <p style="font-size:13px; color:var(--sub); margin-bottom:20px;">문제은행 또는 오답노트로 계속 학습할 수 있습니다</p>
-        <button class="submit-btn primary" style="margin-bottom:10px;" onclick="loadBankQuestion('${type}')">📦 문제은행에서 풀기</button>
-        ${wrongCount > 0 ? '<button class="submit-btn" style="background:#7b1fa2; color:#fff; margin-bottom:10px;" onclick="switchPage(\\\'wrong\\\'); document.querySelectorAll(\\\'.tab-bar button\\\')[2].classList.add(\\\'active\\\');">❌ 틀린 문제 다시 풀기 (' + wrongCount + '문제)</button>' : ''}
-        <button class="submit-btn" style="background:var(--border); color:var(--text);" onclick="switchPage('home'); document.querySelectorAll('.tab-bar button')[0].classList.add('active');">🏠 홈으로</button>
-      `;
-      return;
-    }
+  } else {
     document.getElementById('quizLoading').innerHTML = `
-      <p style="color:var(--wrong); font-weight:700;">⚠️ ${err.message}</p>
-      <button class="submit-btn primary" style="margin-top:16px;" onclick="generateQuestion('${type}')">다시 시도</button>
-      <button class="submit-btn" style="background:var(--border); color:var(--text); margin-top:8px;" onclick="switchPage('home'); document.querySelectorAll('.tab-bar button')[0].classList.add('active');">홈으로</button>
+      <p style="color:var(--sub); font-weight:700;">이 유형의 문제를 모두 풀었습니다</p>
+      <button class="submit-btn" style="background:var(--border); color:var(--text); margin-top:16px;" onclick="switchPage('home'); document.querySelectorAll('.tab-bar button')[0].classList.add('active');">홈으로</button>
     `;
   }
 }
