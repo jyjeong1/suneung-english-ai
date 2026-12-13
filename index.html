@@ -1075,7 +1075,6 @@ body {
 <!-- ═══ 탭 바 ═══ -->
 <div class="tab-bar">
   <button class="active" onclick="switchPage('home')"><span class="icon">🏠</span>홈</button>
-  <button onclick="switchPage('quiz')"><span class="icon">📝</span>문제</button>
   <button onclick="switchPage('wrong')"><span class="icon">❌</span>오답</button>
   <button onclick="switchPage('lounge')"><span class="icon">☕</span>쉼표</button>
   <button onclick="switchPage('rank')"><span class="icon">🏆</span>랭킹</button>
@@ -1233,7 +1232,7 @@ function confirmStudentStatus() {
   }
   // 인증 완료 후 통계 페이지로 이동
   switchPage('stats');
-  document.querySelectorAll('.tab-bar button')[3].classList.add('active');
+  document.querySelectorAll('.tab-bar button')[2].classList.add('active');
   setTimeout(updateReferralUI, 100);
 }
 
@@ -1571,7 +1570,7 @@ function goToReferralWithVerify() {
     return;
   }
   switchPage('stats');
-  document.querySelectorAll('.tab-bar button')[3].classList.add('active');
+  document.querySelectorAll('.tab-bar button')[2].classList.add('active');
   setTimeout(updateReferralUI, 100);
 }
 
@@ -2763,7 +2762,6 @@ function switchToQuizPage() {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.getElementById('page-quiz').classList.add('active');
   document.querySelectorAll('.tab-bar button').forEach(b => b.classList.remove('active'));
-  document.querySelectorAll('.tab-bar button')[1].classList.add('active');
 }
 
 // 다음 문제 미리 가져오기 캐시
@@ -4073,7 +4071,7 @@ function renderHomePosts() {
   // 홈에는 최신 1개만 미리보기로 표시
   const p = cachedPosts[0];
   const typeName = {notice:'공지', photo:'사진', tip:'학습 팁', motivation:'동기부여'}[p.type] || '공지';
-  div.innerHTML = `<div class="post-card" style="cursor:pointer;" onclick="switchPage('lounge'); document.querySelectorAll('.tab-bar button')[3].classList.add('active');">
+  div.innerHTML = `<div class="post-card" style="cursor:pointer;" onclick="switchPage('lounge'); document.querySelectorAll('.tab-bar button')[2].classList.add('active');">
     <div style="display:flex; align-items:center; justify-content:space-between;">
       <div style="display:flex; align-items:center; gap:8px;">
         <span class="post-type post-type-${p.type}">${p.typeEmoji} ${typeName}</span>
