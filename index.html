@@ -2127,7 +2127,7 @@ const CACHE_SIZE = 3;  // 유형별 미리 생성할 문제 수
 // 난이도 자동 조절
 // ═══════════════════════════════════════
 function getWeakTypes() {
-  const types = ['blank', 'insert', 'grammar', 'vocab', 'main_idea', 'order'];
+  const types = ['blank', 'insert', 'grammar', 'vocab', 'main_idea', 'order', 'purpose', 'mood', 'claim', 'title', 'irrelevant', 'summary'];
   const weak = [];
   for (const type of types) {
     const ts = state.stats.types[type];
@@ -2146,7 +2146,7 @@ function updateWeakTypeCard() {
 
   card.style.display = 'block';
   const top = weak.slice(0, 3);
-  const typeEmojis = { blank:'🎯', insert:'📌', grammar:'📐', vocab:'📖', main_idea:'💡', order:'🔢' };
+  const typeEmojis = { blank:'🎯', insert:'📌', grammar:'📐', vocab:'📖', main_idea:'💡', order:'🔢', purpose:'📋', mood:'😊', claim:'📢', title:'🏷️', irrelevant:'✂️', summary:'📝' };
 
   card.innerHTML = `<div style="background:linear-gradient(135deg,#fff3e0,#ffe0b2); border-radius:14px; padding:16px; box-shadow:var(--shadow);">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
