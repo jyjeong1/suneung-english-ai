@@ -536,6 +536,13 @@ function toggleMathPanel() {
 
 // 초기 렌더
 renderUI();
+
+// URL 파라미터로 구독 모달 자동 열기
+if (new URLSearchParams(location.search).get('subscribe') === '1') {
+  auth.onAuthStateChanged(function(user) {
+    if (user) setTimeout(goSubscribe, 500);
+  });
+}
 </script>
 </body>
 </html>
