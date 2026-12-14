@@ -2407,12 +2407,16 @@ function checkFreeLimit() {
 }
 
 function updateFreeLimitStatus() {
-  // 전체 풀이 수 표시
+  // 전체 풀이 수 표시 (영어 유형만)
   const totalEl = document.getElementById('totalSolvedStatus');
   if (totalEl) {
-    const total = state.stats.total || 0;
-    const acc = total > 0 ? Math.round(state.stats.correct / total * 100) : 0;
-    totalEl.textContent = `📊 누적 ${total}문제 · 정답률 ${acc}%`;
+    const _ET = new Set(Object.keys(TYPE_NAMES));
+    let _eT = 0, _eC = 0;
+    for (const [t, d] of Object.entries(state.stats.types || {})) {
+      if (_ET.has(t)) { _eT += d.total || 0; _eC += d.correct || 0; }
+    }
+    const acc = _eT > 0 ? Math.round(_eC / _eT * 100) : 0;
+    totalEl.textContent = `📊 누적 ${_eT}문제 · 정답률 ${acc}%`;
   }
 
   const el = document.getElementById('freeLimitStatus');
@@ -3397,8 +3401,14 @@ function updateStats(type, correct) {
 }
 
 function updateStatsDisplay() {
-  document.getElementById('statTotal').textContent = state.stats.total;
-  const acc = state.stats.total > 0 ? Math.round(state.stats.correct / state.stats.total * 100) : 0;
+  // 영어 유형만 집계
+  const ENG_TYPES = new Set(Object.keys(TYPE_NAMES));
+  let engTotal = 0, engCorrect = 0;
+  for (const [type, data] of Object.entries(state.stats.types || {})) {
+    if (ENG_TYPES.has(type)) { engTotal += data.total || 0; engCorrect += data.correct || 0; }
+  }
+  document.getElementById('statTotal').textContent = engTotal;
+  const acc = engTotal > 0 ? Math.round(engCorrect / engTotal * 100) : 0;
   document.getElementById('statAccuracy').textContent = acc + '%';
   document.getElementById('statScore').textContent = getTotalScore();
   // LP/RP 상세
@@ -3472,10 +3482,12 @@ function updateStatsDisplay() {
     </div>`;
   }).join('');
 
-  // ── 유형별 정답률 바 차트 ──
+  // ── 유형별 정답률 바 차트 (영어 유형만) ──
+  const ENGLISH_TYPES = new Set(Object.keys(TYPE_NAMES));
   const typeStatsDiv = document.getElementById('typeStats');
   typeStatsDiv.innerHTML = '';
   for (const [type, data] of Object.entries(state.stats.types)) {
+    if (!ENGLISH_TYPES.has(type)) continue;
     const pct = data.total > 0 ? Math.round(data.correct / data.total * 100) : 0;
     const name = TYPE_NAMES[type] || type;
     const color = pct >= 70 ? 'var(--correct)' : pct >= 50 ? 'var(--accent)' : 'var(--wrong)';
