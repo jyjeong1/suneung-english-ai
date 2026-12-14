@@ -2809,7 +2809,7 @@ async function prefetchNextQuestion(type) {
   if (nextQuestionCache[type]) return;
   try {
     const q = await getFromBank(type);
-    if (q) nextQuestionCache[type] = q;
+    if (q) { if (!q._type) q._type = type; nextQuestionCache[type] = q; }
   } catch(e) {}
 }
 
@@ -2818,6 +2818,7 @@ async function loadQuestion(type) {
   // 1. 미리 가져온 문제가 있으면 즉시 사용
   if (nextQuestionCache[type]) {
     state.currentQuiz = nextQuestionCache[type];
+    if (!state.currentQuiz._type) state.currentQuiz._type = type;
     delete nextQuestionCache[type];
     state.selectedChoice = -1;
     state.answered = false;
@@ -2837,6 +2838,7 @@ async function loadQuestion(type) {
   // 2. 문제은행 API에서 제공
   const bankQ = await getFromBank(type);
   if (bankQ) {
+    if (!bankQ._type) bankQ._type = type;
     state.currentQuiz = bankQ;
     state.selectedChoice = -1;
     state.answered = false;
@@ -2858,6 +2860,7 @@ async function loadQuestion(type) {
 async function loadBankQuestion(type) {
   const bankQ = await getFromBank(type);
   if (bankQ) {
+    if (!bankQ._type) bankQ._type = type;
     state.currentQuiz = bankQ;
     state.selectedChoice = -1;
     state.answered = false;
