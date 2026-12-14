@@ -2459,8 +2459,7 @@ function updateFreeLimitStatus() {
     el.textContent = `💎 프리미엄 | 무제한`;
     el.style.color = 'var(--correct)';
   } else {
-    el.textContent = `무료버전 | 오늘 남은 문제: ${remain}/${FREE_DAILY_LIMIT}`;
-    el.style.color = remain > 0 ? 'var(--accent)' : 'var(--wrong)';
+    el.textContent = '';
   }
 }
 
