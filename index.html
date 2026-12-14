@@ -3450,12 +3450,26 @@ function updateStatsDisplay() {
   }
   const daily = state.stats.daily || {};
   const dayNames = ['일','월','화','수','목','금','토'];
+  const _ENG = new Set(Object.keys(TYPE_NAMES));
+  // 날짜별 영어 유형만 합산 헬퍼
+  function engDaily(d) {
+    const dd = daily[d];
+    if (!dd) return {total:0, correct:0};
+    if (dd.types && Object.keys(dd.types).length > 0) {
+      let t=0, c=0;
+      for (const [tp, data] of Object.entries(dd.types)) {
+        if (_ENG.has(tp)) { t += data.total||0; c += data.correct||0; }
+      }
+      return {total:t, correct:c};
+    }
+    return {total: dd.total||0, correct: dd.correct||0};
+  }
 
-  // ── 최근 7일 학습량 바 차트 ──
+  // ── 최근 7일 학습량 바 차트 (영어만) ──
   const dailyChart = document.getElementById('dailyChart');
-  const maxTotal = Math.max(...days.map(d => (daily[d]?.total || 0)), 1);
+  const maxTotal = Math.max(...days.map(d => engDaily(d).total), 1);
   dailyChart.innerHTML = days.map(d => {
-    const cnt = daily[d]?.total || 0;
+    const cnt = engDaily(d).total;
     const h = cnt > 0 ? Math.max(cnt / maxTotal * 100, 8) : 0;
     const dow = dayNames[new Date(d).getDay()];
     const isToday = d === getKSTToday();
@@ -3466,11 +3480,11 @@ function updateStatsDisplay() {
     </div>`;
   }).join('');
 
-  // ── 최근 7일 정답률 추이 ──
+  // ── 최근 7일 정답률 추이 (영어만) ──
   const accChart = document.getElementById('accuracyChart');
   accChart.innerHTML = days.map(d => {
-    const dd = daily[d];
-    const pct = dd && dd.total > 0 ? Math.round(dd.correct / dd.total * 100) : -1;
+    const dd = engDaily(d);
+    const pct = dd.total > 0 ? Math.round(dd.correct / dd.total * 100) : -1;
     const h = pct >= 0 ? Math.max(pct, 8) : 0;
     const color = pct >= 70 ? 'var(--correct)' : pct >= 50 ? 'var(--accent)' : pct >= 0 ? 'var(--wrong)' : '#ddd';
     const dow = dayNames[new Date(d).getDay()];
@@ -3509,11 +3523,11 @@ function updateStatsDisplay() {
     typeStatsDiv.innerHTML = '<p style="font-size:13px; color:var(--sub); text-align:center; padding:20px;">아직 풀은 문제가 없습니다</p>';
   }
 
-  // ── 오늘 학습 상세 ──
+  // ── 오늘 학습 상세 (영어만) ──
   const todayDiv = document.getElementById('todayDetail');
   const today = getKSTToday();
-  const td = daily[today];
-  if (td && td.total > 0) {
+  const td = engDaily(today);
+  if (td.total > 0) {
     const tAcc = Math.round(td.correct / td.total * 100);
     let html = `<div style="display:flex; justify-content:space-around; margin-bottom:12px;">
       <div style="text-align:center;"><div style="font-size:24px; font-weight:700; color:var(--primary);">${td.total}</div><div style="font-size:11px; color:var(--sub);">문제</div></div>
