@@ -646,24 +646,6 @@ body {
 
   <!-- 포상 배너는 허브(/hub.html)로 이동 -->
 
-  <!-- 나의 통계 요약 카드 -->
-  <div id="homeStatsCard" class="stat-card" style="margin-bottom:16px; cursor:pointer;" onclick="goToStats()">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-      <h3 style="font-size:15px; font-weight:700;">📊 나의 학습</h3>
-      <span style="font-size:12px; color:var(--primary); font-weight:600;">자세히 보기 →</span>
-    </div>
-    <div style="display:flex; justify-content:space-around; text-align:center;">
-      <div>
-        <div id="homeCumulCount" style="font-size:32px; font-weight:900; color:var(--primary);">0</div>
-        <div style="font-size:11px; color:var(--sub); margin-top:2px;">누적 문제수</div>
-      </div>
-      <div style="width:1px; background:var(--border);"></div>
-      <div>
-        <div id="homeCumulAcc" style="font-size:32px; font-weight:900; color:var(--sub);">-</div>
-        <div style="font-size:11px; color:var(--sub); margin-top:2px;">누적 정답률</div>
-      </div>
-    </div>
-  </div>
 
   <!-- 취약 유형 추천 -->
   <div id="weakTypeCard" style="display:none; margin-bottom:16px;"></div>
@@ -1097,7 +1079,7 @@ body {
   <button onclick="switchPage('wrong')"><span class="icon">❌</span>오답</button>
   <button onclick="switchPage('lounge')"><span class="icon">☕</span>쉼표</button>
   <button onclick="switchPage('rank')"><span class="icon">🏆</span>랭킹</button>
-
+  <button onclick="switchPage('stats')"><span class="icon">📊</span>통계</button>
   <button onclick="switchPage('settings')"><span class="icon">⚙️</span>설정</button>
 </div>
 
