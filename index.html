@@ -3487,11 +3487,11 @@ function updateStatsDisplay() {
     const dd = daily[d];
     if (!dd) return {total:0, correct:0};
     if (dd.types && Object.keys(dd.types).length > 0) {
-      let t=0, c=0;
+      let t=0, c=0; const filteredTypes = {};
       for (const [tp, data] of Object.entries(dd.types)) {
-        if (_ENG.has(tp)) { t += data.total||0; c += data.correct||0; }
+        if (_ENG.has(tp)) { t += data.total||0; c += data.correct||0; filteredTypes[tp] = data; }
       }
-      return {total:t, correct:c};
+      return {total:t, correct:c, types: filteredTypes};
     }
     return {total: dd.total||0, correct: dd.correct||0};
   }
