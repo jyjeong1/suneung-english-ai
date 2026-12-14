@@ -416,7 +416,7 @@ async function openApp(baseUrl, event) {
       console.error('Token 발급 실패:', e);
     }
   }
-  window.open(url, '_blank');
+  location.href = url;
 }
 
 function renderMathApps() {
