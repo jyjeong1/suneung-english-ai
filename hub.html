@@ -437,7 +437,10 @@ function renderMathApps() {
         badge = '<span class="lock-badge">🔒 미선택</span>';
       }
     } else {
-      badge = '<span class="lock-badge">무료 5문제/일</span>';
+      badge = app.id === 'past'
+        ? '<span class="lock-badge" style="color:#22c55e">무료 무제한</span>'
+        : '<span class="lock-badge">🔒 프리미엄 전용</span>';
+      if (app.id !== 'past') cls = 'locked';
     }
     return `<a class="app-card math-card ${cls}" href="#" onclick="openApp('${app.url}',event)" style="animation-delay:${i*0.05}s">
       <div class="icon">${app.icon}</div>
