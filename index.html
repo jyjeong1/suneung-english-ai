@@ -1772,7 +1772,7 @@ function switchPage(pageId) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.tab-bar button').forEach(b => b.classList.remove('active'));
   document.getElementById('page-' + pageId).classList.add('active');
-  event.currentTarget.classList.add('active');
+  if (event && event.currentTarget) event.currentTarget.classList.add('active');
   if (pageId === 'home') { state._typeTrainingMode = null; updateWeakTypeCard(); updateFreeLimitStatus(); updateHomeStats(); }
   if (pageId === 'stats') { updateStatsDisplay(); renderBadges(); updateReferralUI(); }
   if (pageId === 'wrong') renderWrongNotes();
