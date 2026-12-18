@@ -189,6 +189,66 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
   <span style="font-size:10px;color:#f87171;">※ 고등학생/수험생 한정 · 무료회원 500명까지</span>
 </div>
 
+<!-- 학습 대시보드 (로그인 시 표시) -->
+<div id="dashboardSection" style="display:none;">
+<div class="section-title">📊 나의 학습 현황</div>
+
+<div id="dashboardContent" style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px;">
+  <div id="dashLoading" style="text-align:center;color:var(--sub);font-size:13px;padding:20px;">학습 데이터를 불러오는 중...</div>
+  <div id="dashData" style="display:none;">
+
+    <!-- 종합 요약 -->
+    <div style="display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
+      <div style="flex:1;min-width:70px;background:rgba(0,85,212,0.1);border-radius:10px;padding:12px;text-align:center;">
+        <div id="dashTotal" style="font-size:24px;font-weight:900;color:#4da6ff;">0</div>
+        <div style="font-size:10px;color:var(--sub);">총 풀이</div>
+      </div>
+      <div style="flex:1;min-width:70px;background:rgba(39,174,96,0.1);border-radius:10px;padding:12px;text-align:center;">
+        <div id="dashAccuracy" style="font-size:24px;font-weight:900;color:#27ae60;">0%</div>
+        <div style="font-size:10px;color:var(--sub);">정답률</div>
+      </div>
+      <div style="flex:1;min-width:70px;background:rgba(168,85,247,0.1);border-radius:10px;padding:12px;text-align:center;">
+        <div id="dashStreak" style="font-size:24px;font-weight:900;color:var(--accent);">0일</div>
+        <div style="font-size:10px;color:var(--sub);">연속 학습</div>
+      </div>
+      <div style="flex:1;min-width:70px;background:rgba(255,215,0,0.1);border-radius:10px;padding:12px;text-align:center;">
+        <div id="dashAvgTime" style="font-size:24px;font-weight:900;color:var(--gold);">0초</div>
+        <div style="font-size:10px;color:var(--sub);">평균 풀이</div>
+      </div>
+    </div>
+
+    <!-- 과목별 정답률 바 -->
+    <div style="margin-bottom:16px;">
+      <div style="font-size:13px;font-weight:700;margin-bottom:10px;">과목별 정답률</div>
+      <div id="dashSubjectBars"></div>
+    </div>
+
+    <!-- 약점 유형 -->
+    <div id="dashWeakSection" style="margin-bottom:16px;display:none;">
+      <div style="font-size:13px;font-weight:700;margin-bottom:10px;color:#e74c3c;">⚠ 보강 필요 유형</div>
+      <div id="dashWeakList"></div>
+    </div>
+
+    <!-- 강점 유형 -->
+    <div id="dashStrongSection" style="display:none;">
+      <div style="font-size:13px;font-weight:700;margin-bottom:10px;color:#27ae60;">✅ 강점 유형</div>
+      <div id="dashStrongList"></div>
+    </div>
+
+    <!-- 7일 추이 -->
+    <div id="dashTrendSection" style="margin-top:16px;display:none;">
+      <div style="font-size:13px;font-weight:700;margin-bottom:10px;">최근 7일 학습 추이</div>
+      <div id="dashTrendChart" style="display:flex;align-items:flex-end;gap:4px;height:80px;"></div>
+      <div id="dashTrendLabels" style="display:flex;gap:4px;margin-top:4px;"></div>
+    </div>
+
+  </div>
+  <div id="dashEmpty" style="display:none;text-align:center;padding:20px;color:var(--sub);font-size:13px;">
+    아직 풀이 기록이 없습니다.<br>영어 또는 수학 앱에서 문제를 풀어보세요!
+  </div>
+</div>
+</div>
+
 <!-- 영어 섹션 -->
 <div class="section-title">📘 수능 영어</div>
 
@@ -284,6 +344,7 @@ auth.onAuthStateChanged(async (user) => {
     selectedSubjects = [];
   }
   renderUI();
+  if (user) loadDashboard();
 });
 
 async function handleLogin() {
@@ -535,6 +596,201 @@ function toggleMathPanel() {
     desc.textContent = mathPanelOpen ? '과목을 선택하세요' : selectedSubjects.map(s => MATH_APPS.find(a=>a.id===s)?.name).join(', ') + ' · 탭하여 열기';
   } else {
     desc.textContent = mathPanelOpen ? '과목을 선택하세요' : '8과목 · 탭하여 과목 선택';
+  }
+}
+
+// ═══════════════════════════════════════
+// 학습 대시보드
+// ═══════════════════════════════════════
+
+const APP_NAMES = {
+  english: '영어', math_probstat: '확률통계', math_diff: '미분법',
+  math_limit: '극한', math_sequence: '수열', math_trig: '삼각함수',
+  math_jisulog: '지수로그', math_integral: '적분법', math_integ: '적분법',
+  math_triangle: '삼각함수', math_continue: '극한연속', math_past: '기출'
+};
+
+const APP_COLORS = {
+  english: '#0055d4', math_probstat: '#a855f7', math_diff: '#3b82f6',
+  math_limit: '#22c55e', math_sequence: '#06b6d4', math_trig: '#f97316',
+  math_jisulog: '#ec4899', math_integral: '#ef4444', math_integ: '#ef4444',
+  math_triangle: '#f97316', math_continue: '#22c55e', math_past: '#eab308'
+};
+
+async function loadDashboard() {
+  const section = document.getElementById('dashboardSection');
+  if (!currentUser) { section.style.display = 'none'; return; }
+  section.style.display = 'block';
+
+  const loading = document.getElementById('dashLoading');
+  const dataDiv = document.getElementById('dashData');
+  const emptyDiv = document.getElementById('dashEmpty');
+  loading.style.display = 'block';
+  dataDiv.style.display = 'none';
+  emptyDiv.style.display = 'none';
+
+  try {
+    // Firestore에서 최근 500건 가져오기
+    const snap = await db.collection('users').doc(currentUser.uid)
+      .collection('responses')
+      .orderBy('ts', 'desc')
+      .limit(500)
+      .get();
+
+    if (snap.empty) {
+      loading.style.display = 'none';
+      emptyDiv.style.display = 'block';
+      return;
+    }
+
+    const responses = [];
+    snap.forEach(doc => {
+      const d = doc.data();
+      if (d.ts) responses.push(d);
+    });
+
+    if (responses.length === 0) {
+      loading.style.display = 'none';
+      emptyDiv.style.display = 'block';
+      return;
+    }
+
+    // 분석
+    const total = responses.length;
+    const correctCount = responses.filter(r => r.correct).length;
+    const accuracy = Math.round((correctCount / total) * 100);
+    const avgTime = Math.round(responses.reduce((s, r) => s + (r.timeSpent || 0), 0) / total);
+
+    // 과목별 집계
+    const byApp = {};
+    responses.forEach(r => {
+      const app = r.app || 'unknown';
+      if (!byApp[app]) byApp[app] = { total: 0, correct: 0 };
+      byApp[app].total++;
+      if (r.correct) byApp[app].correct++;
+    });
+
+    // 유형별 집계
+    const byType = {};
+    responses.forEach(r => {
+      const key = (r.app || '') + '::' + (r.type || '');
+      if (!byType[key]) byType[key] = { app: r.app, type: r.type, total: 0, correct: 0 };
+      byType[key].total++;
+      if (r.correct) byType[key].correct++;
+    });
+
+    // 7일 추이
+    const dailyMap = {};
+    responses.forEach(r => {
+      if (!r.ts || !r.ts.toDate) return;
+      const d = r.ts.toDate().toLocaleDateString('ko-KR', { month: 'numeric', day: 'numeric' });
+      if (!dailyMap[d]) dailyMap[d] = { total: 0, correct: 0 };
+      dailyMap[d].total++;
+      if (r.correct) dailyMap[d].correct++;
+    });
+
+    // 연속 학습일 (Firestore stats에서 가져오기)
+    let streak = 0;
+    try {
+      const userDoc = await db.collection('users').doc(currentUser.uid).get();
+      if (userDoc.exists && userDoc.data().streak) streak = userDoc.data().streak;
+    } catch(e) {}
+
+    // 렌더링
+    loading.style.display = 'none';
+    dataDiv.style.display = 'block';
+
+    // 종합 요약
+    document.getElementById('dashTotal').textContent = total;
+    document.getElementById('dashAccuracy').textContent = accuracy + '%';
+    document.getElementById('dashStreak').textContent = streak + '일';
+    document.getElementById('dashAvgTime').textContent = avgTime + '초';
+
+    // 과목별 바
+    const barsDiv = document.getElementById('dashSubjectBars');
+    const sortedApps = Object.entries(byApp).sort((a, b) => b[1].total - a[1].total);
+    barsDiv.innerHTML = sortedApps.map(([app, d]) => {
+      const pct = Math.round((d.correct / d.total) * 100);
+      const color = APP_COLORS[app] || '#888';
+      const name = APP_NAMES[app] || app;
+      const barColor = pct >= 70 ? '#27ae60' : pct >= 50 ? '#f39c12' : '#e74c3c';
+      return `<div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px;">
+          <span>${name} <span style="color:var(--sub);">(${d.total}문제)</span></span>
+          <span style="font-weight:700;color:${barColor};">${pct}%</span>
+        </div>
+        <div style="background:rgba(255,255,255,0.06);border-radius:4px;height:8px;overflow:hidden;">
+          <div style="width:${pct}%;height:100%;background:${barColor};border-radius:4px;transition:width 0.5s;"></div>
+        </div>
+      </div>`;
+    }).join('');
+
+    // 약점/강점 분류 (5문제 이상 풀었고)
+    const typeList = Object.values(byType).filter(t => t.total >= 3);
+    const weakTypes = typeList.filter(t => (t.correct / t.total) < 0.6)
+      .sort((a, b) => (a.correct / a.total) - (b.correct / b.total));
+    const strongTypes = typeList.filter(t => (t.correct / t.total) >= 0.8)
+      .sort((a, b) => (b.correct / b.total) - (a.correct / a.total));
+
+    const weakSection = document.getElementById('dashWeakSection');
+    const weakList = document.getElementById('dashWeakList');
+    if (weakTypes.length > 0) {
+      weakSection.style.display = 'block';
+      weakList.innerHTML = weakTypes.slice(0, 5).map(t => {
+        const pct = Math.round((t.correct / t.total) * 100);
+        const appName = APP_NAMES[t.app] || '';
+        return `<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 10px;margin-bottom:4px;background:rgba(231,76,60,0.08);border-radius:8px;font-size:12px;">
+          <span><span style="color:var(--sub);">${appName}</span> ${t.type}</span>
+          <span style="font-weight:700;color:#e74c3c;">${pct}% <span style="color:var(--sub);">(${t.total}문제)</span></span>
+        </div>`;
+      }).join('');
+    } else {
+      weakSection.style.display = 'none';
+    }
+
+    const strongSection = document.getElementById('dashStrongSection');
+    const strongList = document.getElementById('dashStrongList');
+    if (strongTypes.length > 0) {
+      strongSection.style.display = 'block';
+      strongList.innerHTML = strongTypes.slice(0, 5).map(t => {
+        const pct = Math.round((t.correct / t.total) * 100);
+        const appName = APP_NAMES[t.app] || '';
+        return `<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 10px;margin-bottom:4px;background:rgba(39,174,96,0.08);border-radius:8px;font-size:12px;">
+          <span><span style="color:var(--sub);">${appName}</span> ${t.type}</span>
+          <span style="font-weight:700;color:#27ae60;">${pct}% <span style="color:var(--sub);">(${t.total}문제)</span></span>
+        </div>`;
+      }).join('');
+    } else {
+      strongSection.style.display = 'none';
+    }
+
+    // 7일 추이 차트
+    const trendSection = document.getElementById('dashTrendSection');
+    const days = Object.keys(dailyMap);
+    if (days.length >= 2) {
+      trendSection.style.display = 'block';
+      const recentDays = days.slice(0, 7).reverse();
+      const maxCount = Math.max(...recentDays.map(d => dailyMap[d].total));
+      document.getElementById('dashTrendChart').innerHTML = recentDays.map(d => {
+        const data = dailyMap[d];
+        const pct = Math.round((data.correct / data.total) * 100);
+        const h = Math.max(8, Math.round((data.total / maxCount) * 72));
+        const color = pct >= 70 ? '#27ae60' : pct >= 50 ? '#f39c12' : '#e74c3c';
+        return `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;">
+          <span style="font-size:9px;color:var(--sub);">${pct}%</span>
+          <div style="width:100%;height:${h}px;background:${color};border-radius:3px;opacity:0.8;" title="${d}: ${data.total}문제 ${pct}%"></div>
+          <span style="font-size:9px;color:var(--sub);">${data.total}</span>
+        </div>`;
+      }).join('');
+      document.getElementById('dashTrendLabels').innerHTML = recentDays.map(d =>
+        `<div style="flex:1;text-align:center;font-size:9px;color:var(--sub);">${d}</div>`
+      ).join('');
+    }
+
+  } catch(e) {
+    loading.style.display = 'none';
+    emptyDiv.style.display = 'block';
+    emptyDiv.textContent = '데이터를 불러올 수 없습니다.';
   }
 }
 
