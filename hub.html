@@ -225,6 +225,10 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
       <div style="font-size:13px;font-weight:700;margin-bottom:10px;color:#27ae60;">✅ 강점 유형</div>
       <div id="dashStrongList"></div>
     </div>
+    <div id="dashRecommendSection" style="margin-top:16px;display:none;">
+      <div style="font-size:13px;font-weight:700;margin-bottom:10px;color:var(--gold);">📋 오늘의 추천</div>
+      <div id="dashRecommendList"></div>
+    </div>
     <div id="dashTrendSection" style="margin-top:16px;display:none;">
       <div style="font-size:13px;font-weight:700;margin-bottom:10px;">최근 7일 학습 추이</div>
       <div id="dashTrendChart" style="display:flex;align-items:flex-end;gap:4px;height:80px;"></div>
@@ -705,6 +709,59 @@ async function loadDashboard() {
         return '<div style="display:flex;justify-content:space-between;padding:6px 10px;margin-bottom:4px;background:rgba(39,174,96,0.08);border-radius:8px;font-size:12px;"><span><span style="color:var(--sub);">'+(APP_NAMES[t.app]||'')+'</span> '+t.type+'</span><span style="font-weight:700;color:#27ae60;">'+pct+'% ('+t.total+')</span></div>';
       }).join('');
     } else { strongSec.style.display='none'; }
+
+    // 오늘의 추천
+    var recSec = document.getElementById('dashRecommendSection');
+    var recommendations = [];
+
+    // 앱→URL 매핑
+    var appUrls = { english: '/' };
+    MATH_APPS.forEach(function(a) { appUrls['math_'+a.id] = a.url; });
+
+    // 규칙1: 정답률 50% 미만 → 최우선 보강
+    typeList.filter(function(t){return (t.correct/t.total)<0.5;})
+      .sort(function(a,b){return (a.correct/a.total)-(b.correct/b.total);})
+      .slice(0,2).forEach(function(t) {
+        recommendations.push({app:t.app, type:t.type, pct:Math.round((t.correct/t.total)*100), reason:'최우선 보강', color:'#e74c3c', count:3});
+      });
+
+    // 규칙2: 정답률 50~70% → 주력 훈련
+    typeList.filter(function(t){var p=t.correct/t.total; return p>=0.5 && p<0.7;})
+      .sort(function(a,b){return (a.correct/a.total)-(b.correct/b.total);})
+      .slice(0,2).forEach(function(t) {
+        recommendations.push({app:t.app, type:t.type, pct:Math.round((t.correct/t.total)*100), reason:'주력 훈련', color:'#f39c12', count:2});
+      });
+
+    // 규칙3: 3일 이상 안 푼 과목 → 망각 방지
+    var now = new Date();
+    var appLastDate = {};
+    responses.forEach(function(r) {
+      if (!r.ts||!r.ts.toDate) return;
+      var app = r.app||'';
+      var d = r.ts.toDate();
+      if (!appLastDate[app] || d > appLastDate[app]) appLastDate[app] = d;
+    });
+    Object.keys(appLastDate).forEach(function(app) {
+      var daysSince = Math.floor((now - appLastDate[app]) / 86400000);
+      if (daysSince >= 3) {
+        recommendations.push({app:app, type:'전체', pct:0, reason:daysSince+'일 미학습', color:'#8e44ad', count:1});
+      }
+    });
+
+    if (recommendations.length > 0) {
+      recSec.style.display = 'block';
+      var totalMin = recommendations.reduce(function(s,r){return s+r.count*2;},0);
+      document.getElementById('dashRecommendList').innerHTML =
+        recommendations.slice(0,5).map(function(r,i) {
+          var name = APP_NAMES[r.app]||r.app;
+          var url = appUrls[r.app]||'#';
+          return '<a href="'+url+'" style="display:flex;justify-content:space-between;align-items:center;padding:10px 12px;margin-bottom:6px;background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.15);border-radius:10px;text-decoration:none;color:var(--text);font-size:13px;" onclick="event.preventDefault();openApp(\''+url+'\',event);">'
+            +'<span><strong>'+(i+1)+'. '+name+'</strong> '+r.type+' '+r.count+'문제</span>'
+            +'<span style="font-size:11px;color:'+r.color+';font-weight:600;">'+r.reason+(r.pct?' ('+r.pct+'%)':'')+'</span>'
+            +'</a>';
+        }).join('')
+        +'<div style="font-size:11px;color:var(--sub);text-align:center;margin-top:6px;">예상 소요: 약 '+totalMin+'분</div>';
+    } else { recSec.style.display='none'; }
 
     // 7일 추이
     var days = Object.keys(dailyMap);
