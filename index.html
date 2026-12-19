@@ -3228,11 +3228,21 @@ function saveWrongNote(quiz, selectedChoice) {
     wrong_explanations: quiz.wrong_explanations || {},
     retried: false,
     retriedCorrect: false,
+    reviewStage: 0,
+    nextReview: new Date(Date.now() + 86400000).toISOString().slice(0,10),
   });
   // 최대 100개 저장
   if (notes.length > 100) notes.pop();
   localStorage.setItem('wrongNotes', JSON.stringify(notes));
   syncWrongNotesToFirestore(notes);
+}
+
+const REVIEW_INTERVALS = [1, 3, 7, 14, 30];
+
+function getDueReviewNotes() {
+  const today = new Date().toISOString().slice(0,10);
+  return getWrongNotes().map(function(n, i) { n._idx = i; return n; })
+    .filter(function(n) { return n.nextReview && n.nextReview <= today; });
 }
 
 function renderWrongNotes() {
@@ -3345,9 +3355,18 @@ function updateRetryResult(correct) {
       notes[q._retryIndex].retried = true;
       notes[q._retryIndex].retriedCorrect = correct;
       if (correct) {
-        // 정답이면 오답노트에서 제거 + LP 3점
         addLP(3, '오답재도전 성공');
-        notes.splice(q._retryIndex, 1);
+        const stage = (notes[q._retryIndex].reviewStage || 0) + 1;
+        if (stage >= REVIEW_INTERVALS.length) {
+          notes.splice(q._retryIndex, 1);
+        } else {
+          notes[q._retryIndex].reviewStage = stage;
+          const days = REVIEW_INTERVALS[stage];
+          notes[q._retryIndex].nextReview = new Date(Date.now() + days * 86400000).toISOString().slice(0,10);
+        }
+      } else {
+        notes[q._retryIndex].reviewStage = 0;
+        notes[q._retryIndex].nextReview = new Date(Date.now() + 86400000).toISOString().slice(0,10);
       }
       localStorage.setItem('wrongNotes', JSON.stringify(notes));
       syncWrongNotesToFirestore(notes);

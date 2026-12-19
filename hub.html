@@ -234,6 +234,10 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
       <div id="dashTrendChart" style="display:flex;align-items:flex-end;gap:4px;height:80px;"></div>
       <div id="dashTrendLabels" style="display:flex;gap:4px;margin-top:4px;"></div>
     </div>
+    <div id="dashWeeklyReport" style="margin-top:16px;display:none;">
+      <div style="font-size:13px;font-weight:700;margin-bottom:10px;">📈 주간 리포트</div>
+      <div id="dashWeeklyContent" style="background:rgba(0,85,212,0.05);border-radius:10px;padding:14px;font-size:13px;line-height:1.8;"></div>
+    </div>
   </div>
   <div id="dashEmpty" style="display:none;text-align:center;padding:20px;color:var(--sub);font-size:13px;">
     아직 풀이 기록이 없습니다.<br>영어 또는 수학 앱에서 문제를 풀어보세요!
@@ -779,6 +783,40 @@ async function loadDashboard() {
       document.getElementById('dashTrendLabels').innerHTML = recentDays.map(function(d) {
         return '<div style="flex:1;text-align:center;font-size:9px;color:var(--sub);">'+d+'</div>';
       }).join('');
+    }
+
+    // 주간 리포트
+    var weeklyDiv = document.getElementById('dashWeeklyReport');
+    if (days.length >= 2) {
+      weeklyDiv.style.display = 'block';
+      var weekDays = days.slice(0, 7);
+      var weekTotal = weekDays.reduce(function(s,d){return s+dailyMap[d].total;},0);
+      var weekCorrect = weekDays.reduce(function(s,d){return s+dailyMap[d].correct;},0);
+      var weekPct = weekTotal > 0 ? Math.round((weekCorrect/weekTotal)*100) : 0;
+      var activeDays = weekDays.length;
+
+      // 가장 많이 푼 과목
+      var weekAppCount = {};
+      responses.forEach(function(r) {
+        if (!r.ts||!r.ts.toDate) return;
+        var d = r.ts.toDate();
+        var daysDiff = Math.floor((now - d) / 86400000);
+        if (daysDiff > 7) return;
+        var app = r.app||'';
+        weekAppCount[app] = (weekAppCount[app]||0) + 1;
+      });
+      var topApp = Object.entries(weekAppCount).sort(function(a,b){return b[1]-a[1];})[0];
+
+      var report = '<strong>이번 주 ' + activeDays + '일</strong> 학습, ';
+      report += '총 <strong>' + weekTotal + '문제</strong> 풀이, ';
+      report += '정답률 <strong style="color:' + (weekPct>=70?'#27ae60':weekPct>=50?'#f39c12':'#e74c3c') + ';">' + weekPct + '%</strong>';
+      if (topApp) {
+        report += '<br>가장 많이 학습한 과목: <strong>' + (APP_NAMES[topApp[0]]||topApp[0]) + '</strong> (' + topApp[1] + '문제)';
+      }
+      if (weakTypes.length > 0) {
+        report += '<br>집중 보강 필요: <strong style="color:#e74c3c;">' + weakTypes.slice(0,3).map(function(t){return (APP_NAMES[t.app]||'')+' '+t.type;}).join(', ') + '</strong>';
+      }
+      document.getElementById('dashWeeklyContent').innerHTML = report;
     }
   } catch(e) {
     loading.style.display='none'; emptyDiv.style.display='block';
