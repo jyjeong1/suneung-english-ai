@@ -280,17 +280,56 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
   <div id="mathApps"></div>
 </div>
 
-<!-- 관리자 신고 관리 (마스터만 표시) -->
-<div id="adminReportsSection" style="display:none;">
-  <div class="section-title">🛡 신고 관리</div>
-  <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px;">
+<!-- 관리자 패널 (마스터만 표시) -->
+<div id="adminSection" style="display:none;">
+  <div class="section-title">🔑 관리자</div>
+  <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;" id="adminTabs">
+    <button onclick="showAdminTab('users')" class="admin-tab active" id="tab-users" style="background:var(--primary);color:#fff;border:none;padding:8px 16px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;">👥 사용자</button>
+    <button onclick="showAdminTab('subs')" class="admin-tab" id="tab-subs" style="background:var(--card);color:var(--sub);border:1px solid var(--border);padding:8px 16px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;">💎 구독</button>
+    <button onclick="showAdminTab('reports')" class="admin-tab" id="tab-reports" style="background:var(--card);color:var(--sub);border:1px solid var(--border);padding:8px 16px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;">🛡 신고</button>
+    <button onclick="showAdminTab('stats')" class="admin-tab" id="tab-stats" style="background:var(--card);color:var(--sub);border:1px solid var(--border);padding:8px 16px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;">📊 현황</button>
+  </div>
+
+  <!-- 사용자 관리 -->
+  <div id="admin-users" class="admin-panel" style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px;">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-      <span style="font-size:14px;font-weight:700;">문제 오류 신고 내역</span>
+      <span style="font-size:14px;font-weight:700;">👥 사용자 관리</span>
+      <div style="display:flex;gap:6px;">
+        <input id="userSearch" type="text" placeholder="이름/이메일 검색" oninput="filterUsers()" style="background:var(--bg);color:var(--text);border:1px solid var(--border);padding:6px 12px;border-radius:8px;font-size:12px;width:160px;">
+        <button onclick="loadUsers()" style="background:var(--primary);color:#fff;border:none;padding:6px 14px;border-radius:8px;font-size:12px;cursor:pointer;">새로고침</button>
+      </div>
+    </div>
+    <div id="usersLoading" style="text-align:center;color:var(--sub);font-size:13px;padding:12px;">로딩 중...</div>
+    <div id="usersSummary" style="display:none;display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap;"></div>
+    <div id="usersList" style="max-height:400px;overflow-y:auto;"></div>
+  </div>
+
+  <!-- 구독 관리 -->
+  <div id="admin-subs" class="admin-panel" style="display:none;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <span style="font-size:14px;font-weight:700;">💎 구독 관리</span>
+      <button onclick="loadSubscribers()" style="background:var(--primary);color:#fff;border:none;padding:6px 14px;border-radius:8px;font-size:12px;cursor:pointer;">새로고침</button>
+    </div>
+    <div id="subsLoading" style="text-align:center;color:var(--sub);font-size:13px;padding:12px;">로딩 중...</div>
+    <div id="subsList"></div>
+  </div>
+
+  <!-- 신고 관리 -->
+  <div id="admin-reports" class="admin-panel" style="display:none;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <span style="font-size:14px;font-weight:700;">🛡 신고 내역</span>
       <button onclick="loadReports()" style="background:var(--primary);color:#fff;border:none;padding:6px 14px;border-radius:8px;font-size:12px;cursor:pointer;">새로고침</button>
     </div>
     <div id="reportsLoading" style="text-align:center;color:var(--sub);font-size:13px;padding:12px;">로딩 중...</div>
     <div id="reportsList"></div>
     <div id="reportsEmpty" style="display:none;text-align:center;color:var(--sub);font-size:13px;padding:12px;">신고 내역이 없습니다.</div>
+  </div>
+
+  <!-- 앱 현황 -->
+  <div id="admin-stats" class="admin-panel" style="display:none;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px;">
+    <div style="margin-bottom:12px;"><span style="font-size:14px;font-weight:700;">📊 앱 현황</span></div>
+    <div id="statsLoading" style="text-align:center;color:var(--sub);font-size:13px;padding:12px;">로딩 중...</div>
+    <div id="statsContent"></div>
   </div>
 </div>
 
@@ -355,7 +394,10 @@ auth.onAuthStateChanged(async (user) => {
   }
   renderUI();
   if (user) loadDashboard();
-  if (user && isMaster) loadReports();
+  if (user && isMaster) {
+    document.getElementById('adminSection').style.display = 'block';
+    showAdminTab('users');
+  }
 });
 
 async function handleLogin() {
@@ -839,8 +881,204 @@ async function loadDashboard() {
 }
 
 // ═══════════════════════════════════════
-// 관리자 신고 관리
+// 관리자 패널
 // ═══════════════════════════════════════
+function showAdminTab(tab) {
+  document.querySelectorAll('.admin-panel').forEach(function(el){el.style.display='none';});
+  document.querySelectorAll('.admin-tab').forEach(function(el){el.style.background='var(--card)';el.style.color='var(--sub)';el.style.border='1px solid var(--border)';});
+  document.getElementById('admin-'+tab).style.display='block';
+  var btn=document.getElementById('tab-'+tab);
+  btn.style.background='var(--primary)';btn.style.color='#fff';btn.style.border='none';
+  if(tab==='users'&&!window._usersLoaded){loadUsers();window._usersLoaded=true;}
+  if(tab==='subs'&&!window._subsLoaded){loadSubscribers();window._subsLoaded=true;}
+  if(tab==='reports'&&!window._reportsLoaded){loadReports();window._reportsLoaded=true;}
+  if(tab==='stats'&&!window._statsLoaded){loadStats();window._statsLoaded=true;}
+}
+
+var _allUsers = [];
+
+async function loadUsers() {
+  var loading=document.getElementById('usersLoading');
+  var list=document.getElementById('usersList');
+  var summary=document.getElementById('usersSummary');
+  loading.style.display='block'; list.innerHTML='';
+
+  try {
+    var snap = await db.collection('users').orderBy('updatedAt','desc').limit(200).get();
+    loading.style.display='none';
+    _allUsers = [];
+    snap.forEach(function(doc){var d=doc.data();d._uid=doc.id;_allUsers.push(d);});
+
+    var totalUsers=_allUsers.length;
+    var premiumUsers=_allUsers.filter(function(u){return u.isPremium_unified||u.isPremium_english||u.isPremium_math;}).length;
+    var todayActive=_allUsers.filter(function(u){return u.lastDate===new Date().toISOString().slice(0,10);}).length;
+    var streakUsers=_allUsers.filter(function(u){return (u.streak||0)>=7;}).length;
+
+    summary.style.display='flex';
+    summary.innerHTML='<div style="flex:1;min-width:60px;background:rgba(0,85,212,0.1);border-radius:8px;padding:8px;text-align:center;"><div style="font-size:18px;font-weight:900;color:#4da6ff;">'+totalUsers+'</div><div style="font-size:10px;color:var(--sub);">전체</div></div>'
+      +'<div style="flex:1;min-width:60px;background:rgba(255,215,0,0.1);border-radius:8px;padding:8px;text-align:center;"><div style="font-size:18px;font-weight:900;color:var(--gold);">'+premiumUsers+'</div><div style="font-size:10px;color:var(--sub);">프리미엄</div></div>'
+      +'<div style="flex:1;min-width:60px;background:rgba(39,174,96,0.1);border-radius:8px;padding:8px;text-align:center;"><div style="font-size:18px;font-weight:900;color:#27ae60;">'+todayActive+'</div><div style="font-size:10px;color:var(--sub);">오늘 활동</div></div>'
+      +'<div style="flex:1;min-width:60px;background:rgba(168,85,247,0.1);border-radius:8px;padding:8px;text-align:center;"><div style="font-size:18px;font-weight:900;color:var(--accent);">'+streakUsers+'</div><div style="font-size:10px;color:var(--sub);">7일+연속</div></div>';
+
+    renderUserList(_allUsers);
+  } catch(e) {
+    loading.style.display='none';
+    list.innerHTML='<div style="color:var(--sub);font-size:13px;padding:12px;">로드 실패: '+e.message+'</div>';
+  }
+}
+
+function filterUsers() {
+  var q=document.getElementById('userSearch').value.toLowerCase();
+  var filtered=_allUsers.filter(function(u){
+    return (u.displayName||'').toLowerCase().includes(q)||(u.email||'').toLowerCase().includes(q);
+  });
+  renderUserList(filtered);
+}
+
+function renderUserList(users) {
+  var list=document.getElementById('usersList');
+  list.innerHTML=users.slice(0,100).map(function(u){
+    var name=u.displayName||'이름없음';
+    var email=u.email||'';
+    var premium=u.isPremium_unified||u.isPremium_english||u.isPremium_math;
+    var streak=u.streak||0;
+    var total=(u.stats&&u.stats.total)||0;
+    var correct=(u.stats&&u.stats.correct)||0;
+    var pct=total>0?Math.round(correct/total*100):0;
+    var badge=premium?'<span style="color:var(--gold);font-size:10px;">💎</span>':'';
+    var lastDate=u.lastDate||'';
+
+    return '<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border);font-size:12px;">'
+      +'<div style="flex:2;"><strong>'+name+'</strong> '+badge+'<br><span style="color:var(--sub);">'+email+'</span></div>'
+      +'<div style="flex:1;text-align:center;">🔥'+streak+'일</div>'
+      +'<div style="flex:1;text-align:center;">'+total+'문제<br><span style="color:'+(pct>=70?'#27ae60':pct>=50?'#f39c12':'#e74c3c')+';">'+pct+'%</span></div>'
+      +'<div style="flex:1;text-align:right;"><span style="color:var(--sub);">'+lastDate+'</span><br>'
+      +'<button onclick="togglePremium(\''+u._uid+'\','+(!premium)+')" style="background:'+(premium?'#e74c3c':'#27ae60')+';color:#fff;border:none;padding:2px 8px;border-radius:4px;font-size:10px;cursor:pointer;">'+(premium?'해제':'부여')+'</button></div>'
+      +'</div>';
+  }).join('');
+  if(users.length>100) list.innerHTML+='<div style="color:var(--sub);font-size:11px;text-align:center;padding:8px;">... 외 '+(users.length-100)+'명</div>';
+}
+
+async function togglePremium(uid, grant) {
+  var action=grant?'프리미엄 부여':'프리미엄 해제';
+  if(!confirm(action+'합니다.')) return;
+  try {
+    if(grant) {
+      var expiry=new Date();
+      expiry.setMonth(expiry.getMonth()+1);
+      await db.collection('users').doc(uid).update({
+        isPremium_unified:true,
+        premiumExpiry_unified:expiry.toISOString(),
+        subscriptionType:'admin_grant',
+      });
+    } else {
+      await db.collection('users').doc(uid).update({
+        isPremium_unified:false,
+        isPremium_english:false,
+        isPremium_math:false,
+      });
+    }
+    alert(action+' 완료');
+    window._usersLoaded=false;loadUsers();
+  } catch(e){alert('실패: '+e.message);}
+}
+
+async function loadSubscribers() {
+  var loading=document.getElementById('subsLoading');
+  var list=document.getElementById('subsList');
+  loading.style.display='block'; list.innerHTML='';
+
+  try {
+    var snap=await db.collection('users').where('isPremium_unified','==',true).get();
+    loading.style.display='none';
+    if(snap.empty){list.innerHTML='<div style="color:var(--sub);font-size:13px;padding:12px;">프리미엄 구독자가 없습니다.</div>';return;}
+
+    var subs=[];
+    snap.forEach(function(doc){var d=doc.data();d._uid=doc.id;subs.push(d);});
+
+    list.innerHTML=subs.map(function(u){
+      var name=u.displayName||'이름없음';
+      var email=u.email||'';
+      var expiry=u.premiumExpiry_unified||'';
+      var expiryDate=expiry?new Date(expiry).toLocaleDateString('ko-KR'):'무기한';
+      var daysLeft=expiry?Math.ceil((new Date(expiry)-new Date())/86400000):'∞';
+      var subType=u.subscriptionType||'unknown';
+      var mathSubjects=(u.selectedMathSubjects||[]).map(function(s){return (APP_NAMES['math_'+s]||s);}).join(', ')||'미선택';
+      var isExpired=expiry&&new Date(expiry)<new Date();
+
+      return '<div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:8px;">'
+        +'<div style="display:flex;justify-content:space-between;align-items:center;">'
+        +'<div><strong style="font-size:13px;">'+name+'</strong> <span style="font-size:11px;color:var(--sub);">'+email+'</span></div>'
+        +'<span style="font-size:11px;font-weight:600;color:'+(isExpired?'#e74c3c':'#27ae60')+';">'+(isExpired?'만료':'D-'+daysLeft)+'</span></div>'
+        +'<div style="font-size:11px;color:var(--sub);margin-top:4px;">만료: '+expiryDate+' · 유형: '+subType+' · 수학: '+mathSubjects+'</div>'
+        +'<div style="margin-top:6px;display:flex;gap:6px;">'
+        +'<button onclick="extendPremium(\''+u._uid+'\')" style="background:#27ae60;color:#fff;border:none;padding:3px 10px;border-radius:4px;font-size:10px;cursor:pointer;">30일 연장</button>'
+        +'<button onclick="togglePremium(\''+u._uid+'\',false)" style="background:#e74c3c;color:#fff;border:none;padding:3px 10px;border-radius:4px;font-size:10px;cursor:pointer;">해제</button>'
+        +'</div></div>';
+    }).join('');
+  } catch(e){
+    loading.style.display='none';
+    list.innerHTML='<div style="color:var(--sub);font-size:13px;padding:12px;">로드 실패: '+e.message+'</div>';
+  }
+}
+
+async function extendPremium(uid) {
+  if(!confirm('30일 연장합니다.')) return;
+  try {
+    var doc=await db.collection('users').doc(uid).get();
+    var d=doc.data();
+    var current=d.premiumExpiry_unified?new Date(d.premiumExpiry_unified):new Date();
+    if(current<new Date()) current=new Date();
+    current.setDate(current.getDate()+30);
+    await db.collection('users').doc(uid).update({premiumExpiry_unified:current.toISOString()});
+    alert('연장 완료: '+current.toLocaleDateString('ko-KR'));
+    window._subsLoaded=false;loadSubscribers();
+  } catch(e){alert('실패: '+e.message);}
+}
+
+async function loadStats() {
+  var loading=document.getElementById('statsLoading');
+  var content=document.getElementById('statsContent');
+  loading.style.display='block';
+
+  try {
+    var snap=await db.collection('users').get();
+    loading.style.display='none';
+    var users=[];
+    snap.forEach(function(doc){users.push(doc.data());});
+
+    var totalUsers=users.length;
+    var premium=users.filter(function(u){return u.isPremium_unified||u.isPremium_english;}).length;
+    var today=new Date().toISOString().slice(0,10);
+    var todayActive=users.filter(function(u){return u.lastDate===today;}).length;
+    var weekActive=users.filter(function(u){if(!u.lastDate)return false;return (new Date()-new Date(u.lastDate))/86400000<=7;}).length;
+    var totalProblems=users.reduce(function(s,u){return s+((u.stats&&u.stats.total)||0);},0);
+    var avgStreak=Math.round(users.reduce(function(s,u){return s+(u.streak||0);},0)/Math.max(totalUsers,1));
+    var referrals=users.filter(function(u){return u.referralCode;}).length;
+
+    // 월 매출 추정
+    var monthlyRevenue=premium*5500;
+
+    content.innerHTML=
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px;margin-bottom:16px;">'
+      +'<div style="background:rgba(0,85,212,0.1);border-radius:8px;padding:12px;text-align:center;"><div style="font-size:22px;font-weight:900;color:#4da6ff;">'+totalUsers+'</div><div style="font-size:10px;color:var(--sub);">전체 사용자</div></div>'
+      +'<div style="background:rgba(255,215,0,0.1);border-radius:8px;padding:12px;text-align:center;"><div style="font-size:22px;font-weight:900;color:var(--gold);">'+premium+'</div><div style="font-size:10px;color:var(--sub);">프리미엄</div></div>'
+      +'<div style="background:rgba(39,174,96,0.1);border-radius:8px;padding:12px;text-align:center;"><div style="font-size:22px;font-weight:900;color:#27ae60;">'+todayActive+'</div><div style="font-size:10px;color:var(--sub);">오늘 활동</div></div>'
+      +'<div style="background:rgba(168,85,247,0.1);border-radius:8px;padding:12px;text-align:center;"><div style="font-size:22px;font-weight:900;color:var(--accent);">'+weekActive+'</div><div style="font-size:10px;color:var(--sub);">주간 활동</div></div>'
+      +'<div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:12px;text-align:center;"><div style="font-size:22px;font-weight:900;">'+totalProblems.toLocaleString()+'</div><div style="font-size:10px;color:var(--sub);">총 풀이 수</div></div>'
+      +'<div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:12px;text-align:center;"><div style="font-size:22px;font-weight:900;">'+avgStreak+'일</div><div style="font-size:10px;color:var(--sub);">평균 연속</div></div>'
+      +'</div>'
+      +'<div style="font-size:13px;color:var(--sub);line-height:2;">'
+      +'추천 코드 발급: <strong style="color:var(--text);">'+referrals+'명</strong><br>'
+      +'월 추정 매출: <strong style="color:var(--gold);">₩'+monthlyRevenue.toLocaleString()+'</strong> (프리미엄 '+premium+'명 × ₩5,500)<br>'
+      +'전환율: <strong style="color:var(--text);">'+(totalUsers>0?Math.round(premium/totalUsers*100):0)+'%</strong> (프리미엄/전체)'
+      +'</div>';
+  } catch(e){
+    loading.style.display='none';
+    content.innerHTML='<div style="color:var(--sub);">로드 실패: '+e.message+'</div>';
+  }
+}
+
 async function loadReports() {
   if (!isMaster || !currentUser) return;
   document.getElementById('adminReportsSection').style.display = 'block';
