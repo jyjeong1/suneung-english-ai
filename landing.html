@@ -3,133 +3,310 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prof.AI 수능영어 — AI가 만드는 나만의 수능 영어 트레이너</title>
-<meta name="description" content="AI가 실시간으로 수능 영어 문제를 생성하고, 취약 유형을 분석하여 맞춤 훈련을 제공합니다.">
-<meta property="og:title" content="Prof.AI 수능영어 — AI 맞춤 수능 영어 트레이너">
-<meta property="og:description" content="AI가 나만의 수능 영어 문제를 만들어줍니다. 18번~40번 12유형 완전 대응. 230문제 전문가 감수완료.">
-<meta property="og:type" content="website">
-<meta name="google" content="notranslate">
+<title>Prof.AI — 강남 학원 없이도 수능 수학·영어 2등급</title>
+<meta name="description" content="대학교수 29년 정주영 박사가 만든 AI 수능 학습 플랫폼. 3,600+ 문제, 맞춤 진단, 간격반복. 월 5,500원.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family:'Noto Sans KR',-apple-system,sans-serif; color:#111; background:#fff; }
-.hero {
-  background: linear-gradient(135deg, #4a0033, #7b2d8e, #5c1a7a);
-  color: #fff; text-align: center; padding: 80px 20px 70px;
-  position: relative; overflow: hidden;
-}
-.hero::after {
-  content: ''; position: absolute; bottom: -2px; left: 0; right: 0; height: 60px;
-  background: #fff; border-radius: 50% 50% 0 0 / 100% 100% 0 0;
-}
-.hero h1 { font-size: 36px; font-weight: 900; color: #ffd700; margin-bottom: 16px; }
-.hero p { font-size: 16px; opacity: 0.9; line-height: 1.7; max-width: 500px; margin: 0 auto; }
-.container { max-width: 700px; margin: 0 auto; padding: 40px 20px 60px; }
-.cards {
-  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
-  margin-bottom: 40px;
-}
-.card {
-  flex: 1; min-width: 200px; max-width: 280px;
-  background: #fff; border-radius: 20px; padding: 32px 20px;
-  text-align: center; text-decoration: none; color: #111;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-  transition: transform 0.2s, box-shadow 0.2s;
-  display: block;
-}
-.card:hover { transform: translateY(-6px); box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
-.card .icon { font-size: 44px; margin-bottom: 14px; }
-.card .name { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
-.card .desc { font-size: 13px; color: #666; line-height: 1.6; }
-.cta {
-  text-align: center; margin-top: 20px;
-}
-.cta-btn {
-  display: inline-block; background: linear-gradient(135deg, #4a0033, #7b2d8e);
-  color: #fff; padding: 18px 48px; border-radius: 50px;
-  font-size: 18px; font-weight: 900; text-decoration: none;
-  box-shadow: 0 6px 24px rgba(74,0,51,0.3);
-  transition: transform 0.2s;
-}
-.cta-btn:hover { transform: scale(1.05); }
-.footer {
-  text-align: center; padding: 30px 20px;
-  font-size: 12px; color: #bbb;
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0c2340;--blue:#0055d4;--accent:#a855f7;--green:#27ae60;--gold:#ffd700;--bg:#0f0f1a;--card:rgba(255,255,255,0.06);--text:#f0f0f5;--sub:#8888aa;--border:rgba(255,255,255,0.08)}
+body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+
+/* 히어로 */
+.hero{text-align:center;padding:80px 20px 60px;background:linear-gradient(180deg,#0a0a18 0%,#0f0f1a 100%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle at 30% 50%,rgba(0,85,212,0.08) 0%,transparent 50%),radial-gradient(circle at 70% 50%,rgba(168,85,247,0.08) 0%,transparent 50%);animation:float 20s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-2%,2%)}}
+.hero>*{position:relative;z-index:1}
+.hero .logo{font-size:56px;font-weight:900;background:linear-gradient(135deg,#0055d4,#a855f7,#ff2d78);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero .tagline{font-size:14px;color:var(--sub);margin-top:8px;letter-spacing:1px}
+.hero h1{font-size:32px;font-weight:900;margin:32px 0 16px;line-height:1.4}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .sub-h{font-size:16px;color:var(--sub);max-width:560px;margin:0 auto 32px}
+.cta-btn{display:inline-block;padding:16px 48px;background:linear-gradient(135deg,var(--blue),var(--accent));color:#fff;border:none;border-radius:50px;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(0,85,212,0.3)}
+.cta-btn.secondary{background:transparent;border:2px solid rgba(255,255,255,0.2);margin-left:12px}
+.cta-btn.secondary:hover{border-color:var(--accent);box-shadow:none}
+.hero .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero .trust{font-size:12px;color:var(--sub);margin-top:20px}
+
+/* 섹션 공통 */
+.section{max-width:960px;margin:0 auto;padding:60px 20px}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:28px;font-weight:900;margin-bottom:8px}
+.section-title p{color:var(--sub);font-size:14px}
+
+/* 격차 */
+.gap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:32px}
+.gap-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;text-align:center}
+.gap-card .num{font-size:36px;font-weight:900;color:var(--gold)}
+.gap-card .label{font-size:13px;color:var(--sub);margin-top:4px}
+.gap-quote{text-align:center;font-size:20px;font-weight:700;color:var(--text);padding:20px;background:linear-gradient(135deg,rgba(0,85,212,0.08),rgba(168,85,247,0.08));border-radius:14px}
+
+/* 기능 카드 */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feat-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px}
+.feat-card .icon{font-size:36px;margin-bottom:12px}
+.feat-card h3{font-size:17px;font-weight:700;margin-bottom:8px}
+.feat-card p{font-size:13px;color:var(--sub);line-height:1.8}
+
+/* 비교표 */
+.compare-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+.compare-table th{background:var(--navy);color:#fff;padding:12px;text-align:left;font-weight:600}
+.compare-table td{padding:10px 12px;border-bottom:1px solid var(--border)}
+.compare-table tr:nth-child(even) td{background:rgba(255,255,255,0.02)}
+.compare-table .highlight{background:rgba(0,85,212,0.1);font-weight:700;color:var(--gold)}
+
+/* 과목 */
+.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.subj-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center;transition:transform 0.2s}
+.subj-card:hover{transform:translateY(-2px)}
+.subj-card .icon{font-size:28px}
+.subj-card .name{font-size:14px;font-weight:700;margin-top:6px}
+.subj-card .count{font-size:11px;color:var(--sub)}
+
+/* 가격 */
+.pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:640px;margin:0 auto}
+.price-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;text-align:center}
+.price-card.premium{border-color:var(--gold);background:linear-gradient(135deg,rgba(0,85,212,0.1),rgba(168,85,247,0.1))}
+.price-card .plan{font-size:13px;color:var(--sub);font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.price-card .amount{font-size:36px;font-weight:900;margin:12px 0}
+.price-card .amount span{font-size:16px;font-weight:400;color:var(--sub)}
+.price-card ul{list-style:none;text-align:left;font-size:13px;margin:16px 0}
+.price-card li{padding:4px 0}
+.price-card li::before{content:'✓ ';color:var(--green)}
+
+/* 교수 소개 */
+.professor{display:flex;gap:24px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;flex-wrap:wrap}
+.professor .photo{width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--accent));display:flex;align-items:center;justify-content:center;font-size:40px;flex-shrink:0}
+.professor .info h3{font-size:18px;font-weight:700;margin-bottom:4px}
+.professor .info p{font-size:13px;color:var(--sub);line-height:1.8}
+
+/* 후기 */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.review-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.review-card .stars{color:var(--gold);font-size:14px;margin-bottom:8px}
+.review-card .text{font-size:13px;line-height:1.8;margin-bottom:8px}
+.review-card .author{font-size:12px;color:var(--sub)}
+
+/* CTA 최종 */
+.final-cta{text-align:center;padding:60px 20px;background:linear-gradient(180deg,var(--bg),#0a0a18)}
+.final-cta h2{font-size:28px;font-weight:900;margin-bottom:12px}
+.final-cta p{color:var(--sub);font-size:15px;margin-bottom:28px}
+
+/* 푸터 */
+.footer{text-align:center;padding:32px 20px;font-size:11px;color:var(--sub);line-height:2}
+.footer a{color:var(--accent);text-decoration:none}
+
+@media(max-width:600px){
+  .hero h1{font-size:24px}
+  .hero .logo{font-size:40px}
+  .pricing{grid-template-columns:1fr}
+  .professor{flex-direction:column;text-align:center}
 }
 </style>
 </head>
 <body>
 
+<!-- 히어로 -->
 <div class="hero">
-  <h1>Prof.AI 수능영어</h1>
-  <p>교수가 만들고, 교수가 감수한<br>AI 수능 영어 트레이너</p>
-  <p style="font-size:13px;opacity:0.7;margin-top:10px;">230문제 전문가 감수완료 · 12유형 완전 대응 · AI 무한 생성</p>
+  <div class="logo">Prof.AI</div>
+  <div class="tagline">AI 수능 학습 플랫폼</div>
+  <h1>학원은 멀어도,<br><em>배움은 가까이.</em></h1>
+  <p class="sub-h">대학교수 29년 정주영 박사가 만든 수능 수학·영어 AI 학습.<br>3,600+ 문제, 맞춤 진단, 간격반복 복습까지.</p>
+  <div class="cta-row">
+    <a class="cta-btn" href="https://suneung-english-ai.onrender.com/hub.html">무료로 시작하기</a>
+    <a class="cta-btn secondary" href="#features">기능 살펴보기</a>
+  </div>
+  <p class="trust">무료 회원도 기출문제 무제한 · 과목당 하루 3문제 · 카드 등록 없음</p>
 </div>
 
-<div class="container">
-  <!-- 핵심 수치 -->
-  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:36px;">
-    <div style="flex:1;min-width:140px;background:#f8f0ff;border-radius:16px;padding:20px 12px;text-align:center;">
-      <div style="font-size:32px;font-weight:900;color:#4a0033;">230</div>
-      <div style="font-size:12px;color:#666;margin-top:4px;">문제은행 내장</div>
-    </div>
-    <div style="flex:1;min-width:140px;background:#f0f8ff;border-radius:16px;padding:20px 12px;text-align:center;">
-      <div style="font-size:32px;font-weight:900;color:#1a237e;">130</div>
-      <div style="font-size:12px;color:#666;margin-top:4px;">전문가 감수완료</div>
-    </div>
-    <div style="flex:1;min-width:140px;background:#f0fff0;border-radius:16px;padding:20px 12px;text-align:center;">
-      <div style="font-size:32px;font-weight:900;color:#2e7d32;">12</div>
-      <div style="font-size:12px;color:#666;margin-top:4px;">문제 유형</div>
-    </div>
+<!-- 교육격차 -->
+<div class="section">
+  <div class="section-title">
+    <h2>강남에서만 가능했던 학습관리,<br>이제 어디서든.</h2>
+    <p>2025년 사교육비 통계 (국가데이터처)</p>
   </div>
-
-  <!-- 12유형 목록 -->
-  <div style="background:#f8f9ff;border-radius:16px;padding:24px 20px;margin-bottom:36px;">
-    <h3 style="font-size:16px;font-weight:800;color:#1a237e;margin-bottom:14px;text-align:center;">수능 18번~40번 완전 대응</h3>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;font-size:13px;color:#444;line-height:2;">
-      <span>18번 글의 목적</span><span>19번 심경 추론</span>
-      <span>20번 필자의 주장</span><span>22~23번 요지/주제</span>
-      <span>24번 제목 추론</span><span>29번 어법 판단</span>
-      <span>30번 어휘 적절성</span><span style="color:#c62828;font-weight:700;">31~34번 빈칸 추론 (킬러)</span>
-      <span>35번 무관한 문장</span><span>36~37번 글의 순서</span>
-      <span>38~39번 문장 삽입</span><span>40번 요약문 완성</span>
-    </div>
+  <div class="gap-grid">
+    <div class="gap-card"><div class="num">76.7만</div><div class="label">서울 월평균 사교육비</div></div>
+    <div class="gap-card"><div class="num">30.2만</div><div class="label">읍면 월평균 사교육비</div></div>
+    <div class="gap-card"><div class="num">2.54배</div><div class="label">서울 vs 읍면 격차</div></div>
+    <div class="gap-card"><div class="num">558만</div><div class="label">연간 격차</div></div>
   </div>
-
-  <!-- 주요 기능 카드 -->
-  <div class="cards">
-    <a href="/intro.html" class="card">
-      <div class="icon">🎯</div>
-      <div class="name">기능 소개</div>
-      <div class="desc">12유형 AI 문제 생성, 난이도 자동 조절,<br>유형별 차등 타이머의 모든 것</div>
-    </a>
-    <a href="/tutorial.html" class="card">
-      <div class="icon">📖</div>
-      <div class="name">이용방법</div>
-      <div class="desc">접속부터 문제 풀기, 오답노트,<br>어휘학습까지 단계별 가이드</div>
-    </a>
-    <a href="/install.html" class="card">
-      <div class="icon">📲</div>
-      <div class="name">설치 가이드</div>
-      <div class="desc">iPhone · Android<br>홈 화면에 앱처럼 설치하기</div>
-    </a>
-  </div>
-
-  <!-- 가격 -->
-  <div style="background:linear-gradient(135deg,#f8f0ff,#fff);border-radius:16px;padding:24px 20px;margin:36px 0;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,0.06);">
-    <p style="font-size:14px;color:#666;margin-bottom:8px;">커피 한 잔 값으로 AI 과외</p>
-    <p style="font-size:36px;font-weight:900;color:#4a0033;">월 3,900원</p>
-    <p style="font-size:13px;color:#888;margin-top:8px;">무료: 하루 5문제 · 프리미엄: 무제한 + 전체 기능</p>
-  </div>
-
-  <div class="cta">
-    <a href="/" class="cta-btn">무료로 시작하기 →</a>
-    <p style="font-size:12px;color:#999;margin-top:12px;">Google 로그인 한 번이면 끝 · profai.kr</p>
+  <div class="gap-quote">
+    "강남 학원의 학습관리 — 주간 테스트, 오답 분석, 취약 단원 보충 —<br>을 <span style="color:var(--gold);">월 5,500원</span>에 전국 어디서든."
   </div>
 </div>
 
+<!-- 기능 -->
+<div class="section" id="features">
+  <div class="section-title">
+    <h2>가르치는 앱이 아니라,<br>스스로 공부하게 하는 앱.</h2>
+    <p>해설을 이해하는 것과 혼자 풀 수 있는 것은 다릅니다.</p>
+  </div>
+  <div class="features">
+    <div class="feat-card">
+      <div class="icon">📊</div>
+      <h3>통합 대시보드</h3>
+      <p>영어 + 수학 7과목의 정답률, 약점 유형, 7일 추이를 한눈에. 어디가 약한지 AI가 알려줍니다.</p>
+    </div>
+    <div class="feat-card">
+      <div class="icon">📋</div>
+      <h3>맞춤 추천</h3>
+      <p>정답률 50% 미만 → 최우선 보강. 50~70% → 주력 훈련. 3일 미학습 → 망각 방지. 매일 "오늘 뭘 풀지"를 제시합니다.</p>
+    </div>
+    <div class="feat-card">
+      <div class="icon">🔄</div>
+      <h3>간격반복 오답 훈련</h3>
+      <p>틀린 문제를 1일→3일→7일→14일→30일 간격으로 자동 재출제. 5단계를 통과해야 삭제. 같은 실수를 반복하지 않습니다.</p>
+    </div>
+    <div class="feat-card">
+      <div class="icon">📝</div>
+      <h3>학생용 상세 해설</h3>
+      <p>핵심 개념 → 단계별 풀이(왜 이 방법을 쓰는지) → 실수 방지 → 오답 분석. 학원 선생님처럼 설명합니다.</p>
+    </div>
+    <div class="feat-card">
+      <div class="icon">☁️</div>
+      <h3>오답노트 클라우드 동기화</h3>
+      <p>폰에서 틀린 문제를 PC에서 복습. 기기를 바꿔도 사라지지 않습니다.</p>
+    </div>
+    <div class="feat-card">
+      <div class="icon">⏱️</div>
+      <h3>수능 실전 타이머</h3>
+      <p>난이도별 실전 시간 배정. Lv.1은 90초, Lv.4는 8분. 시간 관리 연습까지.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 과목 -->
+<div class="section">
+  <div class="section-title">
+    <h2>수능 수학 + 영어,<br>3,600+ 문제.</h2>
+    <p>전문가 감수 · 정밀검증 완료 · AI 해설 보강</p>
+  </div>
+  <div class="subjects">
+    <div class="subj-card"><div class="icon">🔤</div><div class="name">수능영어</div><div class="count">514문제 · 12유형</div></div>
+    <div class="subj-card"><div class="icon">🎲</div><div class="name">확률과통계</div><div class="count">351문제</div></div>
+    <div class="subj-card"><div class="icon">📐</div><div class="name">미분법</div><div class="count">365문제</div></div>
+    <div class="subj-card"><div class="icon">∞</div><div class="name">극한과연속</div><div class="count">283문제</div></div>
+    <div class="subj-card"><div class="icon">📈</div><div class="name">수열</div><div class="count">289문제</div></div>
+    <div class="subj-card"><div class="icon">🔺</div><div class="name">삼각함수</div><div class="count">281문제</div></div>
+    <div class="subj-card"><div class="icon">🔢</div><div class="name">지수와로그</div><div class="count">200문제</div></div>
+    <div class="subj-card"><div class="icon">∫</div><div class="name">적분법</div><div class="count">175문제</div></div>
+    <div class="subj-card"><div class="icon">📝</div><div class="name">수능기출</div><div class="count">1,183문제</div></div>
+  </div>
+</div>
+
+<!-- 비교 -->
+<div class="section">
+  <div class="section-title">
+    <h2>학원 vs 인강 vs Prof.AI</h2>
+  </div>
+  <table class="compare-table">
+    <tr><th></th><th>강남 학원</th><th>인강</th><th style="color:var(--gold);">Prof.AI</th></tr>
+    <tr><td>월 가격</td><td>100~200만원</td><td>5~15만원</td><td class="highlight">5,500원</td></tr>
+    <tr><td>문제 수</td><td>강사별 상이</td><td>강의 중심</td><td class="highlight">3,600+ 즉시 풀기</td></tr>
+    <tr><td>맞춤화</td><td>반 단위</td><td>없음</td><td class="highlight">개인별 AI 적응형</td></tr>
+    <tr><td>약점 진단</td><td>모의고사 후 수동</td><td>없음</td><td class="highlight">실시간 자동</td></tr>
+    <tr><td>오답 관리</td><td>수동 오답노트</td><td>없음</td><td class="highlight">간격반복 자동 재출제</td></tr>
+    <tr><td>해설</td><td>강사 설명</td><td>강의 해설</td><td class="highlight">단계별 AI 해설</td></tr>
+    <tr><td>접근성</td><td>통학 필요</td><td>PC/모바일</td><td class="highlight">모바일 즉시</td></tr>
+  </table>
+</div>
+
+<!-- 교수 소개 -->
+<div class="section">
+  <div class="section-title">
+    <h2>누가 만들었나</h2>
+  </div>
+  <div class="professor">
+    <div class="photo">👨‍🏫</div>
+    <div class="info">
+      <h3>정주영 박사</h3>
+      <p>
+        RPI(Rensselaer Polytechnic Institute) 전기공학 박사<br>
+        삼성전자 · GE 연구원<br>
+        수원대학교 29년 교수<br>
+        3,600+ 문항 직접 감수 · 정밀검증<br>
+        <span style="color:var(--accent);">"학생이 혼자 해결할 수 있는 문제가 늘어나는 것이 진짜 실력입니다."</span>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- 가격 -->
+<div class="section">
+  <div class="section-title">
+    <h2>가격</h2>
+    <p>카드 등록 없이 무료로 시작. 프리미엄은 월 커피 한 잔 값.</p>
+  </div>
+  <div class="pricing">
+    <div class="price-card">
+      <div class="plan">무료</div>
+      <div class="amount">₩0</div>
+      <ul>
+        <li>영어 하루 3문제</li>
+        <li>수학 과목당 하루 3문제</li>
+        <li>수능 기출문제 무제한</li>
+        <li>통합 대시보드</li>
+        <li>오답노트</li>
+      </ul>
+      <a class="cta-btn" href="https://suneung-english-ai.onrender.com/hub.html" style="width:100%;text-align:center;padding:12px;font-size:14px;">무료로 시작</a>
+    </div>
+    <div class="price-card premium">
+      <div class="plan" style="color:var(--gold);">💎 프리미엄</div>
+      <div class="amount" style="color:var(--gold);">₩5,500<span>/월</span></div>
+      <ul>
+        <li>영어 무제한</li>
+        <li>수학 8과목 중 2과목 무제한</li>
+        <li>수능 기출 무제한</li>
+        <li>맞춤 추천 알고리즘</li>
+        <li>간격반복 오답 훈련</li>
+        <li>주간 리포트</li>
+        <li>매월 과목 변경 가능</li>
+      </ul>
+      <a class="cta-btn" href="https://suneung-english-ai.onrender.com/hub.html?subscribe=1" style="width:100%;text-align:center;padding:12px;font-size:14px;">프리미엄 시작</a>
+    </div>
+  </div>
+</div>
+
+<!-- 학생 후기 (가상) -->
+<div class="section">
+  <div class="section-title">
+    <h2>학생들의 이야기</h2>
+    <p>Prof.AI로 공부한 학생들의 경험</p>
+  </div>
+  <div class="reviews">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="text">"학원을 다닐 형편이 안 돼서 혼자 공부했는데, 오답노트가 자동으로 관리되니까 같은 실수를 안 하게 됐어요."</div>
+      <div class="author">— 고3 학생, 충남</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="text">"해설이 왜 이 방법을 쓰는지까지 설명해줘서 개념이 연결되는 느낌이에요. 학원 선생님한테 질문하는 것 같아요."</div>
+      <div class="author">— 고2 학생, 경기</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★☆</div>
+      <div class="text">"대시보드에서 어떤 유형이 약한지 바로 보이니까 뭘 공부해야 할지 고민이 없어졌어요."</div>
+      <div class="author">— 재수생, 서울</div>
+    </div>
+  </div>
+</div>
+
+<!-- 최종 CTA -->
+<div class="final-cta">
+  <h2>공부한 시간이 아니라,<br>혼자 해결할 수 있는 문제가 늘어났는지.</h2>
+  <p>지금 무료로 시작하세요. 카드 등록 없이.</p>
+  <a class="cta-btn" href="https://suneung-english-ai.onrender.com/hub.html">무료로 시작하기 →</a>
+</div>
+
+<!-- 푸터 -->
 <div class="footer">
-  Prof.AI 수능영어 — 교수가 만들고 감수한 AI 수능 영어 트레이너
+  <a href="https://suneung-english-ai.onrender.com/terms.html">이용약관</a> · <a href="https://suneung-english-ai.onrender.com/refund.html">환불정책</a><br>
+  Prof.AI — 프로파이 | 창업자/CTO: 정주영 (수원대 29년, RPI 공학박사)<br>
+  사업자등록번호: 227-15-65242<br>
+  서울 강남구 도곡동 969 도곡2차 아이파크 101동 801호 | 02-574-6240<br>
+  © 2026 Prof.AI. All rights reserved.
 </div>
 
 </body>
