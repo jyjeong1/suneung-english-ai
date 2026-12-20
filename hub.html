@@ -280,6 +280,20 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
   <div id="mathApps"></div>
 </div>
 
+<!-- 관리자 신고 관리 (마스터만 표시) -->
+<div id="adminReportsSection" style="display:none;">
+  <div class="section-title">🛡 신고 관리</div>
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <span style="font-size:14px;font-weight:700;">문제 오류 신고 내역</span>
+      <button onclick="loadReports()" style="background:var(--primary);color:#fff;border:none;padding:6px 14px;border-radius:8px;font-size:12px;cursor:pointer;">새로고침</button>
+    </div>
+    <div id="reportsLoading" style="text-align:center;color:var(--sub);font-size:13px;padding:12px;">로딩 중...</div>
+    <div id="reportsList"></div>
+    <div id="reportsEmpty" style="display:none;text-align:center;color:var(--sub);font-size:13px;padding:12px;">신고 내역이 없습니다.</div>
+  </div>
+</div>
+
 <div class="footer">
   <div style="margin-bottom:8px;"><a href="/terms.html">이용약관</a> · <a href="/refund.html">환불정책</a> · <a href="/install.html">설치가이드</a></div>
   <div>Prof.AI — 프로파이 | 창업자/CTO: 정주영 (수원대 29년, RPI 공학박사)</div>
@@ -341,6 +355,7 @@ auth.onAuthStateChanged(async (user) => {
   }
   renderUI();
   if (user) loadDashboard();
+  if (user && isMaster) loadReports();
 });
 
 async function handleLogin() {
@@ -821,6 +836,80 @@ async function loadDashboard() {
   } catch(e) {
     loading.style.display='none'; emptyDiv.style.display='block';
   }
+}
+
+// ═══════════════════════════════════════
+// 관리자 신고 관리
+// ═══════════════════════════════════════
+async function loadReports() {
+  if (!isMaster || !currentUser) return;
+  document.getElementById('adminReportsSection').style.display = 'block';
+  var loading = document.getElementById('reportsLoading');
+  var list = document.getElementById('reportsList');
+  var empty = document.getElementById('reportsEmpty');
+  loading.style.display = 'block'; list.innerHTML = ''; empty.style.display = 'none';
+
+  try {
+    var snap = await db.collection('question_reports').orderBy('lastReported','desc').limit(50).get();
+    loading.style.display = 'none';
+    if (snap.empty) { empty.style.display = 'block'; return; }
+
+    var html = '';
+    snap.forEach(function(doc) {
+      var d = doc.data();
+      var qid = d.qid || doc.id;
+      var count = d.count || 0;
+      var disabled = d.disabled || false;
+      var reports = d.reports || [];
+      var statusColor = disabled ? '#e74c3c' : count >= 2 ? '#e67e22' : 'var(--sub)';
+      var statusText = disabled ? '비활성화' : count + '건 신고';
+      var lastTime = d.lastReported ? (d.lastReported.toDate ? d.lastReported.toDate().toLocaleDateString('ko-KR') : '') : '';
+
+      html += '<div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:8px;">';
+      html += '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">';
+      html += '<span style="font-size:13px;font-weight:700;color:var(--primary);">' + qid + '</span>';
+      html += '<span style="font-size:12px;font-weight:600;color:' + statusColor + ';">' + statusText + '</span>';
+      html += '</div>';
+
+      // 각 신고 상세
+      reports.forEach(function(r, i) {
+        var ts = r.timestamp ? (r.timestamp.toDate ? r.timestamp.toDate().toLocaleDateString('ko-KR') : '') : '';
+        html += '<div style="font-size:12px;color:var(--sub);padding:4px 0;border-top:1px solid var(--border);">';
+        html += '<span style="color:var(--text);">' + (r.reason || '사유 없음') + '</span>';
+        html += ' · ' + (APP_NAMES[r.subject] || r.subject || '') + ' · ' + ts;
+        html += '</div>';
+      });
+
+      // 관리 버튼
+      html += '<div style="display:flex;gap:8px;margin-top:8px;">';
+      if (disabled) {
+        html += '<button onclick="restoreQuestion(\'' + qid + '\')" style="background:#27ae60;color:#fff;border:none;padding:4px 12px;border-radius:6px;font-size:11px;cursor:pointer;">복원</button>';
+      }
+      html += '<button onclick="dismissReport(\'' + qid + '\')" style="background:var(--border);color:var(--text);border:none;padding:4px 12px;border-radius:6px;font-size:11px;cursor:pointer;">신고 초기화</button>';
+      html += '</div></div>';
+    });
+    list.innerHTML = html;
+  } catch(e) {
+    loading.style.display = 'none';
+    empty.style.display = 'block';
+    empty.textContent = '로드 실패: ' + e.message;
+  }
+}
+
+async function dismissReport(qid) {
+  if (!confirm(qid + ' 신고를 초기화합니다.')) return;
+  try {
+    await db.collection('question_reports').doc(qid).delete();
+    loadReports();
+  } catch(e) { alert('실패: ' + e.message); }
+}
+
+async function restoreQuestion(qid) {
+  if (!confirm(qid + ' 문제를 복원합니다.')) return;
+  try {
+    await db.collection('question_reports').doc(qid).update({ count: 0, disabled: false, reports: [] });
+    loadReports();
+  } catch(e) { alert('실패: ' + e.message); }
 }
 </script>
 </body>
