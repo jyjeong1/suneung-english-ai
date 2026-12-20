@@ -76,7 +76,7 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--text
 
 /* 교수 소개 */
 .professor{display:flex;gap:24px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;flex-wrap:wrap}
-.professor .photo{width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--accent));display:flex;align-items:center;justify-content:center;font-size:40px;flex-shrink:0}
+.professor .photo{width:120px;height:120px;border-radius:50%;overflow:hidden;flex-shrink:0;border:3px solid rgba(255,255,255,0.1)}.professor .photo img{width:100%;height:100%;object-fit:cover}
 .professor .info h3{font-size:18px;font-weight:700;margin-bottom:4px}
 .professor .info p{font-size:13px;color:var(--sub);line-height:1.8}
 
@@ -218,7 +218,7 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--text
     <h2>누가 만들었나</h2>
   </div>
   <div class="professor">
-    <div class="photo">👨‍🏫</div>
+    <div class="photo"><img src="professor.jpg" alt="정주영 박사"></div>
     <div class="info">
       <h3>정주영 박사</h3>
       <p>
