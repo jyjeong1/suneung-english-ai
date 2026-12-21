@@ -132,62 +132,31 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
   </div>
 </div>
 
-<!-- 구독 배너 (비구독자) -->
-<div id="subBanner" style="background:linear-gradient(135deg,rgba(0,85,212,0.12),rgba(168,85,247,0.12));border:1px solid var(--border);border-radius:14px;padding:20px;margin:16px 0;text-align:center">
-  <div style="font-size:12px;color:var(--sub);margin-bottom:6px">현재 무료 회원 · 영어 빈칸추론 무제한 + 수학 기출문제 무제한</div>
-  <div style="font-size:26px;font-weight:900;color:var(--gold);margin:8px 0">월 ₩5,500으로 업그레이드</div>
-  <div style="font-size:12px;color:var(--sub);line-height:1.7;margin-bottom:14px">영어 무제한 + 수학 8과목 중 2과목 무제한<br><span style="font-size:11px;">수학: 매월 과목 변경 가능 · AI 해설 무제한</span></div>
-  <button class="sub-btn" onclick="goSubscribe()">💎 프리미엄 구독 시작</button>
+<!-- ★ 문제풀이 바로가기 (최상단) -->
+<div style="margin:16px 0 8px;">
+  <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📖 지금 바로 문제 풀기</div>
+  <a class="app-card english-card" id="englishCard" href="/" target="_self" onclick="if(isDemo){event.preventDefault();location.href='/index.html?demo=1';}" style="border:2px solid rgba(0,85,212,0.4);margin-bottom:10px;">
+    <div class="icon" style="width:52px;height:52px;font-size:28px;">🔤</div>
+    <div class="info">
+      <div class="name" style="font-size:17px;">수능영어 AI</div>
+      <div class="desc">12유형 · 514문제 · 오답노트 · 어휘 1,764개</div>
+    </div>
+    <span class="arrow" style="font-size:22px;">›</span>
+  </a>
+  <div class="app-card math-card" onclick="toggleMathPanel()" style="cursor:pointer;border:2px solid rgba(168,85,247,0.4);">
+    <div class="icon" style="background:rgba(168,85,247,0.15);width:52px;height:52px;font-size:28px;">📐</div>
+    <div class="info">
+      <div class="name" style="font-size:17px;">수능수학 AI</div>
+      <div class="desc" id="mathCardDesc">8과목 · 탭하여 과목 선택</div>
+    </div>
+    <span class="arrow" id="mathArrow" style="transition:transform 0.3s;font-size:22px;">›</span>
+  </div>
 </div>
 
 <!-- 구독 상태 (구독자) -->
 <div class="sub-banner" id="subStatus" style="display:none">
   <div style="font-size:14px;font-weight:700;color:var(--gold)">💎 Prof.AI 통합 구독 중</div>
   <div class="desc" id="subExpiry"></div>
-</div>
-
-<!-- 구독 결제 모달 -->
-<div id="subscribeModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:1000;align-items:center;justify-content:center;">
-  <div style="background:#1a1a2e;border:1px solid rgba(255,255,255,0.1);border-radius:16px;max-width:400px;width:90%;padding:24px;max-height:85vh;overflow-y:auto;margin:auto;position:relative;top:50%;transform:translateY(-50%);">
-    <h3 style="color:var(--gold);margin-bottom:16px;font-size:18px;">💎 Prof.AI 통합 구독</h3>
-    <div style="background:linear-gradient(135deg,#0d47a1,#1565c0);color:#fff;border-radius:12px;padding:18px;margin-bottom:16px;text-align:center;">
-      <div style="font-size:26px;font-weight:900;">월 ₩5,500</div>
-      <div style="font-size:12px;opacity:0.9;margin-top:4px;">영어 무제한 + 수학 8과목 중 2과목 무제한</div>
-      <div style="font-size:10px;opacity:0.7;margin-top:2px;">수학: 매월 과목 변경 가능</div>
-    </div>
-    <div style="font-size:13px;color:var(--sub);margin-bottom:14px;">📐 이번 달 수학 과목 2개를 선택하세요 (다음 달 변경 가능):</div>
-    <div id="subMathGrid" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;"></div>
-    <div id="subMathCount" style="font-size:11px;color:var(--sub);text-align:center;margin-bottom:14px;">0/2 선택</div>
-    <button onclick="startBillingAuth()" style="display:block;width:100%;padding:14px;border:none;border-radius:12px;background:linear-gradient(135deg,#0055d4,#a855f7);color:#fff;font-size:15px;font-weight:700;cursor:pointer;">💳 정기결제 등록하기</button>
-    <button onclick="closeSubscribeModal()" style="display:block;width:100%;padding:10px;border:1px solid rgba(255,255,255,0.1);border-radius:10px;background:transparent;color:var(--sub);font-size:13px;cursor:pointer;margin-top:8px;">닫기</button>
-  </div>
-</div>
-
-<!-- 추천 보상 + 세일링 배너 (PC에서 2열) -->
-<div class="pc-banner-row">
-<div style="background:linear-gradient(135deg,rgba(0,112,74,0.2),rgba(0,168,107,0.2));border:1px solid rgba(0,168,107,0.3);border-radius:14px;padding:16px;margin:12px 0 10px;cursor:pointer;" onclick="document.getElementById('referralDetail').style.display=document.getElementById('referralDetail').style.display==='none'?'block':'none'">
-  <div style="display:flex;align-items:center;gap:10px;">
-    <span style="font-size:26px;">☕</span>
-    <div>
-      <div style="font-size:14px;font-weight:800;color:#00d4aa;">친구 추천하고 스타벅스 가자!</div>
-      <div style="font-size:11px;color:var(--sub);margin-top:2px;">1명 = 프리미엄 1주 · 3명 = 스타벅스 5,000원 · 탭하여 상세 보기</div>
-    </div>
-  </div>
-</div>
-
-<!-- 에게해 세일링 배너 -->
-<div style="background:linear-gradient(135deg,rgba(13,71,161,0.3),rgba(2,119,189,0.3));border:1px solid rgba(59,130,246,0.3);border-radius:14px;padding:16px;margin-bottom:16px;position:relative;overflow:hidden;">
-  <div style="position:absolute;top:-8px;right:-8px;font-size:44px;opacity:0.15;">⛵</div>
-  <div style="font-size:14px;font-weight:900;margin-bottom:6px;color:#60a5fa;">⛵ 500명이 모이면, 에게해가 열립니다.</div>
-  <p style="font-size:11px;line-height:1.7;color:var(--sub);">유료회원 500명 돌파 시 <strong style="color:var(--gold);">그리스 에게해 7일 세일링 트립</strong> 추첨 (항공+요트 전액 지원)</p>
-</div>
-</div><!-- /pc-banner-row -->
-
-<div id="referralDetail" style="display:none;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:10px;font-size:12px;line-height:2;color:var(--sub);">
-  <b>1명 추천</b> → 💎 프리미엄 1주 + 🏆 RP +50점<br>
-  <b style="color:#00d4aa;">3명 추천</b> → ☕ 스타벅스 5,000원 (3명마다 계속!)<br><br>
-  <b style="color:var(--text);">참여:</b> 영어 앱 → 통계 → 추천 코드 확인 → 친구에게 공유<br>
-  <span style="font-size:10px;color:#f87171;">※ 고등학생/수험생 한정 · 무료회원 500명까지</span>
 </div>
 
 <!-- 학습 대시보드 (로그인 시 표시) -->
@@ -246,29 +215,7 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
 </div>
 </div>
 
-<!-- 영어 섹션 -->
-<div class="section-title">📘 수능 영어</div>
-
-<a class="app-card english-card" id="englishCard" href="/" target="_self" onclick="if(isDemo){event.preventDefault();location.href='/index.html?demo=1';}">
-  <div class="icon">🔤</div>
-  <div class="info">
-    <div class="name">수능영어 AI</div>
-    <div class="desc">12유형 · 514문제 · 오답노트 · 어휘 1,764개</div>
-  </div>
-  <span class="arrow">›</span>
-</a>
-
-<!-- 수학 섹션 -->
-<div class="section-title">📐 수능 수학</div>
-
-<div class="app-card math-card" onclick="toggleMathPanel()" style="cursor:pointer;">
-  <div class="icon" style="background:rgba(168,85,247,0.15);">📐</div>
-  <div class="info">
-    <div class="name">수능수학 AI</div>
-    <div class="desc" id="mathCardDesc">8과목 · 탭하여 과목 선택</div>
-  </div>
-  <span class="arrow" id="mathArrow" style="transition:transform 0.3s;">›</span>
-</div>
+<!-- 수학 과목 패널 (위의 수학카드 클릭 시 열림) -->
 
 <div id="mathPanel" style="display:none;">
   <div class="math-selection" id="mathSelection" style="display:none">
@@ -331,6 +278,55 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
     <div style="margin-bottom:12px;"><span style="font-size:14px;font-weight:700;">📊 앱 현황</span></div>
     <div id="statsLoading" style="text-align:center;color:var(--sub);font-size:13px;padding:12px;">로딩 중...</div>
     <div id="statsContent"></div>
+  </div>
+</div>
+
+<!-- 구독 배너 (비구독자, 하단) -->
+<div id="subBanner" style="background:linear-gradient(135deg,rgba(0,85,212,0.12),rgba(168,85,247,0.12));border:1px solid var(--border);border-radius:14px;padding:20px;margin:16px 0;text-align:center">
+  <div style="font-size:12px;color:var(--sub);margin-bottom:6px">현재 무료 회원 · 영어 빈칸추론 무제한 + 수학 기출문제 무제한</div>
+  <div style="font-size:26px;font-weight:900;color:var(--gold);margin:8px 0">월 ₩5,500으로 업그레이드</div>
+  <div style="font-size:12px;color:var(--sub);line-height:1.7;margin-bottom:14px">영어 무제한 + 수학 8과목 중 2과목 무제한<br><span style="font-size:11px;">수학: 매월 과목 변경 가능 · AI 해설 무제한</span></div>
+  <button class="sub-btn" onclick="goSubscribe()">💎 프리미엄 구독 시작</button>
+</div>
+
+<!-- 추천 보상 + 세일링 배너 -->
+<div class="pc-banner-row">
+<div style="background:linear-gradient(135deg,rgba(0,112,74,0.2),rgba(0,168,107,0.2));border:1px solid rgba(0,168,107,0.3);border-radius:14px;padding:16px;margin:12px 0 10px;cursor:pointer;" onclick="document.getElementById('referralDetail').style.display=document.getElementById('referralDetail').style.display==='none'?'block':'none'">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <span style="font-size:26px;">☕</span>
+    <div>
+      <div style="font-size:14px;font-weight:800;color:#00d4aa;">친구 추천하고 스타벅스 가자!</div>
+      <div style="font-size:11px;color:var(--sub);margin-top:2px;">1명 = 프리미엄 1주 · 3명 = 스타벅스 5,000원 · 탭하여 상세 보기</div>
+    </div>
+  </div>
+</div>
+<div style="background:linear-gradient(135deg,rgba(13,71,161,0.3),rgba(2,119,189,0.3));border:1px solid rgba(59,130,246,0.3);border-radius:14px;padding:16px;margin-bottom:16px;position:relative;overflow:hidden;">
+  <div style="position:absolute;top:-8px;right:-8px;font-size:44px;opacity:0.15;">⛵</div>
+  <div style="font-size:14px;font-weight:900;margin-bottom:6px;color:#60a5fa;">⛵ 500명이 모이면, 에게해가 열립니다.</div>
+  <p style="font-size:11px;line-height:1.7;color:var(--sub);">유료회원 500명 돌파 시 <strong style="color:var(--gold);">그리스 에게해 7일 세일링 트립</strong> 추첨 (항공+요트 전액 지원)</p>
+</div>
+</div>
+<div id="referralDetail" style="display:none;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:10px;font-size:12px;line-height:2;color:var(--sub);">
+  <b>1명 추천</b> → 💎 프리미엄 1주 + 🏆 RP +50점<br>
+  <b style="color:#00d4aa;">3명 추천</b> → ☕ 스타벅스 5,000원 (3명마다 계속!)<br><br>
+  <b style="color:var(--text);">참여:</b> 영어 앱 → 통계 → 추천 코드 확인 → 친구에게 공유<br>
+  <span style="font-size:10px;color:#f87171;">※ 고등학생/수험생 한정 · 무료회원 500명까지</span>
+</div>
+
+<!-- 구독 결제 모달 -->
+<div id="subscribeModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:1000;align-items:center;justify-content:center;">
+  <div style="background:#1a1a2e;border:1px solid rgba(255,255,255,0.1);border-radius:16px;max-width:400px;width:90%;padding:24px;max-height:85vh;overflow-y:auto;margin:auto;position:relative;top:50%;transform:translateY(-50%);">
+    <h3 style="color:var(--gold);margin-bottom:16px;font-size:18px;">💎 Prof.AI 통합 구독</h3>
+    <div style="background:linear-gradient(135deg,#0d47a1,#1565c0);color:#fff;border-radius:12px;padding:18px;margin-bottom:16px;text-align:center;">
+      <div style="font-size:26px;font-weight:900;">월 ₩5,500</div>
+      <div style="font-size:12px;opacity:0.9;margin-top:4px;">영어 무제한 + 수학 8과목 중 2과목 무제한</div>
+      <div style="font-size:10px;opacity:0.7;margin-top:2px;">수학: 매월 과목 변경 가능</div>
+    </div>
+    <div style="font-size:13px;color:var(--sub);margin-bottom:14px;">📐 이번 달 수학 과목 2개를 선택하세요 (다음 달 변경 가능):</div>
+    <div id="subMathGrid" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;"></div>
+    <div id="subMathCount" style="font-size:11px;color:var(--sub);text-align:center;margin-bottom:14px;">0/2 선택</div>
+    <button onclick="startBillingAuth()" style="display:block;width:100%;padding:14px;border:none;border-radius:12px;background:linear-gradient(135deg,#0055d4,#a855f7);color:#fff;font-size:15px;font-weight:700;cursor:pointer;">💳 정기결제 등록하기</button>
+    <button onclick="closeSubscribeModal()" style="display:block;width:100%;padding:10px;border:1px solid rgba(255,255,255,0.1);border-radius:10px;background:transparent;color:var(--sub);font-size:13px;cursor:pointer;margin-top:8px;">닫기</button>
   </div>
 </div>
 
