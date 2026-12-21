@@ -1137,7 +1137,7 @@ let state = {
 
 // 데모 모드: ?demo=1이면 프리미엄 취급, Firestore 기록 안 함
 const _isDemo = new URLSearchParams(window.location.search).get('demo') === '1';
-if (_isDemo) { state.isPremium = true; }
+// 데모: 무료 회원 자격 (로그인 없이 빈칸추론 + 기출 무제한)
 
 // ═══════════════════════════════════════
 // 성취 배지 시스템
@@ -2396,6 +2396,7 @@ function getTodayQuizCount() {
 }
 
 function requireLogin() {
+  if (_isDemo) return true;
   if (!fbUser) {
     alert('문제를 풀려면 Google 로그인이 필요합니다.');
     handleLogin();
@@ -2405,6 +2406,11 @@ function requireLogin() {
 }
 
 function checkFreeLimit() {
+  if (_isDemo) {
+    if (state._typeTrainingMode && state._typeTrainingMode === 'blank') return true;
+    document.getElementById('paymentModal').classList.add('active');
+    return false;
+  }
   if (!fbUser) return false;
   if (isMaster) return true;
   if (state.isPremium) return true;
@@ -2449,6 +2455,7 @@ function updateFreeLimitStatus() {
 }
 
 function requireLogin() {
+  if (_isDemo) return false;
   if (!fbUser) { alert('Google 로그인 후 문제를 풀 수 있습니다.'); handleLogin(); return true; }
   return false;
 }

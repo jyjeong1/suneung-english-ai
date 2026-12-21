@@ -128,6 +128,7 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
   </div>
   <div style="display:flex;gap:6px;align-items:center;">
     <button class="login-btn" id="loginBtn" onclick="handleLogin()">Google 로그인</button>
+    <button class="login-btn" id="demoBtn" onclick="startDemo()" style="background:linear-gradient(135deg,#22c55e,#16a34a);">Demo</button>
   </div>
 </div>
 
@@ -412,6 +413,16 @@ async function handleLogin() {
 
 let isDemo = false;
 
+function startDemo() {
+  isDemo = true;
+  document.getElementById('userName').innerHTML = '무료 체험 중 <span class="user-badge badge-free" style="background:#22c55e;color:#fff;">DEMO</span>';
+  document.getElementById('loginBtn').textContent = '로그인 (동기화)';
+  document.getElementById('demoBtn').style.display = 'none';
+  // 무료 회원 권한: 영어 빈칸추론 무제한 + 기출 무제한
+  document.getElementById('subBanner').style.display = 'block';
+  renderUI();
+  renderMathApps();
+}
 
 async function loadSubscription() {
   if (!currentUser) return;
