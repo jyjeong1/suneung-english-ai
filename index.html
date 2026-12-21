@@ -1135,6 +1135,10 @@ let state = {
   selectedMathSubjects: [],
 };
 
+// 데모 모드: ?demo=1이면 프리미엄 취급, Firestore 기록 안 함
+const _isDemo = new URLSearchParams(window.location.search).get('demo') === '1';
+if (_isDemo) { state.isPremium = true; }
+
 // ═══════════════════════════════════════
 // 성취 배지 시스템
 // ═══════════════════════════════════════
@@ -2951,7 +2955,7 @@ function selectChoice(index) {
 }
 
 function logResponse(q, correct) {
-  if (!fbUser || !db) return;
+  if (_isDemo || !fbUser || !db) return;
   try {
     const timeSpent = calcTimer(q) - Math.max(state.timerSeconds || 0, 0);
     db.collection('users').doc(fbUser.uid)
@@ -3186,7 +3190,7 @@ function getWrongNotes() {
 }
 
 function syncWrongNotesToFirestore(notes) {
-  if (!fbUser || !db) return;
+  if (_isDemo || !fbUser || !db) return;
   try {
     db.collection('users').doc(fbUser.uid).set({
       wrongNotes: notes.slice(0, 100)
