@@ -93,6 +93,11 @@ class AppHandler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
 
     def do_GET(self):
+        if self.path == '/' or self.path == '':
+            self.send_response(302)
+            self.send_header('Location', '/hub.html')
+            self.end_headers()
+            return
         if self.path == '/api/status':
             self.send_response(200)
             self.send_header('Content-Type', 'application/json')
