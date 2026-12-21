@@ -2408,12 +2408,10 @@ function checkFreeLimit() {
   if (!fbUser) return false;
   if (isMaster) return true;
   if (state.isPremium) return true;
-  const todayCount = getTodayQuizCount();
-  if (todayCount >= FREE_DAILY_LIMIT) {
-    document.getElementById('paymentModal').classList.add('active');
-    return false;
-  }
-  return true;
+  // 무료: 빈칸추론만 무제한, 나머지는 프리미엄
+  if (state._typeTrainingMode && state._typeTrainingMode === 'blank') return true;
+  document.getElementById('paymentModal').classList.add('active');
+  return false;
 }
 
 function updateFreeLimitStatus() {
@@ -3322,6 +3320,10 @@ function closeWrongDetail() {
 
 function retryWrongQuestion() {
   if (currentWrongIndex < 0) return;
+  if (!state.isPremium && !isMaster) {
+    document.getElementById('paymentModal').classList.add('active');
+    return;
+  }
   const notes = getWrongNotes();
   const note = notes[currentWrongIndex];
 
