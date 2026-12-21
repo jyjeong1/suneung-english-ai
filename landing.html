@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Prof.AI — 강남 학원 없이도 수능 수학·영어 2등급</title>
 <meta name="description" content="대학교수 29년 정주영 박사가 만든 AI 수능 학습 플랫폼. 3,600+ 문제, 맞춤 진단, 간격반복. 월 5,500원.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
 *{margin:0;padding:0;box-sizing:border-box}
@@ -175,6 +178,91 @@ body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--text
     </div>
   </div>
 </div>
+
+<!-- 샘플 문제 체험 -->
+<div class="section" id="try">
+  <div class="section-title">
+    <h2>지금 바로 풀어보세요</h2>
+    <p>로그인 없이 체험할 수 있습니다.</p>
+  </div>
+
+  <!-- 수학 샘플 -->
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:20px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <span style="font-size:12px;font-weight:700;color:var(--accent);background:rgba(168,85,247,0.15);padding:3px 10px;border-radius:4px;">확률과통계 · 순열</span>
+      <span style="font-size:11px;color:var(--sub);">Lv.1 개념확인</span>
+    </div>
+    <p style="font-size:15px;margin-bottom:16px;">서로 다른 5개의 공을 일렬로 나열하는 경우의 수를 구하시오.</p>
+    <div id="sampleChoices" style="display:flex;flex-direction:column;gap:8px;">
+      <button onclick="checkSample(this,0)" class="sample-choice">① 110</button>
+      <button onclick="checkSample(this,1)" class="sample-choice">② 115</button>
+      <button onclick="checkSample(this,2)" class="sample-choice">③ 118</button>
+      <button onclick="checkSample(this,3)" class="sample-choice" data-correct="true">④ 120</button>
+      <button onclick="checkSample(this,4)" class="sample-choice">⑤ 125</button>
+    </div>
+    <div id="sampleResult" style="display:none;margin-top:16px;padding:16px;border-radius:10px;font-size:14px;"></div>
+    <div id="sampleExplanation" style="display:none;margin-top:12px;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;padding:16px;font-size:13px;line-height:1.9;">
+      <strong style="color:var(--accent);">핵심 개념</strong>
+      <p>이 문제는 <strong>순열</strong>을 이용합니다. 서로 다른 5개의 공을 일렬로 나열할 때, 순서가 다르면 다른 경우입니다.</p>
+      <p>$n! = n \times (n-1) \times \cdots \times 1$</p>
+      <br>
+      <strong style="color:var(--accent);">단계별 풀이</strong>
+      <p><strong>Step 1.</strong> 첫 번째 자리: 5개 중 택 1 → <strong>5가지</strong></p>
+      <p><strong>Step 2.</strong> 두 번째 자리: 남은 4개 중 택 1 → <strong>4가지</strong></p>
+      <p><strong>Step 3.</strong> 이렇게 계속하면:</p>
+      <p>$$5! = 5 \times 4 \times 3 \times 2 \times 1 = 120$$</p>
+      <br>
+      <strong style="color:#e74c3c;">실수 방지</strong>
+      <p>$5^5 = 3125$와 혼동하지 마세요. 이건 중복 허용, 순열은 중복 없이 나열합니다.</p>
+      <br>
+      <strong style="color:var(--green);">정답: ④ 120</strong>
+    </div>
+  </div>
+
+  <!-- 영어 샘플 -->
+  <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <span style="font-size:12px;font-weight:700;color:var(--blue);background:rgba(0,85,212,0.15);padding:3px 10px;border-radius:4px;">수능영어 · 요지파악</span>
+      <span style="font-size:11px;color:var(--sub);">기본</span>
+    </div>
+    <p style="font-size:14px;line-height:1.8;margin-bottom:16px;color:var(--sub);">
+      The most important thing in communication is hearing what isn't said. Many people focus solely on the words being spoken, but true understanding comes from paying attention to tone, body language, and context. A skilled communicator reads between the lines.
+    </p>
+    <p style="font-size:15px;margin-bottom:16px;">위 글의 요지로 가장 적절한 것은?</p>
+    <div id="sampleChoices2" style="display:flex;flex-direction:column;gap:8px;">
+      <button onclick="checkSample2(this,0)" class="sample-choice" data-correct="true">① 효과적인 의사소통은 말하지 않은 것을 이해하는 데 있다.</button>
+      <button onclick="checkSample2(this,1)" class="sample-choice">② 의사소통에서 가장 중요한 것은 정확한 단어 선택이다.</button>
+      <button onclick="checkSample2(this,2)" class="sample-choice">③ 비언어적 표현은 언어적 표현보다 덜 중요하다.</button>
+      <button onclick="checkSample2(this,3)" class="sample-choice">④ 좋은 의사소통가는 항상 많이 말하는 사람이다.</button>
+    </div>
+    <div id="sampleResult2" style="display:none;margin-top:16px;padding:16px;border-radius:10px;font-size:14px;"></div>
+  </div>
+</div>
+
+<style>
+.sample-choice{background:var(--card);border:1px solid var(--border);color:var(--text);padding:12px 16px;border-radius:10px;font-size:14px;text-align:left;cursor:pointer;transition:all 0.2s;width:100%}
+.sample-choice:hover{border-color:var(--accent);background:rgba(168,85,247,0.08)}
+.sample-choice.correct{border-color:var(--green)!important;background:rgba(39,174,96,0.15)!important;color:var(--green)}
+.sample-choice.wrong{border-color:#e74c3c!important;background:rgba(231,76,60,0.1)!important;color:#e74c3c}
+.sample-choice.disabled{pointer-events:none;opacity:0.7}
+</style>
+
+<script>
+function checkSample(btn,idx){
+  document.querySelectorAll('#sampleChoices .sample-choice').forEach(function(b){b.classList.add('disabled');});
+  if(btn.dataset.correct){btn.classList.add('correct');document.getElementById('sampleResult').innerHTML='✅ 정답입니다!';document.getElementById('sampleResult').style.background='rgba(39,174,96,0.1)';document.getElementById('sampleResult').style.color='#27ae60';}
+  else{btn.classList.add('wrong');document.querySelector('#sampleChoices [data-correct]').classList.add('correct');document.getElementById('sampleResult').innerHTML='❌ 오답입니다. 정답은 ④ 120';document.getElementById('sampleResult').style.background='rgba(231,76,60,0.08)';document.getElementById('sampleResult').style.color='#e74c3c';}
+  document.getElementById('sampleResult').style.display='block';
+  document.getElementById('sampleExplanation').style.display='block';
+  if(typeof renderMathInElement==='function')renderMathInElement(document.getElementById('sampleExplanation'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});
+}
+function checkSample2(btn,idx){
+  document.querySelectorAll('#sampleChoices2 .sample-choice').forEach(function(b){b.classList.add('disabled');});
+  if(btn.dataset.correct){btn.classList.add('correct');document.getElementById('sampleResult2').innerHTML='✅ 정답입니다! 글은 "말하지 않은 것을 듣는 것"이 의사소통에서 가장 중요하다고 말합니다.';document.getElementById('sampleResult2').style.background='rgba(39,174,96,0.1)';document.getElementById('sampleResult2').style.color='#27ae60';}
+  else{btn.classList.add('wrong');document.querySelector('#sampleChoices2 [data-correct]').classList.add('correct');document.getElementById('sampleResult2').innerHTML='❌ 오답입니다. "hearing what isn\'t said"가 핵심입니다.';document.getElementById('sampleResult2').style.background='rgba(231,76,60,0.08)';document.getElementById('sampleResult2').style.color='#e74c3c';}
+  document.getElementById('sampleResult2').style.display='block';
+}
+</script>
 
 <!-- 과목 -->
 <div class="section">
