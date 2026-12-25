@@ -415,35 +415,55 @@ async function handleLogin() {
 // 카카오 로그인
 Kakao.init('3211b6e011b1a7e722599ac0b73c2ccc');
 
-async function handleKakaoLogin() {
-  try {
-    const kakaoRes = await new Promise((resolve, reject) => {
-      Kakao.Auth.login({
-        success: resolve,
-        fail: reject,
-        scope: 'profile_nickname'
-      });
-    });
-    const accessToken = kakaoRes.access_token;
+const KAKAO_REST_KEY = '9629f8cf43092d6e0c8d135f01ffc29a';
+const KAKAO_REDIRECT_URI = location.origin + '/hub.html';
+const FUNCTION_URL = 'https://us-central1-suneung-english-34283.cloudfunctions.net/kakaoLogin';
 
-    // Cloud Function 호출하여 Firebase Custom Token 발급
-    const FUNCTION_URL = 'https://us-central1-suneung-english-34283.cloudfunctions.net/kakaoLogin';
+function handleKakaoLogin() {
+  const kakaoAuthUrl = 'https://kauth.kakao.com/oauth/authorize'
+    + '?client_id=' + KAKAO_REST_KEY
+    + '&redirect_uri=' + encodeURIComponent(KAKAO_REDIRECT_URI)
+    + '&response_type=code'
+    + '&scope=profile_nickname';
+  location.href = kakaoAuthUrl;
+}
+
+// 카카오 로그인 콜백 처리 (redirect 후 code 파라미터)
+(async function handleKakaoCallback() {
+  const urlParams = new URLSearchParams(location.search);
+  const code = urlParams.get('code');
+  if (!code) return;
+
+  // URL에서 code 파라미터 제거
+  history.replaceState(null, '', location.pathname);
+
+  try {
+    // 1. 인가코드로 access_token 발급
+    const tokenRes = await fetch('https://kauth.kakao.com/oauth/token', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+      body: 'grant_type=authorization_code'
+        + '&client_id=' + KAKAO_REST_KEY
+        + '&redirect_uri=' + encodeURIComponent(KAKAO_REDIRECT_URI)
+        + '&code=' + code
+    });
+    const tokenData = await tokenRes.json();
+    if (!tokenData.access_token) throw new Error('카카오 토큰 발급 실패');
+
+    // 2. Cloud Function으로 Firebase Custom Token 발급
     const res = await fetch(FUNCTION_URL, {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({accessToken})
+      body: JSON.stringify({accessToken: tokenData.access_token})
     });
-
     if (!res.ok) throw new Error('카카오 로그인 서버 오류');
 
     const {customToken} = await res.json();
     await auth.signInWithCustomToken(customToken);
   } catch(e) {
-    if (e && e.error_code !== 'access_denied') {
-      alert('카카오 로그인 실패: ' + (e.message || JSON.stringify(e)));
-    }
+    alert('카카오 로그인 실패: ' + (e.message || ''));
   }
-}
+})();
 
 let isDemo = false;
 
