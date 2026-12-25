@@ -438,23 +438,11 @@ function handleKakaoLogin() {
   history.replaceState(null, '', location.pathname);
 
   try {
-    // 1. 인가코드로 access_token 발급
-    const tokenRes = await fetch('https://kauth.kakao.com/oauth/token', {
-      method: 'POST',
-      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-      body: 'grant_type=authorization_code'
-        + '&client_id=' + KAKAO_REST_KEY
-        + '&redirect_uri=' + encodeURIComponent(KAKAO_REDIRECT_URI)
-        + '&code=' + code
-    });
-    const tokenData = await tokenRes.json();
-    if (!tokenData.access_token) throw new Error('카카오 토큰 발급 실패');
-
-    // 2. Cloud Function으로 Firebase Custom Token 발급
+    // Cloud Function에서 토큰 교환 + Firebase Custom Token 발급
     const res = await fetch(FUNCTION_URL, {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({accessToken: tokenData.access_token})
+      body: JSON.stringify({code, redirectUri: KAKAO_REDIRECT_URI})
     });
     if (!res.ok) throw new Error('카카오 로그인 서버 오류');
 

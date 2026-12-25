@@ -4,6 +4,8 @@ const fetch = require("node-fetch");
 
 admin.initializeApp();
 
+const KAKAO_REST_KEY = "9629f8cf43092d6e0c8d135f01ffc29a";
+
 exports.kakaoLogin = functions.https.onRequest(async (req, res) => {
   // CORS
   res.set("Access-Control-Allow-Origin", "*");
@@ -16,16 +18,31 @@ exports.kakaoLogin = functions.https.onRequest(async (req, res) => {
     return;
   }
 
-  const {accessToken} = req.body;
-  if (!accessToken) {
-    res.status(400).json({error: "accessToken is required"});
+  const {code, redirectUri} = req.body;
+  if (!code || !redirectUri) {
+    res.status(400).json({error: "code and redirectUri are required"});
     return;
   }
 
   try {
-    // 1. 카카오 API로 사용자 정보 조회
+    // 1. 인가코드로 access_token 발급
+    const tokenRes = await fetch("https://kauth.kakao.com/oauth/token", {
+      method: "POST",
+      headers: {"Content-Type": "application/x-www-form-urlencoded"},
+      body: "grant_type=authorization_code"
+        + "&client_id=" + KAKAO_REST_KEY
+        + "&redirect_uri=" + encodeURIComponent(redirectUri)
+        + "&code=" + code,
+    });
+    const tokenData = await tokenRes.json();
+    if (!tokenData.access_token) {
+      res.status(401).json({error: "Kakao token exchange failed", detail: tokenData});
+      return;
+    }
+
+    // 2. 카카오 API로 사용자 정보 조회
     const kakaoRes = await fetch("https://kapi.kakao.com/v2/user/me", {
-      headers: {Authorization: `Bearer ${accessToken}`},
+      headers: {Authorization: `Bearer ${tokenData.access_token}`},
     });
 
     if (!kakaoRes.ok) {
@@ -38,10 +55,10 @@ exports.kakaoLogin = functions.https.onRequest(async (req, res) => {
     const nickname = kakaoUser.kakao_account?.profile?.nickname || "학생";
     const email = kakaoUser.kakao_account?.email || null;
 
-    // 2. Firebase uid = kakao:{kakaoId}
+    // 3. Firebase uid = kakao:{kakaoId}
     const uid = `kakao:${kakaoId}`;
 
-    // 3. Firebase 사용자 생성 또는 업데이트
+    // 4. Firebase 사용자 생성 또는 업데이트
     try {
       await admin.auth().updateUser(uid, {displayName: nickname});
     } catch (e) {
@@ -54,7 +71,7 @@ exports.kakaoLogin = functions.https.onRequest(async (req, res) => {
       }
     }
 
-    // 4. Firebase Custom Token 발급
+    // 5. Firebase Custom Token 발급
     const customToken = await admin.auth().createCustomToken(uid);
 
     res.status(200).json({customToken, displayName: nickname});
