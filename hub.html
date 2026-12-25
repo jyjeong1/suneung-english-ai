@@ -12,6 +12,8 @@
 <meta name="description" content="월 5,500원으로 수능 영어 + 수학 2과목 — AI 맞춤 학습 플랫폼">
 <link rel="manifest" href="hub-manifest.json">
 <link rel="apple-touch-icon" href="hub-icon-192.png">
+<!-- Kakao SDK -->
+<script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" integrity="sha384-DKYJZ8NLiK8MN4/C5P2dtSmLQ4KwPaoqAfyA/DQ/7lMlFSKGvGVNE9p1JhRUYhA" crossorigin="anonymous"></script>
 <!-- Toss Payments SDK -->
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <!-- Firebase -->
@@ -128,6 +130,7 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
   </div>
   <div style="display:flex;gap:6px;align-items:center;">
     <button class="login-btn" id="loginBtn" onclick="handleLogin()">Google 로그인</button>
+    <button class="login-btn" id="kakaoBtn" onclick="handleKakaoLogin()" style="background:#FEE500;color:#191919;">카카오 로그인</button>
     <button class="login-btn" id="demoBtn" onclick="startDemo()" style="background:linear-gradient(135deg,#22c55e,#16a34a);">Demo</button>
   </div>
 </div>
@@ -374,7 +377,8 @@ auth.onAuthStateChanged(async (user) => {
     isMaster = MASTER_EMAILS.includes(user.email);
     document.getElementById('userName').textContent = user.displayName || user.email;
     document.getElementById('loginBtn').textContent = '로그아웃';
-    document.getElementById('loginBtn').onclick = () => { auth.signOut(); location.reload(); };
+    document.getElementById('loginBtn').onclick = () => { Kakao.Auth.logout && Kakao.Auth.logout(); auth.signOut(); location.reload(); };
+    document.getElementById('kakaoBtn').style.display = 'none';
     if (isMaster) {
       isPremium = true;
       selectedSubjects = MATH_APPS.map(a => a.id);
@@ -385,6 +389,7 @@ auth.onAuthStateChanged(async (user) => {
     document.getElementById('userName').textContent = '로그인이 필요합니다';
     document.getElementById('loginBtn').textContent = 'Google 로그인';
     document.getElementById('loginBtn').onclick = handleLogin;
+    document.getElementById('kakaoBtn').style.display = '';
     isPremium = false;
     isMaster = false;
     selectedSubjects = [];
@@ -404,6 +409,39 @@ async function handleLogin() {
     await auth.signInWithPopup(provider);
   } catch(e) {
     if (e.code !== 'auth/popup-closed-by-user') alert('로그인 실패: ' + e.message);
+  }
+}
+
+// 카카오 로그인
+Kakao.init('3211b6e011b1a7e722599ac0b73c2ccc');
+
+async function handleKakaoLogin() {
+  try {
+    const kakaoRes = await new Promise((resolve, reject) => {
+      Kakao.Auth.login({
+        success: resolve,
+        fail: reject,
+        scope: 'profile_nickname'
+      });
+    });
+    const accessToken = kakaoRes.access_token;
+
+    // Cloud Function 호출하여 Firebase Custom Token 발급
+    const FUNCTION_URL = 'https://us-central1-suneung-english-34283.cloudfunctions.net/kakaoLogin';
+    const res = await fetch(FUNCTION_URL, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({accessToken})
+    });
+
+    if (!res.ok) throw new Error('카카오 로그인 서버 오류');
+
+    const {customToken} = await res.json();
+    await auth.signInWithCustomToken(customToken);
+  } catch(e) {
+    if (e && e.error_code !== 'access_denied') {
+      alert('카카오 로그인 실패: ' + (e.message || JSON.stringify(e)));
+    }
   }
 }
 
