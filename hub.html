@@ -377,7 +377,7 @@ auth.onAuthStateChanged(async (user) => {
     isMaster = MASTER_EMAILS.includes(user.email);
     document.getElementById('userName').textContent = user.displayName || user.email;
     document.getElementById('loginBtn').textContent = '로그아웃';
-    document.getElementById('loginBtn').onclick = () => { Kakao.Auth.logout && Kakao.Auth.logout(); auth.signOut(); location.reload(); };
+    document.getElementById('loginBtn').onclick = () => { try { if (Kakao && Kakao.Auth && Kakao.Auth.getAccessToken()) Kakao.Auth.logout(function(){}); } catch(e){} auth.signOut(); location.reload(); };
     document.getElementById('kakaoBtn').style.display = 'none';
     if (isMaster) {
       isPremium = true;
