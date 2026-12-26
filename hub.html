@@ -138,14 +138,17 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
 <!-- ★ 문제풀이 바로가기 (최상단) -->
 <div style="margin:16px 0 8px;">
   <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📖 지금 바로 문제 풀기</div>
-  <a class="app-card english-card" id="englishCard" href="/" target="_self" onclick="if(isDemo){event.preventDefault();location.href='/index.html?demo=1';}" style="border:2px solid rgba(0,85,212,0.4);margin-bottom:10px;">
+  <div class="app-card english-card" onclick="toggleEngPanel()" style="cursor:pointer;border:2px solid rgba(0,85,212,0.4);margin-bottom:0;">
     <div class="icon" style="width:52px;height:52px;font-size:28px;">🔤</div>
     <div class="info">
       <div class="name" style="font-size:17px;">수능영어 AI</div>
-      <div class="desc">12유형 · 514문제 · 오답노트 · 어휘 1,764개</div>
+      <div class="desc" id="engCardDesc">12유형 · 514문제 · 탭하여 유형 선택</div>
     </div>
-    <span class="arrow" style="font-size:22px;">›</span>
-  </a>
+    <span class="arrow" id="engArrow" style="transition:transform 0.3s;font-size:22px;">›</span>
+  </div>
+  <div id="engPanel" style="display:none;padding:8px 0 10px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;" id="engGrid"></div>
+  </div>
   <div class="app-card math-card" onclick="toggleMathPanel()" style="cursor:pointer;border:2px solid rgba(168,85,247,0.4);">
     <div class="icon" style="background:rgba(168,85,247,0.15);width:52px;height:52px;font-size:28px;">📐</div>
     <div class="info">
@@ -706,6 +709,40 @@ async function startBillingAuth() {
   } catch(e) {
     if (e.code === 'USER_CANCEL') return;
     alert('정기결제 등록 실패: ' + (e.message || e));
+  }
+}
+
+let engPanelOpen = false;
+function toggleEngPanel() {
+  engPanelOpen = !engPanelOpen;
+  document.getElementById('engPanel').style.display = engPanelOpen ? 'block' : 'none';
+  document.getElementById('engArrow').style.transform = engPanelOpen ? 'rotate(90deg)' : '';
+  document.getElementById('engCardDesc').textContent = engPanelOpen ? '유형을 선택하세요' : '12유형 · 514문제 · 탭하여 유형 선택';
+  if (engPanelOpen && !document.getElementById('engGrid').innerHTML) {
+    const base = isDemo ? '/index.html?demo=1' : '/index.html';
+    const types = [
+      ['🧩','빈칸추론','blank','#3b82f6','무료'],
+      ['✉️','글의 목적','purpose','#6366f1'],
+      ['😊','심경 추론','mood','#8b5cf6'],
+      ['✍️','필자의 주장','claim','#a855f7'],
+      ['💡','요지/주제','main_idea','#d946ef'],
+      ['🏷️','제목 추론','title','#ec4899'],
+      ['📐','어법 판단','grammar','#f43f5e'],
+      ['📖','어휘 적절성','vocab','#ef4444'],
+      ['✂️','무관한 문장','irrelevant','#f97316'],
+      ['🔢','글의 순서','order','#eab308'],
+      ['📌','문장 삽입','insert','#22c55e'],
+      ['📝','요약문 완성','summary','#14b8a6'],
+      ['📚','단어 학습','wordbook','#0ea5e9'],
+      ['📋','오답노트','wrong','#64748b'],
+    ];
+    document.getElementById('engGrid').innerHTML = types.map(t =>
+      `<a href="${base}#type=${t[2]}" style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--card);border:1px solid var(--border);border-radius:10px;text-decoration:none;color:var(--text);">
+        <span style="font-size:20px;">${t[0]}</span>
+        <span style="font-size:13px;font-weight:600;">${t[1]}</span>
+        ${t[4] ? '<span style="font-size:10px;background:#22c55e;color:#fff;padding:1px 6px;border-radius:4px;margin-left:auto;">무료</span>' : ''}
+      </a>`
+    ).join('');
   }
 }
 
