@@ -138,14 +138,14 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
 <!-- ★ 문제풀이 바로가기 (최상단) -->
 <div style="margin:16px 0 8px;">
   <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📖 지금 바로 문제 풀기</div>
-  <div class="app-card english-card" onclick="showEngMenu()" style="cursor:pointer;border:2px solid rgba(0,85,212,0.4);margin-bottom:10px;">
+  <a class="app-card english-card" href="/index.html" onclick="if(isDemo){event.preventDefault();location.href='/index.html?demo=1';}" style="border:2px solid rgba(0,85,212,0.4);margin-bottom:10px;">
     <div class="icon" style="width:52px;height:52px;font-size:28px;">🔤</div>
     <div class="info">
       <div class="name" style="font-size:17px;">수능영어 AI</div>
       <div class="desc">12유형 · 514문제 · 오답노트 · 어휘 1,764개</div>
     </div>
     <span class="arrow" style="font-size:22px;">›</span>
-  </div>
+  </a>
   <div class="app-card math-card" onclick="showMathMenu()" style="cursor:pointer;border:2px solid rgba(168,85,247,0.4);">
     <div class="icon" style="background:rgba(168,85,247,0.15);width:52px;height:52px;font-size:28px;">📐</div>
     <div class="info">
@@ -314,54 +314,6 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
   <b style="color:#00d4aa;">3명 추천</b> → ☕ 스타벅스 5,000원 (3명마다 계속!)<br><br>
   <b style="color:var(--text);">참여:</b> 영어 앱 → 통계 → 추천 코드 확인 → 친구에게 공유<br>
   <span style="font-size:10px;color:#f87171;">※ 고등학생/수험생 한정 · 무료회원 500명까지</span>
-</div>
-
-<!-- 영어 메뉴 화면 -->
-<div id="engMenuOverlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:var(--bg);z-index:999;overflow-y:auto;">
-  <div style="max-width:480px;margin:0 auto;padding:16px 16px 40px;">
-    <!-- 헤더 -->
-    <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;padding-top:8px;">
-      <button onclick="closeEngMenu()" style="background:none;border:none;color:var(--text);font-size:24px;cursor:pointer;padding:4px;">←</button>
-      <div>
-        <div style="font-size:20px;font-weight:800;">🔤 수능영어 AI</div>
-        <div style="font-size:12px;color:var(--sub);margin-top:2px;">12유형 · 514문제 · 어휘 1,764개</div>
-      </div>
-    </div>
-
-    <!-- 수능 학습 -->
-    <div style="margin-bottom:24px;">
-      <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📝 수능 학습</div>
-      <a href="/index.html" id="engRandomLink" style="display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,rgba(0,85,212,0.2),rgba(0,85,212,0.08));border:1px solid rgba(0,85,212,0.3);border-radius:14px;padding:18px;text-decoration:none;color:var(--text);transition:all 0.2s;">
-        <div style="width:52px;height:52px;border-radius:12px;background:rgba(0,85,212,0.2);display:flex;align-items:center;justify-content:center;font-size:28px;">🎯</div>
-        <div style="flex:1;">
-          <div style="font-size:16px;font-weight:700;margin-bottom:3px;">전 유형 랜덤 출제</div>
-          <div style="font-size:12px;color:var(--sub);">12유형에서 무작위 출제 · 실전 연습</div>
-        </div>
-        <span style="color:var(--sub);font-size:22px;">›</span>
-      </a>
-    </div>
-
-    <!-- 유형 학습 -->
-    <div style="margin-bottom:24px;">
-      <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📚 유형 학습</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;" id="engTypeGrid"></div>
-    </div>
-
-    <!-- 단어 학습 & 오답노트 -->
-    <div>
-      <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📖 추가 학습</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-        <a href="/index.html#vocab" id="engVocabLink" style="display:flex;align-items:center;gap:10px;padding:14px;background:var(--card);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--text);">
-          <span style="font-size:24px;">📚</span>
-          <div><div style="font-size:14px;font-weight:700;">단어 학습 <span style="font-size:10px;background:#22c55e;color:#fff;padding:1px 6px;border-radius:4px;vertical-align:middle;">무료</span></div><div style="font-size:11px;color:var(--sub);">1,764개</div></div>
-        </a>
-        <a href="/index.html#wrong" id="engWrongLink" style="display:flex;align-items:center;gap:10px;padding:14px;background:var(--card);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--text);">
-          <span style="font-size:24px;">📋</span>
-          <div><div style="font-size:14px;font-weight:700;">오답노트</div><div style="font-size:11px;color:var(--sub);">복습</div></div>
-        </a>
-      </div>
-    </div>
-  </div>
 </div>
 
 <!-- 수학 메뉴 화면 -->
@@ -796,44 +748,6 @@ async function startBillingAuth() {
     if (e.code === 'USER_CANCEL') return;
     alert('정기결제 등록 실패: ' + (e.message || e));
   }
-}
-
-function showEngMenu() {
-  const base = isDemo ? '/index.html?demo=1' : '/index.html';
-  const grid = document.getElementById('engTypeGrid');
-  if (!grid.innerHTML) {
-    const types = [
-      ['🧩','빈칸추론','blank','#3b82f6','무료'],
-      ['✉️','글의 목적','purpose','#6366f1'],
-      ['😊','심경 추론','mood','#8b5cf6'],
-      ['✍️','필자의 주장','claim','#a855f7'],
-      ['💡','요지/주제','main_idea','#d946ef'],
-      ['🏷️','제목 추론','title','#ec4899'],
-      ['📐','어법 판단','grammar','#f43f5e'],
-      ['📖','어휘 적절성','vocab_type','#ef4444'],
-      ['✂️','무관한 문장','irrelevant','#f97316'],
-      ['🔢','글의 순서','order','#eab308'],
-      ['📌','문장 삽입','insert','#22c55e'],
-      ['📝','요약문 완성','summary','#14b8a6'],
-    ];
-    grid.innerHTML = types.map(t =>
-      `<a href="${base}#type=${t[2]}" style="display:flex;align-items:center;gap:8px;padding:12px;background:var(--card);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='${t[3]}'" onmouseout="this.style.borderColor='var(--border)'">
-        <span style="font-size:22px;">${t[0]}</span>
-        <span style="font-size:13px;font-weight:600;">${t[1]}</span>
-        ${t[4] ? '<span style="font-size:10px;background:#22c55e;color:#fff;padding:2px 6px;border-radius:4px;margin-left:auto;">무료</span>' : ''}
-      </a>`
-    ).join('');
-  }
-  // 데모 모드 링크 조정
-  if (isDemo) {
-    document.getElementById('engRandomLink').href = '/index.html?demo=1';
-    document.getElementById('engVocabLink').href = '/index.html?demo=1#vocab';
-    document.getElementById('engWrongLink').href = '/index.html?demo=1#wrong';
-  }
-  document.getElementById('engMenuOverlay').style.display = 'block';
-}
-function closeEngMenu() {
-  document.getElementById('engMenuOverlay').style.display = 'none';
 }
 
 function showMathMenu() {
