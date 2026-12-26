@@ -752,7 +752,7 @@ function showMathMenu() {
   const grid = document.getElementById('mathSubjectGrid');
   if (!grid.innerHTML) {
     grid.innerHTML = MATH_APPS.map(s =>
-      `<a href="${s.url}" style="display:flex;align-items:center;gap:12px;padding:14px;background:var(--card);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
+      `<a href="#" onclick="goMathApp('${s.url}');return false;" style="display:flex;align-items:center;gap:12px;padding:14px;background:var(--card);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
         <span style="font-size:24px;">${s.icon}</span>
         <div style="flex:1;">
           <div style="font-size:14px;font-weight:700;">${s.name}${s.id==='past' ? ' <span style="font-size:10px;background:#22c55e;color:#fff;padding:1px 6px;border-radius:4px;vertical-align:middle;">무료</span>' : ''}</div>
@@ -763,6 +763,17 @@ function showMathMenu() {
     ).join('');
   }
   document.getElementById('mathMenuOverlay').style.display = 'block';
+}
+async function goMathApp(url) {
+  if (currentUser) {
+    try {
+      const token = await currentUser.getIdToken();
+      const sep = url.includes('?') ? '&' : '?';
+      window.location.href = url + sep + 'auth_token=' + encodeURIComponent(token);
+      return;
+    } catch(e) {}
+  }
+  window.location.href = url;
 }
 function closeMathMenu() {
   document.getElementById('mathMenuOverlay').style.display = 'none';
