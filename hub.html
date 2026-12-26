@@ -138,14 +138,20 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
 <!-- ★ 문제풀이 바로가기 (최상단) -->
 <div style="margin:16px 0 8px;">
   <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📖 지금 바로 문제 풀기</div>
-  <a class="app-card english-card" id="englishCard" href="/" target="_self" onclick="if(isDemo){event.preventDefault();location.href='/index.html?demo=1';}" style="border:2px solid rgba(0,85,212,0.4);margin-bottom:10px;">
+  <div class="app-card english-card" id="englishCard" onclick="toggleEnglishPanel()" style="cursor:pointer;border:2px solid rgba(0,85,212,0.4);margin-bottom:0;">
     <div class="icon" style="width:52px;height:52px;font-size:28px;">🔤</div>
     <div class="info">
       <div class="name" style="font-size:17px;">수능영어 AI</div>
-      <div class="desc">12유형 · 514문제 · 오답노트 · 어휘 1,764개</div>
+      <div class="desc" id="engCardDesc">12유형 · 514문제 · 탭하여 유형 선택</div>
     </div>
-    <span class="arrow" style="font-size:22px;">›</span>
-  </a>
+    <span class="arrow" id="engArrow" style="transition:transform 0.3s;font-size:22px;">›</span>
+  </div>
+  <div id="engPanel" style="display:none;padding:8px 0 10px;">
+    <div id="engApps" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;"></div>
+    <div style="text-align:center;margin-top:8px;">
+      <a href="/" target="_self" onclick="if(isDemo){event.preventDefault();location.href='/index.html?demo=1';}" style="display:inline-block;background:var(--primary);color:#fff;padding:8px 24px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;">전체 유형 풀기 →</a>
+    </div>
+  </div>
   <div class="app-card math-card" onclick="toggleMathPanel()" style="cursor:pointer;border:2px solid rgba(168,85,247,0.4);">
     <div class="icon" style="background:rgba(168,85,247,0.15);width:52px;height:52px;font-size:28px;">📐</div>
     <div class="info">
@@ -706,6 +712,40 @@ async function startBillingAuth() {
   } catch(e) {
     if (e.code === 'USER_CANCEL') return;
     alert('정기결제 등록 실패: ' + (e.message || e));
+  }
+}
+
+const ENG_TYPES = [
+  { id: 'blank', icon: '🧩', name: '빈칸추론', desc: '무료', color: '#3b82f6', free: true },
+  { id: 'purpose', icon: '✉️', name: '글의 목적', desc: '', color: '#6366f1' },
+  { id: 'mood', icon: '😊', name: '심경 추론', desc: '', color: '#8b5cf6' },
+  { id: 'claim', icon: '✍️', name: '필자의 주장', desc: '', color: '#a855f7' },
+  { id: 'main_idea', icon: '💡', name: '요지/주제', desc: '', color: '#d946ef' },
+  { id: 'title', icon: '🏷️', name: '제목 추론', desc: '', color: '#ec4899' },
+  { id: 'grammar', icon: '📐', name: '어법 판단', desc: '', color: '#f43f5e' },
+  { id: 'vocab', icon: '📖', name: '어휘 적절성', desc: '', color: '#ef4444' },
+  { id: 'irrelevant', icon: '✂️', name: '무관한 문장', desc: '', color: '#f97316' },
+  { id: 'order', icon: '🔢', name: '글의 순서', desc: '', color: '#eab308' },
+  { id: 'insert', icon: '📌', name: '문장 삽입', desc: '', color: '#22c55e' },
+  { id: 'summary', icon: '📝', name: '요약문 완성', desc: '', color: '#14b8a6' },
+];
+
+let engPanelOpen = false;
+function toggleEnglishPanel() {
+  engPanelOpen = !engPanelOpen;
+  document.getElementById('engPanel').style.display = engPanelOpen ? 'block' : 'none';
+  document.getElementById('engArrow').style.transform = engPanelOpen ? 'rotate(90deg)' : '';
+  document.getElementById('engCardDesc').textContent = engPanelOpen ? '유형을 선택하세요' : '12유형 · 514문제 · 탭하여 유형 선택';
+
+  if (engPanelOpen && !document.getElementById('engApps').innerHTML) {
+    const demoParam = isDemo ? '?demo=1' : '';
+    document.getElementById('engApps').innerHTML = ENG_TYPES.map(t =>
+      `<a href="/index.html${demoParam}#type=${t.id}" target="_self" style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--card);border:1px solid var(--border);border-radius:10px;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='${t.color}'" onmouseout="this.style.borderColor='var(--border)'">
+        <span style="font-size:20px;">${t.icon}</span>
+        <span style="font-size:13px;font-weight:600;">${t.name}</span>
+        ${t.free ? '<span style="font-size:10px;background:#22c55e;color:#fff;padding:1px 6px;border-radius:4px;margin-left:auto;">무료</span>' : ''}
+      </a>`
+    ).join('');
   }
 }
 
