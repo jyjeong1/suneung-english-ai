@@ -1029,7 +1029,7 @@ async function loadUsers() {
 function filterUsers() {
   var q=document.getElementById('userSearch').value.toLowerCase();
   var filtered=_allUsers.filter(function(u){
-    return (u.displayName||'').toLowerCase().includes(q)||(u.email||'').toLowerCase().includes(q);
+    return (u.displayName||'').toLowerCase().includes(q)||(u.email||'').toLowerCase().includes(q)||(u._uid.startsWith('kakao:')&&'카카오'.includes(q));
   });
   renderUserList(filtered);
 }
@@ -1038,7 +1038,9 @@ function renderUserList(users) {
   var list=document.getElementById('usersList');
   list.innerHTML=users.slice(0,100).map(function(u){
     var name=u.displayName||'이름없음';
-    var email=u.email||'';
+    var isKakao=u._uid.startsWith('kakao:');
+    var email=u.email||(isKakao?'카카오 로그인':'');
+    var loginBadge=isKakao?'<span style="background:#FEE500;color:#191919;font-size:9px;padding:1px 4px;border-radius:3px;margin-left:3px;">카카오</span>':'';
     var premium=u.isPremium_unified||u.isPremium_english||u.isPremium_math;
     var streak=u.streak||0;
     var total=(u.stats&&u.stats.total)||0;
@@ -1048,7 +1050,7 @@ function renderUserList(users) {
     var lastDate=u.lastDate||'';
 
     return '<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border);font-size:12px;">'
-      +'<div style="flex:2;"><strong>'+name+'</strong> '+badge+'<br><span style="color:var(--sub);">'+email+'</span></div>'
+      +'<div style="flex:2;"><strong>'+name+'</strong> '+badge+loginBadge+'<br><span style="color:var(--sub);">'+email+'</span></div>'
       +'<div style="flex:1;text-align:center;">🔥'+streak+'일</div>'
       +'<div style="flex:1;text-align:center;">'+total+'문제<br><span style="color:'+(pct>=70?'#27ae60':pct>=50?'#f39c12':'#e74c3c')+';">'+pct+'%</span></div>'
       +'<div style="flex:1;text-align:right;"><span style="color:var(--sub);">'+lastDate+'</span><br>'
