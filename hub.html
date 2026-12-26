@@ -146,13 +146,13 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
     </div>
     <span class="arrow" style="font-size:22px;">›</span>
   </div>
-  <div class="app-card math-card" onclick="toggleMathPanel()" style="cursor:pointer;border:2px solid rgba(168,85,247,0.4);">
+  <div class="app-card math-card" onclick="showMathMenu()" style="cursor:pointer;border:2px solid rgba(168,85,247,0.4);">
     <div class="icon" style="background:rgba(168,85,247,0.15);width:52px;height:52px;font-size:28px;">📐</div>
     <div class="info">
       <div class="name" style="font-size:17px;">수능수학 AI</div>
-      <div class="desc" id="mathCardDesc">8과목 · 탭하여 과목 선택</div>
+      <div class="desc">8과목 · 2,200+ 문제 · 탭하여 선택</div>
     </div>
-    <span class="arrow" id="mathArrow" style="transition:transform 0.3s;font-size:22px;">›</span>
+    <span class="arrow" style="font-size:22px;">›</span>
   </div>
 </div>
 
@@ -360,6 +360,47 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:var(--bg);co
           <div><div style="font-size:14px;font-weight:700;">오답노트</div><div style="font-size:11px;color:var(--sub);">복습</div></div>
         </a>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- 수학 메뉴 화면 -->
+<div id="mathMenuOverlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:var(--bg);z-index:999;overflow-y:auto;">
+  <div style="max-width:480px;margin:0 auto;padding:16px 16px 40px;">
+    <!-- 헤더 -->
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;padding-top:8px;">
+      <button onclick="closeMathMenu()" style="background:none;border:none;color:var(--text);font-size:24px;cursor:pointer;padding:4px;">←</button>
+      <div>
+        <div style="font-size:20px;font-weight:800;">📐 수능수학 AI</div>
+        <div style="font-size:12px;color:var(--sub);margin-top:2px;">8과목 · 2,200+ 문제</div>
+      </div>
+    </div>
+
+    <!-- 수능대비 학습 -->
+    <div style="margin-bottom:24px;">
+      <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📝 수능대비 학습</div>
+      <a href="https://math.profai.kr/?subject=random" style="display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,rgba(168,85,247,0.2),rgba(168,85,247,0.08));border:1px solid rgba(168,85,247,0.3);border-radius:14px;padding:18px;text-decoration:none;color:var(--text);transition:all 0.2s;margin-bottom:8px;">
+        <div style="width:52px;height:52px;border-radius:12px;background:rgba(168,85,247,0.2);display:flex;align-items:center;justify-content:center;font-size:28px;">🎯</div>
+        <div style="flex:1;">
+          <div style="font-size:16px;font-weight:700;margin-bottom:3px;">전 단원 랜덤 출제</div>
+          <div style="font-size:12px;color:var(--sub);">7과목에서 무작위 출제 · 실전 연습</div>
+        </div>
+        <span style="color:var(--sub);font-size:22px;">›</span>
+      </a>
+      <a href="https://past.profai.kr" style="display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,rgba(255,215,0,0.15),rgba(255,215,0,0.05));border:1px solid rgba(255,215,0,0.3);border-radius:14px;padding:18px;text-decoration:none;color:var(--text);transition:all 0.2s;">
+        <div style="width:52px;height:52px;border-radius:12px;background:rgba(255,215,0,0.15);display:flex;align-items:center;justify-content:center;font-size:28px;">📝</div>
+        <div style="flex:1;">
+          <div style="font-size:16px;font-weight:700;margin-bottom:3px;">수능 기출문제 <span style="font-size:10px;background:#22c55e;color:#fff;padding:1px 6px;border-radius:4px;vertical-align:middle;">무료</span></div>
+          <div style="font-size:12px;color:var(--sub);">최근 10개년 수능·모의평가 · 1,183문제</div>
+        </div>
+        <span style="color:var(--sub);font-size:22px;">›</span>
+      </a>
+    </div>
+
+    <!-- 단원 학습 -->
+    <div>
+      <div style="font-size:13px;font-weight:800;color:var(--sub);letter-spacing:2px;margin-bottom:10px;">📚 단원 학습</div>
+      <div style="display:grid;grid-template-columns:1fr;gap:8px;" id="mathSubjectGrid"></div>
     </div>
   </div>
 </div>
@@ -795,18 +836,29 @@ function closeEngMenu() {
   document.getElementById('engMenuOverlay').style.display = 'none';
 }
 
-let mathPanelOpen = false;
-function toggleMathPanel() {
-  mathPanelOpen = !mathPanelOpen;
-  document.getElementById('mathPanel').style.display = mathPanelOpen ? 'block' : 'none';
-  document.getElementById('mathArrow').style.transform = mathPanelOpen ? 'rotate(90deg)' : '';
-  const desc = document.getElementById('mathCardDesc');
-  if (isPremium && selectedSubjects.length > 0) {
-    desc.textContent = mathPanelOpen ? '과목을 선택하세요' : selectedSubjects.map(s => MATH_APPS.find(a=>a.id===s)?.name).join(', ') + ' · 탭하여 열기';
-  } else {
-    desc.textContent = mathPanelOpen ? '과목을 선택하세요' : '8과목 · 탭하여 과목 선택';
+function showMathMenu() {
+  const grid = document.getElementById('mathSubjectGrid');
+  if (!grid.innerHTML) {
+    const subjects = MATH_APPS.filter(a => a.id !== 'past');
+    grid.innerHTML = subjects.map(s =>
+      `<a href="${s.url}" style="display:flex;align-items:center;gap:12px;padding:14px;background:var(--card);border:1px solid var(--border);border-radius:12px;text-decoration:none;color:var(--text);transition:border-color 0.2s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'">
+        <span style="font-size:24px;">${s.icon}</span>
+        <div style="flex:1;">
+          <div style="font-size:14px;font-weight:700;">${s.name}</div>
+          <div style="font-size:11px;color:var(--sub);">${s.desc} · ${s.questions}</div>
+        </div>
+        <span style="color:var(--sub);font-size:18px;">›</span>
+      </a>`
+    ).join('');
   }
+  document.getElementById('mathMenuOverlay').style.display = 'block';
 }
+function closeMathMenu() {
+  document.getElementById('mathMenuOverlay').style.display = 'none';
+}
+
+// 기존 toggleMathPanel 호환 (다른 곳에서 호출될 수 있으므로)
+function toggleMathPanel() { showMathMenu(); }
 
 // 초기 렌더
 renderUI();
