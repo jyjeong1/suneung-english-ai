@@ -398,6 +398,26 @@ auth.onAuthStateChanged(async (user) => {
     document.getElementById('loginBtn').textContent = '로그아웃';
     document.getElementById('loginBtn').onclick = () => { try { if (Kakao && Kakao.Auth && Kakao.Auth.getAccessToken()) Kakao.Auth.logout(function(){}); } catch(e){} auth.signOut(); location.reload(); };
     document.getElementById('kakaoBtn').style.display = 'none';
+    // 사용자 문서 등록/업데이트
+    try {
+      const userRef = db.collection('users').doc(user.uid);
+      const userDoc = await userRef.get();
+      const now = new Date().toISOString();
+      if (!userDoc.exists) {
+        await userRef.set({
+          displayName: user.displayName || '학생',
+          email: user.email || null,
+          loginType: user.uid.startsWith('kakao:') ? 'kakao' : 'google',
+          createdAt: now,
+          updatedAt: now,
+        });
+      } else {
+        await userRef.update({
+          displayName: user.displayName || userDoc.data().displayName || '학생',
+          updatedAt: now,
+        });
+      }
+    } catch(e) {}
     if (isMaster) {
       isPremium = true;
       selectedSubjects = MATH_APPS.map(a => a.id);
