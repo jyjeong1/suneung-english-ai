@@ -444,10 +444,10 @@ function handleKakaoLogin() {
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({code, redirectUri: KAKAO_REDIRECT_URI})
     });
-    if (!res.ok) throw new Error('카카오 로그인 서버 오류');
+    const data = await res.json();
+    if (!res.ok) throw new Error(JSON.stringify(data));
 
-    const {customToken} = await res.json();
-    await auth.signInWithCustomToken(customToken);
+    await auth.signInWithCustomToken(data.customToken);
   } catch(e) {
     alert('카카오 로그인 실패: ' + (e.message || ''));
   }

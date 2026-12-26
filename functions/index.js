@@ -35,6 +35,8 @@ exports.kakaoLogin = functions.https.onRequest(async (req, res) => {
         + "&code=" + code,
     });
     const tokenData = await tokenRes.json();
+    console.log("Kakao token response:", JSON.stringify(tokenData));
+    console.log("Request params:", {code: code.substring(0,10)+"...", redirectUri});
     if (!tokenData.access_token) {
       res.status(401).json({error: "Kakao token exchange failed", detail: tokenData});
       return;
