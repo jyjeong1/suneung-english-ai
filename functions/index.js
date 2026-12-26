@@ -5,6 +5,7 @@ const fetch = require("node-fetch");
 admin.initializeApp();
 
 const KAKAO_REST_KEY = "9629f8cf43092d6e0c8d135f01ffc29a";
+const KAKAO_CLIENT_SECRET = "CIL2Cg8NfXK48CjbrIcND3iRsQqf4xHs";
 
 exports.kakaoLogin = functions.https.onRequest(async (req, res) => {
   // CORS
@@ -32,7 +33,8 @@ exports.kakaoLogin = functions.https.onRequest(async (req, res) => {
       body: "grant_type=authorization_code"
         + "&client_id=" + KAKAO_REST_KEY
         + "&redirect_uri=" + encodeURIComponent(redirectUri)
-        + "&code=" + code,
+        + "&code=" + code
+        + "&client_secret=" + KAKAO_CLIENT_SECRET,
     });
     const tokenData = await tokenRes.json();
     console.log("Kakao token response:", JSON.stringify(tokenData));
